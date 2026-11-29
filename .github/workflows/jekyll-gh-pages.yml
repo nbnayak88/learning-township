@@ -48,6 +48,8 @@ jobs:
           touch _site/.nojekyll
           test -s _site/thr81-checklist/index.html
           echo "THR81 and docs content staged for GitHub Pages"
+      - name: Refresh Pages Index from the assembled site
+        run: python3 tools/build-pages-index.py _site
       - name: Apply the approved SuccessLabs Academy logo
         run: python3 tools/update-sla-logo.py _site
       - name: Apply global SuccessLabs certification CTA to all HTML pages
