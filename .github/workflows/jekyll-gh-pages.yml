@@ -48,6 +48,8 @@ jobs:
           touch _site/.nojekyll
           test -s _site/thr81-checklist/index.html
           echo "THR81 and docs content staged for GitHub Pages"
+      - name: Apply the approved SuccessLabs Academy logo
+        run: python3 tools/update-sla-logo.py _site
       - name: Apply global SuccessLabs certification CTA to all HTML pages
         run: |
           python3 tools/cta/inject.py _site
