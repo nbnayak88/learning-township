@@ -1,0 +1,44 @@
+.module-bootcamp {
+  --ink: #173b26;
+  --paper: #f6fbef;
+  --white: #fff;
+  --line: #bdd6b4;
+  --mint: #dbf3e0;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  margin-block: 20px;
+  padding: clamp(12px, 4vw, 28px);
+  scroll-margin-top: 9rem;
+}
+.module-bootcamp #seat-faq { scroll-margin-top: 9rem; }
+.module-bootcamp .tier-silver { --seat-tint: #e1e5ed; }
+.module-bootcamp .tier-gold { --seat-tint: #fae8a4; }
+.module-bootcamp .tier-diamond { --seat-tint: #cfedf7; }
+.module-bootcamp .bootcamp-tier-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 10px;
+}
+.module-bootcamp .bootcamp-tier-links a {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--seat-tint);
+  color: var(--ink);
+}
+.module-bootcamp .seat-comparison,.module-bootcamp .seat-faq{margin-block:20px;padding:clamp(12px,3vw,22px);border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.module-bootcamp .comparison-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--white)}
+.module-bootcamp .comparison-scroll:focus-visible,.module-bootcamp .seat-faq summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.module-bootcamp .seat-comparison table{width:100%;min-width:36rem;border-collapse:collapse;table-layout:fixed;font-size:.84rem;line-height:1.5;text-align:left}
+.module-bootcamp .seat-comparison th,.module-bootcamp .seat-comparison td{padding:10px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.module-bootcamp .seat-comparison thead th{background:var(--seat-tint,var(--mint))}
+.module-bootcamp .seat-comparison th:first-child{width:23%}
+.module-bootcamp .seat-comparison tbody tr:last-child>*{border-bottom:0}
+.module-bootcamp .booking-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:12px 0 0;font-weight:700}
+.module-bootcamp .seat-faq details{border-top:1px solid var(--line)}
+.module-bootcamp .seat-faq summary{padding-block:12px;cursor:pointer;font-weight:700;line-height:1.5}
+.module-bootcamp .seat-faq details p{margin:0 0 12px}

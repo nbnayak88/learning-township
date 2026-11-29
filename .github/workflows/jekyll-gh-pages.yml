@@ -48,6 +48,8 @@ jobs:
           touch _site/.nojekyll
           test -s _site/thr81-checklist/index.html
           echo "THR81 and docs content staged for GitHub Pages"
+      - name: Apply BootCamp seat tiers to module pages
+        run: python3 tools/apply-bootcamp-seats.py _site
       - name: Refresh Pages Index from the assembled site
         run: python3 tools/build-pages-index.py _site
       - name: Apply the approved SuccessLabs Academy logo
