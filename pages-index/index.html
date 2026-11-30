@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SuccessLabs · Master Pages Index</title><style>:root{font-family:Comfortaa,system-ui,sans-serif;background:#f6f9fd;color:#203a5c}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(110deg,#d8f5ff,#f1e5ff,#fff0d4);padding:32px max(18px,calc((100vw - 1200px)/2))}main{max-width:1250px;margin:auto;padding:22px 16px}h1{font-size:clamp(28px,4vw,43px);margin:9px 0}p{line-height:1.6}.muted{color:#5c708b}.eyebrow{text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.12em;color:#4b6691}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat,section{background:white;border:1px solid #dfe8f4;border-radius:16px;padding:17px}.stat strong{font-size:28px;display:block}section{margin-bottom:16px}input,select{font:inherit;padding:12px;border:1px solid #b8cde5;border-radius:10px;background:white;color:#203a5c}input{width:100%}.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.group{margin-top:17px}h2{font-size:20px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:9px}.link{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#f8fbff;border:1px solid #e0e9f5;border-radius:11px;padding:12px;color:#1b5eb5;text-decoration:none;overflow-wrap:anywhere}.link:hover{background:#e9f2ff}.tag{font-size:11px;background:#f3e6ff;color:#6c438a;border-radius:12px;padding:5px 8px;white-space:nowrap}.note{padding:12px;border-left:3px solid #e2b552;background:#fff9e9}.small{font-size:12px}button{border:0;border-radius:9px;background:#245fb4;color:white;padding:11px 15px;font:inherit;cursor:pointer}@media(max-width:600px){.controls,.stats{grid-template-columns:1fr}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SuccessLabs · Master Pages Index</title><style>:root{font-family:Comfortaa,system-ui,sans-serif;background:#f6f9fd;color:#203a5c}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(110deg,#d8f5ff,#f1e5ff,#fff0d4);padding:32px max(18px,calc((100vw - 1200px)/2))}main{max-width:1250px;margin:auto;padding:22px 16px}h1{font-size:clamp(28px,4vw,43px);margin:9px 0}p{line-height:1.6}.muted{color:#5c708b}.eyebrow{text-transform:uppercase;font-size:12px;font-weight:800;letter-spacing:.12em;color:#4b6691}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat,section{background:white;border:1px solid #dfe8f4;border-radius:16px;padding:17px}.stat strong{font-size:28px;display:block}section{margin-bottom:16px}input,select{font:inherit;padding:12px;border:1px solid #b8cde5;border-radius:10px;background:white;color:#203a5c}input{width:100%}.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}.group{margin-top:17px}h2{font-size:20px}.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:9px}.link{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#f8fbff;border:1px solid #e0e9f5;border-radius:11px;padding:12px;color:#1b5eb5;text-decoration:none;overflow-wrap:anywhere}.link:hover{background:#e9f2ff}.tag{font-size:11px;background:#f3e6ff;color:#6c438a;border-radius:12px;padding:5px 8px;white-space:nowrap}.note{padding:12px;border-left:3px solid #e2b552;background:#fff9e9}.small{font-size:12px}button{border:0;border-radius:9px;background:#245fb4;color:white;padding:11px 15px;font:inherit;cursor:pointer}@media(max-width:600px){.controls,.stats{grid-template-columns:1fr}}
 header{background:linear-gradient(110deg,#cbe87c,#e6fae5);padding-top:20px;padding-bottom:20px}
 h1{font-size:clamp(26px,4vw,40px)} label{display:block;margin-bottom:5px}select{width:100%}
 summary{cursor:pointer;font-weight:700;padding:10px 0}.group{border-top:1px solid #dfe8f4;margin:0}
@@ -20,6 +20,7 @@ summary{cursor:pointer;font-weight:700;padding:10px 0}.group{border-top:1px soli
     <div><label for="search">Find a page</label><input id="search" type="search" placeholder="Try payroll, HR02 or Qualtrics"></div>
     <div><label for="category">Category</label><select id="category"></select></div>
     <div><label for="scope">Site</label><select id="scope"><option value="">All sites</option><option>Township</option><option>Other sites</option></select></div>
+    <div><label for="recent">Recently Created Pages</label><select id="recent"><option value="">All Time</option><option value="1">Last 1 Day</option><option value="2">Last 2 Days</option><option value="3">Last 3 Days</option><option value="7">Last 7 Days</option><option value="m1">Last 1 Month</option><option value="m2">Last 2 Months</option><option value="m6">Last 6 Months</option><option value="unknown">Creation Date Unknown</option></select></div>
   </div>
   <details class="order">
     <summary>Rearrange categories</summary>
@@ -125,10 +126,27 @@ function makeLink(title, url, site) {
   return link;
 }
 
+let creationDates = {};
+function creationTime(entry) {
+  const value = creationDates[entry.url] || (entry.site === 'Township' ? creationDates[entry.path] : null);
+  return typeof value === 'string' ? Date.parse(value) : NaN;
+}
+function cutoffFor(period) {
+  const now = new Date();
+  if (!period.startsWith('m')) return now.getTime() - Number(period)*86400000;
+  const day = now.getDate();
+  now.setDate(1);
+  now.setMonth(now.getMonth()-Number(period.slice(1)));
+  const last = new Date(now.getFullYear(),now.getMonth()+1,0).getDate();
+  now.setDate(Math.min(day,last));
+  return now.getTime();
+}
 function render() {
   const query = $('search').value.trim().toLowerCase();
   const selected = $('category').value;
   const scope = $('scope').value;
+  const recent = $('recent').value;
+  const cutoff = recent && recent !== 'unknown' ? cutoffFor(recent) : 0;
   const results = $('results');
   results.replaceChildren();
   let count = 0;
@@ -136,14 +154,16 @@ function render() {
     if (selected && selected !== key) continue;
     const matching = entries.filter(entry => category(entry.path) === key &&
       (!scope || entry.site === scope) &&
+      (!recent || (recent === 'unknown' ? !Number.isFinite(creationTime(entry)) : creationTime(entry) >= cutoff && creationTime(entry) <= Date.now())) &&
       query.split(/\s+/).every(term => (entry.title + ' ' + entry.path + ' ' + titles[key]).toLowerCase().includes(term)));
+    if (recent && recent !== 'unknown') matching.sort((a,b)=>creationTime(b)-creationTime(a));
     if (!matching.length) continue;
     count += matching.length;
     const section = document.createElement('details');
     section.className = 'group';
-    section.open = Boolean(query || selected) || expanded.has(key);
+    section.open = Boolean(query || selected || recent) || expanded.has(key);
     section.ontoggle = () => {
-      if (query || selected) return;
+      if (query || selected || recent) return;
       if (section.open) expanded.add(key);
       else expanded.delete(key);
     };
@@ -156,6 +176,7 @@ function render() {
     results.append(section);
   }
   $('updated').textContent = count ? count.toLocaleString() + ' matching pages and site links' : 'No matching pages';
+  if (recent && recent !== 'unknown') $('updated').textContent += ' · ' + entries.filter(e=>!Number.isFinite(creationTime(e))).length.toLocaleString() + ' entries have unknown creation dates and are excluded.';
 }
 
 function refreshOrder(focusKey, direction) {
@@ -208,9 +229,11 @@ $('repos').append(...REPOS.map(entry => makeLink(entry.name, 'https://github.com
 $('search').oninput = render;
 $('category').onchange = render;
 $('scope').onchange = render;
+$('recent').onchange = render;
 $('reset-order').onclick = () => {
   order = [...available];
   saveOrder();
 };
 refreshOrder();
+fetch('./creation-dates.json', {cache:'no-cache'}).then(r=>{if(!r.ok) throw Error('Metadata unavailable');return r.json();}).then(data=>{creationDates=data;render();}).catch(()=>{render();});
 </script></body></html>
