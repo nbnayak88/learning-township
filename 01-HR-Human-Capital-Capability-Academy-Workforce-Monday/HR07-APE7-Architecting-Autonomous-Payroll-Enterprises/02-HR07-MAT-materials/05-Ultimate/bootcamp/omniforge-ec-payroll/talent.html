@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Talent Architecture | SuccessLabs Academy</title><style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#18231a;background:#eff4e9;scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0}a{color:#285619}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7c4d00;outline-offset:3px}
+.hero{background:linear-gradient(130deg,#101511,#1a3214);color:#fff;padding:28px 0 48px}.wrap,main,footer{width:min(1130px,calc(100% - 36px));margin:auto}.brand{color:#d7f4a8;display:flex;align-items:center;gap:12px}.brand img{width:49px;height:49px;object-fit:contain}
+h1{font-size:clamp(2rem,5.5vw,4.1rem);line-height:1.08;letter-spacing:-.035em;margin:.65em 0 .3em}.hero em{display:block;color:#a4df4c;font-style:normal}.hero p{max-width:72ch;color:#f1f8e7}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}nav a,.download{display:inline-block;background:#bbe66b;color:#142212;border-radius:22px;text-decoration:none;padding:8px 15px;font-weight:700}
+main{padding:12px 0 28px}section,article.slide{background:white;border-radius:16px;margin:20px 0;padding:clamp(15px,3vw,29px);border-top:5px solid #80b743;box-shadow:0 5px 20px #19271012;scroll-margin-top:10px}h2{color:#285317;line-height:1.16;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}.card{display:block;padding:16px;border-radius:12px;border:1px solid #d2e6bd;background:#f5faee;text-decoration:none}.card strong,.card span{display:block}.card span{color:#27382a;margin-top:.4em}
+.scroll{overflow:auto;max-height:600px;border:1px solid #d9e4d2;border-radius:10px}table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid #e3ebdf}th{background:#e8f2dc;position:sticky;top:0}th button{font:inherit;font-weight:700;border:0;background:transparent;color:#285317;cursor:pointer;text-align:left;padding:0}tbody tr:nth-child(even){background:#f8faf6}input{font:inherit;width:min(100%,460px);padding:8px;margin:12px 0;border:1px solid #77916d;border-radius:6px}footer{padding-bottom:24px}details{border-bottom:1px solid #d9e4d2;padding:12px 0}summary{font-weight:700;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere} .slide{min-height:260px}.slide p{white-space:pre-line}
+@media print{.hero,nav,footer,.download{display:none}article.slide{break-after:page;box-shadow:none}}
+</style><header class="hero"><div class="wrap"><div class="brand">SuccessLabs Academy · HR07 Materials Ultimate Bootcamp</div><h1>Talent Architecture</h1><nav><a href="index.html">Payroll Studio</a></nav></div></header><main><a class="download" href="delivery-workbook.xlsx" download>Download Role Mapping in Excel</a> <section id="role-map"><h2>Roles, Skills and Evidence</h2><div class="scroll"><table><thead><tr><th><button type="button">Role</button></th><th><button type="button">Job family</button></th><th><button type="button">Skill</button></th><th><button type="button">Responsibility</button></th><th><button type="button">Evidence</button></th></tr></thead><tbody><tr><td>Plant time supervisor</td><td>Plant Operations</td><td>Shift approvals</td><td>Resolve missing and late time</td><td>Approved shift roster and exception log</td></tr><tr><td>EC data steward</td><td>HR Operations</td><td>EC data quality</td><td>Approve effective-dated corrections</td><td>Before/after source record</td></tr><tr><td>Payroll specialist</td><td>Payroll Operations</td><td>Payroll execution</td><td>Calculate and reconcile employee results</td><td>Run log and variance register</td></tr><tr><td>Payroll configuration analyst</td><td>Payroll Design</td><td>Wage type design</td><td>Validate shift, retro and proration rules</td><td>Signed expected results</td></tr><tr><td>ECP integration engineer</td><td>Integration</td><td>PTP and monitoring</td><td>Confirm processing, handle controlled replay</td><td>Correlation and confirmation evidence</td></tr><tr><td>PCC analyst</td><td>Payroll Assurance</td><td>Validation and routing</td><td>Route exceptions to named owners</td><td>Validation and resolution proof</td></tr><tr><td>Country payroll lead</td><td>Country Payroll</td><td>Local signoff</td><td>Confirm scope and approve unresolved-policy decisions</td><td>Localization decision record</td></tr><tr><td>Finance controller</td><td>Finance</td><td>Posting reconciliation</td><td>Reconcile debits, credits and cost allocations</td><td>Posting approval</td></tr><tr><td>Treasury approver</td><td>Treasury</td><td>Payment release</td><td>Sign batch totals and review bank acknowledgements</td><td>Batch control and acknowledgment</td></tr><tr><td>Payroll security analyst</td><td>Security</td><td>Role design</td><td>Validate employer restrictions and segregation</td><td>Access evidence</td></tr><tr><td>Cutover lead</td><td>Delivery</td><td>Runbook facilitation</td><td>Coordinate freeze, fallback and approval gates</td><td>Decision log</td></tr><tr><td>Payroll service lead</td><td>Operations</td><td>Hypercare</td><td>Own triage and exit to service</td><td>Accepted monitoring and queue</td></tr></tbody></table></div></section></main><footer>© SuccessLabs Academy · Fictional case and synthetic data · SAP capabilities depend on edition and verified scope.</footer><script>
+document.querySelectorAll('.scroll').forEach(container => {
+ const table = container.querySelector('table');
+ const body = table.tBodies[0];
+ const input = document.createElement('input');
+ input.type = 'search';
+ input.placeholder = 'Filter this table';
+ input.setAttribute('aria-label', 'Filter ' + container.closest('section').querySelector('h2').textContent);
+ container.before(input);
+ input.addEventListener('input', () => {
+   const query = input.value.trim().toLowerCase();
+   for (const row of body.rows) row.hidden = !row.textContent.toLowerCase().includes(query);
+ });
+ table.querySelectorAll('th').forEach((header, index) => {
+   header.querySelector('button').addEventListener('click', () => {
+     const descending = header.getAttribute('aria-sort') === 'ascending';
+     table.querySelectorAll('th').forEach(th => th.removeAttribute('aria-sort'));
+     header.setAttribute('aria-sort', descending ? 'descending' : 'ascending');
+     const rows = Array.from(body.rows).sort((left,right) =>
+       left.cells[index].textContent.localeCompare(right.cells[index].textContent, undefined, {numeric:true}) * (descending ? -1 : 1));
+     body.append(...rows);
+   });
+ });
+});
+</script></html>
