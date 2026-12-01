@@ -1,0 +1,694 @@
+{
+ "illustrative": true,
+ "generated": "2026-12-01",
+ "jobs": [
+  {
+   "id": "1001",
+   "name": "Kiln Process Engineer",
+   "refNumber": "OFM-1001",
+   "releasedDate": "2026-11-28T00:00:00.000Z",
+   "location": {
+    "city": "Chittorgarh",
+    "region": "Rajasthan",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Cement Operations"
+   },
+   "function": {
+    "label": "Process Engineering"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Join the production team at our integrated cement plant and help keep the kiln stable, efficient and safe.</p><ul><li>Optimise kiln, preheater and cooler performance to lift output and cut fuel use</li><li>Lead root-cause reviews of upsets, build-ups and quality deviations</li><li>Trial alternative fuels with the sustainability team</li><li>Coach control-room operators on stable kiln practice</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in chemical, mechanical or process engineering</li><li>4+ years in cement or a comparable pyroprocessing plant</li><li>Strong grasp of clinker chemistry and heat balance</li><li>Comfortable with DCS trends and data analysis</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1002",
+   "name": "Control Room Operator (Rotating Shifts)",
+   "refNumber": "OFM-1002",
+   "releasedDate": "2026-11-25T00:00:00.000Z",
+   "location": {
+    "city": "Chittorgarh",
+    "region": "Rajasthan",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Cement Operations"
+   },
+   "function": {
+    "label": "Production"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Associate"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Be the steady hand behind the plant: this shift-based role runs core cement operations safely around the clock.</p><ul><li>Run the kiln, raw mill and cement mill from the central control room</li><li>Respond to alarms using standard operating procedures</li><li>Hand over shifts clearly and record events</li><li>Support permit-to-work and lock-out routines</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Diploma or degree in a technical discipline</li><li>2+ years of plant control-room or process-operator experience</li><li>Calm decision-making under pressure</li><li>Willingness to work a rotating shift roster</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1003",
+   "name": "Mine Planning Engineer",
+   "refNumber": "OFM-1003",
+   "releasedDate": "2026-11-27T00:00:00.000Z",
+   "location": {
+    "city": "Karratha",
+    "region": "Western Australia",
+    "country": "au",
+    "remote": false
+   },
+   "department": {
+    "label": "Mining"
+   },
+   "function": {
+    "label": "Mine Planning"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Shape how we mine: you will turn geology and equipment into plans that are safe, efficient and profitable.</p><ul><li>Build short- and long-range pit designs and schedules</li><li>Reconcile planned versus actual tonnes and grade</li><li>Work with geology and drill-and-blast on pit optimisation</li><li>Report plan performance to site leadership</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in mining engineering</li><li>3+ years in open-pit mine planning</li><li>Experience with industry planning software</li><li>Clear, practical communication</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Fly-in fly-out roster (two weeks on, one week off) with company flights from regional hubs. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1004",
+   "name": "Drill and Blast Supervisor",
+   "refNumber": "OFM-1004",
+   "releasedDate": "2026-11-23T00:00:00.000Z",
+   "location": {
+    "city": "Kalgoorlie",
+    "region": "Western Australia",
+    "country": "au",
+    "remote": false
+   },
+   "department": {
+    "label": "Mining"
+   },
+   "function": {
+    "label": "Drill and Blast"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Lead a skilled crew in one of the most safety-critical jobs on any mine site.</p><ul><li>Lead drill and blast crews to the monthly plan</li><li>Enforce explosives handling and exclusion-zone controls</li><li>Review fragmentation results and adjust designs</li><li>Mentor and develop crew members</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Current blasting licence and recognised explosives training</li><li>5+ years in surface drill and blast</li><li>Proven safety leadership</li><li>Ability to work on a fly-in fly-out roster</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Rotation roster. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1005",
+   "name": "Haul Truck Operator",
+   "refNumber": "OFM-1005",
+   "releasedDate": "2026-11-26T00:00:00.000Z",
+   "location": {
+    "city": "Rustenburg",
+    "region": "North West",
+    "country": "za",
+    "remote": false
+   },
+   "department": {
+    "label": "Mining"
+   },
+   "function": {
+    "label": "Mobile Equipment"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Entry Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Keep the pit moving safely: you will move ore and waste on a rotating shift pattern.</p><ul><li>Operate haul trucks on a shift roster following site traffic rules</li><li>Carry out pre-start checks and report defects</li><li>Communicate with dispatch and shovel operators</li><li>Keep haul roads and loading areas clear and safe</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Valid heavy-vehicle licence and site competency or willingness to train</li><li>Previous truck operation is an advantage</li><li>Strong safety habits</li><li>Fit for shift work</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Full induction and paid on-the-job training. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1006",
+   "name": "Mechanical Maintenance Planner",
+   "refNumber": "OFM-1006",
+   "releasedDate": "2026-11-21T00:00:00.000Z",
+   "location": {
+    "city": "Jeddah",
+    "region": "Makkah",
+    "country": "sa",
+    "remote": false
+   },
+   "department": {
+    "label": "Maintenance"
+   },
+   "function": {
+    "label": "Maintenance Planning"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Plan the work that keeps crushers, mills and kilns reliable.</p><ul><li>Prepare work packages, parts lists and job plans for shutdowns and routine work</li><li>Analyse breakdown history to refine preventive tasks</li><li>Coordinate with operations on access windows</li><li>Keep the maintenance system data clean</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree or diploma in mechanical engineering</li><li>4+ years of planning in a heavy process plant</li><li>Skilled with an enterprise maintenance system (SAP PM preferred)</li><li>Organised and detail-focused</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1007",
+   "name": "Electrical Reliability Technician",
+   "refNumber": "OFM-1007",
+   "releasedDate": "2026-11-19T00:00:00.000Z",
+   "location": {
+    "city": "Barcelona",
+    "region": "Catalonia",
+    "country": "es",
+    "remote": false
+   },
+   "department": {
+    "label": "Maintenance"
+   },
+   "function": {
+    "label": "Reliability"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Associate"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Keep our drives and motors healthy through smart monitoring and hands-on diagnostics.</p><ul><li>Carry out condition monitoring on motors, drives and switchgear</li><li>Diagnose faults and fix root causes</li><li>Support electrical isolation and permit-to-work</li><li>Log findings and improvement ideas</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Vocational or degree-level electrical qualification</li><li>3+ years in an industrial plant</li><li>Knowledge of medium-voltage systems</li><li>Clear written reports</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1008",
+   "name": "HSE Advisor, Quarry Operations",
+   "refNumber": "OFM-1008",
+   "releasedDate": "2026-11-24T00:00:00.000Z",
+   "location": {
+    "city": "Belo Horizonte",
+    "region": "Minas Gerais",
+    "country": "br",
+    "remote": false
+   },
+   "department": {
+    "label": "Health, Safety & Environment"
+   },
+   "function": {
+    "label": "HSE"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Make every shift safer: you will partner with crews and supervisors on the ground.</p><ul><li>Run site risk assessments, audits and toolbox talks</li><li>Lead incident investigations and share lessons</li><li>Track dust, noise and blast-vibration monitoring</li><li>Coach supervisors on field leadership</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in safety, environment or a related field</li><li>4+ years in quarry, mining or heavy industry</li><li>Strong investigation and coaching skills</li><li>Fluent Portuguese; working English</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1009",
+   "name": "Decarbonisation Programme Manager",
+   "refNumber": "OFM-1009",
+   "releasedDate": "2026-11-29T00:00:00.000Z",
+   "location": {
+    "city": "Madrid",
+    "region": "Madrid",
+    "country": "es",
+    "remote": false
+   },
+   "department": {
+    "label": "Sustainability"
+   },
+   "function": {
+    "label": "Programme Management"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Director"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Drive our path to lower-carbon cement and aggregates.</p><ul><li>Lead the portfolio of low-carbon projects: alternative fuels, clinker substitution and carbon capture pilots</li><li>Build business cases and track emission savings</li><li>Work with plants, finance and external partners</li><li>Report progress to the executive team</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>10+ years in industrial transformation or energy projects</li><li>Track record delivering multi-site programmes</li><li>Understanding of carbon accounting</li><li>Influential stakeholder management</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Hybrid working with regular plant visits. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1010",
+   "name": "Logistics and Dispatch Coordinator",
+   "refNumber": "OFM-1010",
+   "releasedDate": "2026-11-22T00:00:00.000Z",
+   "location": {
+    "city": "Santos",
+    "region": "São Paulo",
+    "country": "br",
+    "remote": false
+   },
+   "department": {
+    "label": "Supply Chain"
+   },
+   "function": {
+    "label": "Logistics"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Associate"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Keep cement and aggregates moving through our port terminal on time.</p><ul><li>Schedule trucks, rail wagons and vessels across the port terminal</li><li>Track loading, weighbridge and delivery data</li><li>Resolve delays with carriers and customers</li><li>Maintain safe traffic flow in the terminal</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>2+ years in bulk logistics, port or terminal operations</li><li>Comfortable with transport management systems</li><li>Problem solver who stays calm under pressure</li><li>Portuguese and English</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Includes rotating shifts. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1011",
+   "name": "SAP S/4HANA Finance Analyst",
+   "refNumber": "OFM-1011",
+   "releasedDate": "2026-11-20T00:00:00.000Z",
+   "location": {
+    "city": "Gurugram",
+    "region": "Haryana",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Finance"
+   },
+   "function": {
+    "label": "Finance Systems"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Bring clarity to plant economics through well-run finance systems.</p><ul><li>Support month-end close and plant cost reporting in SAP S/4HANA</li><li>Improve controlling processes and master data quality</li><li>Work with business teams on requirements and testing</li><li>Document processes and controls</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in finance, accounting or information systems</li><li>3+ years of SAP FI/CO experience</li><li>Strong analytical skills</li><li>Good stakeholder communication</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Hybrid role based in our Gurugram office. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1012",
+   "name": "Technical Sales Engineer, Cement and Aggregates",
+   "refNumber": "OFM-1012",
+   "releasedDate": "2026-11-18T00:00:00.000Z",
+   "location": {
+    "city": "Dubai",
+    "region": "Dubai",
+    "country": "ae",
+    "remote": false
+   },
+   "department": {
+    "label": "Commercial"
+   },
+   "function": {
+    "label": "Technical Sales"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Be the technical voice customers trust on construction sites.</p><ul><li>Advise contractors and precast customers on product selection</li><li>Visit sites to troubleshoot concrete performance</li><li>Prepare technical offers with the pricing team</li><li>Report customer insight to product development</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in civil engineering or materials science</li><li>4+ years in construction materials sales or technical service</li><li>Strong presentation skills</li><li>Valid driving licence</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1013",
+   "name": "Graduate Engineer Programme 2027",
+   "refNumber": "OFM-1013",
+   "releasedDate": "2026-11-17T00:00:00.000Z",
+   "location": {
+    "city": "Pune",
+    "region": "Maharashtra",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Early Careers"
+   },
+   "function": {
+    "label": "Graduate Programme"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Entry Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Start your career where engineering meets the real world.</p><ul><li>Rotate through plant operations, maintenance and projects over 24 months</li><li>Own a real improvement project from day one</li><li>Learn from a named mentor and site leaders</li><li>Present results to the leadership team</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Engineering degree completed by mid-2027</li><li>Curiosity about heavy industry</li><li>Strong teamwork and safety mindset</li><li>Willingness to relocate between sites</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Structured learning plan with technical and leadership modules. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1014",
+   "name": "Talent Acquisition Partner",
+   "refNumber": "OFM-1014",
+   "releasedDate": "2026-11-16T00:00:00.000Z",
+   "location": {
+    "city": "Gurugram",
+    "region": "Haryana",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Human Resources"
+   },
+   "function": {
+    "label": "Talent Acquisition"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Help us find the people who build the world around us.</p><ul><li>Partner with plant and mine leaders to plan hiring</li><li>Run fair, structured recruiting in SmartRecruiters</li><li>Build talent pools for technical and shift roles</li><li>Improve candidate experience and diversity of slates</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>3+ years of full-cycle recruiting, ideally in industrial sectors</li><li>Experience with an applicant tracking system</li><li>Excellent stakeholder and candidate communication</li><li>Data-driven mindset</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Hybrid role. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1015",
+   "name": "Geotechnical Engineer",
+   "refNumber": "OFM-1015",
+   "releasedDate": "2026-11-15T00:00:00.000Z",
+   "location": {
+    "city": "Santiago",
+    "region": "Santiago Metropolitan",
+    "country": "cl",
+    "remote": false
+   },
+   "department": {
+    "label": "Mining"
+   },
+   "function": {
+    "label": "Geotechnical Engineering"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Protect people and operations by understanding how the ground behaves.</p><ul><li>Assess slope stability in open-pit and quarry designs</li><li>Plan and review geotechnical monitoring</li><li>Advise on design changes and risk controls</li><li>Prepare technical reports for regulators</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in geotechnical or civil engineering</li><li>5+ years in mining or quarry geotechnics</li><li>Strong modelling skills</li><li>Spanish and English</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Regular site travel. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  },
+  {
+   "id": "1016",
+   "name": "Data and Automation Engineer (SCADA / IIoT)",
+   "refNumber": "OFM-1016",
+   "releasedDate": "2026-11-14T00:00:00.000Z",
+   "location": {
+    "city": "Pune",
+    "region": "Maharashtra",
+    "country": "in",
+    "remote": false
+   },
+   "department": {
+    "label": "Digital & Technology"
+   },
+   "function": {
+    "label": "Automation"
+   },
+   "typeOfEmployment": {
+    "label": "Permanent"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "illustrative": true,
+   "sections": {
+    "companyDescription": {
+     "title": "Company Description",
+     "text": "<p>OmniForge Materials produces cement, aggregates and mineral products for the infrastructure people rely on every day. We run plants, quarries and mine sites across several regions, and we put safety, craft and a lower-carbon future at the centre of how we work.</p><p>OmniForge Materials is a fictional company used for SuccessLabs Academy case work; this posting is an illustrative sample.</p>"
+    },
+    "jobDescription": {
+     "title": "Job Description",
+     "text": "<p>Connect the plant floor to the cloud and turn signals into decisions.</p><ul><li>Integrate plant control systems with a central data platform</li><li>Build dashboards for kiln, mill and fleet performance</li><li>Secure and monitor industrial networks with the cyber team</li><li>Prototype AI-assisted anomaly detection</li></ul>"
+    },
+    "qualifications": {
+     "title": "Qualifications",
+     "text": "<ul><li>Degree in automation, electronics or computer science</li><li>4+ years with SCADA, PLC or DCS systems</li><li>Python or SQL for data work</li><li>Interest in industrial cybersecurity</li></ul>"
+    },
+    "additionalInformation": {
+     "title": "Additional Information",
+     "text": "<p>Hybrid with plant visits. We welcome applications from everyone and provide adjustments on request. Relocation and site induction support are available where the role needs them.</p>"
+    }
+   }
+  }
+ ]
+}
