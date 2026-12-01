@@ -1,4 +1,4 @@
-# Architecting Change-Ready & Adaptive Organizations — Real Estate Sector — Bootcamp
+# BootCamp | BTM04 | Architecting Change-Ready & Adaptive Organizations | Change Impact & Adoption Planning for SAP Transformations
 
 **Pathway ID:** `PATH-BTM04-RE-Essentials-Bootcamp`  
 **Catalog Index:** 28140  

@@ -1,4 +1,4 @@
-# Architecting a Better World — Financials Sector — Bootcamp
+# BootCamp | LIT12 | Architecting a Better World | Mentoring, Volunteering & Community Impact
 
 **Pathway ID:** `PATH-LIT12-FIN-Ultimate-Bootcamp`  
 **Unit ID:** LIT12-FIN  

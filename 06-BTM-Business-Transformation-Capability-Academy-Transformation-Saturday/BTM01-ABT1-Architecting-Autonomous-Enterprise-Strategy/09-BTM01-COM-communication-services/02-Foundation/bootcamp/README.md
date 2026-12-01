@@ -1,4 +1,4 @@
-# Architecting Autonomous Enterprise Strategy — Communication Services Sector — Bootcamp
+# BootCamp | BTM01 | Architecting Autonomous Enterprise Strategy | Strategy-to-Process Alignment with SAP Signavio
 
 **Pathway ID:** `PATH-BTM01-COM-Foundation-Bootcamp`  
 **Catalog Index:** 26732  

@@ -1,4 +1,4 @@
-# Architecting AI-Powered Finance Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | FI11 | Architecting AI-Powered Finance Enterprises | Joule and SAP Build for Finance
 
 **Pathway ID:** `PATH-FI11-RE-Advanced-Bootcamp`  
 **Catalog Index:** 15388  

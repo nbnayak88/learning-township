@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Consumer Staples Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 12956  

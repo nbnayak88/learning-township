@@ -1,4 +1,4 @@
-# Architecting Digital Tax Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | FI04 | Architecting Digital Tax Enterprises | SAP Document and Reporting Compliance
 
 **Pathway ID:** `PATH-FI04-CS-Advanced-Bootcamp`  
 **Catalog Index:** 12068  

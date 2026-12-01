@@ -1,4 +1,4 @@
-# Architecting Emotional Freedom — Materials Sector — Bootcamp
+# BootCamp | LIT03 | Architecting Emotional Freedom | Mindfulness, Journaling & Emotional Self-Regulation
 
 **Pathway ID:** `PATH-LIT03-MAT-Foundation-Bootcamp`  
 **Unit ID:** LIT03-MAT  

@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Real Estate Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-RE-Essentials-Bootcamp`  
 **Catalog Index:** 29900  

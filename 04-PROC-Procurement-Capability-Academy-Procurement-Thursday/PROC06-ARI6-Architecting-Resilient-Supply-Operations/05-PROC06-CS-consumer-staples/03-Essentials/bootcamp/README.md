@@ -1,4 +1,4 @@
-# Architecting Resilient Supply Operations — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC06 | Architecting Resilient Supply Operations | SAP Integrated Business Planning and SAP Extended Warehouse Management
 
 **Pathway ID:** `PATH-PROC06-CS-Essentials-Bootcamp`  
 **Catalog Index:** 18220  

@@ -1,4 +1,4 @@
-# Architecting a Balanced Digital Life — Materials Sector — Bootcamp
+# BootCamp | LIT07 | Architecting a Balanced Digital Life | Digital Minimalism, Focus & Deep Work
 
 **Pathway ID:** `PATH-LIT07-MAT-Advanced-Bootcamp`  
 **Unit ID:** LIT07-MAT  

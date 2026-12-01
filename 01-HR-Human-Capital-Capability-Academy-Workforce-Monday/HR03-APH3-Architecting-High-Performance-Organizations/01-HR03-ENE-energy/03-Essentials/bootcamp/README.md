@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Energy Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-ENE-Essentials-Bootcamp`  
 **Catalog Index:** 900  

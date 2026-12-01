@@ -1,4 +1,4 @@
-# Architecting Authentic Leadership — Real Estate Sector — Bootcamp
+# BootCamp | LIT04 | Architecting Authentic Leadership | Servant Leadership, 360° Feedback & Storytelling
 
 **Pathway ID:** `PATH-LIT04-RE-Foundation-Bootcamp`  
 **Unit ID:** LIT04-RE  

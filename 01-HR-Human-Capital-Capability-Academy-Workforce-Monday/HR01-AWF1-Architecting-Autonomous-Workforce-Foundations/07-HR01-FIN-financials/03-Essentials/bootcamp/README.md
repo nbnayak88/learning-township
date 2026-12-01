@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Financials Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 260  

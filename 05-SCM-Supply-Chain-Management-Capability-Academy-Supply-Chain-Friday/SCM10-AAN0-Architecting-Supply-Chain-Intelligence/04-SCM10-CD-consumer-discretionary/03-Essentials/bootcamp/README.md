@@ -1,4 +1,4 @@
-# Architecting Supply Chain Intelligence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | SCM10 | Architecting Supply Chain Intelligence | Supply Chain Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-SCM10-CD-Essentials-Bootcamp`  
 **Catalog Index:** 25220  

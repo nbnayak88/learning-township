@@ -1,4 +1,4 @@
-# Architecting Autonomous Talent Acquisition — Real Estate Sector — Bootcamp
+# BootCamp | HR02 | Architecting Autonomous Talent Acquisition | SmartRecruiters for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR02-RE-Foundation-Bootcamp`  
 **Catalog Index:** 852  

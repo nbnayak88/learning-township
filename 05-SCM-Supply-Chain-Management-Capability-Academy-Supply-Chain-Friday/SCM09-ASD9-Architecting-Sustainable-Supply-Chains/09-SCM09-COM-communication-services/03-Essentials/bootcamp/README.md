@@ -1,4 +1,4 @@
-# Architecting Sustainable Supply Chains — Communication Services Sector — Bootcamp
+# BootCamp | SCM09 | Architecting Sustainable Supply Chains | SAP Sustainability Footprint Management
 
 **Pathway ID:** `PATH-SCM09-COM-Essentials-Bootcamp`  
 **Catalog Index:** 24980  

@@ -1,4 +1,4 @@
-# Architecting Process-Driven High-Performance Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | BTM03 | Architecting Process-Driven High-Performance Enterprises | SAP Signavio Process Modeling and Process Mining
 
 **Pathway ID:** `PATH-BTM03-COM-Foundation-Bootcamp`  
 **Catalog Index:** 27612  

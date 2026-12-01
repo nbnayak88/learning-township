@@ -1,4 +1,4 @@
-# Architecting My Purpose & Identity — Information Technology Sector — Bootcamp
+# BootCamp | LIT01 | Architecting My Purpose & Identity | Values Clarification and the Life Purpose Canvas
 
 **Pathway ID:** `PATH-LIT01-IT-Essentials-Bootcamp`  
 **Unit ID:** LIT01-IT  

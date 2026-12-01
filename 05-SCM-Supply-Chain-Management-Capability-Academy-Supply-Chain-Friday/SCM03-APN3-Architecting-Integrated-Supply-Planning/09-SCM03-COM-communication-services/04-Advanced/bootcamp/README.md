@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Communication Services Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-COM-Advanced-Bootcamp`  
 **Catalog Index:** 22348  

@@ -1,4 +1,4 @@
-# Architecting Growth & Leadership — Materials Sector — Bootcamp
+# BootCamp | HR04 | Architecting Growth & Leadership | SAP SuccessFactors Succession & Development
 
 **Pathway ID:** `PATH-HR04-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 1372  

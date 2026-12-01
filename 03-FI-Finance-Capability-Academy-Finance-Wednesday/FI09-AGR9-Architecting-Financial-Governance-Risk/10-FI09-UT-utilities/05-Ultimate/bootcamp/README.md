@@ -1,4 +1,4 @@
-# Architecting Financial Governance & Risk — Utilities Sector — Bootcamp
+# BootCamp | FI09 | Architecting Financial Governance & Risk | SAP Process Control and SAP Risk Management
 
 **Pathway ID:** `PATH-FI09-UT-Ultimate-Bootcamp`  
 **Catalog Index:** 14476  

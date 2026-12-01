@@ -1,4 +1,4 @@
-# Architecting Financial Intelligence — Health Care Sector — Bootcamp
+# BootCamp | FI10 | Architecting Financial Intelligence | Financial Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-FI10-HC-Essentials-Bootcamp`  
 **Catalog Index:** 14740  

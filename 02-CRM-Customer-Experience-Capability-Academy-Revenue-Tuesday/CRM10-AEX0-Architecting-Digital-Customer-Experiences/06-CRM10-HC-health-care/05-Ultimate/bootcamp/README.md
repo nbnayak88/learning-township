@@ -1,4 +1,4 @@
-# Architecting Digital Customer Experiences — Health Care Sector — Bootcamp
+# BootCamp | CRM10 | Architecting Digital Customer Experiences | SAP Build and SAP Build Work Zone
 
 **Pathway ID:** `PATH-CRM10-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 9476  

@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Health Care Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 1116  

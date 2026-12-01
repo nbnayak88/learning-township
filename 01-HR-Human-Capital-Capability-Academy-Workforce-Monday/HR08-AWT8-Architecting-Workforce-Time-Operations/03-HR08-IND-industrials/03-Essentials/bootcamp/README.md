@@ -1,4 +1,4 @@
-# Architecting Workforce Time & Operations — Industrials Sector — Bootcamp
+# BootCamp | HR08 | Architecting Workforce Time & Operations | SAP SuccessFactors Time Tracking and Time Off
 
 **Pathway ID:** `PATH-HR08-IND-Essentials-Bootcamp`  
 **Catalog Index:** 3180  

@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Communication Services Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-COM-Foundation-Bootcamp`  
 **Catalog Index:** 9132  

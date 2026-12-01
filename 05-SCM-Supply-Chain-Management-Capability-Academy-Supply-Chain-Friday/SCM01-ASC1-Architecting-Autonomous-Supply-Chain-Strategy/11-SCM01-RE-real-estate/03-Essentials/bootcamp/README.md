@@ -1,4 +1,4 @@
-# Architecting Autonomous Supply Chain Strategy — Real Estate Sector — Bootcamp
+# BootCamp | SCM01 | Architecting Autonomous Supply Chain Strategy | Supply Chain Scenario Planning with SAP Integrated Business Planning
 
 **Pathway ID:** `PATH-SCM01-RE-Essentials-Bootcamp`  
 **Catalog Index:** 21540  

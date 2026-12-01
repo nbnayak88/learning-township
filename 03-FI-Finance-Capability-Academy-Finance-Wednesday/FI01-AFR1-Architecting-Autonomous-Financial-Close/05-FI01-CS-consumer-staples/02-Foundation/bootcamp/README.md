@@ -1,4 +1,4 @@
-# Architecting Autonomous Financial Close — Consumer Staples Sector — Bootcamp
+# BootCamp | FI01 | Architecting Autonomous Financial Close | SAP S/4HANA Finance and SAP Advanced Financial Closing
 
 **Pathway ID:** `PATH-FI01-CS-Foundation-Bootcamp`  
 **Catalog Index:** 10732  

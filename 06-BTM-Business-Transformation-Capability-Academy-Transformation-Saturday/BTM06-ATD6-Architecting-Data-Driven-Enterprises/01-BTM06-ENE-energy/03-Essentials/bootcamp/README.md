@@ -1,4 +1,4 @@
-# Architecting Data-Driven Enterprises — Energy Sector — Bootcamp
+# BootCamp | BTM06 | Architecting Data-Driven Enterprises | SAP Master Data Governance
 
 **Pathway ID:** `PATH-BTM06-ENE-Essentials-Bootcamp`  
 **Catalog Index:** 28620  

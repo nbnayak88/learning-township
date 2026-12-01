@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Health Care Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-HC-Advanced-Bootcamp`  
 **Catalog Index:** 12988  

@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-CD-Foundation-Bootcamp`  
 **Catalog Index:** 1012  

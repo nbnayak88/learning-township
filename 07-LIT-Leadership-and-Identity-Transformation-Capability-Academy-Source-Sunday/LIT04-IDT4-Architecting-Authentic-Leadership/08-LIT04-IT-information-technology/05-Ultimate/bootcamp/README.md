@@ -1,4 +1,4 @@
-# Architecting Authentic Leadership — Information Technology Sector — Bootcamp
+# BootCamp | LIT04 | Architecting Authentic Leadership | Servant Leadership, 360° Feedback & Storytelling
 
 **Pathway ID:** `PATH-LIT04-IT-Ultimate-Bootcamp`  
 **Unit ID:** LIT04-IT  

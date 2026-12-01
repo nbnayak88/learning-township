@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Energy Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 8836  

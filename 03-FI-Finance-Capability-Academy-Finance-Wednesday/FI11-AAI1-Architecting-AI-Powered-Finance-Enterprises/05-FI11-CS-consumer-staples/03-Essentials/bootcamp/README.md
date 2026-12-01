@@ -1,4 +1,4 @@
-# Architecting AI-Powered Finance Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | FI11 | Architecting AI-Powered Finance Enterprises | Joule and SAP Build for Finance
 
 **Pathway ID:** `PATH-FI11-CS-Essentials-Bootcamp`  
 **Catalog Index:** 15140  

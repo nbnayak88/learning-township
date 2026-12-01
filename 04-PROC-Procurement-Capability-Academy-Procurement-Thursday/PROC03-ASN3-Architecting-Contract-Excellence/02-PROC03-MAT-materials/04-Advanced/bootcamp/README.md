@@ -1,4 +1,4 @@
-# Architecting Contract Excellence — Materials Sector — Bootcamp
+# BootCamp | PROC03 | Architecting Contract Excellence | SAP Ariba Contracts
 
 **Pathway ID:** `PATH-PROC03-MAT-Advanced-Bootcamp`  
 **Catalog Index:** 16788  

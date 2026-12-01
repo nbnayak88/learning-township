@@ -1,4 +1,4 @@
-# Architecting Process-Driven High-Performance Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM03 | Architecting Process-Driven High-Performance Enterprises | SAP Signavio Process Modeling and Process Mining
 
 **Pathway ID:** `PATH-BTM03-CS-Essentials-Bootcamp`  
 **Catalog Index:** 27460  

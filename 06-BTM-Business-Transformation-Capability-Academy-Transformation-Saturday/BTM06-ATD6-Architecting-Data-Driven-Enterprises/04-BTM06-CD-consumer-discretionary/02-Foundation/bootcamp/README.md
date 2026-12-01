@@ -1,4 +1,4 @@
-# Architecting Data-Driven Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM06 | Architecting Data-Driven Enterprises | SAP Master Data Governance
 
 **Pathway ID:** `PATH-BTM06-CD-Foundation-Bootcamp`  
 **Catalog Index:** 28732  

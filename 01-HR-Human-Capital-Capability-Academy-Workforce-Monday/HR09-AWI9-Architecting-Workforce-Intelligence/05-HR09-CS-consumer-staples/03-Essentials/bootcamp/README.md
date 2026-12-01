@@ -1,4 +1,4 @@
-# Architecting Workforce Intelligence — Consumer Staples Sector — Bootcamp
+# BootCamp | HR09 | Architecting Workforce Intelligence | SAP SuccessFactors People Analytics and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-HR09-CS-Essentials-Bootcamp`  
 **Catalog Index:** 3700  

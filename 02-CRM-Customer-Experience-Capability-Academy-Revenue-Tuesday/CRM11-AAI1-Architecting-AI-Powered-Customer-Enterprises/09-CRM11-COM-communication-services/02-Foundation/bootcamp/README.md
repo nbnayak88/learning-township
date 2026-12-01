@@ -1,4 +1,4 @@
-# Architecting AI-Powered Customer Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | CRM11 | Architecting AI-Powered Customer Enterprises | Joule for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM11-COM-Foundation-Bootcamp`  
 **Catalog Index:** 10012  

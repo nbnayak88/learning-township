@@ -1,4 +1,4 @@
-# Architecting Risk & Sustainable Procurement — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC09 | Architecting Risk & Sustainable Procurement | SAP Ariba Supplier Risk
 
 **Pathway ID:** `PATH-PROC09-CS-Advanced-Bootcamp`  
 **Catalog Index:** 19548  

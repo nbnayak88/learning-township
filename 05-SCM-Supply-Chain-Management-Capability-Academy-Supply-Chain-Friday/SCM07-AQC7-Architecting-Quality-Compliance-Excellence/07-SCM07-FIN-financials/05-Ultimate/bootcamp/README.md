@@ -1,4 +1,4 @@
-# Architecting Quality & Compliance Excellence — Financials Sector — Bootcamp
+# BootCamp | SCM07 | Architecting Quality & Compliance Excellence | SAP S/4HANA Quality Management
 
 **Pathway ID:** `PATH-SCM07-FIN-Ultimate-Bootcamp`  
 **Catalog Index:** 24036  

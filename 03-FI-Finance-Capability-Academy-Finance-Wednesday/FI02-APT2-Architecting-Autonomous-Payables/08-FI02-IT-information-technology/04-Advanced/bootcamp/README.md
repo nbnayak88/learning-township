@@ -1,4 +1,4 @@
-# Architecting Autonomous Payables — Information Technology Sector — Bootcamp
+# BootCamp | FI02 | Architecting Autonomous Payables | SAP S/4HANA Accounts Payable and SAP Ariba Invoicing
 
 **Pathway ID:** `PATH-FI02-IT-Advanced-Bootcamp`  
 **Catalog Index:** 11308  

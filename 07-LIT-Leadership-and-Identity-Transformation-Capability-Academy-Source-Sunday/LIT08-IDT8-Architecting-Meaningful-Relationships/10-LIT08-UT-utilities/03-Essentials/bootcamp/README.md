@@ -1,4 +1,4 @@
-# Architecting Meaningful Relationships — Utilities Sector — Bootcamp
+# BootCamp | LIT08 | Architecting Meaningful Relationships | Active Listening, Empathy & Nonviolent Communication
 
 **Pathway ID:** `PATH-LIT08-UT-Essentials-Bootcamp`  
 **Unit ID:** LIT08-UT  

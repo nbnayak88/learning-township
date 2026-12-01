@@ -1,4 +1,4 @@
-# Architecting Change-Ready & Adaptive Organizations — Communication Services Sector — Bootcamp
+# BootCamp | BTM04 | Architecting Change-Ready & Adaptive Organizations | Change Impact & Adoption Planning for SAP Transformations
 
 **Pathway ID:** `PATH-BTM04-COM-Advanced-Bootcamp`  
 **Catalog Index:** 28068  

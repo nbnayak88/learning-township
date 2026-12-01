@@ -1,4 +1,4 @@
-# Architecting Connected Customer Ecosystems — Information Technology Sector — Bootcamp
+# BootCamp | CRM12 | Architecting Connected Customer Ecosystems | SAP Integration Suite for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM12-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 10436  

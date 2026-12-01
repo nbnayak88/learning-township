@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Communication Services Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-COM-Advanced-Bootcamp`  
 **Unit ID:** LIT11-COM  

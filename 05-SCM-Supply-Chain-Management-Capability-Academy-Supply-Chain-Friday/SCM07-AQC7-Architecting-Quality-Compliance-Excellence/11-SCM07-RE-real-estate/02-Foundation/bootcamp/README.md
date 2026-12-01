@@ -1,4 +1,4 @@
-# Architecting Quality & Compliance Excellence — Real Estate Sector — Bootcamp
+# BootCamp | SCM07 | Architecting Quality & Compliance Excellence | SAP S/4HANA Quality Management
 
 **Pathway ID:** `PATH-SCM07-RE-Foundation-Bootcamp`  
 **Catalog Index:** 24172  

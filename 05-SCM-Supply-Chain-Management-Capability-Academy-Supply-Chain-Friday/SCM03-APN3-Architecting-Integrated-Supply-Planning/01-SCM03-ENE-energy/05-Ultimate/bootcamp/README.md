@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Energy Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 22036  

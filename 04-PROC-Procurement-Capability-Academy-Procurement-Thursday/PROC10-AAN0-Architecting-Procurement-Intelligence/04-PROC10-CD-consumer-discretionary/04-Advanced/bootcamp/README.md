@@ -1,4 +1,4 @@
-# Architecting Procurement Intelligence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC10 | Architecting Procurement Intelligence | Procurement Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC10-CD-Advanced-Bootcamp`  
 **Catalog Index:** 19948  

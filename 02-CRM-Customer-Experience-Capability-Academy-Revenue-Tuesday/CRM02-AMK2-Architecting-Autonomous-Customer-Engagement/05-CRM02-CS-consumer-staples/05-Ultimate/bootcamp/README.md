@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Engagement — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
 **Pathway ID:** `PATH-CRM02-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 5916  

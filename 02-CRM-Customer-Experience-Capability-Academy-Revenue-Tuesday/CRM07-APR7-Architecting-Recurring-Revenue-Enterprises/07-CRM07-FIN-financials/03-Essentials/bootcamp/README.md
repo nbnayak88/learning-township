@@ -1,4 +1,4 @@
-# Architecting Recurring Revenue Enterprises — Financials Sector — Bootcamp
+# BootCamp | CRM07 | Architecting Recurring Revenue Enterprises | SAP Billing and Revenue Innovation Management
 
 **Pathway ID:** `PATH-CRM07-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 8180  

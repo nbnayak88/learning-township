@@ -1,4 +1,4 @@
-# Architecting Supplier Quality & Performance Excellence — Utilities Sector — Bootcamp
+# BootCamp | PROC07 | Architecting Supplier Quality & Performance Excellence | SAP S/4HANA Quality Management and SAP Ariba Supplier Lifecycle and Performance
 
 **Pathway ID:** `PATH-PROC07-UT-Essentials-Bootcamp`  
 **Catalog Index:** 18860  

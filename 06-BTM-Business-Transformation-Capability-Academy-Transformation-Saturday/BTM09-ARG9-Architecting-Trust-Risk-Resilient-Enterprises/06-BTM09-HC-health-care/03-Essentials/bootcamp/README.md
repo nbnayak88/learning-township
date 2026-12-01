@@ -1,4 +1,4 @@
-# Architecting Trust, Risk & Resilient Enterprises — Health Care Sector — Bootcamp
+# BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
 **Pathway ID:** `PATH-BTM09-HC-Essentials-Bootcamp`  
 **Catalog Index:** 30140  

@@ -1,4 +1,4 @@
-# Architecting Quality & Compliance Excellence — Energy Sector — Bootcamp
+# BootCamp | SCM07 | Architecting Quality & Compliance Excellence | SAP S/4HANA Quality Management
 
 **Pathway ID:** `PATH-SCM07-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 23796  

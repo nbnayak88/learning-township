@@ -1,4 +1,4 @@
-# Architecting Change-Ready & Adaptive Organizations — Financials Sector — Bootcamp
+# BootCamp | BTM04 | Architecting Change-Ready & Adaptive Organizations | Change Impact & Adoption Planning for SAP Transformations
 
 **Pathway ID:** `PATH-BTM04-FIN-Foundation-Bootcamp`  
 **Catalog Index:** 27972  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Operations — Utilities Sector — Bootcamp
+# BootCamp | CRM08 | Architecting Autonomous Customer Operations | Order Fulfillment & Returns with SAP S/4HANA Sales
 
 **Pathway ID:** `PATH-CRM08-UT-Essentials-Bootcamp`  
 **Catalog Index:** 8740  

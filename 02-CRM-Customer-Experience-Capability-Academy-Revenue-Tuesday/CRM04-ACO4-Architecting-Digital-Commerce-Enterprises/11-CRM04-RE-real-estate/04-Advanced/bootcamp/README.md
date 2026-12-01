@@ -1,4 +1,4 @@
-# Architecting Digital Commerce Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud
 
 **Pathway ID:** `PATH-CRM04-RE-Advanced-Bootcamp`  
 **Catalog Index:** 7028  

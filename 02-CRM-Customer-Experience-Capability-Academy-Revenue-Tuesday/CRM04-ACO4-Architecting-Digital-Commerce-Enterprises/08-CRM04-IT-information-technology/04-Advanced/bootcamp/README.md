@@ -1,4 +1,4 @@
-# Architecting Digital Commerce Enterprises — Information Technology Sector — Bootcamp
+# BootCamp | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud
 
 **Pathway ID:** `PATH-CRM04-IT-Advanced-Bootcamp`  
 **Catalog Index:** 6908  

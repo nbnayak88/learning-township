@@ -1,4 +1,4 @@
-# Architecting Autonomous Procure to Pay — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC05 | Architecting Autonomous Procure-to-Pay | SAP Ariba Buying and Invoicing with SAP S/4HANA
 
 **Pathway ID:** `PATH-PROC05-CS-Foundation-Bootcamp`  
 **Catalog Index:** 17772  

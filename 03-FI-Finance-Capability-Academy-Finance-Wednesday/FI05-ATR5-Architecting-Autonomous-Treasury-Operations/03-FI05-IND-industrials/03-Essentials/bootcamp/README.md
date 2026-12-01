@@ -1,4 +1,4 @@
-# Architecting Autonomous Treasury Operations — Industrials Sector — Bootcamp
+# BootCamp | FI05 | Architecting Autonomous Treasury Operations | SAP Treasury and Cash Management
 
 **Pathway ID:** `PATH-FI05-IND-Essentials-Bootcamp`  
 **Catalog Index:** 12420  

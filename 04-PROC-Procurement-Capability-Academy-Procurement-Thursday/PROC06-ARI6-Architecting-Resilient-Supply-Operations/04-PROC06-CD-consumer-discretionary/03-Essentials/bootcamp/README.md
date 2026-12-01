@@ -1,4 +1,4 @@
-# Architecting Resilient Supply Operations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC06 | Architecting Resilient Supply Operations | SAP Integrated Business Planning and SAP Extended Warehouse Management
 
 **Pathway ID:** `PATH-PROC06-CD-Essentials-Bootcamp`  
 **Catalog Index:** 18180  

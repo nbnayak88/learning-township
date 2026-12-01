@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Organizations — Energy Sector — Bootcamp
+# BootCamp | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud
 
 **Pathway ID:** `PATH-CRM03-ENE-Essentials-Bootcamp`  
 **Catalog Index:** 6180  

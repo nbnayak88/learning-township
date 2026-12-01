@@ -1,4 +1,4 @@
-# Architecting Procurement Intelligence — Energy Sector — Bootcamp
+# BootCamp | PROC10 | Architecting Procurement Intelligence | Procurement Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC10-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 19812  

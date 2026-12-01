@@ -1,4 +1,4 @@
-# Architecting Emotional Freedom — Real Estate Sector — Bootcamp
+# BootCamp | LIT03 | Architecting Emotional Freedom | Mindfulness, Journaling & Emotional Self-Regulation
 
 **Pathway ID:** `PATH-LIT03-RE-Advanced-Bootcamp`  
 **Unit ID:** LIT03-RE  

@@ -1,4 +1,4 @@
-# Architecting AI-Powered HR Enterprises — Materials Sector — Bootcamp
+# BootCamp | HR11 | Architecting AI-Powered HR Enterprises | Joule and SAP Build for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR11-MAT-Advanced-Bootcamp`  
 **Catalog Index:** 4468  

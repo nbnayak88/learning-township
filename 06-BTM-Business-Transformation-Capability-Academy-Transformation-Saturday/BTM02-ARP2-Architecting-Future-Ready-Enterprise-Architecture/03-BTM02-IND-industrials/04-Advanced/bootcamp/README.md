@@ -1,4 +1,4 @@
-# Architecting Future-Ready Enterprise Architecture — Industrials Sector — Bootcamp
+# BootCamp | BTM02 | Architecting Future-Ready Enterprise Architecture | SAP LeanIX
 
 **Pathway ID:** `PATH-BTM02-IND-Advanced-Bootcamp`  
 **Catalog Index:** 26948  

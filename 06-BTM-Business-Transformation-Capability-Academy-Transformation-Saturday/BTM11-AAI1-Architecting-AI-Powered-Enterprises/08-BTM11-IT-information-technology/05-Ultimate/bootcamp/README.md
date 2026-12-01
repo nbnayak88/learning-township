@@ -1,4 +1,4 @@
-# Architecting AI-Powered Enterprises — Information Technology Sector — Bootcamp
+# BootCamp | BTM11 | Architecting AI-Powered Enterprises | Joule and SAP Build for Enterprise Automation
 
 **Pathway ID:** `PATH-BTM11-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 31116  

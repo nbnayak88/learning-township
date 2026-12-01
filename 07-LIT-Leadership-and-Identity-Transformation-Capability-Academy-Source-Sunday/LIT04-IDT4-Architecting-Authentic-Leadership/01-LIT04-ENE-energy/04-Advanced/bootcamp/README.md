@@ -1,4 +1,4 @@
-# Architecting Authentic Leadership — Energy Sector — Bootcamp
+# BootCamp | LIT04 | Architecting Authentic Leadership | Servant Leadership, 360° Feedback & Storytelling
 
 **Pathway ID:** `PATH-LIT04-ENE-Advanced-Bootcamp`  
 **Unit ID:** LIT04-ENE  

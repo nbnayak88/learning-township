@@ -1,4 +1,4 @@
-# Architecting Quality & Compliance Excellence — Consumer Staples Sector — Bootcamp
+# BootCamp | SCM07 | Architecting Quality & Compliance Excellence | SAP S/4HANA Quality Management
 
 **Pathway ID:** `PATH-SCM07-CS-Foundation-Bootcamp`  
 **Catalog Index:** 23932  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Payroll Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
 **Pathway ID:** `PATH-HR07-CS-Advanced-Bootcamp`  
 **Catalog Index:** 2828  

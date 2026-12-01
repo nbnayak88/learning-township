@@ -1,4 +1,4 @@
-# Architecting Procurement Intelligence — Information Technology Sector — Bootcamp
+# BootCamp | PROC10 | Architecting Procurement Intelligence | Procurement Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC10-IT-Advanced-Bootcamp`  
 **Catalog Index:** 20108  

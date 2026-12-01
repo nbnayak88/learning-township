@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Health Care Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-HC-Advanced-Bootcamp`  
 **Catalog Index:** 31468  

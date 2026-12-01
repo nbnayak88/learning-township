@@ -1,4 +1,4 @@
-# Architecting Connected Customer Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM01 | Architecting Connected Customer Enterprises | Customer 360 with SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM01-CD-Essentials-Bootcamp`  
 **Catalog Index:** 5420  

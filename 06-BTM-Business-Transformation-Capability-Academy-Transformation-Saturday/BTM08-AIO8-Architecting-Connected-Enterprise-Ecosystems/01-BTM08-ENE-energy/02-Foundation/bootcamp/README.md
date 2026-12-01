@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Energy Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 29492  

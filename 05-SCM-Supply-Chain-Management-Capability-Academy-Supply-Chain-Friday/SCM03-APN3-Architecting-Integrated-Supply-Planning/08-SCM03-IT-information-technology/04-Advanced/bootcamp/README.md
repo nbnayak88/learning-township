@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Information Technology Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-IT-Advanced-Bootcamp`  
 **Catalog Index:** 22308  

@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Organizations — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud
 
 **Pathway ID:** `PATH-CRM03-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 6356  

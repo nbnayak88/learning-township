@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Consumer Discretionary Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-CD-Essentials-Bootcamp`  
 **Catalog Index:** 12900  

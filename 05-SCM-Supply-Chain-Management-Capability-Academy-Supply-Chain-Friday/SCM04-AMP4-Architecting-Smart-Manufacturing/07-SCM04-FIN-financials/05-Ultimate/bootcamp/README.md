@@ -1,4 +1,4 @@
-# Architecting Smart Manufacturing — Financials Sector — Bootcamp
+# BootCamp | SCM04 | Architecting Smart Manufacturing | SAP S/4HANA Manufacturing and SAP Digital Manufacturing
 
 **Pathway ID:** `PATH-SCM04-FIN-Ultimate-Bootcamp`  
 **Catalog Index:** 22716  

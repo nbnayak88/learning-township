@@ -1,4 +1,4 @@
-# Architecting Cost & Profitability Excellence — Consumer Staples Sector — Bootcamp
+# BootCamp | FI07 | Architecting Cost & Profitability Excellence | SAP S/4HANA Controlling and Margin Analysis
 
 **Pathway ID:** `PATH-FI07-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 13396  

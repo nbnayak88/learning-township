@@ -1,4 +1,4 @@
-# Architecting Autonomous Payables — Health Care Sector — Bootcamp
+# BootCamp | FI02 | Architecting Autonomous Payables | SAP S/4HANA Accounts Payable and SAP Ariba Invoicing
 
 **Pathway ID:** `PATH-FI02-HC-Essentials-Bootcamp`  
 **Catalog Index:** 11220  

@@ -1,4 +1,4 @@
-# Architecting Supplier Relationship Excellence — Communication Services Sector — Bootcamp
+# BootCamp | PROC04 | Architecting Supplier Relationship Excellence | SAP Ariba Supplier Lifecycle and Performance
 
 **Pathway ID:** `PATH-PROC04-COM-Foundation-Bootcamp`  
 **Catalog Index:** 17492  

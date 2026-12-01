@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Organizations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud
 
 **Pathway ID:** `PATH-CRM03-CD-Essentials-Bootcamp`  
 **Catalog Index:** 6300  

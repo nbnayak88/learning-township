@@ -1,4 +1,4 @@
-# Architecting Data-Driven Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | BTM06 | Architecting Data-Driven Enterprises | SAP Master Data Governance
 
 **Pathway ID:** `PATH-BTM06-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 28956  

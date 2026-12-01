@@ -1,4 +1,4 @@
-# Architecting Continuous Learning & Mobility — Communication Services Sector — Bootcamp
+# BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Learning and Opportunity Marketplace
 
 **Pathway ID:** `PATH-HR06-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 2556  

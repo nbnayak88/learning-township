@@ -1,4 +1,4 @@
-# Architecting Autonomous Procurement Strategy — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC01 | Architecting Autonomous Procurement Strategy | SAP Ariba Strategic Sourcing and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC01-CS-Foundation-Bootcamp`  
 **Catalog Index:** 16012  

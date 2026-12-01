@@ -1,4 +1,4 @@
-# Architecting My Purpose & Identity — Financials Sector — Bootcamp
+# BootCamp | LIT01 | Architecting My Purpose & Identity | Values Clarification and the Life Purpose Canvas
 
 **Pathway ID:** `PATH-LIT01-FIN-Ultimate-Bootcamp`  
 **Unit ID:** LIT01-FIN  

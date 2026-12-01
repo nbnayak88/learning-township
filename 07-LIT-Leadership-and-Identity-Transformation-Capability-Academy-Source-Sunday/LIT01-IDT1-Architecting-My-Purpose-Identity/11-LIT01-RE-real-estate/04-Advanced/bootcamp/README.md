@@ -1,4 +1,4 @@
-# Architecting My Purpose & Identity — Real Estate Sector — Bootcamp
+# BootCamp | LIT01 | Architecting My Purpose & Identity | Values Clarification and the Life Purpose Canvas
 
 **Pathway ID:** `PATH-LIT01-RE-Advanced-Bootcamp`  
 **Unit ID:** LIT01-RE  

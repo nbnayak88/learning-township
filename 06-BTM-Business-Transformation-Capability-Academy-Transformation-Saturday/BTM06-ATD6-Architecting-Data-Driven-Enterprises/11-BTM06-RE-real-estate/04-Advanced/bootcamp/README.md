@@ -1,4 +1,4 @@
-# Architecting Data-Driven Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | BTM06 | Architecting Data-Driven Enterprises | SAP Master Data Governance
 
 **Pathway ID:** `PATH-BTM06-RE-Advanced-Bootcamp`  
 **Catalog Index:** 29028  

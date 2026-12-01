@@ -1,4 +1,4 @@
-# Architecting Continuous Learning — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT06 | Architecting Continuous Learning | Personal Learning Projects, Mentorship & Knowledge Management
 
 **Pathway ID:** `PATH-LIT06-CS-Advanced-Bootcamp`  
 **Unit ID:** LIT06-CS  

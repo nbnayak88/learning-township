@@ -1,4 +1,4 @@
-# Architecting Intelligent Demand & Planning — Communication Services Sector — Bootcamp
+# BootCamp | SCM02 | Architecting Intelligent Demand & Planning | SAP Integrated Business Planning for Demand
 
 **Pathway ID:** `PATH-SCM02-COM-Foundation-Bootcamp`  
 **Catalog Index:** 21892  

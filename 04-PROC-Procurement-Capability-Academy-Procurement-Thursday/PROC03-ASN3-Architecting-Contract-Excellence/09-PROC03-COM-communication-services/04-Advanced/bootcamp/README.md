@@ -1,4 +1,4 @@
-# Architecting Contract Excellence — Communication Services Sector — Bootcamp
+# BootCamp | PROC03 | Architecting Contract Excellence | SAP Ariba Contracts
 
 **Pathway ID:** `PATH-PROC03-COM-Advanced-Bootcamp`  
 **Catalog Index:** 17068  

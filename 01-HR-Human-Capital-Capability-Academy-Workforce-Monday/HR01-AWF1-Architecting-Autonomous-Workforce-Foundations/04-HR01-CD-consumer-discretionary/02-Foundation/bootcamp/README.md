@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-CD-Foundation-Bootcamp`  
 **Catalog Index:** 132  

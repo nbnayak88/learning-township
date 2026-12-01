@@ -1,4 +1,4 @@
-# Architecting Contract Excellence — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC03 | Architecting Contract Excellence | SAP Ariba Contracts
 
 **Pathway ID:** `PATH-PROC03-CS-Advanced-Bootcamp`  
 **Catalog Index:** 16908  

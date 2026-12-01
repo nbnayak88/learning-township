@@ -1,4 +1,4 @@
-# Architecting Connected Customer Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | CRM01 | Architecting Connected Customer Enterprises | Customer 360 with SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM01-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 5636  

@@ -1,4 +1,4 @@
-# Architecting Sustainable Supply Chains — Real Estate Sector — Bootcamp
+# BootCamp | SCM09 | Architecting Sustainable Supply Chains | SAP Sustainability Footprint Management
 
 **Pathway ID:** `PATH-SCM09-RE-Ultimate-Bootcamp`  
 **Catalog Index:** 25076  

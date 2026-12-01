@@ -1,4 +1,4 @@
-# Architecting Digital Customer Experiences — Financials Sector — Bootcamp
+# BootCamp | CRM10 | Architecting Digital Customer Experiences | SAP Build and SAP Build Work Zone
 
 **Pathway ID:** `PATH-CRM10-FIN-Advanced-Bootcamp`  
 **Catalog Index:** 9508  

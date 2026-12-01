@@ -1,4 +1,4 @@
-# Architecting Digital Employee Experience — Communication Services Sector — Bootcamp
+# BootCamp | HR10 | Architecting Digital Employee Experience | SAP Build Work Zone for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR10-COM-Advanced-Bootcamp`  
 **Catalog Index:** 4308  

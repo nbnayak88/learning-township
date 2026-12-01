@@ -1,4 +1,4 @@
-# Architecting Procurement Intelligence — Real Estate Sector — Bootcamp
+# BootCamp | PROC10 | Architecting Procurement Intelligence | Procurement Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC10-RE-Foundation-Bootcamp`  
 **Catalog Index:** 20212  

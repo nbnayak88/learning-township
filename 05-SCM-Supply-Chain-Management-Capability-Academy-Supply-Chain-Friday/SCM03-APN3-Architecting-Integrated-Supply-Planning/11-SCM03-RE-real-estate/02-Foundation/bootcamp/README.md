@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Real Estate Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-RE-Foundation-Bootcamp`  
 **Catalog Index:** 22412  

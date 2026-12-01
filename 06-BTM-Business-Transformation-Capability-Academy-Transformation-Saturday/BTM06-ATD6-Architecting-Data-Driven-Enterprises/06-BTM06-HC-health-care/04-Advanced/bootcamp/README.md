@@ -1,4 +1,4 @@
-# Architecting Data-Driven Enterprises — Health Care Sector — Bootcamp
+# BootCamp | BTM06 | Architecting Data-Driven Enterprises | SAP Master Data Governance
 
 **Pathway ID:** `PATH-BTM06-HC-Advanced-Bootcamp`  
 **Catalog Index:** 28828  

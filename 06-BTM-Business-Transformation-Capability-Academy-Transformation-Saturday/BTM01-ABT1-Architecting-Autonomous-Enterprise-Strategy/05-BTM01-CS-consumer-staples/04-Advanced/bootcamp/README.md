@@ -1,4 +1,4 @@
-# Architecting Autonomous Enterprise Strategy — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM01 | Architecting Autonomous Enterprise Strategy | Strategy-to-Process Alignment with SAP Signavio
 
 **Pathway ID:** `PATH-BTM01-CS-Advanced-Bootcamp`  
 **Catalog Index:** 26588  

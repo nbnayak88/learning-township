@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Real Estate Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-RE-Foundation-Bootcamp`  
 **Catalog Index:** 7452  

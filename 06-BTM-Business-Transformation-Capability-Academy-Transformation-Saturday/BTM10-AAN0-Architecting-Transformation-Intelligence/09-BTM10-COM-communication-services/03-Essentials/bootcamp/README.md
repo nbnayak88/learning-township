@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Communication Services Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-COM-Essentials-Bootcamp`  
 **Catalog Index:** 30700  

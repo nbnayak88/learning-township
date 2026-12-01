@@ -1,4 +1,4 @@
-# Architecting Autonomous Supply Chain Strategy — Communication Services Sector — Bootcamp
+# BootCamp | SCM01 | Architecting Autonomous Supply Chain Strategy | Supply Chain Scenario Planning with SAP Integrated Business Planning
 
 **Pathway ID:** `PATH-SCM01-COM-Advanced-Bootcamp`  
 **Catalog Index:** 21468  

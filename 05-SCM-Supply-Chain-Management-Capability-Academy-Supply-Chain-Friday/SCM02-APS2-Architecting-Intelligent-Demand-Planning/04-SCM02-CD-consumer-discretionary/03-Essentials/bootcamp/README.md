@@ -1,4 +1,4 @@
-# Architecting Intelligent Demand & Planning — Consumer Discretionary Sector — Bootcamp
+# BootCamp | SCM02 | Architecting Intelligent Demand & Planning | SAP Integrated Business Planning for Demand
 
 **Pathway ID:** `PATH-SCM02-CD-Essentials-Bootcamp`  
 **Catalog Index:** 21700  

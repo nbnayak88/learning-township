@@ -1,4 +1,4 @@
-# Architecting AI-Powered Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM11 | Architecting AI-Powered Enterprises | Joule and SAP Build for Enterprise Automation
 
 **Pathway ID:** `PATH-BTM11-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 30996  

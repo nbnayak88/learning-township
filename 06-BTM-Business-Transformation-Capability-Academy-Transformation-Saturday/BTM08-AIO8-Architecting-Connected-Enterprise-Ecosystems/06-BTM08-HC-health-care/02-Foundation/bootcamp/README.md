@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Health Care Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-HC-Foundation-Bootcamp`  
 **Catalog Index:** 29692  

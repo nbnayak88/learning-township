@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Materials Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-MAT-Ultimate-Bootcamp`  
 **Catalog Index:** 22076  

@@ -1,4 +1,4 @@
-# Architecting Continuous Learning — Information Technology Sector — Bootcamp
+# BootCamp | LIT06 | Architecting Continuous Learning | Personal Learning Projects, Mentorship & Knowledge Management
 
 **Pathway ID:** `PATH-LIT06-IT-Foundation-Bootcamp`  
 **Unit ID:** LIT06-IT  

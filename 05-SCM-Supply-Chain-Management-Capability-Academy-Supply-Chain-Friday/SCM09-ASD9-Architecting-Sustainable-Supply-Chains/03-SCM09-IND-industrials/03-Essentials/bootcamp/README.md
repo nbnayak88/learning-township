@@ -1,4 +1,4 @@
-# Architecting Sustainable Supply Chains — Industrials Sector — Bootcamp
+# BootCamp | SCM09 | Architecting Sustainable Supply Chains | SAP Sustainability Footprint Management
 
 **Pathway ID:** `PATH-SCM09-IND-Essentials-Bootcamp`  
 **Catalog Index:** 24740  

@@ -1,4 +1,4 @@
-# Architecting Emotional Freedom — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT03 | Architecting Emotional Freedom | Mindfulness, Journaling & Emotional Self-Regulation
 
 **Pathway ID:** `PATH-LIT03-CS-Essentials-Bootcamp`  
 **Unit ID:** LIT03-CS  

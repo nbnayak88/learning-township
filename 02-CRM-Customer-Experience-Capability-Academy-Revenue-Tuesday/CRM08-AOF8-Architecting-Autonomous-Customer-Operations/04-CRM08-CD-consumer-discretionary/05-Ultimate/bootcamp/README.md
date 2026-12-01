@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Operations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM08 | Architecting Autonomous Customer Operations | Order Fulfillment & Returns with SAP S/4HANA Sales
 
 **Pathway ID:** `PATH-CRM08-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 8516  

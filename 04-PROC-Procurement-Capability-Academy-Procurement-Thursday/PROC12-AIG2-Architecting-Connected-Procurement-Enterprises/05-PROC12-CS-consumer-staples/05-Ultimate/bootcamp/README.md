@@ -1,4 +1,4 @@
-# Architecting Connected Procurement Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC12 | Architecting Connected Procurement Enterprises | SAP Integration Suite for SAP Ariba and SAP S/4HANA
 
 **Pathway ID:** `PATH-PROC12-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 20876  

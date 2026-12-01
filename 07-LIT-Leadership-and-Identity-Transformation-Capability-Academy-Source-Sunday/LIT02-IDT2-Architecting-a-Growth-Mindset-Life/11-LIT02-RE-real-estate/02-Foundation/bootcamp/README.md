@@ -1,4 +1,4 @@
-# Architecting a Growth Mindset Life — Real Estate Sector — Bootcamp
+# BootCamp | LIT02 | Architecting a Growth Mindset Life | Cognitive Reframing and Growth Mindset Experiments
 
 **Pathway ID:** `PATH-LIT02-RE-Foundation-Bootcamp`  
 **Unit ID:** LIT02-RE  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Consumer Staples Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-CS-Advanced-Bootcamp`  
 **Catalog Index:** 188  

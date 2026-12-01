@@ -1,4 +1,4 @@
-# Architecting AI-Powered Procurement Enterprises — Financials Sector — Bootcamp
+# BootCamp | PROC11 | Architecting AI-Powered Procurement Enterprises | Joule and SAP Build for Procurement
 
 **Pathway ID:** `PATH-PROC11-FIN-Advanced-Bootcamp`  
 **Catalog Index:** 20508  

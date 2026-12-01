@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-RE-Essentials-Bootcamp`  
 **Catalog Index:** 29460  

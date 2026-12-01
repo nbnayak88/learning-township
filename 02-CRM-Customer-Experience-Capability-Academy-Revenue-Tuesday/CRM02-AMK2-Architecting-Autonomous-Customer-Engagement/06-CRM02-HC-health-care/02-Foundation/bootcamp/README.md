@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Engagement — Health Care Sector — Bootcamp
+# BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
 **Pathway ID:** `PATH-CRM02-HC-Foundation-Bootcamp`  
 **Catalog Index:** 5932  

@@ -1,4 +1,4 @@
-# Architecting Integrity & Values — Materials Sector — Bootcamp
+# BootCamp | LIT09 | Architecting Integrity & Values | Values Reflection and Ethical Decision-Making
 
 **Pathway ID:** `PATH-LIT09-MAT-Advanced-Bootcamp`  
 **Unit ID:** LIT09-MAT  

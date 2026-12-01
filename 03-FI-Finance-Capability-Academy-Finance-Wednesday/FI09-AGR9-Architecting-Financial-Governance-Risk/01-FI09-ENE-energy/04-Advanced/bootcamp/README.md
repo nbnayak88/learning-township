@@ -1,4 +1,4 @@
-# Architecting Financial Governance & Risk — Energy Sector — Bootcamp
+# BootCamp | FI09 | Architecting Financial Governance & Risk | SAP Process Control and SAP Risk Management
 
 **Pathway ID:** `PATH-FI09-ENE-Advanced-Bootcamp`  
 **Catalog Index:** 14108  

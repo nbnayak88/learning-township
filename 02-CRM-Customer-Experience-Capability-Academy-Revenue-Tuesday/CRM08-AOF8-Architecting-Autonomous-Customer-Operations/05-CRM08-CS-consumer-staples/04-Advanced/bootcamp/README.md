@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Operations — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM08 | Architecting Autonomous Customer Operations | Order Fulfillment & Returns with SAP S/4HANA Sales
 
 **Pathway ID:** `PATH-CRM08-CS-Advanced-Bootcamp`  
 **Catalog Index:** 8548  

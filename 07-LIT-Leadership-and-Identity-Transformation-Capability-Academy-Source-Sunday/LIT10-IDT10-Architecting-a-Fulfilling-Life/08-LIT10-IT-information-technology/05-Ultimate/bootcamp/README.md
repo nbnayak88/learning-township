@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Information Technology Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-IT-Ultimate-Bootcamp`  
 **Unit ID:** LIT10-IT  

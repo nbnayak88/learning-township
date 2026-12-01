@@ -1,4 +1,4 @@
-# Architecting Autonomous Logistics & Transportation — Health Care Sector — Bootcamp
+# BootCamp | SCM05 | Architecting Autonomous Logistics & Transportation | SAP Transportation Management
 
 **Pathway ID:** `PATH-SCM05-HC-Foundation-Bootcamp`  
 **Catalog Index:** 23092  

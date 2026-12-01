@@ -1,4 +1,4 @@
-# Architecting Continuous Learning & Mobility — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Learning and Opportunity Marketplace
 
 **Pathway ID:** `PATH-HR06-CD-Foundation-Bootcamp`  
 **Catalog Index:** 2332  

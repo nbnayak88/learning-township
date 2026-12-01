@@ -1,4 +1,4 @@
-# Architecting Future-Ready Enterprise Architecture — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM02 | Architecting Future-Ready Enterprise Architecture | SAP LeanIX
 
 **Pathway ID:** `PATH-BTM02-CS-Foundation-Bootcamp`  
 **Catalog Index:** 27012  

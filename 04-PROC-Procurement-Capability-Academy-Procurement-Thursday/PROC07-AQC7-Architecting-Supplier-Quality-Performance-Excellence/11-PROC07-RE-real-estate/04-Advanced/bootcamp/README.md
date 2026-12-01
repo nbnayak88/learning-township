@@ -1,4 +1,4 @@
-# Architecting Supplier Quality & Performance Excellence — Real Estate Sector — Bootcamp
+# BootCamp | PROC07 | Architecting Supplier Quality & Performance Excellence | SAP S/4HANA Quality Management and SAP Ariba Supplier Lifecycle and Performance
 
 **Pathway ID:** `PATH-PROC07-RE-Advanced-Bootcamp`  
 **Catalog Index:** 18908  

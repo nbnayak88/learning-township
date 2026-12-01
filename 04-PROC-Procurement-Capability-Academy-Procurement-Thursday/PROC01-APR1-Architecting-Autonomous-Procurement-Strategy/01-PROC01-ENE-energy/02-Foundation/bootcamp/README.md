@@ -1,4 +1,4 @@
-# Architecting Autonomous Procurement Strategy — Energy Sector — Bootcamp
+# BootCamp | PROC01 | Architecting Autonomous Procurement Strategy | SAP Ariba Strategic Sourcing and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC01-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 15852  

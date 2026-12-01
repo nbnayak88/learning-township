@@ -1,4 +1,4 @@
-# Architecting AI-Powered Enterprises — Health Care Sector — Bootcamp
+# BootCamp | BTM11 | Architecting AI-Powered Enterprises | Joule and SAP Build for Enterprise Automation
 
 **Pathway ID:** `PATH-BTM11-HC-Essentials-Bootcamp`  
 **Catalog Index:** 31020  

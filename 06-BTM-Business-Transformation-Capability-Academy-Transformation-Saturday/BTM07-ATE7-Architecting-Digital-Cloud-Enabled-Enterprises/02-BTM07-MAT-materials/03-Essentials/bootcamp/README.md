@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Materials Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-MAT-Essentials-Bootcamp`  
 **Catalog Index:** 29100  

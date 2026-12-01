@@ -1,4 +1,4 @@
-# Architecting Workforce Time & Operations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR08 | Architecting Workforce Time & Operations | SAP SuccessFactors Time Tracking and Time Off
 
 **Pathway ID:** `PATH-HR08-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 3236  

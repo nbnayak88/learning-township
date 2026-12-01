@@ -1,4 +1,4 @@
-# Architecting Intelligent Supplier Sourcing — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC02 | Architecting Intelligent Supplier Sourcing | SAP Ariba Sourcing
 
 **Pathway ID:** `PATH-PROC02-CS-Advanced-Bootcamp`  
 **Catalog Index:** 16468  

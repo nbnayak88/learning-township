@@ -1,4 +1,4 @@
-# Architecting Continuous Learning & Mobility — Real Estate Sector — Bootcamp
+# BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Learning and Opportunity Marketplace
 
 **Pathway ID:** `PATH-HR06-RE-Foundation-Bootcamp`  
 **Catalog Index:** 2612  

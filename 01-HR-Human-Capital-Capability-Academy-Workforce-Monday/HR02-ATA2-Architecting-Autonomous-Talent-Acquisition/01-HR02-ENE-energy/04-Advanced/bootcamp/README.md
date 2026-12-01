@@ -1,4 +1,4 @@
-# Architecting Autonomous Talent Acquisition — Energy Sector — Bootcamp
+# BootCamp | HR02 | Architecting Autonomous Talent Acquisition | SmartRecruiters for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR02-ENE-Advanced-Bootcamp`  
 **Catalog Index:** 468  

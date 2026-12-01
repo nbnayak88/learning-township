@@ -1,4 +1,4 @@
-# Architecting Continuous Learning — Industrials Sector — Bootcamp
+# BootCamp | LIT06 | Architecting Continuous Learning | Personal Learning Projects, Mentorship & Knowledge Management
 
 **Pathway ID:** `PATH-LIT06-IND-Ultimate-Bootcamp`  
 **Unit ID:** LIT06-IND  

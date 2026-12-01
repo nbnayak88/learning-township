@@ -1,4 +1,4 @@
-# Architecting an Intentional Life — Utilities Sector — Bootcamp
+# BootCamp | LIT05 | Architecting an Intentional Life | Goal Setting, Habit Design & Energy Management
 
 **Pathway ID:** `PATH-LIT05-UT-Essentials-Bootcamp`  
 **Unit ID:** LIT05-UT  

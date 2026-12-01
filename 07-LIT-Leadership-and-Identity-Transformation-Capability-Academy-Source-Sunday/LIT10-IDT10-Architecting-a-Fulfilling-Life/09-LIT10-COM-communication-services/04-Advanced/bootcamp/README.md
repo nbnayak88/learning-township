@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Communication Services Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-COM-Advanced-Bootcamp`  
 **Unit ID:** LIT10-COM  

@@ -1,4 +1,4 @@
-# Architecting Supply Chain Intelligence — Real Estate Sector — Bootcamp
+# BootCamp | SCM10 | Architecting Supply Chain Intelligence | Supply Chain Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-SCM10-RE-Advanced-Bootcamp`  
 **Catalog Index:** 25508  

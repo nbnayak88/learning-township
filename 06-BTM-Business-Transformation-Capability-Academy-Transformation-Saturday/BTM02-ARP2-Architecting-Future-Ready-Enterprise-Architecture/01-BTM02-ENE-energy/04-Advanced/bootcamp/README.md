@@ -1,4 +1,4 @@
-# Architecting Future-Ready Enterprise Architecture — Energy Sector — Bootcamp
+# BootCamp | BTM02 | Architecting Future-Ready Enterprise Architecture | SAP LeanIX
 
 **Pathway ID:** `PATH-BTM02-ENE-Advanced-Bootcamp`  
 **Catalog Index:** 26868  

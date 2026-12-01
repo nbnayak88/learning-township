@@ -1,4 +1,4 @@
-# Architecting Change-Ready & Adaptive Organizations — Utilities Sector — Bootcamp
+# BootCamp | BTM04 | Architecting Change-Ready & Adaptive Organizations | Change Impact & Adoption Planning for SAP Transformations
 
 **Pathway ID:** `PATH-BTM04-UT-Advanced-Bootcamp`  
 **Catalog Index:** 28108  

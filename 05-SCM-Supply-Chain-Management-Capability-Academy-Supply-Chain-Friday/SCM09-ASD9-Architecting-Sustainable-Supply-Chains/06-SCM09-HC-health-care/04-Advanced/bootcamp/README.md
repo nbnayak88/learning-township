@@ -1,4 +1,4 @@
-# Architecting Sustainable Supply Chains — Health Care Sector — Bootcamp
+# BootCamp | SCM09 | Architecting Sustainable Supply Chains | SAP Sustainability Footprint Management
 
 **Pathway ID:** `PATH-SCM09-HC-Advanced-Bootcamp`  
 **Catalog Index:** 24868  

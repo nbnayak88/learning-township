@@ -1,4 +1,4 @@
-# Architecting Rewards & Performance Excellence — Communication Services Sector — Bootcamp
+# BootCamp | HR05 | Architecting Rewards & Performance Excellence | SAP SuccessFactors Compensation and Variable Pay
 
 **Pathway ID:** `PATH-HR05-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 2116  

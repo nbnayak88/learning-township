@@ -1,4 +1,4 @@
-# Architecting Spend Optimization Excellence — Financials Sector — Bootcamp
+# BootCamp | PROC08 | Architecting Spend Optimization Excellence | SAP Ariba Spend Analysis
 
 **Pathway ID:** `PATH-PROC08-FIN-Advanced-Bootcamp`  
 **Catalog Index:** 19188  

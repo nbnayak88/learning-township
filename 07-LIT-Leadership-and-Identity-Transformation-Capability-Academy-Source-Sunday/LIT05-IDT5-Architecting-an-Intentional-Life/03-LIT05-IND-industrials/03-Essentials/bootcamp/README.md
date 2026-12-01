@@ -1,4 +1,4 @@
-# Architecting an Intentional Life — Industrials Sector — Bootcamp
+# BootCamp | LIT05 | Architecting an Intentional Life | Goal Setting, Habit Design & Energy Management
 
 **Pathway ID:** `PATH-LIT05-IND-Essentials-Bootcamp`  
 **Unit ID:** LIT05-IND  

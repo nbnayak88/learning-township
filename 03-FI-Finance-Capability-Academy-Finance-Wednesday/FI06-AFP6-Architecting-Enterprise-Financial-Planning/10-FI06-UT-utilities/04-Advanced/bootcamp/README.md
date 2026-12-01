@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Utilities Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-UT-Advanced-Bootcamp`  
 **Catalog Index:** 13148  

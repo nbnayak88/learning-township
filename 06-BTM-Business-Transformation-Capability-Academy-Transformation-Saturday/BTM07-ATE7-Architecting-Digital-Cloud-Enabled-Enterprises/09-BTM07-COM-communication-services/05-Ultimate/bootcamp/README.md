@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 29396  

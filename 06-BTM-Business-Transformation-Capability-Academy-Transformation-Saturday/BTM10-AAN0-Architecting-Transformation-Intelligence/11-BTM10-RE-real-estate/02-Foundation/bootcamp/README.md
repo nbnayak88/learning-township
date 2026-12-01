@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Real Estate Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-RE-Foundation-Bootcamp`  
 **Catalog Index:** 30772  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Payroll Enterprises — Health Care Sector — Bootcamp
+# BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
 **Pathway ID:** `PATH-HR07-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 2876  

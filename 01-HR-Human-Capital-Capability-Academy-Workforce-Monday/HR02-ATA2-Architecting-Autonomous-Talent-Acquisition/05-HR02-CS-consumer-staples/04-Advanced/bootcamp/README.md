@@ -1,4 +1,4 @@
-# Architecting Autonomous Talent Acquisition — Consumer Staples Sector — Bootcamp
+# BootCamp | HR02 | Architecting Autonomous Talent Acquisition | SmartRecruiters for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR02-CS-Advanced-Bootcamp`  
 **Catalog Index:** 628  

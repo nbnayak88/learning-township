@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Energy Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 7076  

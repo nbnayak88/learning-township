@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Real Estate Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-RE-Essentials-Bootcamp`  
 **Catalog Index:** 9220  

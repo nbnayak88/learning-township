@@ -1,4 +1,4 @@
-# Architecting Autonomous Logistics & Transportation — Energy Sector — Bootcamp
+# BootCamp | SCM05 | Architecting Autonomous Logistics & Transportation | SAP Transportation Management
 
 **Pathway ID:** `PATH-SCM05-ENE-Essentials-Bootcamp`  
 **Catalog Index:** 22900  

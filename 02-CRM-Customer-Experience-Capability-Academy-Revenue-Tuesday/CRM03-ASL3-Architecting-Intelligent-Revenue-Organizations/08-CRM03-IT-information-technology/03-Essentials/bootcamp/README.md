@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Organizations — Information Technology Sector — Bootcamp
+# BootCamp | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud
 
 **Pathway ID:** `PATH-CRM03-IT-Essentials-Bootcamp`  
 **Catalog Index:** 6460  

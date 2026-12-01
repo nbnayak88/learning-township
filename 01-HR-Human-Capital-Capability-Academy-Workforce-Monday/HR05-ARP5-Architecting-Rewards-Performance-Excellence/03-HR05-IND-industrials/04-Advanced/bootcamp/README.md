@@ -1,4 +1,4 @@
-# Architecting Rewards & Performance Excellence — Industrials Sector — Bootcamp
+# BootCamp | HR05 | Architecting Rewards & Performance Excellence | SAP SuccessFactors Compensation and Variable Pay
 
 **Pathway ID:** `PATH-HR05-IND-Advanced-Bootcamp`  
 **Catalog Index:** 1868  

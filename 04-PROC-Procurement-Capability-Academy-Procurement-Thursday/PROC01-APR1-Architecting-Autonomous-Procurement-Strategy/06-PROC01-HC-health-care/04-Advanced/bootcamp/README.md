@@ -1,4 +1,4 @@
-# Architecting Autonomous Procurement Strategy — Health Care Sector — Bootcamp
+# BootCamp | PROC01 | Architecting Autonomous Procurement Strategy | SAP Ariba Strategic Sourcing and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC01-HC-Advanced-Bootcamp`  
 **Catalog Index:** 16068  

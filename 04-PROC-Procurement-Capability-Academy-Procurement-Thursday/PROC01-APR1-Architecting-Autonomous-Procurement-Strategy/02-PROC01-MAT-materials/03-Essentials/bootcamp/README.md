@@ -1,4 +1,4 @@
-# Architecting Autonomous Procurement Strategy — Materials Sector — Bootcamp
+# BootCamp | PROC01 | Architecting Autonomous Procurement Strategy | SAP Ariba Strategic Sourcing and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC01-MAT-Essentials-Bootcamp`  
 **Catalog Index:** 15900  

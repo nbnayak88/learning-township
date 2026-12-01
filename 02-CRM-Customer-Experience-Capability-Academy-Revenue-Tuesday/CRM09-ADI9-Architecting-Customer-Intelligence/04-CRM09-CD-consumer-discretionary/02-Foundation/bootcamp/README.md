@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-CD-Foundation-Bootcamp`  
 **Catalog Index:** 8932  

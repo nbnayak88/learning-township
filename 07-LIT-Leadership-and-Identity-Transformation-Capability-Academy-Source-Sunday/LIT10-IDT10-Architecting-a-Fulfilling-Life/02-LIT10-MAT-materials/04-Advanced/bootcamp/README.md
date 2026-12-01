@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Materials Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-MAT-Advanced-Bootcamp`  
 **Unit ID:** LIT10-MAT  

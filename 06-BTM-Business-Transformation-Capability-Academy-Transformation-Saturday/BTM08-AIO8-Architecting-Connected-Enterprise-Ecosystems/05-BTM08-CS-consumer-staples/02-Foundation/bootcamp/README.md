@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-CS-Foundation-Bootcamp`  
 **Catalog Index:** 29652  

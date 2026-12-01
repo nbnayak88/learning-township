@@ -1,4 +1,4 @@
-# Architecting Integrity & Values — Information Technology Sector — Bootcamp
+# BootCamp | LIT09 | Architecting Integrity & Values | Values Reflection and Ethical Decision-Making
 
 **Pathway ID:** `PATH-LIT09-IT-Essentials-Bootcamp`  
 **Unit ID:** LIT09-IT  

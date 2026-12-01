@@ -1,4 +1,4 @@
-# Architecting Autonomous Payroll Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
 **Pathway ID:** `PATH-HR07-RE-Foundation-Bootcamp`  
 **Catalog Index:** 3052  

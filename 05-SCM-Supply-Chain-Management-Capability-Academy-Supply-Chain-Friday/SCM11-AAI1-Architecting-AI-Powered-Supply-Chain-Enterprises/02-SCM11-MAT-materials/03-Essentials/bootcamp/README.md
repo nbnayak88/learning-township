@@ -1,4 +1,4 @@
-# Architecting AI-Powered Supply Chain Enterprises — Materials Sector — Bootcamp
+# BootCamp | SCM11 | Architecting AI-Powered Supply Chain Enterprises | Joule and SAP Build for Supply Chain
 
 **Pathway ID:** `PATH-SCM11-MAT-Essentials-Bootcamp`  
 **Catalog Index:** 25580  

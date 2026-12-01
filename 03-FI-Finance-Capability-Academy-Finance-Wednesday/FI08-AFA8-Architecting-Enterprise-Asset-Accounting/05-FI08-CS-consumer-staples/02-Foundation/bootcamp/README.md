@@ -1,4 +1,4 @@
-# Architecting Enterprise Asset Accounting — Consumer Staples Sector — Bootcamp
+# BootCamp | FI08 | Architecting Enterprise Asset Accounting | SAP S/4HANA Asset Accounting
 
 **Pathway ID:** `PATH-FI08-CS-Foundation-Bootcamp`  
 **Catalog Index:** 13812  

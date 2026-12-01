@@ -1,4 +1,4 @@
-# Architecting AI-Powered HR Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR11 | Architecting AI-Powered HR Enterprises | Joule and SAP Build for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR11-CD-Foundation-Bootcamp`  
 **Catalog Index:** 4532  

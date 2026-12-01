@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Financials Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 29740  

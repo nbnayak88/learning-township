@@ -1,4 +1,4 @@
-# Architecting an Intentional Life — Financials Sector — Bootcamp
+# BootCamp | LIT05 | Architecting an Intentional Life | Goal Setting, Habit Design & Energy Management
 
 **Pathway ID:** `PATH-LIT05-FIN-Foundation-Bootcamp`  
 **Unit ID:** LIT05-FIN  

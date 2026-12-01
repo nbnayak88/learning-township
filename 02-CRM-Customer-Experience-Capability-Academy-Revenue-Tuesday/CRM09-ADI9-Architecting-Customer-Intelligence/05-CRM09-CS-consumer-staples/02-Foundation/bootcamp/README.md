@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-CS-Foundation-Bootcamp`  
 **Catalog Index:** 8972  

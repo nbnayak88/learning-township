@@ -1,4 +1,4 @@
-# Architecting Intelligent Supplier Sourcing — Real Estate Sector — Bootcamp
+# BootCamp | PROC02 | Architecting Intelligent Supplier Sourcing | SAP Ariba Sourcing
 
 **Pathway ID:** `PATH-PROC02-RE-Advanced-Bootcamp`  
 **Catalog Index:** 16708  

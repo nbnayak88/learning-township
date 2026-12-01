@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-CD-Essentials-Bootcamp`  
 **Catalog Index:** 7180  

@@ -1,4 +1,4 @@
-# Architecting Supply Chain Intelligence — Information Technology Sector — Bootcamp
+# BootCamp | SCM10 | Architecting Supply Chain Intelligence | Supply Chain Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-SCM10-IT-Foundation-Bootcamp`  
 **Catalog Index:** 25372  

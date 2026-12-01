@@ -1,4 +1,4 @@
-# Architecting Autonomous Payables — Consumer Discretionary Sector — Bootcamp
+# BootCamp | FI02 | Architecting Autonomous Payables | SAP S/4HANA Accounts Payable and SAP Ariba Invoicing
 
 **Pathway ID:** `PATH-FI02-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 11156  

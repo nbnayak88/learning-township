@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-CS-Essentials-Bootcamp`  
 **Unit ID:** LIT10-CS  

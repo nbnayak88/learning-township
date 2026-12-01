@@ -1,4 +1,4 @@
-# Architecting Exceptional Customer Experiences — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM06 | Architecting Exceptional Customer Experiences | Customer Experience & Loyalty with SAP CX
 
 **Pathway ID:** `PATH-CRM06-CD-Foundation-Bootcamp`  
 **Catalog Index:** 7612  

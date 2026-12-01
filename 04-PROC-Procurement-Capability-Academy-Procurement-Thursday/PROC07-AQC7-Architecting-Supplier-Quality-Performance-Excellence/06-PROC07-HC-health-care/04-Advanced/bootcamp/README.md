@@ -1,4 +1,4 @@
-# Architecting Supplier Quality & Performance Excellence — Health Care Sector — Bootcamp
+# BootCamp | PROC07 | Architecting Supplier Quality & Performance Excellence | SAP S/4HANA Quality Management and SAP Ariba Supplier Lifecycle and Performance
 
 **Pathway ID:** `PATH-PROC07-HC-Advanced-Bootcamp`  
 **Catalog Index:** 18708  

@@ -1,4 +1,4 @@
-# Architecting Intelligent Supplier Sourcing — Health Care Sector — Bootcamp
+# BootCamp | PROC02 | Architecting Intelligent Supplier Sourcing | SAP Ariba Sourcing
 
 **Pathway ID:** `PATH-PROC02-HC-Advanced-Bootcamp`  
 **Catalog Index:** 16508  

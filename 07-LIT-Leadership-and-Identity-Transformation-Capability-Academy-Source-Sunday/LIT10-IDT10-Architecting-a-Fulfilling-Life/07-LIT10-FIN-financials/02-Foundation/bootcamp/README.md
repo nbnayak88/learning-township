@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Financials Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-FIN-Foundation-Bootcamp`  
 **Unit ID:** LIT10-FIN  

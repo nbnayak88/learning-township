@@ -1,4 +1,4 @@
-# Architecting Trust, Risk & Resilient Enterprises — Information Technology Sector — Bootcamp
+# BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
 **Pathway ID:** `PATH-BTM09-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 30236  

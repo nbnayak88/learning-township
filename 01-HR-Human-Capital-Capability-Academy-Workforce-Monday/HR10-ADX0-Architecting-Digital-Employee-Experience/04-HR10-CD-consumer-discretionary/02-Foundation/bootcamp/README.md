@@ -1,4 +1,4 @@
-# Architecting Digital Employee Experience — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR10 | Architecting Digital Employee Experience | SAP Build Work Zone for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR10-CD-Foundation-Bootcamp`  
 **Catalog Index:** 4092  

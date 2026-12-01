@@ -1,4 +1,4 @@
-# Architecting Autonomous Procure to Pay — Information Technology Sector — Bootcamp
+# BootCamp | PROC05 | Architecting Autonomous Procure-to-Pay | SAP Ariba Buying and Invoicing with SAP S/4HANA
 
 **Pathway ID:** `PATH-PROC05-IT-Advanced-Bootcamp`  
 **Catalog Index:** 17908  

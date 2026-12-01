@@ -1,4 +1,4 @@
-# Architecting Value-Driven Transformation — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM05 | Architecting Value-Driven Transformation | Business Cases & Benefits Realization for SAP Transformations
 
 **Pathway ID:** `PATH-BTM05-CD-Advanced-Bootcamp`  
 **Catalog Index:** 28308  

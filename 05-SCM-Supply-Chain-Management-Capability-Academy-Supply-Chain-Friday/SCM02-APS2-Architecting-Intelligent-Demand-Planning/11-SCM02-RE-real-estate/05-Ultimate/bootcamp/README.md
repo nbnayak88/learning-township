@@ -1,4 +1,4 @@
-# Architecting Intelligent Demand & Planning — Real Estate Sector — Bootcamp
+# BootCamp | SCM02 | Architecting Intelligent Demand & Planning | SAP Integrated Business Planning for Demand
 
 **Pathway ID:** `PATH-SCM02-RE-Ultimate-Bootcamp`  
 **Catalog Index:** 21996  

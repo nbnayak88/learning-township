@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Materials Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-MAT-Advanced-Bootcamp`  
 **Catalog Index:** 30428  

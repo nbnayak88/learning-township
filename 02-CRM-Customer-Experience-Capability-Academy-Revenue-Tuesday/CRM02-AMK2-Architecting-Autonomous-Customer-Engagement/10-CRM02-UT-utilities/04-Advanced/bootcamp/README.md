@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Engagement — Utilities Sector — Bootcamp
+# BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
 **Pathway ID:** `PATH-CRM02-UT-Advanced-Bootcamp`  
 **Catalog Index:** 6108  

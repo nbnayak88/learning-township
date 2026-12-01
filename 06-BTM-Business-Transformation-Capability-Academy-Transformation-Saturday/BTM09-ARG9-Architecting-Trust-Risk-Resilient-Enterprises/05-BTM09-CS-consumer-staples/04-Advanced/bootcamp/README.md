@@ -1,4 +1,4 @@
-# Architecting Trust, Risk & Resilient Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
 **Pathway ID:** `PATH-BTM09-CS-Advanced-Bootcamp`  
 **Catalog Index:** 30108  

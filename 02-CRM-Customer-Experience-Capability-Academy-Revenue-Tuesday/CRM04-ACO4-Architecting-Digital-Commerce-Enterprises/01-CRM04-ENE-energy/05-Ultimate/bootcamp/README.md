@@ -1,4 +1,4 @@
-# Architecting Digital Commerce Enterprises — Energy Sector — Bootcamp
+# BootCamp | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud
 
 **Pathway ID:** `PATH-CRM04-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 6636  

@@ -1,4 +1,4 @@
-# Architecting AI-Powered Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | BTM11 | Architecting AI-Powered Enterprises | Joule and SAP Build for Enterprise Automation
 
 **Pathway ID:** `PATH-BTM11-RE-Ultimate-Bootcamp`  
 **Catalog Index:** 31236  

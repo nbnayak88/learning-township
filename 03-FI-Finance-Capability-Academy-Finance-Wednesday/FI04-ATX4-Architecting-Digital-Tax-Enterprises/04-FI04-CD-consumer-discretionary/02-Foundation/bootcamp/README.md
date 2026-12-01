@@ -1,4 +1,4 @@
-# Architecting Digital Tax Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | FI04 | Architecting Digital Tax Enterprises | SAP Document and Reporting Compliance
 
 **Pathway ID:** `PATH-FI04-CD-Foundation-Bootcamp`  
 **Catalog Index:** 12012  

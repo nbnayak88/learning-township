@@ -1,4 +1,4 @@
-# Architecting Connected Financial Enterprises — Health Care Sector — Bootcamp
+# BootCamp | FI12 | Architecting Connected Financial Enterprises | SAP Integration Suite for Finance and Banking Integration
 
 **Pathway ID:** `PATH-FI12-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 15636  

@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Real Estate Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-RE-Foundation-Bootcamp`  
 **Catalog Index:** 1292  

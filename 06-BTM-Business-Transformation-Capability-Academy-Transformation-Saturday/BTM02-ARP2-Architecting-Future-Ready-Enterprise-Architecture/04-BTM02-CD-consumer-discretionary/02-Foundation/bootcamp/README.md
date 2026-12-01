@@ -1,4 +1,4 @@
-# Architecting Future-Ready Enterprise Architecture — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM02 | Architecting Future-Ready Enterprise Architecture | SAP LeanIX
 
 **Pathway ID:** `PATH-BTM02-CD-Foundation-Bootcamp`  
 **Catalog Index:** 26972  

@@ -1,4 +1,4 @@
-# Architecting Risk & Sustainable Procurement — Communication Services Sector — Bootcamp
+# BootCamp | PROC09 | Architecting Risk & Sustainable Procurement | SAP Ariba Supplier Risk
 
 **Pathway ID:** `PATH-PROC09-COM-Foundation-Bootcamp`  
 **Catalog Index:** 19692  

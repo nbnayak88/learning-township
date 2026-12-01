@@ -1,4 +1,4 @@
-# Architecting Supplier Collaboration Excellence — Industrials Sector — Bootcamp
+# BootCamp | SCM08 | Architecting Supplier Collaboration Excellence | SAP Business Network for Supply Chain
 
 **Pathway ID:** `PATH-SCM08-IND-Essentials-Bootcamp`  
 **Catalog Index:** 24300  

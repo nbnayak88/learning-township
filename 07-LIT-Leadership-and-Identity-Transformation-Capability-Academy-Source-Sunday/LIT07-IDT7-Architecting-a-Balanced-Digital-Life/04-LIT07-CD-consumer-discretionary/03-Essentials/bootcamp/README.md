@@ -1,4 +1,4 @@
-# Architecting a Balanced Digital Life — Consumer Discretionary Sector — Bootcamp
+# BootCamp | LIT07 | Architecting a Balanced Digital Life | Digital Minimalism, Focus & Deep Work
 
 **Pathway ID:** `PATH-LIT07-CD-Essentials-Bootcamp`  
 **Unit ID:** LIT07-CD  

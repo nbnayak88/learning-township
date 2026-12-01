@@ -1,4 +1,4 @@
-# Architecting AI-Powered Supply Chain Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | SCM11 | Architecting AI-Powered Supply Chain Enterprises | Joule and SAP Build for Supply Chain
 
 **Pathway ID:** `PATH-SCM11-CD-Foundation-Bootcamp`  
 **Catalog Index:** 25652  

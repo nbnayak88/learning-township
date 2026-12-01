@@ -1,4 +1,4 @@
-# Architecting Growth & Leadership — Health Care Sector — Bootcamp
+# BootCamp | HR04 | Architecting Growth & Leadership | SAP SuccessFactors Succession & Development
 
 **Pathway ID:** `PATH-HR04-HC-Advanced-Bootcamp`  
 **Catalog Index:** 1548  

@@ -1,4 +1,4 @@
-# Architecting a Better World — Communication Services Sector — Bootcamp
+# BootCamp | LIT12 | Architecting a Better World | Mentoring, Volunteering & Community Impact
 
 **Pathway ID:** `PATH-LIT12-COM-Essentials-Bootcamp`  
 **Unit ID:** LIT12-COM  

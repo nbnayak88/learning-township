@@ -1,4 +1,4 @@
-# Architecting Contract Excellence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC03 | Architecting Contract Excellence | SAP Ariba Contracts
 
 **Pathway ID:** `PATH-PROC03-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 16876  

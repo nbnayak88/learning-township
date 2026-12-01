@@ -1,4 +1,4 @@
-# Architecting Connected Customer Ecosystems — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM12 | Architecting Connected Customer Ecosystems | SAP Integration Suite for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM12-CD-Foundation-Bootcamp`  
 **Catalog Index:** 10252  

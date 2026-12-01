@@ -1,4 +1,4 @@
-# Architecting Connected Financial Enterprises — Materials Sector — Bootcamp
+# BootCamp | FI12 | Architecting Connected Financial Enterprises | SAP Integration Suite for Finance and Banking Integration
 
 **Pathway ID:** `PATH-FI12-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 15452  

@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Real Estate Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-RE-Ultimate-Bootcamp`  
 **Catalog Index:** 13196  

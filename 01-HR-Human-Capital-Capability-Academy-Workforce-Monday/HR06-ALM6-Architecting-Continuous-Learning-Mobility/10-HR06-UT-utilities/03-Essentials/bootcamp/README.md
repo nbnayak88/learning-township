@@ -1,4 +1,4 @@
-# Architecting Continuous Learning & Mobility — Utilities Sector — Bootcamp
+# BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Learning and Opportunity Marketplace
 
 **Pathway ID:** `PATH-HR06-UT-Essentials-Bootcamp`  
 **Catalog Index:** 2580  

@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Financials Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-FIN-Foundation-Bootcamp`  
 **Unit ID:** LIT11-FIN  

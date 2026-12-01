@@ -1,4 +1,4 @@
-# Architecting Meaningful Relationships — Materials Sector — Bootcamp
+# BootCamp | LIT08 | Architecting Meaningful Relationships | Active Listening, Empathy & Nonviolent Communication
 
 **Pathway ID:** `PATH-LIT08-MAT-Foundation-Bootcamp`  
 **Unit ID:** LIT08-MAT  

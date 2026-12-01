@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Materials Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-MAT-Advanced-Bootcamp`  
 **Catalog Index:** 12828  

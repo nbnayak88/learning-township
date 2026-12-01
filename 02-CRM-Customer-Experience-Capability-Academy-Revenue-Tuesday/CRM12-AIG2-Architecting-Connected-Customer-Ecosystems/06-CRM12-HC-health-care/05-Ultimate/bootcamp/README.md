@@ -1,4 +1,4 @@
-# Architecting Connected Customer Ecosystems — Health Care Sector — Bootcamp
+# BootCamp | CRM12 | Architecting Connected Customer Ecosystems | SAP Integration Suite for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM12-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 10356  

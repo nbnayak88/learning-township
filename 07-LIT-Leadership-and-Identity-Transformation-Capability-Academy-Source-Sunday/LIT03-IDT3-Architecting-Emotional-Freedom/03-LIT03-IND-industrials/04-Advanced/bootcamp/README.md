@@ -1,4 +1,4 @@
-# Architecting Emotional Freedom — Industrials Sector — Bootcamp
+# BootCamp | LIT03 | Architecting Emotional Freedom | Mindfulness, Journaling & Emotional Self-Regulation
 
 **Pathway ID:** `PATH-LIT03-IND-Advanced-Bootcamp`  
 **Unit ID:** LIT03-IND  

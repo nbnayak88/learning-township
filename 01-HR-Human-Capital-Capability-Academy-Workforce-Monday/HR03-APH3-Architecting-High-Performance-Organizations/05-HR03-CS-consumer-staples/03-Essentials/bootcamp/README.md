@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Consumer Staples Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-CS-Essentials-Bootcamp`  
 **Catalog Index:** 1060  

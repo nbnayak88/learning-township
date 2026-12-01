@@ -1,4 +1,4 @@
-# Architecting Supplier Collaboration Excellence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | SCM08 | Architecting Supplier Collaboration Excellence | SAP Business Network for Supply Chain
 
 **Pathway ID:** `PATH-SCM08-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 24356  

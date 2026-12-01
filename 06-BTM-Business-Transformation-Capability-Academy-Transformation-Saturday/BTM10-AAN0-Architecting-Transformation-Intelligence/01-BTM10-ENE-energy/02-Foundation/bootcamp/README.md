@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Energy Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 30372  

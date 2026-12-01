@@ -1,4 +1,4 @@
-# Architecting Connected Financial Enterprises — Financials Sector — Bootcamp
+# BootCamp | FI12 | Architecting Connected Financial Enterprises | SAP Integration Suite for Finance and Banking Integration
 
 **Pathway ID:** `PATH-FI12-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 15660  

@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Financials Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-FIN-Foundation-Bootcamp`  
 **Catalog Index:** 29292  

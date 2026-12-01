@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 30556  

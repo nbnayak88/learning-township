@@ -1,4 +1,4 @@
-# Architecting Resilient Inventory Management — Information Technology Sector — Bootcamp
+# BootCamp | SCM06 | Architecting Resilient Inventory Management | SAP Extended Warehouse Management
 
 **Pathway ID:** `PATH-SCM06-IT-Essentials-Bootcamp`  
 **Catalog Index:** 23620  

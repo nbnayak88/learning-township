@@ -1,4 +1,4 @@
-# Architecting AI-Powered Supply Chain Enterprises — Utilities Sector — Bootcamp
+# BootCamp | SCM11 | Architecting AI-Powered Supply Chain Enterprises | Joule and SAP Build for Supply Chain
 
 **Pathway ID:** `PATH-SCM11-UT-Advanced-Bootcamp`  
 **Catalog Index:** 25908  

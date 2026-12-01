@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Engagement — Financials Sector — Bootcamp
+# BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
 **Pathway ID:** `PATH-CRM02-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 5980  

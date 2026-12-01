@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Energy Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 31276  

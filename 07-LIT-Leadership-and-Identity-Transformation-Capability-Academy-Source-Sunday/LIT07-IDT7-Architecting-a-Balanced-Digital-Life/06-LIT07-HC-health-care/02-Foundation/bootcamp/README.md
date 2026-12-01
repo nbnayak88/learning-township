@@ -1,4 +1,4 @@
-# Architecting a Balanced Digital Life — Health Care Sector — Bootcamp
+# BootCamp | LIT07 | Architecting a Balanced Digital Life | Digital Minimalism, Focus & Deep Work
 
 **Pathway ID:** `PATH-LIT07-HC-Foundation-Bootcamp`  
 **Unit ID:** LIT07-HC  

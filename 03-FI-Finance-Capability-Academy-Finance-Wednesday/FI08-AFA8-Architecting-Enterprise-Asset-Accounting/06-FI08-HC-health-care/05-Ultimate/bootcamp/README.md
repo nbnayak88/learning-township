@@ -1,4 +1,4 @@
-# Architecting Enterprise Asset Accounting — Health Care Sector — Bootcamp
+# BootCamp | FI08 | Architecting Enterprise Asset Accounting | SAP S/4HANA Asset Accounting
 
 **Pathway ID:** `PATH-FI08-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 13876  

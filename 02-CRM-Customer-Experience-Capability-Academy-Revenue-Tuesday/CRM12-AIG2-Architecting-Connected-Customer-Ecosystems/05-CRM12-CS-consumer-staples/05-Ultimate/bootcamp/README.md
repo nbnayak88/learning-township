@@ -1,4 +1,4 @@
-# Architecting Connected Customer Ecosystems — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM12 | Architecting Connected Customer Ecosystems | SAP Integration Suite for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM12-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 10316  

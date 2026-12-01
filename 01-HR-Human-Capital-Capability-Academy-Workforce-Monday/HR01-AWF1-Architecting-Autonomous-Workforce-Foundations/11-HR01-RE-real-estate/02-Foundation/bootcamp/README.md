@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Real Estate Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-RE-Foundation-Bootcamp`  
 **Catalog Index:** 412  

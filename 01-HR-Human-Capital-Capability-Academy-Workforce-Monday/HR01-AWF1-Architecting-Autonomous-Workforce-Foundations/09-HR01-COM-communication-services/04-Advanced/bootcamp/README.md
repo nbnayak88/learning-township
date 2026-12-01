@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Communication Services Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-COM-Advanced-Bootcamp`  
 **Catalog Index:** 348  

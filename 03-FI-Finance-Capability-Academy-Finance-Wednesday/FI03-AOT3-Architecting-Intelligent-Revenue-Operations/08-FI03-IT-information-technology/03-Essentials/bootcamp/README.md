@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Operations — Information Technology Sector — Bootcamp
+# BootCamp | FI03 | Architecting Intelligent Revenue Operations | SAP S/4HANA Receivables, Collections & Credit Management
 
 **Pathway ID:** `PATH-FI03-IT-Essentials-Bootcamp`  
 **Catalog Index:** 11740  

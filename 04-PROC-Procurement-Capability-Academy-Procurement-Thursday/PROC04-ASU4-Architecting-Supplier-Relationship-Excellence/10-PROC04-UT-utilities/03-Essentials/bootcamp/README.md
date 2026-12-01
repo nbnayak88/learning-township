@@ -1,4 +1,4 @@
-# Architecting Supplier Relationship Excellence — Utilities Sector — Bootcamp
+# BootCamp | PROC04 | Architecting Supplier Relationship Excellence | SAP Ariba Supplier Lifecycle and Performance
 
 **Pathway ID:** `PATH-PROC04-UT-Essentials-Bootcamp`  
 **Catalog Index:** 17540  

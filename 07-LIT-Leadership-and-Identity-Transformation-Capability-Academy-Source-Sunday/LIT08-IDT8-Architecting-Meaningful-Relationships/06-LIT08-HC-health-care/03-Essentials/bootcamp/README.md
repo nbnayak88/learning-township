@@ -1,4 +1,4 @@
-# Architecting Meaningful Relationships — Health Care Sector — Bootcamp
+# BootCamp | LIT08 | Architecting Meaningful Relationships | Active Listening, Empathy & Nonviolent Communication
 
 **Pathway ID:** `PATH-LIT08-HC-Essentials-Bootcamp`  
 **Unit ID:** LIT08-HC  

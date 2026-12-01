@@ -1,4 +1,4 @@
-# Architecting AI-Powered Customer Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM11 | Architecting AI-Powered Customer Enterprises | Joule for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM11-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 9876  

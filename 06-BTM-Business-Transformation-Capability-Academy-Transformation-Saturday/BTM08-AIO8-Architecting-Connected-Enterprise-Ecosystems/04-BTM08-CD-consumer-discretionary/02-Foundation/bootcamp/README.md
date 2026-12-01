@@ -1,4 +1,4 @@
-# Architecting Connected Enterprise Ecosystems — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM08 | Architecting Connected Enterprise Ecosystems | SAP Integration Suite
 
 **Pathway ID:** `PATH-BTM08-CD-Foundation-Bootcamp`  
 **Catalog Index:** 29612  

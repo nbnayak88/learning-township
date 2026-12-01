@@ -1,4 +1,4 @@
-# Architecting Autonomous Supply Chain Strategy — Health Care Sector — Bootcamp
+# BootCamp | SCM01 | Architecting Autonomous Supply Chain Strategy | Supply Chain Scenario Planning with SAP Integrated Business Planning
 
 **Pathway ID:** `PATH-SCM01-HC-Foundation-Bootcamp`  
 **Catalog Index:** 21332  

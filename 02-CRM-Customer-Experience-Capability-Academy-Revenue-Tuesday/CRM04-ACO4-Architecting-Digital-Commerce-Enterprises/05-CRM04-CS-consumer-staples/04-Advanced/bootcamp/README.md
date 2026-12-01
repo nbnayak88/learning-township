@@ -1,4 +1,4 @@
-# Architecting Digital Commerce Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud
 
 **Pathway ID:** `PATH-CRM04-CS-Advanced-Bootcamp`  
 **Catalog Index:** 6788  

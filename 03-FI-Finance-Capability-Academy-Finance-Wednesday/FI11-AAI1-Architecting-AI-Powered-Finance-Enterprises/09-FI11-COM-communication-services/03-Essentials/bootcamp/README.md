@@ -1,4 +1,4 @@
-# Architecting AI-Powered Finance Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | FI11 | Architecting AI-Powered Finance Enterprises | Joule and SAP Build for Finance
 
 **Pathway ID:** `PATH-FI11-COM-Essentials-Bootcamp`  
 **Catalog Index:** 15300  

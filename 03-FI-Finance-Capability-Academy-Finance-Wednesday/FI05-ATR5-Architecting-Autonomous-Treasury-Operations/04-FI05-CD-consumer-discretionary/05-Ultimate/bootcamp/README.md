@@ -1,4 +1,4 @@
-# Architecting Autonomous Treasury Operations — Consumer Discretionary Sector — Bootcamp
+# BootCamp | FI05 | Architecting Autonomous Treasury Operations | SAP Treasury and Cash Management
 
 **Pathway ID:** `PATH-FI05-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 12476  

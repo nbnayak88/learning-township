@@ -1,4 +1,4 @@
-# Architecting Supplier Collaboration Excellence — Communication Services Sector — Bootcamp
+# BootCamp | SCM08 | Architecting Supplier Collaboration Excellence | SAP Business Network for Supply Chain
 
 **Pathway ID:** `PATH-SCM08-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 24556  

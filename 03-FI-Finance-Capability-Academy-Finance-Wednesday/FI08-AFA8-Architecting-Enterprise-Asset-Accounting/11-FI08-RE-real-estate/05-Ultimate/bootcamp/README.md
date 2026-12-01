@@ -1,4 +1,4 @@
-# Architecting Enterprise Asset Accounting — Real Estate Sector — Bootcamp
+# BootCamp | FI08 | Architecting Enterprise Asset Accounting | SAP S/4HANA Asset Accounting
 
 **Pathway ID:** `PATH-FI08-RE-Ultimate-Bootcamp`  
 **Catalog Index:** 14076  

@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-CD-Advanced-Bootcamp`  
 **Catalog Index:** 31388  

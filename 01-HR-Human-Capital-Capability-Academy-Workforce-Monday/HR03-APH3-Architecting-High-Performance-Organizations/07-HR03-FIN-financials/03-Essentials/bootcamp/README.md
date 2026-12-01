@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Financials Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-FIN-Essentials-Bootcamp`  
 **Catalog Index:** 1140  

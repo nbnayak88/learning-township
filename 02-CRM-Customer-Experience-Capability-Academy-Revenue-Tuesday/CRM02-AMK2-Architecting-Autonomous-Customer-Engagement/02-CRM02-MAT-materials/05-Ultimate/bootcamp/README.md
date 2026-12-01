@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Engagement — Materials Sector — Bootcamp
+# BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
 **Pathway ID:** `PATH-CRM02-MAT-Ultimate-Bootcamp`  
 **Catalog Index:** 5796  

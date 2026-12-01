@@ -1,4 +1,4 @@
-# Architecting Digital Employee Experience — Utilities Sector — Bootcamp
+# BootCamp | HR10 | Architecting Digital Employee Experience | SAP Build Work Zone for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR10-UT-Essentials-Bootcamp`  
 **Catalog Index:** 4340  

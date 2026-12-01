@@ -1,4 +1,4 @@
-# Architecting Trust, Risk & Resilient Enterprises — Materials Sector — Bootcamp
+# BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
 **Pathway ID:** `PATH-BTM09-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 29972  

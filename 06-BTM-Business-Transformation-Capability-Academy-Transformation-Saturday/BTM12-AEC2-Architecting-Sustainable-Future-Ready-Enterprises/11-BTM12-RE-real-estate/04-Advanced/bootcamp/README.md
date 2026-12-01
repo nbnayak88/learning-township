@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-RE-Advanced-Bootcamp`  
 **Catalog Index:** 31668  

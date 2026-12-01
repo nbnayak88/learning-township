@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Energy Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 29076  

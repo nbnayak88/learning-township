@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-CS-Foundation-Bootcamp`  
 **Catalog Index:** 31412  

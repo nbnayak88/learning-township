@@ -1,4 +1,4 @@
-# Architecting Process-Driven High-Performance Enterprises — Real Estate Sector — Bootcamp
+# BootCamp | BTM03 | Architecting Process-Driven High-Performance Enterprises | SAP Signavio Process Modeling and Process Mining
 
 **Pathway ID:** `PATH-BTM03-RE-Foundation-Bootcamp`  
 **Catalog Index:** 27692  

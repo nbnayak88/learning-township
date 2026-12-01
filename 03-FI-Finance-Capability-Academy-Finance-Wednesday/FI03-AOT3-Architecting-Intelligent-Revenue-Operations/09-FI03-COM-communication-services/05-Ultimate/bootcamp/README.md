@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Operations — Communication Services Sector — Bootcamp
+# BootCamp | FI03 | Architecting Intelligent Revenue Operations | SAP S/4HANA Receivables, Collections & Credit Management
 
 **Pathway ID:** `PATH-FI03-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 11796  

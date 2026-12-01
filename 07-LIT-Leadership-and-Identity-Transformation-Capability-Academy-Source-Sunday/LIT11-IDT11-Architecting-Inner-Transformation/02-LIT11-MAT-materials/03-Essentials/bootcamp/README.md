@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Materials Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-MAT-Essentials-Bootcamp`  
 **Unit ID:** LIT11-MAT  

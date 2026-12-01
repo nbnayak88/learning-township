@@ -1,4 +1,4 @@
-# Architecting Digital & Cloud-Enabled Enterprises — Health Care Sector — Bootcamp
+# BootCamp | BTM07 | Architecting Digital & Cloud-Enabled Enterprises | SAP Business Technology Platform
 
 **Pathway ID:** `PATH-BTM07-HC-Advanced-Bootcamp`  
 **Catalog Index:** 29268  

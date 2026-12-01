@@ -1,4 +1,4 @@
-# Architecting Connected HR Enterprises — Materials Sector — Bootcamp
+# BootCamp | HR12 | Architecting Connected HR Enterprises | SAP Integration Suite and SAP BTP for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR12-MAT-Essentials-Bootcamp`  
 **Catalog Index:** 4900  

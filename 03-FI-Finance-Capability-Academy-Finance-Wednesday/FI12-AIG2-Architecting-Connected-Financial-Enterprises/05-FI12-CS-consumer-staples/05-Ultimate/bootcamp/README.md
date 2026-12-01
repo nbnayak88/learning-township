@@ -1,4 +1,4 @@
-# Architecting Connected Financial Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | FI12 | Architecting Connected Financial Enterprises | SAP Integration Suite for Finance and Banking Integration
 
 **Pathway ID:** `PATH-FI12-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 15596  

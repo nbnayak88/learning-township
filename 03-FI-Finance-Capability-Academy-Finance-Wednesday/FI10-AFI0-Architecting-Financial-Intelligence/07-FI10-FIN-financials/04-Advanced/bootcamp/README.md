@@ -1,4 +1,4 @@
-# Architecting Financial Intelligence — Financials Sector — Bootcamp
+# BootCamp | FI10 | Architecting Financial Intelligence | Financial Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-FI10-FIN-Advanced-Bootcamp`  
 **Catalog Index:** 14788  

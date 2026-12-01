@@ -1,4 +1,4 @@
-# Architecting a Balanced Digital Life — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT07 | Architecting a Balanced Digital Life | Digital Minimalism, Focus & Deep Work
 
 **Pathway ID:** `PATH-LIT07-CS-Advanced-Bootcamp`  
 **Unit ID:** LIT07-CS  

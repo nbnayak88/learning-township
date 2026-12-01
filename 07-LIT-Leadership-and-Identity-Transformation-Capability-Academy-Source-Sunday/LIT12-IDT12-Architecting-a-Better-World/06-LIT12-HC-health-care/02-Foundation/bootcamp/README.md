@@ -1,4 +1,4 @@
-# Architecting a Better World — Health Care Sector — Bootcamp
+# BootCamp | LIT12 | Architecting a Better World | Mentoring, Volunteering & Community Impact
 
 **Pathway ID:** `PATH-LIT12-HC-Foundation-Bootcamp`  
 **Unit ID:** LIT12-HC  

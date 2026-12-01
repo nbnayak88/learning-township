@@ -1,4 +1,4 @@
-# Architecting Autonomous Treasury Operations — Health Care Sector — Bootcamp
+# BootCamp | FI05 | Architecting Autonomous Treasury Operations | SAP Treasury and Cash Management
 
 **Pathway ID:** `PATH-FI05-HC-Foundation-Bootcamp`  
 **Catalog Index:** 12532  

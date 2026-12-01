@@ -1,4 +1,4 @@
-# Architecting Integrated Supply Planning — Health Care Sector — Bootcamp
+# BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
 **Pathway ID:** `PATH-SCM03-HC-Foundation-Bootcamp`  
 **Catalog Index:** 22212  

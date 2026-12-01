@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Information Technology Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-IT-Advanced-Bootcamp`  
 **Catalog Index:** 7348  

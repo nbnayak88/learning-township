@@ -1,4 +1,4 @@
-# Architecting Supplier Collaboration Excellence — Health Care Sector — Bootcamp
+# BootCamp | SCM08 | Architecting Supplier Collaboration Excellence | SAP Business Network for Supply Chain
 
 **Pathway ID:** `PATH-SCM08-HC-Advanced-Bootcamp`  
 **Catalog Index:** 24428  

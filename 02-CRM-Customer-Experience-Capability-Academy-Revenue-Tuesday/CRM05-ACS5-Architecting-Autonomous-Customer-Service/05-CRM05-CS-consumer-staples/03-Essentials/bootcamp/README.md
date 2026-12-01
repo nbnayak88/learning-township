@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Consumer Staples Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-CS-Essentials-Bootcamp`  
 **Catalog Index:** 7220  

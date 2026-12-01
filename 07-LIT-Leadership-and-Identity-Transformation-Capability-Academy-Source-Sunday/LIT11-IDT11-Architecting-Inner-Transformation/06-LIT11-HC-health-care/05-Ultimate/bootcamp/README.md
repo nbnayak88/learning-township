@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Health Care Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-HC-Ultimate-Bootcamp`  
 **Unit ID:** LIT11-HC  

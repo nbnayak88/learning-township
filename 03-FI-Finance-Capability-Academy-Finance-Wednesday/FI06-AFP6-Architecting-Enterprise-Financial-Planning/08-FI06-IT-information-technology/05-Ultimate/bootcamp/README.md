@@ -1,4 +1,4 @@
-# Architecting Enterprise Financial Planning — Information Technology Sector — Bootcamp
+# BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
 **Pathway ID:** `PATH-FI06-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 13076  

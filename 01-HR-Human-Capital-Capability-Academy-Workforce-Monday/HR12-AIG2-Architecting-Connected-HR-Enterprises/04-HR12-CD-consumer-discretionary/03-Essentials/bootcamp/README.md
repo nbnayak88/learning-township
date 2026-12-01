@@ -1,4 +1,4 @@
-# Architecting Connected HR Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR12 | Architecting Connected HR Enterprises | SAP Integration Suite and SAP BTP for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR12-CD-Essentials-Bootcamp`  
 **Catalog Index:** 4980  

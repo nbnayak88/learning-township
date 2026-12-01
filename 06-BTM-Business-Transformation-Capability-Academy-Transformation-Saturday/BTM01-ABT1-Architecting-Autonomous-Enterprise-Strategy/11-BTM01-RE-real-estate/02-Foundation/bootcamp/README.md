@@ -1,4 +1,4 @@
-# Architecting Autonomous Enterprise Strategy — Real Estate Sector — Bootcamp
+# BootCamp | BTM01 | Architecting Autonomous Enterprise Strategy | Strategy-to-Process Alignment with SAP Signavio
 
 **Pathway ID:** `PATH-BTM01-RE-Foundation-Bootcamp`  
 **Catalog Index:** 26812  

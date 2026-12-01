@@ -1,4 +1,4 @@
-# Architecting Trust, Risk & Resilient Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
 **Pathway ID:** `PATH-BTM09-CD-Advanced-Bootcamp`  
 **Catalog Index:** 30068  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Workforce Foundations — Energy Sector — Bootcamp
+# BootCamp | HR01 | Architecting Autonomous Workforce Foundations | SAP SuccessFactors Employee Central
 
 **Pathway ID:** `PATH-HR01-ENE-Ultimate-Bootcamp`  
 **Catalog Index:** 36  

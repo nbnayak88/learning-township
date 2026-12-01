@@ -1,4 +1,4 @@
-# Architecting Autonomous Payroll Enterprises — Utilities Sector — Bootcamp
+# BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
 **Pathway ID:** `PATH-HR07-UT-Advanced-Bootcamp`  
 **Catalog Index:** 3028  

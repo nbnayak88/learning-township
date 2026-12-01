@@ -1,4 +1,4 @@
-# Architecting AI-Powered Procurement Enterprises — Consumer Staples Sector — Bootcamp
+# BootCamp | PROC11 | Architecting AI-Powered Procurement Enterprises | Joule and SAP Build for Procurement
 
 **Pathway ID:** `PATH-PROC11-CS-Advanced-Bootcamp`  
 **Catalog Index:** 20428  

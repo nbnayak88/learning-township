@@ -1,4 +1,4 @@
-# Architecting Autonomous Financial Close — Energy Sector — Bootcamp
+# BootCamp | FI01 | Architecting Autonomous Financial Close | SAP S/4HANA Finance and SAP Advanced Financial Closing
 
 **Pathway ID:** `PATH-FI01-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 10572  

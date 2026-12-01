@@ -1,4 +1,4 @@
-# Architecting Resilient Supply Operations — Financials Sector — Bootcamp
+# BootCamp | PROC06 | Architecting Resilient Supply Operations | SAP Integrated Business Planning and SAP Extended Warehouse Management
 
 **Pathway ID:** `PATH-PROC06-FIN-Ultimate-Bootcamp`  
 **Catalog Index:** 18316  

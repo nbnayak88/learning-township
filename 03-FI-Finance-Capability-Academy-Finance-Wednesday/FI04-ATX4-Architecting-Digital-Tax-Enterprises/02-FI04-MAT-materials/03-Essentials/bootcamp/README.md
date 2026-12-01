@@ -1,4 +1,4 @@
-# Architecting Digital Tax Enterprises — Materials Sector — Bootcamp
+# BootCamp | FI04 | Architecting Digital Tax Enterprises | SAP Document and Reporting Compliance
 
 **Pathway ID:** `PATH-FI04-MAT-Essentials-Bootcamp`  
 **Catalog Index:** 11940  

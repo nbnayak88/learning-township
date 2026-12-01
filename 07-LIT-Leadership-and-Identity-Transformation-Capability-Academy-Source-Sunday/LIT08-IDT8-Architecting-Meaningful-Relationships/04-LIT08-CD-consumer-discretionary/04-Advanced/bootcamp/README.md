@@ -1,4 +1,4 @@
-# Architecting Meaningful Relationships — Consumer Discretionary Sector — Bootcamp
+# BootCamp | LIT08 | Architecting Meaningful Relationships | Active Listening, Empathy & Nonviolent Communication
 
 **Pathway ID:** `PATH-LIT08-CD-Advanced-Bootcamp`  
 **Unit ID:** LIT08-CD  

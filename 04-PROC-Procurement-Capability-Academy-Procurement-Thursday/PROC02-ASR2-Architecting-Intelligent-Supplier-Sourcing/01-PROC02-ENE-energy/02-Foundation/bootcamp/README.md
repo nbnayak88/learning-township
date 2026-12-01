@@ -1,4 +1,4 @@
-# Architecting Intelligent Supplier Sourcing — Energy Sector — Bootcamp
+# BootCamp | PROC02 | Architecting Intelligent Supplier Sourcing | SAP Ariba Sourcing
 
 **Pathway ID:** `PATH-PROC02-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 16292  

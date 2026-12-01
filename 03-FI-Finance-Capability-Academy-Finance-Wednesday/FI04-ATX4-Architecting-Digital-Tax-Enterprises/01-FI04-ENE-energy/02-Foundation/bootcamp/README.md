@@ -1,4 +1,4 @@
-# Architecting Digital Tax Enterprises — Energy Sector — Bootcamp
+# BootCamp | FI04 | Architecting Digital Tax Enterprises | SAP Document and Reporting Compliance
 
 **Pathway ID:** `PATH-FI04-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 11892  

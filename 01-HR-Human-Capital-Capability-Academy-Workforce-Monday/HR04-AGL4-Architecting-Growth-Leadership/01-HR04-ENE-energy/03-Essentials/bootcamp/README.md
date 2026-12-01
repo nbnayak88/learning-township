@@ -1,4 +1,4 @@
-# Architecting Growth & Leadership — Energy Sector — Bootcamp
+# BootCamp | HR04 | Architecting Growth & Leadership | SAP SuccessFactors Succession & Development
 
 **Pathway ID:** `PATH-HR04-ENE-Essentials-Bootcamp`  
 **Catalog Index:** 1340  

@@ -1,4 +1,4 @@
-# Architecting Transformation Intelligence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-BTM10-CD-Essentials-Bootcamp`  
 **Catalog Index:** 30500  

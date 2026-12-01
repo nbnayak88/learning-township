@@ -1,4 +1,4 @@
-# Architecting Continuous Learning & Mobility — Consumer Staples Sector — Bootcamp
+# BootCamp | HR06 | Architecting Continuous Learning & Mobility | SAP SuccessFactors Learning and Opportunity Marketplace
 
 **Pathway ID:** `PATH-HR06-CS-Advanced-Bootcamp`  
 **Catalog Index:** 2388  

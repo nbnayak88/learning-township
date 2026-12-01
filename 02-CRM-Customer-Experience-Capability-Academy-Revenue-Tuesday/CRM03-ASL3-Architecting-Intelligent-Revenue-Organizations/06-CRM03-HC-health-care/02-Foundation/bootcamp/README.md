@@ -1,4 +1,4 @@
-# Architecting Intelligent Revenue Organizations — Health Care Sector — Bootcamp
+# BootCamp | CRM03 | Architecting Intelligent Revenue Organizations | SAP Sales Cloud
 
 **Pathway ID:** `PATH-CRM03-HC-Foundation-Bootcamp`  
 **Catalog Index:** 6372  

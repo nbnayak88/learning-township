@@ -1,4 +1,4 @@
-# Architecting Autonomous Procurement Strategy — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC01 | Architecting Autonomous Procurement Strategy | SAP Ariba Strategic Sourcing and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-PROC01-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 15996  

@@ -1,4 +1,4 @@
-# Architecting Integrity & Values — Real Estate Sector — Bootcamp
+# BootCamp | LIT09 | Architecting Integrity & Values | Values Reflection and Ethical Decision-Making
 
 **Pathway ID:** `PATH-LIT09-RE-Advanced-Bootcamp`  
 **Unit ID:** LIT09-RE  

@@ -1,4 +1,4 @@
-# Architecting a Growth Mindset Life — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT02 | Architecting a Growth Mindset Life | Cognitive Reframing and Growth Mindset Experiments
 
 **Pathway ID:** `PATH-LIT02-CS-Ultimate-Bootcamp`  
 **Unit ID:** LIT02-CS  

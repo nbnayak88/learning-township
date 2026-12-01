@@ -1,4 +1,4 @@
-# Architecting Exceptional Customer Experiences — Communication Services Sector — Bootcamp
+# BootCamp | CRM06 | Architecting Exceptional Customer Experiences | Customer Experience & Loyalty with SAP CX
 
 **Pathway ID:** `PATH-CRM06-COM-Ultimate-Bootcamp`  
 **Catalog Index:** 7836  

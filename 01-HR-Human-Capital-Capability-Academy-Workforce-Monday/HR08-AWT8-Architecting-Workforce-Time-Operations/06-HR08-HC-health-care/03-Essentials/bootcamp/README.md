@@ -1,4 +1,4 @@
-# Architecting Workforce Time & Operations — Health Care Sector — Bootcamp
+# BootCamp | HR08 | Architecting Workforce Time & Operations | SAP SuccessFactors Time Tracking and Time Off
 
 **Pathway ID:** `PATH-HR08-HC-Essentials-Bootcamp`  
 **Catalog Index:** 3300  

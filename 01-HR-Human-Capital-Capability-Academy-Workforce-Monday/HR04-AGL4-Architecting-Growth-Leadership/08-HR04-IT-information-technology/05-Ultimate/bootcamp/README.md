@@ -1,4 +1,4 @@
-# Architecting Growth & Leadership — Information Technology Sector — Bootcamp
+# BootCamp | HR04 | Architecting Growth & Leadership | SAP SuccessFactors Succession & Development
 
 **Pathway ID:** `PATH-HR04-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 1636  

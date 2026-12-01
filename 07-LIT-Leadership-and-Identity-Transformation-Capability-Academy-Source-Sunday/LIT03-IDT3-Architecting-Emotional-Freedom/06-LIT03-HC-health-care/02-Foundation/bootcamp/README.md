@@ -1,4 +1,4 @@
-# Architecting Emotional Freedom — Health Care Sector — Bootcamp
+# BootCamp | LIT03 | Architecting Emotional Freedom | Mindfulness, Journaling & Emotional Self-Regulation
 
 **Pathway ID:** `PATH-LIT03-HC-Foundation-Bootcamp`  
 **Unit ID:** LIT03-HC  

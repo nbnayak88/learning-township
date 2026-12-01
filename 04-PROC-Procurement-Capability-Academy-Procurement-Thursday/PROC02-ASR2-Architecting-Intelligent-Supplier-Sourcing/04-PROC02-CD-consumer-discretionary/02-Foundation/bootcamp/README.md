@@ -1,4 +1,4 @@
-# Architecting Intelligent Supplier Sourcing — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC02 | Architecting Intelligent Supplier Sourcing | SAP Ariba Sourcing
 
 **Pathway ID:** `PATH-PROC02-CD-Foundation-Bootcamp`  
 **Catalog Index:** 16412  

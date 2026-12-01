@@ -1,4 +1,4 @@
-# Architecting Autonomous Logistics & Transportation — Consumer Discretionary Sector — Bootcamp
+# BootCamp | SCM05 | Architecting Autonomous Logistics & Transportation | SAP Transportation Management
 
 **Pathway ID:** `PATH-SCM05-CD-Foundation-Bootcamp`  
 **Catalog Index:** 23012  

@@ -1,4 +1,4 @@
-# Architecting Sustainable & Future-Ready Enterprises — Utilities Sector — Bootcamp
+# BootCamp | BTM12 | Architecting Sustainable & Future-Ready Enterprises | SAP Sustainability Control Tower
 
 **Pathway ID:** `PATH-BTM12-UT-Essentials-Bootcamp`  
 **Catalog Index:** 31620  

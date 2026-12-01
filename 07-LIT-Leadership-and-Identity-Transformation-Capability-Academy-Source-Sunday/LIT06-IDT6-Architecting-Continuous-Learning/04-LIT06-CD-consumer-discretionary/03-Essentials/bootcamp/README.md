@@ -1,4 +1,4 @@
-# Architecting Continuous Learning — Consumer Discretionary Sector — Bootcamp
+# BootCamp | LIT06 | Architecting Continuous Learning | Personal Learning Projects, Mentorship & Knowledge Management
 
 **Pathway ID:** `PATH-LIT06-CD-Essentials-Bootcamp`  
 **Unit ID:** LIT06-CD  

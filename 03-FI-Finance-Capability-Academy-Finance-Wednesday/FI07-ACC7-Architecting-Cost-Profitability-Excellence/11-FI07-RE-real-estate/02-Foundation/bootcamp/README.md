@@ -1,4 +1,4 @@
-# Architecting Cost & Profitability Excellence — Real Estate Sector — Bootcamp
+# BootCamp | FI07 | Architecting Cost & Profitability Excellence | SAP S/4HANA Controlling and Margin Analysis
 
 **Pathway ID:** `PATH-FI07-RE-Foundation-Bootcamp`  
 **Catalog Index:** 13612  

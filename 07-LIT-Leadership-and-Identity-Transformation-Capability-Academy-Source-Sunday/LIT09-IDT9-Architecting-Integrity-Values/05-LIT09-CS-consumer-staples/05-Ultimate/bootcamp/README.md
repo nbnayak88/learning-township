@@ -1,4 +1,4 @@
-# Architecting Integrity & Values — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT09 | Architecting Integrity & Values | Values Reflection and Ethical Decision-Making
 
 **Pathway ID:** `PATH-LIT09-CS-Ultimate-Bootcamp`  
 **Unit ID:** LIT09-CS  

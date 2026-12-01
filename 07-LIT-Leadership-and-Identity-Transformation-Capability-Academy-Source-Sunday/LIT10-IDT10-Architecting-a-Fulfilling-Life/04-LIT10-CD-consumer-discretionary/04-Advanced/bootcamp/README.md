@@ -1,4 +1,4 @@
-# Architecting a Fulfilling Life — Consumer Discretionary Sector — Bootcamp
+# BootCamp | LIT10 | Architecting a Fulfilling Life | Life Design Across Career, Health, Family & Finances
 
 **Pathway ID:** `PATH-LIT10-CD-Advanced-Bootcamp`  
 **Unit ID:** LIT10-CD  

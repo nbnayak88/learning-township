@@ -1,4 +1,4 @@
-# Architecting Rewards & Performance Excellence — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR05 | Architecting Rewards & Performance Excellence | SAP SuccessFactors Compensation and Variable Pay
 
 **Pathway ID:** `PATH-HR05-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 1916  

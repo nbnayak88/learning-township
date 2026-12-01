@@ -1,4 +1,4 @@
-# Architecting AI-Powered Customer Enterprises — Health Care Sector — Bootcamp
+# BootCamp | CRM11 | Architecting AI-Powered Customer Enterprises | Joule for SAP Customer Experience
 
 **Pathway ID:** `PATH-CRM11-HC-Advanced-Bootcamp`  
 **Catalog Index:** 9908  

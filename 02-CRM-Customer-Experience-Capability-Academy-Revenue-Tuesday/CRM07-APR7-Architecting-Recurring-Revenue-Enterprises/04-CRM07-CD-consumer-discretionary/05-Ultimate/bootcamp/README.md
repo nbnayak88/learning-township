@@ -1,4 +1,4 @@
-# Architecting Recurring Revenue Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM07 | Architecting Recurring Revenue Enterprises | SAP Billing and Revenue Innovation Management
 
 **Pathway ID:** `PATH-CRM07-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 8076  

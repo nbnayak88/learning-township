@@ -1,4 +1,4 @@
-# Architecting My Purpose & Identity — Communication Services Sector — Bootcamp
+# BootCamp | LIT01 | Architecting My Purpose & Identity | Values Clarification and the Life Purpose Canvas
 
 **Pathway ID:** `PATH-LIT01-COM-Ultimate-Bootcamp`  
 **Unit ID:** LIT01-COM  

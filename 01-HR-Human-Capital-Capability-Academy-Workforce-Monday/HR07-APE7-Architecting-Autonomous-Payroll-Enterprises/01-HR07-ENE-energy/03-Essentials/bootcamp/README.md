@@ -1,4 +1,4 @@
-# Architecting Autonomous Payroll Enterprises — Energy Sector — Bootcamp
+# BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
 [Open the country workbook website](https://nbnayak88.github.io/payroll/) · [62-country workbook index](https://github.com/nbnayak88/learning-township/tree/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR07-APE7-Architecting-Autonomous-Payroll-Enterprises/01-HR07-ENE-energy/03-Essentials/bootcamp/global-country-workbooks-2026-2027)
 

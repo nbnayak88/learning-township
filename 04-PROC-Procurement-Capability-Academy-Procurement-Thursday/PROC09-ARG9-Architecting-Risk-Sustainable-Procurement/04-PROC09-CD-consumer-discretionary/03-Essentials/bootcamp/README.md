@@ -1,4 +1,4 @@
-# Architecting Risk & Sustainable Procurement — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC09 | Architecting Risk & Sustainable Procurement | SAP Ariba Supplier Risk
 
 **Pathway ID:** `PATH-PROC09-CD-Essentials-Bootcamp`  
 **Catalog Index:** 19500  

@@ -1,4 +1,4 @@
-# Architecting Connected Financial Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | FI12 | Architecting Connected Financial Enterprises | SAP Integration Suite for Finance and Banking Integration
 
 **Pathway ID:** `PATH-FI12-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 15556  

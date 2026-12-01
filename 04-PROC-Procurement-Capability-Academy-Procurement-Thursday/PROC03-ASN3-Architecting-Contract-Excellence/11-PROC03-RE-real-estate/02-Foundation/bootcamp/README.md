@@ -1,4 +1,4 @@
-# Architecting Contract Excellence — Real Estate Sector — Bootcamp
+# BootCamp | PROC03 | Architecting Contract Excellence | SAP Ariba Contracts
 
 **Pathway ID:** `PATH-PROC03-RE-Foundation-Bootcamp`  
 **Catalog Index:** 17132  

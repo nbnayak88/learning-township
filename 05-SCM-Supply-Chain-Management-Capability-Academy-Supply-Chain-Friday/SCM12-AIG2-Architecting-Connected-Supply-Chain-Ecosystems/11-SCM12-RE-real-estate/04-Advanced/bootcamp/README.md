@@ -1,4 +1,4 @@
-# Architecting Connected Supply Chain Ecosystems — Real Estate Sector — Bootcamp
+# BootCamp | SCM12 | Architecting Connected Supply Chain Ecosystems | SAP Integration Suite and SAP Event Mesh
 
 **Pathway ID:** `PATH-SCM12-RE-Advanced-Bootcamp`  
 **Catalog Index:** 26388  

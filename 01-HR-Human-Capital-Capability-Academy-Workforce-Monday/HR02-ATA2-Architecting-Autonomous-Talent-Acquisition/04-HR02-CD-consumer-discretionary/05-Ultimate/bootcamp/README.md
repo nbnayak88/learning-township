@@ -1,4 +1,4 @@
-# Architecting Autonomous Talent Acquisition — Consumer Discretionary Sector — Bootcamp
+# BootCamp | HR02 | Architecting Autonomous Talent Acquisition | SmartRecruiters for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR02-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 596  

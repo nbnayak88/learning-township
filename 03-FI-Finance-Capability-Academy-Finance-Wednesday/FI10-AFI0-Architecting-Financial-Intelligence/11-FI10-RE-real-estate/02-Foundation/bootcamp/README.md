@@ -1,4 +1,4 @@
-# Architecting Financial Intelligence — Real Estate Sector — Bootcamp
+# BootCamp | FI10 | Architecting Financial Intelligence | Financial Performance Dashboards with SAP Analytics Cloud
 
 **Pathway ID:** `PATH-FI10-RE-Foundation-Bootcamp`  
 **Catalog Index:** 14932  

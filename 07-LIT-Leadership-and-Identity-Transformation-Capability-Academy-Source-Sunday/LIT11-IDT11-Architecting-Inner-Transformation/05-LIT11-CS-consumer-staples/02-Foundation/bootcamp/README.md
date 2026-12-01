@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Consumer Staples Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-CS-Foundation-Bootcamp`  
 **Unit ID:** LIT11-CS  

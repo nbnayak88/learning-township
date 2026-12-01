@@ -1,4 +1,4 @@
-# Architecting Connected HR Enterprises — Communication Services Sector — Bootcamp
+# BootCamp | HR12 | Architecting Connected HR Enterprises | SAP Integration Suite and SAP BTP for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR12-COM-Advanced-Bootcamp`  
 **Catalog Index:** 5188  

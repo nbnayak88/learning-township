@@ -1,4 +1,4 @@
-# Architecting High-Performance Organizations — Information Technology Sector — Bootcamp
+# BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
 **Pathway ID:** `PATH-HR03-IT-Ultimate-Bootcamp`  
 **Catalog Index:** 1196  

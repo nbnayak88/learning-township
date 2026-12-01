@@ -1,4 +1,4 @@
-# Architecting Digital Commerce Enterprises — Consumer Discretionary Sector — Bootcamp
+# BootCamp | CRM04 | Architecting Digital Commerce Enterprises | SAP Commerce Cloud
 
 **Pathway ID:** `PATH-CRM04-CD-Ultimate-Bootcamp`  
 **Catalog Index:** 6756  

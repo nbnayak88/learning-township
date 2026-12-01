@@ -1,4 +1,4 @@
-# Architecting Autonomous Payables — Consumer Staples Sector — Bootcamp
+# BootCamp | FI02 | Architecting Autonomous Payables | SAP S/4HANA Accounts Payable and SAP Ariba Invoicing
 
 **Pathway ID:** `PATH-FI02-CS-Ultimate-Bootcamp`  
 **Catalog Index:** 11196  

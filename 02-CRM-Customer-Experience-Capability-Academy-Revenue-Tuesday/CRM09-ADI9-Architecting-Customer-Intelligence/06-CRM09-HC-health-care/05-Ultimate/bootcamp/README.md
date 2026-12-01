@@ -1,4 +1,4 @@
-# Architecting Customer Intelligence — Health Care Sector — Bootcamp
+# BootCamp | CRM09 | Architecting Customer Intelligence | SAP Customer Data Platform and SAP Analytics Cloud
 
 **Pathway ID:** `PATH-CRM09-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 9036  

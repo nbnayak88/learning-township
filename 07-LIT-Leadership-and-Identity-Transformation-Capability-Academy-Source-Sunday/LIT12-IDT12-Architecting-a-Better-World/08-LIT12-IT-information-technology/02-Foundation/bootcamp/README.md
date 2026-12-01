@@ -1,4 +1,4 @@
-# Architecting a Better World — Information Technology Sector — Bootcamp
+# BootCamp | LIT12 | Architecting a Better World | Mentoring, Volunteering & Community Impact
 
 **Pathway ID:** `PATH-LIT12-IT-Foundation-Bootcamp`  
 **Unit ID:** LIT12-IT  

@@ -1,4 +1,4 @@
-# Architecting Inner Transformation — Energy Sector — Bootcamp
+# BootCamp | LIT11 | Architecting Inner Transformation | PIE 108 Living Wisdom Lab
 
 **Pathway ID:** `PATH-LIT11-ENE-Advanced-Bootcamp`  
 **Unit ID:** LIT11-ENE  

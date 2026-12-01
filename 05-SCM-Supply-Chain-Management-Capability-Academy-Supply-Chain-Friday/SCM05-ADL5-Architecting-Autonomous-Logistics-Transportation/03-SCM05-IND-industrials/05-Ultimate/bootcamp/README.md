@@ -1,4 +1,4 @@
-# Architecting Autonomous Logistics & Transportation — Industrials Sector — Bootcamp
+# BootCamp | SCM05 | Architecting Autonomous Logistics & Transportation | SAP Transportation Management
 
 **Pathway ID:** `PATH-SCM05-IND-Ultimate-Bootcamp`  
 **Catalog Index:** 22996  

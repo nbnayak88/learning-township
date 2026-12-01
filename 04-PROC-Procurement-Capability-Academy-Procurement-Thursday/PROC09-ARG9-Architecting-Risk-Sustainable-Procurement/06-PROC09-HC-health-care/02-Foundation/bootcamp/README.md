@@ -1,4 +1,4 @@
-# Architecting Risk & Sustainable Procurement — Health Care Sector — Bootcamp
+# BootCamp | PROC09 | Architecting Risk & Sustainable Procurement | SAP Ariba Supplier Risk
 
 **Pathway ID:** `PATH-PROC09-HC-Foundation-Bootcamp`  
 **Catalog Index:** 19572  

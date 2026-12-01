@@ -1,4 +1,4 @@
-# Architecting Autonomous Customer Service — Health Care Sector — Bootcamp
+# BootCamp | CRM05 | Architecting Autonomous Customer Service | SAP Service Cloud
 
 **Pathway ID:** `PATH-CRM05-HC-Ultimate-Bootcamp`  
 **Catalog Index:** 7276  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Logistics & Transportation — Consumer Staples Sector — Bootcamp
+# BootCamp | SCM05 | Architecting Autonomous Logistics & Transportation | SAP Transportation Management
 
 **Pathway ID:** `PATH-SCM05-CS-Essentials-Bootcamp`  
 **Catalog Index:** 23060  

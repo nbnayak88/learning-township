@@ -1,4 +1,4 @@
-# Architecting Smart Manufacturing — Health Care Sector — Bootcamp
+# BootCamp | SCM04 | Architecting Smart Manufacturing | SAP S/4HANA Manufacturing and SAP Digital Manufacturing
 
 **Pathway ID:** `PATH-SCM04-HC-Essentials-Bootcamp`  
 **Catalog Index:** 22660  

@@ -1,4 +1,4 @@
-# Architecting Autonomous Talent Acquisition — Utilities Sector — Bootcamp
+# BootCamp | HR02 | Architecting Autonomous Talent Acquisition | SmartRecruiters for SAP SuccessFactors
 
 **Pathway ID:** `PATH-HR02-UT-Essentials-Bootcamp`  
 **Catalog Index:** 820  

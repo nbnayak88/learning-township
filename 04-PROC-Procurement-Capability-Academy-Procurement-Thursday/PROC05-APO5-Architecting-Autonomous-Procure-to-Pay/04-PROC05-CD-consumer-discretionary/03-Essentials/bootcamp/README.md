@@ -1,4 +1,4 @@
-# Architecting Autonomous Procure to Pay — Consumer Discretionary Sector — Bootcamp
+# BootCamp | PROC05 | Architecting Autonomous Procure-to-Pay | SAP Ariba Buying and Invoicing with SAP S/4HANA
 
 **Pathway ID:** `PATH-PROC05-CD-Essentials-Bootcamp`  
 **Catalog Index:** 17740  
