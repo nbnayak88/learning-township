@@ -1,0 +1,146 @@
+[
+  {
+    "code": "HR",
+    "name": "Human Capital",
+    "capabilities": [
+      "Workforce Foundations",
+      "Autonomous Talent Acquisition",
+      "High Performance Organization",
+      "Growth and Leadership",
+      "Rewards and Performance",
+      "Learning and Mobility",
+      "Payroll Enterprises",
+      "Time and Operations",
+      "Workforce Intelligence",
+      "Digital Employee Experience",
+      "AI-Powered HR",
+      "Connected HR"
+    ]
+  },
+  {
+    "code": "CRM",
+    "name": "Customer & Revenue",
+    "capabilities": [
+      "Customer and Revenue Foundations",
+      "Autonomous Marketing",
+      "Customer Data and Identity",
+      "Lead and Opportunity Management",
+      "Sales Transformation",
+      "Digital Commerce",
+      "Pricing and Revenue Management",
+      "Order and Contract Management",
+      "Customer Service",
+      "Digital Customer Experience",
+      "AI-Powered Customer Engagement",
+      "Connected Revenue Enterprise"
+    ]
+  },
+  {
+    "code": "FIN",
+    "name": "Finance",
+    "capabilities": [
+      "Financial Foundations",
+      "General Ledger and Accounting",
+      "Accounts Payable",
+      "Accounts Receivable",
+      "Asset Accounting",
+      "Cost and Profitability Management",
+      "Treasury and Cash Management",
+      "Tax and Statutory Compliance",
+      "Financial Planning and Analysis",
+      "Financial Close and Consolidation",
+      "AI-Powered Finance",
+      "Connected Finance Enterprise"
+    ]
+  },
+  {
+    "code": "PRO",
+    "name": "Procurement",
+    "capabilities": [
+      "Procurement Foundations",
+      "Spend Intelligence",
+      "Strategic Sourcing",
+      "Supplier Lifecycle Management",
+      "Contract Management",
+      "Operational Procurement",
+      "Services Procurement",
+      "Contingent Workforce Procurement",
+      "Supplier Risk and Performance",
+      "Invoice and Payment Collaboration",
+      "AI-Powered Procurement",
+      "Connected Procurement Enterprise"
+    ]
+  },
+  {
+    "code": "SCM",
+    "name": "Supply Chain",
+    "capabilities": [
+      "Supply Chain Foundations",
+      "Demand Planning",
+      "Supply Planning",
+      "Inventory Optimization",
+      "Manufacturing Operations",
+      "Product Lifecycle Management",
+      "Warehouse Management",
+      "Transportation Management",
+      "Asset Management",
+      "Quality and Sustainability",
+      "AI-Powered Supply Chain",
+      "Connected Supply Chain Enterprise"
+    ]
+  },
+  {
+    "code": "STR",
+    "name": "Enterprise Strategy & Transformation",
+    "capabilities": [
+      "Enterprise Strategy Foundations",
+      "Business Model Architecture",
+      "Business Capability Architecture",
+      "Business Process Transformation",
+      "Enterprise Architecture",
+      "Transformation Portfolio Management",
+      "Program and Project Management",
+      "Organizational Change",
+      "Enterprise Risk and Governance",
+      "Value Realization",
+      "AI-Powered Enterprise Transformation",
+      "Continuous Enterprise Assurance"
+    ]
+  },
+  {
+    "code": "ETF",
+    "name": "Enterprise Technology & Foundations",
+    "capabilities": [
+      "Enterprise Technology Foundations",
+      "Application Architecture",
+      "Data Architecture",
+      "Master Data Governance",
+      "Integration Architecture",
+      "Cloud and Infrastructure",
+      "Identity and Access Management",
+      "Cybersecurity Architecture",
+      "Application Lifecycle Management",
+      "Platform Engineering and Extensions",
+      "AI and Agentic Architecture",
+      "Connected Intelligent Enterprise"
+    ]
+  },
+  {
+    "code": "LIT",
+    "name": "Leadership & Identity Transformation",
+    "capabilities": [
+      "Self-Discovery and Identity",
+      "Purpose, Vision and Values",
+      "Mindset and Belief Transformation",
+      "Emotional Intelligence and Equanimity",
+      "Habits, Discipline and Self-Mastery",
+      "Energy, Wellbeing and Resilience",
+      "Relationships and Communication",
+      "Conscious Leadership",
+      "Personal Branding and Professional Identity",
+      "Spiritual Wisdom and Consciousness",
+      "Service, Contribution and Compassion",
+      "Legacy and Life Transformation"
+    ]
+  }
+]
