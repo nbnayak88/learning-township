@@ -1,0 +1,29 @@
+name: Careers Snapshot (OmniForge Materials)
+# Refreshes docs/careers/omniforge-materials/data/jobs.json from the public SmartRecruiters
+# Postings API and regenerates the static job pages and sitemap. Public data only, no secrets.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: careers-snapshot
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Snapshot postings and rebuild
+        working-directory: docs/careers/omniforge-materials
+        run: node _src/snapshot.mjs
+      - name: Commit changes
+        run: |
+          git config user.name "careers-snapshot[bot]"
+          git config user.email "noreply@users.noreply.github.com"
+          git add docs/careers/omniforge-materials
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Careers: refresh OmniForge postings snapshot" && git push; fi

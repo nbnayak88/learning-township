@@ -66,7 +66,12 @@ RE_BODY = re.compile(r"</body\s*>", re.I)
 RE_HTML = re.compile(r"<html(?:\s|>)", re.I)
 RE_MARKER = re.compile(r"<!--\s*sla-membership-cta-v[12]:begin\s*-->.*?<!--\s*sla-membership-cta-v[12]:end\s*-->(?:\r?\n)?", re.S | re.I)
 
+RE_OPTOUT = re.compile(r"<meta\s+name=[\"']sla-cta[\"']\s+content=[\"']off[\"']", re.I)
+
 def inject(source):
+    # Pages that declare <meta name="sla-cta" content="off"> are left untouched.
+    if RE_OPTOUT.search(source):
+        return source, False
     # Remove the component AND its injected trailing newline to preserve idempotency.
     source = RE_MARKER.sub("", source)
     if not RE_HTML.search(source) or not RE_BODY.search(source):
