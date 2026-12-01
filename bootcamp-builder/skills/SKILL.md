@@ -1,2 +1,5 @@
 # SuccessLabs BootCamp Builder v2.0
 Independent from LIME12. Seven weekly domains, Source Sunday A/B, eight capability families, 96 proposed areas. Select domain then capability; optional focus, industry and vendor. SAP 25 industries are exemplars only. Personal transformation requires neither industry nor vendor. Select mastery and SuperLabs; adapt evidence and capstones. Verify credentials and reconcile provisional taxonomy. Use fictional enterprise data. Publish demo, lite and full editions using Signavio benchmark.
+
+## Coach Edition
+No seat, price or enrollment selection. Define one independently executable outcome, audience, duration, prerequisites and acceptance criteria. Select only outcome-aligned assets: online deck, workbook, prompts, AI skills, companion, FAQs, demo, labs, simulators, assessment, evidence and application playbook. Maintain one versioned manifest and coach release gates. Validate practical execution and transfer to real work or personal practice. Asset templates are not completed assets.
