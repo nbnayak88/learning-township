@@ -63,10 +63,31 @@ Then: add required engines automatically and say so; list every skipped engine o
 2. Create or load `case.spec.json`; run the spec check below.
 3. Run engines in dependency order. After each, update the manifest and re-run the check.
 4. Hand the spec and artifacts to `sla-embed` (viewers and cards), then to `sla-site` for page styling. Composite cards (for example Delivery Pack: stories, tests, use cases, Activate plan, workbook) are assembled by `sla-embed` from each engine's `card_parts` in the manifest; engines never write a composite card themselves.
-5. Finish with one summary: built, skipped, not applicable, what the user must decide.
+5. Split every page into the Coach and Student sets (table above), run the student leak scan, then zip each set.
+6. Finish with one summary: built, skipped, not applicable, what the user must decide.
+
+## Two sets on every run (Coach and Student)
+Every build produces two sets from the same spec. Never ask whether to; always produce both, in two folders: `coach/` (for the coach) and `student/` (for learners). Shared data stays in `data/`. Both sets are generated, never hand-edited, so they cannot drift apart.
+
+| Engine | Coach set | Student set |
+|---|---|---|
+| sla-case-story | Story with evidence reveal, counterexample, facilitation notes and discussion prompts | Story up to the choose-first decision; reveal and counterexample as a click-to-open step after answering |
+| sla-case-requirements, sla-case-stories-tests | All columns, expected results, test status, draft flags and the review shortlist | Requirements and stories to read and filter; tests shown as exercises without expected results |
+| sla-case-usecases, sla-skill-foundry, sla-prompt-codex | Full text, human checks, evaluation notes and guardrail rationale | Library to browse, copy and try; no coach-only notes |
+| sla-talent-architecture | Full workbook and persona mapping | Career paths, grades and skills pages |
+| sla-learning | Coach scripts (coach point of view), answer keys, rubrics, minutes, pending concepts | Learning path, quiz without answers (answers on submit), assignments and worksheets |
+| sla-community, sla-relationship, sla-collaboration | Calendar with intent, thresholds and moderation notes | Daily posts, polls and prompts members see |
+| Business engines (authority, conversion, ads, webinar, revenue, finance, customer-intel, leadership, ai-integration, ai-workforce) | Everything, including prices, models, figures and open decisions | Not included and not mentioned. These are for the owner only |
+
+Rules:
+- The student set carries no answer keys, correct-answer flags, expected results, coach scripts, prices or models not meant for learners, Design Checks, draft or Pending flags, source notes or open-decision lists. Scan it for those words before delivery and fail on a hit.
+- The coach set is a superset of the student set. Its home page links to the student set; the student set never links to coach pages.
+- Each set has its own nav, footer and zip: `<slug>-coach.zip` and `<slug>-student.zip`.
+- A gap that is open for the coach (a Pending concept, a missing figure) shows to students as a plain 'Coming soon' tile with no detail.
+- State at the top of the build summary which pages went to which set.
 
 ## Output folder
-`cases/<slug>/` with `case.spec.json`, `manifest.json`, `data/` (JSON and CSV for viewers), `downloads/` (.xlsx, .pptx, .docx, .md, .zip), and `index.html`. Internal links stay relative.
+`cases/<slug>/` with `case.spec.json`, `manifest.json`, `data/` (JSON and CSV for viewers), and the two sets `coach/` and `student/`, each with its own `index.html` and `downloads/` (.xlsx, .pptx, .docx, .md, .zip). Internal links stay relative.
 
 ## Spec check (run after every engine)
 Fail on: a scan for another case's name or sector vocabulary (match whole words only, so names such as Ingrid do not trigger it), a child whose parent id is missing, duplicate ids, a persona with no requirement, a stage with no requirement, a requirement with no story when stories exist, a story with no test when tests exist, a test whose requirement id is missing unless it is marked Cross-cutting (these have no story and are counted and listed separately), a count shown on any card that differs from the spec. Minimal script:

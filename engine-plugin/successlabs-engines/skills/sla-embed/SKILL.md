@@ -57,3 +57,6 @@ The case section list above is for case sites only. For other site types build o
 1. Updated or new page files under the site's paths, listed with what changed.
 2. A short change note: pages touched, counts changed, checks run.
 3. If asked to publish: commit only the changed files with a message that says what changed, to the branch the user names; confirm the live page after the site rebuilds.
+
+## Coach and student sets
+Build every site twice from the same data, following the split in `sla-engines` (Two sets on every run): `coach/` and `student/`, each with its own nav, footer and zip. The coach home page links to the student set; the student set never links back. Run the student leak scan (answer keys, expected results, coach scripts, prices, Design Checks, draft or Pending flags, source notes) and fail on any hit. Pending items appear to students as a plain Coming soon tile.
