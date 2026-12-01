@@ -1,0 +1,9 @@
+{
+  "name": "successlabs-engines",
+  "version": "0.1.0",
+  "description": "SuccessLabs Academy engines: one skill per output kind, driven by a shared Case Spec, with a site-build picker (sla-engines).",
+  "author": {
+    "name": "SuccessLabs Academy"
+  },
+  "skills": "./skills"
+}
