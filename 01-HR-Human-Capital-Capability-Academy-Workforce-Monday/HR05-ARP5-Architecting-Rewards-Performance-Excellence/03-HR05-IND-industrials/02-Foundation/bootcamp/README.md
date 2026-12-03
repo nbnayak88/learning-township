@@ -1,5 +1,19 @@
 # BootCamp | HR05 | Architecting Rewards & Performance Excellence | SAP SuccessFactors Compensation and Variable Pay
 
+## Foundation BootCamp programs
+
+Use the six HR05 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr05/program6/)
+
+
 **Pathway ID:** `PATH-HR05-IND-Foundation-Bootcamp`  
 **Catalog Index:** 1852  
 **Unit ID:** HR05-IND  

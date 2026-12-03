@@ -1,5 +1,19 @@
 # BootCamp | FI05 | Architecting Autonomous Treasury Operations | SAP Treasury and Cash Management
 
+## Foundation BootCamp programs
+
+Use the six FI05 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi05/program6/)
+
+
 **Pathway ID:** `PATH-FI05-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 12372  
 **Unit ID:** FI05-MAT  

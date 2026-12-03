@@ -1,5 +1,19 @@
 # BootCamp | SCM02 | Architecting Intelligent Demand & Planning | SAP Integrated Business Planning for Demand
 
+## Foundation BootCamp programs
+
+Use the six SCM02 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm02/program6/)
+
+
 **Pathway ID:** `PATH-SCM02-IT-Foundation-Bootcamp`  
 **Catalog Index:** 21852  
 **Unit ID:** SCM02-IT  

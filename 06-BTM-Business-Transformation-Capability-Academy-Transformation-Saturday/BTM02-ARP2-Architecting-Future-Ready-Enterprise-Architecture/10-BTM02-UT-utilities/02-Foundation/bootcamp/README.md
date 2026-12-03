@@ -1,5 +1,19 @@
 # BootCamp | BTM02 | Architecting Future-Ready Enterprise Architecture | SAP LeanIX
 
+## Foundation BootCamp programs
+
+Use the six BTM02 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm02/program6/)
+
+
 **Pathway ID:** `PATH-BTM02-UT-Foundation-Bootcamp`  
 **Catalog Index:** 27212  
 **Unit ID:** BTM02-UT  

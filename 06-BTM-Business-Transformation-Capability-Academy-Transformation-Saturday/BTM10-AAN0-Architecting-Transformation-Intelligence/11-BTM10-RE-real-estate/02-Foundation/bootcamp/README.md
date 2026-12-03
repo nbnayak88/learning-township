@@ -1,5 +1,19 @@
 # BootCamp | BTM10 | Architecting Transformation Intelligence | Transformation Analytics with SAP Analytics Cloud
 
+## Foundation BootCamp programs
+
+Use the six BTM10 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm10/program6/)
+
+
 **Pathway ID:** `PATH-BTM10-RE-Foundation-Bootcamp`  
 **Catalog Index:** 30772  
 **Unit ID:** BTM10-RE  

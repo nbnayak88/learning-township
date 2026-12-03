@@ -1,5 +1,19 @@
 # BootCamp | HR09 | Architecting Workforce Intelligence | SAP SuccessFactors People Analytics and SAP Analytics Cloud
 
+## Foundation BootCamp programs
+
+Use the six HR09 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr09/program6/)
+
+
 **Pathway ID:** `PATH-HR09-CD-Foundation-Bootcamp`  
 **Catalog Index:** 3652  
 **Unit ID:** HR09-CD  

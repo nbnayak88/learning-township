@@ -1,5 +1,19 @@
 # BootCamp | SCM03 | Architecting Integrated Supply Planning | SAP Integrated Business Planning for Response and Supply
 
+## Foundation BootCamp programs
+
+Use the six SCM03 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm03/program6/)
+
+
 **Pathway ID:** `PATH-SCM03-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 22012  
 **Unit ID:** SCM03-ENE  

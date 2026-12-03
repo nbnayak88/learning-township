@@ -1,5 +1,19 @@
 # BootCamp | FI08 | Architecting Enterprise Asset Accounting | SAP S/4HANA Asset Accounting
 
+## Foundation BootCamp programs
+
+Use the six FI08 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi08/program6/)
+
+
 **Pathway ID:** `PATH-FI08-IND-Foundation-Bootcamp`  
 **Catalog Index:** 13732  
 **Unit ID:** FI08-IND  

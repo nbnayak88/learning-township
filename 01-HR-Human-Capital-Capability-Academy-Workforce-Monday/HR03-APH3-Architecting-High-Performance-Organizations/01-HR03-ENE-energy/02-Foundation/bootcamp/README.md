@@ -1,5 +1,19 @@
 # BootCamp | HR03 | Architecting High-Performance Organizations | SAP SuccessFactors Performance & Goals
 
+## Foundation BootCamp programs
+
+Use the six HR03 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr03/program6/)
+
+
 **Pathway ID:** `PATH-HR03-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 892  
 **Unit ID:** HR03-ENE  

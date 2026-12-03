@@ -1,5 +1,19 @@
 # BootCamp | HR11 | Architecting AI-Powered HR Enterprises | Joule and SAP Build for SAP SuccessFactors
 
+## Foundation BootCamp programs
+
+Use the six HR11 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr11/program6/)
+
+
 **Pathway ID:** `PATH-HR11-IT-Foundation-Bootcamp`  
 **Catalog Index:** 4692  
 **Unit ID:** HR11-IT  

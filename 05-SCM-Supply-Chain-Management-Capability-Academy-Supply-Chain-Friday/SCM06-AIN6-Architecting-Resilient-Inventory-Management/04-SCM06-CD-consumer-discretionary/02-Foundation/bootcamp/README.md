@@ -1,5 +1,19 @@
 # BootCamp | SCM06 | Architecting Resilient Inventory Management | SAP Extended Warehouse Management
 
+## Foundation BootCamp programs
+
+Use the six SCM06 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm06/program6/)
+
+
 **Pathway ID:** `PATH-SCM06-CD-Foundation-Bootcamp`  
 **Catalog Index:** 23452  
 **Unit ID:** SCM06-CD  

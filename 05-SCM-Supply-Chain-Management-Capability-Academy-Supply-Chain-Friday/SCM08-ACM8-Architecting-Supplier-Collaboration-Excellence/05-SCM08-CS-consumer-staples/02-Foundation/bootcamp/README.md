@@ -1,5 +1,19 @@
 # BootCamp | SCM08 | Architecting Supplier Collaboration Excellence | SAP Business Network for Supply Chain
 
+## Foundation BootCamp programs
+
+Use the six SCM08 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm08/program6/)
+
+
 **Pathway ID:** `PATH-SCM08-CS-Foundation-Bootcamp`  
 **Catalog Index:** 24372  
 **Unit ID:** SCM08-CS  

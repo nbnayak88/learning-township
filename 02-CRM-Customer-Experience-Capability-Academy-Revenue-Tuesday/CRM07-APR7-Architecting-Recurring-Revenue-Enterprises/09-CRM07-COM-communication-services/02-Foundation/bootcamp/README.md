@@ -1,5 +1,19 @@
 # BootCamp | CRM07 | Architecting Recurring Revenue Enterprises | SAP Billing and Revenue Innovation Management
 
+## Foundation BootCamp programs
+
+Use the six CRM07 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm07/program6/)
+
+
 **Pathway ID:** `PATH-CRM07-COM-Foundation-Bootcamp`  
 **Catalog Index:** 8252  
 **Unit ID:** CRM07-COM  

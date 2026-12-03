@@ -8,6 +8,8 @@ This township is separate from the **2,640 vendor-neutral Architecture Learning 
 
 The source of truth is the uploaded HUB CSV. The published catalog excludes allocated-member names. Available/Occupied describes township allocation, **not** live-course status.
 
+Explore the [Foundation BootCamp directory](https://nbnayak88.github.io/learning-township/foundation-bootcamps/) for all seven academies and 84 streams.
+
 See [catalog.csv](catalog.csv) for a searchable catalog index.
 
 Origin Story contains **924 sprint pathways** across seven academies, twelve series each and eleven sectors: 792 HUB-derived units plus 132 LIT units. Other Origin Story learning formats have been removed. [Free HUB Origin sprint catalog](hub-origin-free-pathways.csv).

@@ -1,5 +1,19 @@
 # BootCamp | PROC08 | Architecting Spend Optimization Excellence | SAP Ariba Spend Analysis
 
+## Foundation BootCamp programs
+
+Use the six PROC08 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/proc12-bootcamps/proc08/program6/)
+
+
 **Pathway ID:** `PATH-PROC08-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 18972  
 **Unit ID:** PROC08-MAT  

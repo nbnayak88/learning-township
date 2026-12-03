@@ -1,5 +1,19 @@
 # BootCamp | FI07 | Architecting Cost & Profitability Excellence | SAP S/4HANA Controlling and Margin Analysis
 
+## Foundation BootCamp programs
+
+Use the six FI07 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi07/program6/)
+
+
 **Pathway ID:** `PATH-FI07-MAT-Foundation-Bootcamp`  
 **Catalog Index:** 13252  
 **Unit ID:** FI07-MAT  

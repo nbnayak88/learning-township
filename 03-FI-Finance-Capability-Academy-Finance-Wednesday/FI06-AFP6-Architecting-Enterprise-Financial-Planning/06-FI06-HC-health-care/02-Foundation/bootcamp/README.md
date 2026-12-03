@@ -1,5 +1,19 @@
 # BootCamp | FI06 | Architecting Enterprise Financial Planning | SAP Analytics Cloud for Planning
 
+## Foundation BootCamp programs
+
+Use the six FI06 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi06/program6/)
+
+
 **Pathway ID:** `PATH-FI06-HC-Foundation-Bootcamp`  
 **Catalog Index:** 12972  
 **Unit ID:** FI06-HC  

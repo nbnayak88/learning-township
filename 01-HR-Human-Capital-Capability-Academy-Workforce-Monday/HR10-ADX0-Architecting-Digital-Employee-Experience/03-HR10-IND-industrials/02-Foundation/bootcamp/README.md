@@ -1,5 +1,19 @@
 # BootCamp | HR10 | Architecting Digital Employee Experience | SAP Build Work Zone for SAP SuccessFactors
 
+## Foundation BootCamp programs
+
+Use the six HR10 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr10/program6/)
+
+
 **Pathway ID:** `PATH-HR10-IND-Foundation-Bootcamp`  
 **Catalog Index:** 4052  
 **Unit ID:** HR10-IND  

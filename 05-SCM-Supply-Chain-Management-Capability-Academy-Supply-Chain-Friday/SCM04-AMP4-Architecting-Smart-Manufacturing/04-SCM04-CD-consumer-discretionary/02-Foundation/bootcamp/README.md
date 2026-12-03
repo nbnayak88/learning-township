@@ -1,5 +1,19 @@
 # BootCamp | SCM04 | Architecting Smart Manufacturing | SAP S/4HANA Manufacturing and SAP Digital Manufacturing
 
+## Foundation BootCamp programs
+
+Use the six SCM04 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm04/program6/)
+
+
 **Pathway ID:** `PATH-SCM04-CD-Foundation-Bootcamp`  
 **Catalog Index:** 22572  
 **Unit ID:** SCM04-CD  

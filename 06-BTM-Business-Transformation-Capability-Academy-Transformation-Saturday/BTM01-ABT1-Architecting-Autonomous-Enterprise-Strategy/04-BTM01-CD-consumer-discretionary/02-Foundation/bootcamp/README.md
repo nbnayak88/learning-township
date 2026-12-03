@@ -1,5 +1,19 @@
 # BootCamp | BTM01 | Architecting Autonomous Enterprise Strategy | Strategy-to-Process Alignment with SAP Signavio
 
+## Foundation BootCamp programs
+
+Use the six BTM01 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm01/program6/)
+
+
 **Pathway ID:** `PATH-BTM01-CD-Foundation-Bootcamp`  
 **Catalog Index:** 26532  
 **Unit ID:** BTM01-CD  

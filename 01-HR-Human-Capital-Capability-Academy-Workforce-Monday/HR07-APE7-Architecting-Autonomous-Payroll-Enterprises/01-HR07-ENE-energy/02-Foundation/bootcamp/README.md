@@ -1,5 +1,19 @@
 # BootCamp | HR07 | Architecting Autonomous Payroll Enterprises | SAP SuccessFactors Employee Central Payroll
 
+## Foundation BootCamp programs
+
+Use the six HR07 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/hr12-bootcamps/hr07/program6/)
+
+
 **Pathway ID:** `PATH-HR07-ENE-Foundation-Bootcamp`  
 **Catalog Index:** 2652  
 **Unit ID:** HR07-ENE  

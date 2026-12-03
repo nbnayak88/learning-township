@@ -1,5 +1,19 @@
 # BootCamp | SCM12 | Architecting Connected Supply Chain Ecosystems | SAP Integration Suite and SAP Event Mesh
 
+## Foundation BootCamp programs
+
+Use the six SCM12 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/scm12-bootcamps/scm12/program6/)
+
+
 **Pathway ID:** `PATH-SCM12-COM-Foundation-Bootcamp`  
 **Catalog Index:** 26292  
 **Unit ID:** SCM12-COM  

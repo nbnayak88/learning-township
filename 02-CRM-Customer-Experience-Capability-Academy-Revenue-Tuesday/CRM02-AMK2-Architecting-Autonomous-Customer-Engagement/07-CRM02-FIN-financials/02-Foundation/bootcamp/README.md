@@ -1,5 +1,19 @@
 # BootCamp | CRM02 | Architecting Autonomous Customer Engagement | SAP Emarsys
 
+## Foundation BootCamp programs
+
+Use the six CRM02 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/cx12-bootcamps/crm02/program6/)
+
+
 **Pathway ID:** `PATH-CRM02-FIN-Foundation-Bootcamp`  
 **Catalog Index:** 5972  
 **Unit ID:** CRM02-FIN  

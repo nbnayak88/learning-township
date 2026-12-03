@@ -1,5 +1,19 @@
 # BootCamp | FI01 | Architecting Autonomous Financial Close | SAP S/4HANA Finance and SAP Advanced Financial Closing
 
+## Foundation BootCamp programs
+
+Use the six FI01 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi01/program6/)
+
+
 **Pathway ID:** `PATH-FI01-HC-Foundation-Bootcamp`  
 **Catalog Index:** 10772  
 **Unit ID:** FI01-HC  

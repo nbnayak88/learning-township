@@ -1,5 +1,19 @@
 # BootCamp | BTM09 | Architecting Trust, Risk & Resilient Enterprises | SAP Governance, Risk and Compliance
 
+## Foundation BootCamp programs
+
+Use the six BTM09 programs as practice options for this sector pathway. Apply the exercises to this pathway’s industry context.
+
+[View the stream checklist and seat booking](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/) · [Browse all Foundation BootCamps](https://nbnayak88.github.io/learning-township/foundation-bootcamps/)
+
+- [Program 1](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program1/)
+- [Program 2](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program2/)
+- [Program 3](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program3/)
+- [Program 4](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program4/)
+- [Program 5](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program5/)
+- [Program 6](https://nbnayak88.github.io/learning-township/btm12-bootcamps/btm09/program6/)
+
+
 **Pathway ID:** `PATH-BTM09-RE-Foundation-Bootcamp`  
 **Catalog Index:** 30332  
 **Unit ID:** BTM09-RE  
