@@ -26,9 +26,9 @@ Observed on https://careers.etihad.com/ (structure and UX only):
 | Single landing page that routes to an external job board | The brand site and the ATS can be separate; the site is a funnel | We build our own job browser inside the site, fed by the SmartRecruiters Posting API, so candidates never feel the hand-off |
 | Top nav by audience ("Teams", "Find Jobs", "My Profile") | Airline candidates self-identify by job family first | Same idea, with our own family names and a "Group careers" door to Cargo and Aerospace sister entities |
 | Emotional hero with one headline and one primary action | One action per section keeps conversion high | Illustrated flight-path hero (no stock crew photo), search bar inside the hero |
-| Team cards, "Journey to 2030" stat cards | Show the future, not only the vacancies | "Our flight plan" cards tied to the OmniWorks case (illustrative figures, labelled) |
+| Team cards, "Journey to 2030" stat cards | Show the future, not only the vacancies | Skipped on purpose: the template forbids invented numbers, so we use icon tiles with approved or placeholder values |
 | Roadshow events list with Register links | Airlines recruit in person at scale | "Meet us" events with filter by city and job family, and a calendar download |
-| Closing banner with Explore Jobs and Talent Community | Two CTAs: apply now or stay in touch | Same pair, plus a job-alert opt-in |
+| Closing banner with Explore Jobs and Talent Community | Two CTAs: apply now or stay in touch | Search jobs is the single main action; Talent Community stays inside SmartRecruiters |
 
 **Do not copy:** Etihad logos, name, the "Go beyond" slogan, their photography, their copy, their gold and beige palette, or any trademarked marks. We keep the *information architecture and interaction patterns*, which are generic to airline recruiting, and create our own identity.
 
@@ -54,14 +54,10 @@ Observed on https://careers.etihad.com/ (structure and UX only):
 /teams/airport-ground     Airport and ground operations
 /teams/corporate          Corporate (finance, HR, digital, safety, commercial)
 /teams/group              Group careers: Air Cargo and Logistics, Aerospace Services, Industrial Systems
-/early-careers            Cadet pilots, graduates, apprentices
-/events                   Meet us: roadshows and open days
-/talent-community         Join the Talent Community (consent first)
-/life                     Life and benefits, wellbeing, learning
 /privacy                  Recruitment privacy notice and cookie settings
 ```
 
-Home sections in order: hero with search → "Choose your runway" family cards → "Why OmniWorks Air" (3 value pillars) → "Our flight plan" stat cards (illustrative) → featured jobs (6) → "Meet us" events with expand/collapse → life at the airline strip → closing CTA banner → footer.
+Home sections in order: header → hero with Search jobs → job discovery (demo) → Why join us (icon tiles) → Teams → Hiring process → Winston Chat placeholder → footer.
 
 ## 5. SmartRecruiters integration design
 
@@ -78,88 +74,80 @@ Posting API shape used by option B (verify against current SmartRecruiters devel
 - Detail: `GET /v1/companies/{companyIdentifier}/postings/{postingId}`.
 - Candidate-facing, no secret key needed for public postings. Keep `companyIdentifier` in an environment variable. Call through a small server function so the browser does not depend on API CORS behaviour and you can cache results.
 - Map SmartRecruiters fields to site fields: `department` → job family, `location.city/country`, `typeOfEmployment`, `experienceLevel`, `jobAd.sections`.
-- Talent Community: link out to the SmartRecruiters talent-community or apply form first; the Lovable form stores consent and email only if Lovable Cloud is enabled.
+- Talent Community, job alerts and applications stay in SmartRecruiters. The site links to them once approved and never stores candidate data.
 
 Build the site with a **data adapter** so it runs on mock jobs first and flips to live data by changing one setting.
 
 ## 6. The Lovable master prompt
 
-Copy everything inside the block into Lovable as the first message.
+This is your standard SmartRecruiters for SAP SuccessFactors career-site template with the OmniWorks Air settings filled in. Copy everything inside the block into Lovable as the first message. The visual direction is deliberately light on text: icons, short labels and clearly labelled image placeholders instead of paragraphs.
 
 ````text
-Build "OmniWorks Air Services Careers", a premium, responsive recruitment website for a fictional passenger airline subsidiary of the fictional OmniWorks Industrial Systems group. It is inspired by the structure of modern airline careers sites (audience-based navigation, emotional hero, job-family cards, journey/stat cards, events list, talent community) but must have its OWN identity. Do not use any real airline's name, logo, slogan, photos, copy or colours.
+Build a responsive, accessible employer career site for OmniWorks Air Services as the candidate-facing experience for our SmartRecruiters for SAP SuccessFactors implementation.
 
-## Brand
-- Wordmark: text "OmniWorks Air" with a small wing-arc glyph drawn as inline SVG. Footer line: "OmniWorks Air Services is a fictional airline created for learning."
-- Headline voice: short, confident, direct address. Hero headline: "Rise above the routine." Sub-line: "Build a flying career on the connected airline."
-- Palette (define as CSS variables / Tailwind tokens): ink navy #0B1B33, horizon teal #12A5A0, sunrise amber #FF9A3C (primary buttons only), cloud #F4F7FA, slate text #334155, white.
-- Fonts: Fraunces (headlines, one emphasized word per headline in teal), Inter (body).
-- Imagery: NO stock photos of people. Use abstract SVG/gradient illustration: curved flight paths over a dotted globe, aircraft silhouettes, runway lines. Generous whitespace, alternating full-width bands and centred text blocks, card grids, soft shadows, 16px rounded corners, subtle scroll-reveal animation that respects prefers-reduced-motion.
+GOAL
+Help candidates understand the employer, find relevant jobs, and continue to the correct SmartRecruiters application. Prioritize clarity, trust and ease of use over aggressive marketing.
 
-## Pages and routes (React + TypeScript + Tailwind + shadcn/ui + React Router)
-/ Home | /jobs | /jobs/:id | /teams/:slug (pilots, cabin-crew, engineering, airport-ground, corporate, group) | /early-careers | /events | /talent-community | /life | /privacy
+PROJECT SETTINGS
+- Employer: OmniWorks Air Services (fictional passenger airline subsidiary of the fictional OmniWorks Industrial Systems group, created for learning)
+- Industry / story: Passenger airline. Approved story: PLACEHOLDER. Use only the tagline "Rise above the routine." and "Find your place on the connected airline."
+- Target candidates: PLACEHOLDER countries. Job families: Pilots, Cabin crew, Engineering, Airport and ground, Corporate, Group careers
+- Languages: English
+- Brand assets and colors: no logo supplied. Use a text wordmark "OmniWorks Air" with a simple wing-arc SVG. Palette: ink navy #0B1B33, teal #0B7F7B, amber #FF9A3C (primary actions only), cloud #F4F7FA. Fonts: Fraunces for headings, Inter for body
+- Privacy notice: PLACEHOLDER
+- Accessibility / recruiting contact: PLACEHOLDER
+- SmartRecruiters career page URL or approved job widget: TO BE PROVIDED
+- Mode: DEMO until the integrations are approved and tested.
 
-## Home page sections, in order
-1. Sticky header: wordmark; menus "Teams" (Pilots, Cabin crew, Engineering & maintenance, Airport & ground, Corporate, Group careers), "Early careers", "Events", "Find jobs" (All jobs + each family), and an amber "Explore opportunities" button. Mobile: slide-in drawer.
-2. Hero: dark navy illustrated flight-path background, headline, sub-line, and a search bar (keyword + job family select + location select + Search button) that routes to /jobs with query params. Below it, 3 quick chips: "Cabin crew", "Pilots", "Engineering".
-3. "Choose your runway": 6 large cards (Pilots, Cabin crew, Engineering & maintenance, Airport & ground, Corporate, Group careers), each with an SVG illustration, one-line promise, open-role count (from data) and "Learn more".
-4. "Why OmniWorks Air": three pillars: Safety is the first job; Crew who are ready, not rushed; One group, many careers (mention sister entities OmniWorks Aerospace Services and OmniWorks Air Cargo & Logistics).
-5. "Our flight plan": three stat cards (Passengers served, Destinations, Aircraft in the fleet) with count-up animation, each labelled in small text "Illustrative figures for the case study" and a "See more" link.
-6. "Featured roles": 6 job cards from the data layer.
-7. "Meet us": events list (date, city, weekday, event type, Register button) with a "See less / See more" toggle and an "Add to calendar" link.
-8. "A word from our people leader": short quote card from fictional Group CHRO Dr. Anika Shah about change that improves frontline work.
-9. Closing banner: "Ready to take off?" with two buttons: "Explore jobs" and "Join the Talent Community".
-10. Footer: job-family links, social icons (placeholders), "Recruitment privacy notice", "Cookie settings" (opens a simple consent dialog), copyright.
+DESIGN SYSTEM
+Use a clean, modern, professional design with generous whitespace, a strong type hierarchy, subtle shadows and rounded cards. Use semantic design tokens and HSL CSS variables, not hard-coded component colors. Ensure readable contrast in light and dark modes. Create a mobile-first layout with 44px minimum touch targets, visible focus states, semantic headings, keyboard navigation and useful alt text. Keep animations subtle and respect reduced-motion settings.
+KEEP TEXT LIGHT: one short headline and at most one short sentence per section. Prefer icons, chips, cards and clearly labeled image placeholders over paragraphs. Do not add filler copy.
 
-## Jobs experience
-- /jobs: left filter panel (job family, country, city, employment type, experience level) with applied-filter chips and a Clear all; keyword search; sort (Newest, Closing soon); result count; paginated list of job cards (title, family badge, location, type, posted-ago, "Apply" and "View"). Filters sync to the URL.
-- /jobs/:id: title, key facts sidebar, sections (Overview, Responsibilities, Qualifications, Benefits), a safety/regulatory note where relevant (e.g. licences and medical requirements "to be confirmed with the accountable authority"), amber Apply button (opens the posting's applyUrl in a new tab), "Save job" (local storage), "Share", and "Similar roles".
-- "Job alert" mini-form on the list page (email + family + consent checkbox).
+SITE STRUCTURE
+1. Header: employer logo, Jobs, Why Join Us, Teams, Hiring Process and a prominent Search Jobs button. Use simple navigation, not a pressure-based landing-page layout.
+2. Hero: a clear employer value proposition, short supporting copy and Search Jobs CTA. Use approved imagery or a clearly labeled placeholder.
+3. Job discovery: keyword search, location and job-family filters, a clear results count, job cards, reset filters, and loading, no-results and error states. Cards show only fields supplied by the approved job source, such as title, location, department and work arrangement.
+4. Why join: approved employer values, benefits and workplace information. Use placeholders when unverified; do not invent numbers, awards, testimonials or guarantees. Show as four icon tiles with two-to-three-word labels.
+5. Teams and career areas: show only approved categories, each linking to filtered jobs where the job source supports it.
+6. Hiring process: a simple, accurate sequence marked as illustrative until approved by the recruiting team. Include accommodation support.
+7. AI assistance: reserve an optional, clearly labeled area for an approved Winston Chat experience. In demo mode show a nonfunctional placeholder, not a fabricated conversation or hiring assessment. Candidates must have a way to find jobs without AI.
+8. Footer: approved privacy notice, accessibility support, recruitment contact, terms and language options where applicable.
 
-## DATA LAYER (important)
-Create /src/lib/jobs/ with:
-- types.ts: Job { id, title, family, department, city, country, employmentType, experienceLevel, postedAt, closesAt?, summary, sections: {title, html}[], applyUrl }.
-- mockJobs.ts: 24 realistic fictional jobs across the six families, e.g. First Officer (narrow-body), Captain (wide-body), Cadet Pilot Programme, Cabin Crew (Senior), Purser, Licensed Aircraft Engineer, Avionics Technician, Maintenance Planner, Airport Customer Service Agent, Ramp Agent, Load Controller, Crew Scheduler, Operations Control Duty Manager, Safety Management Analyst, Revenue Management Analyst, HR Business Partner (Flight Operations), Talent Acquisition Partner, Data Engineer (Flight Ops), Cargo Operations Coordinator (Group), Aerospace Component Planner (Group). Use a mix of cities and two or three countries. Do not claim any real country is the airline's home.
-- smartRecruitersAdapter.ts: functions listJobs(filters) and getJob(id) that call the SmartRecruiters public Posting API (GET https://api.smartrecruiters.com/v1/companies/{companyIdentifier}/postings and /postings/{id}) and map fields to Job. Read companyIdentifier and a USE_LIVE flag from environment variables. Default to the mock data when USE_LIVE is false. Put the live call behind a server function so the browser does not call the API directly, and add simple caching.
-- jobsService.ts: the only module the UI imports. It chooses mock or live.
+JOB DETAIL AND APPLY
+Provide a job detail view or link to the SmartRecruiters job ad. Display the title, location, employment type, description, qualifications and salary only when supplied and approved. The Apply button must use the job-specific approved SmartRecruiters destination. Do not build a separate live application form or store resumes or candidate data in Lovable. If an approved destination is unavailable, show 'Application link not connected' and disable the action rather than pretending it works. Handle closed or unavailable jobs clearly.
 
-## Talent Community
-/talent-community: short form (name, email, job family interest, country, consent checkbox with plain-language privacy text). On submit show a friendly confirmation. Store submissions only if Lovable Cloud is enabled; otherwise log to console and show the confirmation.
+INTEGRATION BOUNDARIES
+SmartRecruiters is the intended source for published jobs and the application experience. SAP SuccessFactors and SmartRecruiters integrations are configured by authorized project teams; the site must not claim to create requisitions, sync HR data, submit applications or enable AI by itself. In demo mode use clearly labeled fictional job records and local filtering. Do not hard-code secrets, credentials or private endpoints in frontend code. Leave a documented integration placeholder for an approved SmartRecruiters job widget or career-page link; verify the available integration method, permissions and licensing with the project team before connecting it. Never expose internal-only jobs publicly.
 
-## Other pages
-- /teams/:slug: hero, "A day in the life" (3 short story cards), requirements overview, open roles for that family, FAQ accordion, CTA. Write real, specific copy for each family; for pilots and engineers say regulatory licensing is validated with the relevant authority.
-- /early-careers: Cadet pilots, Graduates, Apprentices with simple programme timelines and an "Apply interest" button.
-- /events: full list with filters (city, family).
-- /life: benefits, wellbeing, learning academy, travel perks, inclusion, each as cards (no unrealistic promises).
-- /privacy: placeholder recruitment privacy notice.
+AI AND PRIVACY
+Do not implement candidate scoring, ranking, screening, automated rejection or hiring decisions in the site. Any optional AI chat must use only approved deployment and knowledge sources, disclose AI use where required, include an accessible human support route, and not promise eligibility or outcomes. Apply privacy and consent requirements as approved by legal and the recruiting team. No sensitive information in analytics or logs. Do not invent tracking, job counts, scarcity or social proof.
 
-## Quality bar
-- Mobile-first, fully responsive, WCAG 2.1 AA: visible focus states, 4.5:1 contrast, labelled form fields, semantic landmarks, alt text, keyboard-friendly menus.
-- Fast: lazy-load routes and images, no layout shift.
-- SEO: per-page title and meta description, JobPosting structured data (JSON-LD) on job detail pages, Open Graph tags.
-- Clean component structure (components/, pages/, lib/, data/), no placeholder lorem ipsum, no broken links, no console errors.
-
-Start by building the design system tokens, header/footer, Home page and the data layer with mock jobs. Then confirm what you built and wait for my next instruction.
+QUALITY AND PERFORMANCE
+Use proper TypeScript types and small maintainable components. Optimize images, eagerly load the hero, lazy-load suitable below-the-fold media, and handle loading and failures. Preserve the existing functionality unless asked to change it. Provide a short implementation summary identifying demo features, missing inputs, and anything requiring platform configuration or approval.
 ````
+
+Notes on how this differs from the first version of this plan: the earlier draft invented statistics, a leader quote and a built-in Talent Community form. Those are removed because the template forbids invented numbers or testimonials and any candidate-data storage outside SmartRecruiters. Candidate sign-up, job alerts and applications belong in SmartRecruiters.
 
 ## 7. Follow-up prompts (send one at a time)
 
-1. **Jobs experience:** "Build /jobs and /jobs/:id with the filters, URL-synced query params, pagination, JSON-LD JobPosting data and the Apply button, using jobsService only."
-2. **Team pages:** "Build the six /teams/:slug pages and /early-careers from a single typed content file so copy can be edited in one place."
-3. **Events and Talent Community:** "Build /events, the Home events strip with See more/See less, the Add to calendar (.ics) link, and the Talent Community form with consent."
-4. **Go live on SmartRecruiters:** "Enable USE_LIVE with my companyIdentifier from the environment, call the Posting API through a server function with 5-minute caching, map department to job family using a lookup table, and fall back to mock data if the API fails."
-5. **Polish:** "Audit accessibility and performance, fix contrast and focus issues, add reduced-motion handling, compress illustrations, and add a visible 'Fictional airline for learning' notice in the footer."
+1. **Job discovery:** "Build the job search with keyword, location and job-family filters, results count, reset, and loading, no-results and error states, using fictional demo job records and local filtering only."
+2. **Job detail and apply:** "Build the job detail view. Show only supplied fields. The Apply button uses the job's approved SmartRecruiters destination; if none, show 'Application link not connected' and disable it. Handle closed jobs."
+3. **Teams and process:** "Build the Teams section linking to filtered jobs, and the Hiring process sequence marked illustrative, with accommodation support."
+4. **AI placeholder:** "Add the Winston Chat placeholder area, nonfunctional in demo mode, with a visible 'find jobs without AI' route and a human support link."
+5. **Integration placeholder:** "Add a documented integration placeholder for the approved SmartRecruiters job widget or career-page link, with no secrets in frontend code."
+6. **Audit:** "Audit accessibility (contrast in light and dark, focus, 44px targets, reduced motion), remove any invented content, and give the implementation summary."
 
 ## 8. Acceptance checklist
 
 - [ ] No real airline name, logo, slogan, photo or copy is present.
-- [ ] Site runs entirely on mock jobs with zero configuration.
-- [ ] Flipping `USE_LIVE` changes only the data source, not the UI.
-- [ ] Job family navigation matches Section 4.
-- [ ] Every stat card is labelled illustrative.
-- [ ] Talent Community form requires consent and states what is stored.
-- [ ] Keyboard-only walkthrough of Home → Jobs → Job detail → Apply works.
-- [ ] Lighthouse accessibility score of 90 or higher.
+- [ ] No invented numbers, awards, testimonials, job counts or scarcity.
+- [ ] Demo banner and "Demo data" labels are visible; jobs are clearly fictional.
+- [ ] Apply is disabled with "Application link not connected" until an approved SmartRecruiters destination exists.
+- [ ] No application form, resume upload or candidate data storage in Lovable.
+- [ ] Winston Chat area is a labelled, nonfunctional placeholder; jobs can be found without AI.
+- [ ] Hiring process is marked illustrative and mentions accommodation support.
+- [ ] Light and dark mode pass contrast; 44px targets; visible focus; keyboard walkthrough works.
+- [ ] No secrets or private endpoints in frontend code.
 
 ## 9. How it fits the case
 
@@ -167,9 +155,9 @@ Start by building the design system tokens, header/footer, Home page and the dat
 | --- | --- |
 | Airline subsidiary confirmed; country and licence TBD | Neutral geography in mock data; regulatory notes say "to be confirmed" |
 | Crew readiness, qualification currency | Job detail shows licence/medical prerequisites; Early Careers shows readiness stages |
-| Shared group capabilities | "Group careers" family bridges Air, Cargo and Aerospace; one Talent Community |
+| Shared group capabilities | "Group careers" family bridges Air, Cargo and Aerospace |
 | Employing entity vs operational assignment | Each job shows "Employing entity" separately from location |
-| Autonomous Talent Acquisition (ATA2) | Talent Community, job alerts and the adapter are the candidate-facing touchpoints for later agentic sourcing and screening labs |
+| Autonomous Talent Acquisition (ATA2) | The career site, SmartRecruiters job source and the Winston Chat placeholder are the candidate-facing touchpoints for later agentic sourcing and screening labs |
 
 ## 10. Decisions to confirm
 
@@ -180,4 +168,4 @@ Start by building the design system tokens, header/footer, Home page and the dat
 
 ## 11. Companion preview
 
-A static design preview of the Home page (hero, runway cards, flight plan, featured roles, events, CTA) was built as a Claude design artifact to show the target look before running the Lovable prompt: https://claude.ai/artifact/NS4GHfvfdgMqs8Xa9vGK5C (private to the author until shared).
+A static design preview of the Home page (hero, demo job cards, icon tiles, teams, hiring process, Winston Chat placeholder) was built as a Claude design artifact to show the target look before running the Lovable prompt: https://claude.ai/artifact/NS4GHfvfdgMqs8Xa9vGK5C (private to the author until shared).
