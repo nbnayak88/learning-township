@@ -1,0 +1,25 @@
+
+.booking{--paper:var(--wash);--green:var(--accent);--mint:var(--wash);--lime:var(--blue);--shadow:hsl(215 48% 19% / .12);color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:16px;padding:clamp(12px,3vw,22px);margin:14px 0;scroll-margin-top:8rem}
+.booking h2,.booking h3,.booking h4{margin:.25rem 0}.booking .booking-links{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:12px 0}.booking .tier-link,.booking-jump{display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;font-weight:700}
+.booking-jump{background:var(--white);color:var(--accent);text-decoration:none}
+.booking .cabin{margin:14px 0;padding:12px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,var(--white),var(--paper));text-align:center}
+.booking .capacity{font-size:.84rem;font-weight:700;margin:.2rem 0 1rem}
+.booking .seat-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.booking .seat-category p{margin:4px 0 10px;font-size:.78rem}
+.booking .deck{max-width:22rem;margin:auto;border:1px solid var(--line);border-radius:48px 48px 20px 20px;padding:12px clamp(6px,2vw,20px) 16px;background:var(--white);box-shadow:0 8px 25px var(--shadow)}
+.booking .layout{display:grid;gap:9px}
+.booking .seat-row{display:grid;grid-template-columns:1fr 1fr minmax(18px,.42fr) 1fr 1fr;align-items:center;gap:5px}
+.booking .aisle{font-size:.76rem;font-weight:700}
+.booking .tier-silver{--seat-tint:hsl(220 24% 90%);--seat-edge:hsl(220 14% 44%)}
+.booking .tier-gold{--seat-tint:hsl(44 92% 79%);--seat-edge:hsl(38 76% 40%)}
+.booking .tier-diamond{--seat-tint:hsl(195 76% 88%);--seat-edge:hsl(199 57% 41%)}
+.booking .seat{display:grid;place-items:center;min-width:0;min-height:47px;border:1px solid var(--seat-edge);border-bottom:5px solid var(--ink);border-radius:10px 10px 7px 7px;background:linear-gradient(var(--white),var(--seat-tint));font-weight:700;font-size:.83rem;text-decoration:none;color:var(--ink);box-shadow:inset 3px 0 var(--seat-tint),inset -3px 0 var(--seat-tint),0 2px 4px var(--shadow)}
+.booking .seat:hover,.booking .seat:focus-visible,.booking .tier-link:hover{background:var(--seat-tint)}
+.booking .seat:focus-visible,.booking .tier-link:focus-visible,.booking-jump:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.booking .seat-comparison,.booking .seat-faq{margin-block:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.booking .comparison-scroll{overflow-x:auto}.booking table{width:100%;min-width:36rem;border-collapse:collapse;background:var(--white);font-size:.85rem;text-align:left}
+.booking th,.booking td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.booking thead th{background:var(--seat-tint,var(--mint))}
+.booking .seat-faq details{border-top:1px solid var(--line);padding-block:4px}.booking .seat-faq p{margin:0 0 8px}
+.sap-practice ol{padding-left:1.35rem}.sap-practice li{margin:.4rem 0}
+@media(max-width:760px){.booking .seat-categories{grid-template-columns:1fr;gap:18px}}
+@media print{.booking,.booking-jump{display:none!important}}
