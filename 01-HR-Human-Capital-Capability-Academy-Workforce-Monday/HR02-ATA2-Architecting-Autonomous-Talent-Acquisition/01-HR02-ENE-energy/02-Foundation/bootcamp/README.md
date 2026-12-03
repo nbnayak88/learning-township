@@ -11,6 +11,16 @@
 **Duration:** 4-6 weeks  
 **Township Occupancy:** Available
 
+## Interactive implementation lab
+
+**OmniVerse Energy — Architecting Autonomous Interview Scheduling**
+
+- [Open the interactive GitHub Pages lab](https://nbnayak88.github.io/learning-township/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR02-ATA2-Architecting-Autonomous-Talent-Acquisition/01-HR02-ENE-energy/02-Foundation/bootcamp/auto-interview-scheduling/)
+- [View the lab source](auto-interview-scheduling/index.html)
+- [Read the original Notion field notes](https://app.notion.com/p/42bce6de608980ab9874fadd2c652da7)
+
+Includes comparative modes, energy-industry personas and scenarios, recruiter coordination ROI calculator, role recommendations, permissions experiment, proposed configuration, ten test exercises, enterprise architecture and official learning references. This lab is a simulation and does not connect to a live SmartRecruiters tenant.
+
 ## Learning objective
 Master the core principles, APQC-aligned baseline processes and data contracts for talent acquisition: recruiting and onboarding. Applied via Bootcamp mode for Energy.
 
