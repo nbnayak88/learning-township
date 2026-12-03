@@ -301,6 +301,9 @@ main{padding-block:20px 28px}.hero,.booking{border:1px solid var(--line);border-
   <p><a href="#seat-map">Back to Seat Selection</a></p>
 </section>
 </section>
+<section class="hr08-program-panel" id="hr12-programs" aria-labelledby="hr12-program-title" hidden>
+<div class="hr08-program-heading"><h2 id="hr12-program-title">HR12 BootCamp | HR12 | Architecting Connected HR Enterprises</h2><a class="primary hr08-seat-cta" href="?module=HR12#seat-map">Choose Your HR12 Seat</a></div>
+<details class="hr08-program-list" open><summary>Program Checklists <small>5 programs</small></summary><ol><li><a href="./hr12/program1/"><span class="hr08-program-number">Program 1</span><span>Integration Center And File-Based Interfaces</span><span aria-hidden="true">→</span></a></li><li><a href="./hr12/program2/"><span class="hr08-program-number">Program 2</span><span>SuccessFactors APIs, Authentication And Data Contracts</span><span aria-hidden="true">→</span></a></li><li><a href="./hr12/program3/"><span class="hr08-program-number">Program 3</span><span>SAP Integration Suite And Cross-System Orchestration</span><span aria-hidden="true">→</span></a></li><li><a href="./hr12/program4/"><span class="hr08-program-number">Program 4</span><span>Identity, SSO And Provisioning</span><span aria-hidden="true">→</span></a></li><li><a href="./hr12/program5/"><span class="hr08-program-number">Program 5</span><span>Migration, Monitoring, Retry And Reconciliation</span><span aria-hidden="true">→</span></a></li></ol></details></section>
 <section class="hr08-cases" id="hr08-case-studies" aria-labelledby="hr08-case-title">
   <h3 id="hr08-case-title">HR08 · Architecting Workforce Time Operations</h3>
   <p>Explore 11 fictional case studies in workforce forecasting, scheduling and time operations. Choose a sector and see which decision you would make before publishing the schedule.</p>
@@ -345,6 +348,8 @@ function queueProgress() {
 }
 const trackLink = document.querySelector("#selected-track-link");
 function showCabins() {
+  const hr12Programs = document.querySelector('#hr12-programs');
+  hr12Programs.hidden = !['HR12', 'all'].includes(picker.value);
   trackLink.href = picker.value === "all" ? "#hr-track-pages" : "./" + picker.value.toLowerCase() + "/";
   trackLink.textContent = picker.value === "all" ? "Explore All HR Tracks" : "Open The " + picker.value + " Track Page";
   hr08Cases.hidden = !['HR08', 'all'].includes(picker.value);
