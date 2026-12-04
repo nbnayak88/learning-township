@@ -20,7 +20,9 @@ HR05 describes spreadsheet compensation, performance/pay disconnects, fragmented
 
 OmniSpace is fictional. Original detailed research remains outside this Origin Story. Existing OSP persona and master IDs are retained. This incident, dialogue, worker records and proposed controls are new educational additions. They do not describe an actual event, configured deployment or achieved result.
 
-Unresolved source conflict: HR02a stipulates 19,000 employees, 24 countries, Dubai/New York HQ, $185B AUM and 1,150 assets. Several other HR pages use 5,000+ employees and seven regions; the enterprise register OSP-Q01 says scale/HQ were not supplied in its earlier parent-only review. Neither profile is promoted to a reconciled enterprise fact. Source financial figures, dates, error rates, roadmaps and benefit claims remain unvalidated fictional assumptions or proposals. No US-HQ/Hyderabad historical variant is silently merged.
+Headcount decision (4 December 2026): OmniSpace uses 19,000 employees; the 5,000+ figure on other pages is superseded for headcount. The note below records the original source conflict; its other points remain open.
+
+Source conflict as first found: HR02a stipulates 19,000 employees, 24 countries, Dubai/New York HQ, $185B AUM and 1,150 assets. Several other HR pages use 5,000+ employees and seven regions; the enterprise register OSP-Q01 says scale/HQ were not supplied in its earlier parent-only review. Neither profile is promoted to a reconciled enterprise fact. Source financial figures, dates, error rates, roadmaps and benefit claims remain unvalidated fictional assumptions or proposals. No US-HQ/Hyderabad historical variant is silently merged.
 
 ## 3. Origins: the question survives the medium
 
