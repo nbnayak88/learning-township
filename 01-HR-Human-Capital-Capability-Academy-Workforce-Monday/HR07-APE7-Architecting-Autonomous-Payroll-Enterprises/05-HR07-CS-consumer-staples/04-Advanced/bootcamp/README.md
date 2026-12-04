@@ -22,3 +22,9 @@ Teach sector and domain architecture through business outcomes, capabilities, va
 
 ## Publication note
 This is a HUB catalog record, **not proof that a course is live or purchasable**. Township occupancy is not publication status. Allocated member names are intentionally excluded from the public repository for privacy.
+
+<!-- py-pack -->
+## SAP SuccessFactors Employee Central Payroll BootCamp
+
+- [Practice prompts for this level](payroll-employee-central-payroll/index.html)
+- [BootCamp home](../../bootcamp-payroll/index.html)
