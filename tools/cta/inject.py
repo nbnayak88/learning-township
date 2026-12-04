@@ -79,6 +79,66 @@ def inject(source):
     output = RE_BODY.sub(lambda m: COMPONENT+"\n"+m.group(0), source, count=1)
     return output, True
 
+WEBINAR_MARKER = "sla-fi-webinar-invite"
+FINANCE_ROUTE = re.compile(
+    r"^(?:fi(?:0[1-9]|1[0-2])?|fi12-bootcamps|03-fi-finance-capability-academy-finance-wednesday)$",
+    re.I,
+)
+WEBINAR = """<!-- sla-fi-webinar-invite:begin -->
+<style>
+#sla-fi-webinar-invite[hidden]{display:none!important}
+#sla-fi-webinar-invite{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) calc(var(--sla-bottom,0px) + max(14px,env(safe-area-inset-bottom))) auto;z-index:2147482999;width:min(340px,calc(100vw - 24px));margin:0;padding:15px 45px 15px 16px;border:1px solid #a7ce93;border-radius:16px;background:linear-gradient(128deg,#f5fdec,#e2f4d4 58%,#cee8c0);color:#193c25;box-shadow:0 10px 32px #21422c26;font:500 14px/1.45 system-ui,sans-serif;text-align:left}
+#sla-fi-webinar-invite p{margin:0 0 10px;color:#193c25;font:inherit}
+#sla-fi-webinar-invite strong{display:block;margin-bottom:3px}
+#sla-fi-webinar-invite a{display:inline-block;padding:7px 13px;border-radius:9px;background:#225632;color:#fff!important;text-decoration:none;font-weight:750}
+#sla-fi-webinar-invite button{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:#193c25;font-size:23px;line-height:1;cursor:pointer}
+#sla-fi-webinar-invite button:hover{background:#ffffff9c}
+#sla-fi-webinar-invite :is(a,button):focus-visible{outline:2px solid #225632;outline-offset:3px}
+@media print{#sla-fi-webinar-invite{display:none!important}}
+</style>
+<aside id="sla-fi-webinar-invite" aria-label="Finance webinar invitation" hidden>
+  <button type="button" aria-label="Dismiss webinar invitation">×</button>
+  <p><strong>Free live Finance webinar</strong>Architecting the Future of Finance in the AI Era</p>
+  <a href="https://finance.successlabsacademy.com/">Join Webinar</a>
+</aside>
+<script>
+(() => {
+  const invite = document.getElementById("sla-fi-webinar-invite");
+  const close = invite.querySelector("button");
+  const key = "sla-fi-webinar-invite-seen";
+  try { if (sessionStorage.getItem(key)) return; } catch {}
+  setTimeout(() => {
+    try {
+      if (sessionStorage.getItem(key)) return;
+      sessionStorage.setItem(key, "1");
+    } catch {}
+    invite.hidden = false;
+  }, 3500);
+  close.addEventListener("click", () => { invite.hidden = true; });
+  invite.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      event.stopPropagation();
+      invite.hidden = true;
+    }
+  });
+})();
+</script>
+<!-- sla-fi-webinar-invite:end -->"""
+RE_WEBINAR = re.compile(r"<!-- sla-fi-webinar-invite:begin -->.*?<!-- sla-fi-webinar-invite:end -->(?:\r?\n)?", re.S)
+RE_HTML_END = re.compile(r"</html\s*>", re.I)
+
+
+def inject_finance_webinar(source, relative_path):
+    source = RE_WEBINAR.sub("", source)
+    parts = relative_path.parts
+    root = parts[1] if len(parts) > 1 and parts[0].lower() == "docs" else parts[0]
+    if not FINANCE_ROUTE.fullmatch(root) or not RE_HTML.search(source):
+        return source
+    closing = RE_BODY.search(source) or RE_HTML_END.search(source)
+    offset = closing.start() if closing else len(source)
+    return source[:offset] + WEBINAR + "\n" + source[offset:]
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("site", type=Path)
@@ -92,14 +152,13 @@ def main():
     for path in files:
         original = path.read_text(encoding="utf-8")
         output, is_eligible = inject(original)
-        if not is_eligible:
-            continue
-        eligible += 1
+        output = inject_finance_webinar(output, path.relative_to(args.site))
+        eligible += int(is_eligible)
         if original != output:
             changed += 1
             if not args.check:
                 path.write_text(output, encoding="utf-8")
-        if output.count(f"<!-- {MARKER}:begin -->") != 1 or any(url not in output for url in (DIAMOND,GOLD,SILVER)):
+        if is_eligible and (output.count(f"<!-- {MARKER}:begin -->") != 1 or any(url not in output for url in (DIAMOND,GOLD,SILVER))):
             sys.exit(f"Invalid CTA in {path}")
     if args.check and changed:
         sys.exit(f"CTA not normalized in {changed} files")
