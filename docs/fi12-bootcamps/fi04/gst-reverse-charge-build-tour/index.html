@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Tour@SuccessLabs Product Tour Builder | FI04 GST Reverse Charge</title>
+<style>
+:root{color-scheme:light;--deep:#092f21;--leaf:#205834;--lime:#bbeb52;--ink:#173728;--muted:#466454;--line:#cbdacc}*{box-sizing:border-box}body{margin:0;background:#f0f5ea;color:var(--ink);font:16px/1.55 system-ui,sans-serif}header{background:linear-gradient(118deg,#092e21,#18522d 65%,#427823);color:white;padding:38px max(20px,calc((100% - 1140px)/2))}header small{color:#d5ff83;font-weight:750}h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:9px 0}h2,h3,p{margin:0 0 10px}.progress{width:100%;height:6px;border:0;appearance:none;display:block;background:#d9e6d4}.progress::-webkit-progress-bar{background:#d9e6d4}.progress::-webkit-progress-value{background:linear-gradient(90deg,#276931,#a7da33)}.progress::-moz-progress-bar{background:#589521}main{max-width:1180px;padding:20px;margin:auto}.grid{display:grid;gap:16px;grid-template-columns:228px minmax(0,1fr)}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin-bottom:15px}aside .card{position:sticky;top:calc(var(--sla-top,0px) + 16px)}button{font:inherit;font-weight:700;border:1px solid #64856d;background:white;color:var(--deep);border-radius:9px;cursor:pointer;padding:8px 12px}button:disabled{opacity:.45;cursor:default}button[aria-current=step],button.primary{background:linear-gradient(115deg,#c9f46a,#a7d946);border-color:#698c2e}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #288031;outline-offset:3px}nav button{width:100%;display:block;text-align:left;margin:7px 0}nav small{display:block;font-weight:500}.meta{color:var(--muted);font-weight:650;font-size:14px}.workbench{border:1px solid #b7d1be;border-radius:11px;overflow:hidden;margin:15px 0}.workbench h3{background:var(--deep);color:white;padding:11px 14px;font-size:15px;margin:0}.rows{padding:6px 14px;background:#f5faf1}.row{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.row:last-child{border:0}ol{padding-left:24px}li+li{margin-top:6px}.control{background:#eef8de;border-left:4px solid #72a32a;padding:10px 12px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.status{margin:10px 0 0;color:var(--muted)}a{color:#155738}dialog{color-scheme:light;background:#f6fce9;max-width:470px;padding:22px;border:1px solid var(--line);border-radius:15px;color:var(--ink)}dialog::backdrop{background:#092f216b}footer{font-size:14px}@media(max-width:750px){.grid{grid-template-columns:1fr}aside .card{position:static}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}nav button{margin:0}.card{padding:14px}}
+.elim5{margin:16px 0;border:1px solid #9ab955;background:linear-gradient(135deg,#effbd3,#f8fdea);border-radius:12px}
+.elim5 summary{cursor:pointer;padding:12px 15px;font-weight:800;color:#153b25}
+.elim5-body{padding:0 15px 14px}.elim5-body p{margin-bottom:10px}
+#complete h2,#complete p{color:#153b25}
+</style></head>
+<body>
+<header><small>Build Tour@SuccessLabs Product Tour Builder</small><h1>Configure GST Reverse Charge In SAP S/4HANA</h1><p>FI04 Digital Tax Enterprises · From Tax Design To Invoice Posting And Reconciliation</p></header>
+<progress class="progress" id="progress" value="1" max="1" aria-label="Tour reading position"></progress>
+<main class="grid"><aside><section class="card"><h2>Chapters</h2><nav id="chapters" aria-label="Tour chapters"></nav></section></aside>
+<div>
+<section class="card" aria-labelledby="title">
+<p class="meta" id="position"></p><h2 id="title" tabindex="-1"></h2><p id="scope"></p><p class="meta" id="system"></p>
+<div class="workbench"><h3>Illustrative Configuration Workbench</h3><div class="rows" id="fields"></div></div>
+<h3>Configuration Actions</h3><ol id="actions"></ol>
+<p class="control"><strong>Validation evidence</strong><br><span id="evidence"></span></p>
+<details class="elim5" id="elim5">
+<summary>ELIM5 · Explain Like I Am 5</summary>
+<div class="elim5-body"><h3 id="storyTitle"></h3><p id="story"></p><button type="button" id="readStory" hidden>Read Aloud</button></div>
+</details>
+<p id="source"></p>
+<div class="buttons"><button id="back" type="button">Previous</button><button id="next" class="primary" type="button">Next</button><button id="check" type="button" aria-pressed="false">Mark Evidence Reviewed</button><button id="reset" type="button">Restart</button></div>
+<p class="status" id="reviewed" role="status"></p>
+</section>
+<footer class="card"><p><strong>Lab scope.</strong> The primary build track assumes SAP S/4HANA India localization with the <strong>TAXINN</strong> procedure in an on-premise training client. Confirm available configuration and delivered content for your release before making changes. The fields and example values in this tour are illustrative. The tour runs locally in your browser.</p><p><a href="https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi04/gst-reverse-charge-simulator/">FI04 RCM calculator</a> · <a href="https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi04/gst-reverse-charge-process/">FI04 animated process walkthrough</a></p></footer>
+</div></main>
+<dialog id="complete" aria-labelledby="finish-heading"><h2 id="finish-heading">End Of Build Tour</h2><p id="finishStatus"></p><div class="buttons"><button id="closeFinish">Review Final Step</button><button id="restartFinish" class="primary">Restart Tour</button></div></dialog>
+<script>
+const refs = {
+ sap:['SAP Help · India Reverse Charge Mechanism','https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/240fcdcc71c640ea9aa9691500b34889/f26b35b3677147ca972f169085be2744.html'],
+ cloud:['SAP Help · India RCM Delivered Content','https://help.sap.com/docs/PRODUCT_ID/634261119fec4d58970471f2c4a9a740/487158bd29294ef58656a3f3895f40da.html'],
+ gst:['GST Portal · GSTR-3B','https://tutorial.gst.gov.in/userguide/returns/Create_and_Submit_GSTR3B.htm']
+};
+const steps = [
+['Design','Confirm The Edition And Procedure','Identify the configuration route before creating conditions.','SAP S/4HANA development client · FI Tax',{'Country localization':'India','Primary lab':'On-premise · TAXINN','Cloud comparison':'Delivered 0TXIN content'},
+ ['Confirm the release, edition, tax procedure, client, and change transport route.','Confirm the company code, receiving GST registration, and applicable business place or equivalent organizational setup.','If your edition uses delivered 0TXIN content, review its delivered RCM tax codes, conditions, and account mappings through the supported configuration tools. Follow the TAXINN steps only for the documented baseline.'],'Record the actual procedure and one target company code before proceeding.','cloud'],
+['Design','Approve The Tax Scenario','Separate the statutory decision from SAP configuration.','Manual tax design · approved tax matrix',{'Training supply':'Imported consulting service','Illustrative taxable value':'₹1,00,000','Illustrative rate and result':'18% · ₹18,000 IGST'},
+ ['Have Tax approve applicability, receiving GSTIN, place of supply, tax period logic and ITC treatment for each scenario.','Capture the statutory basis, effective dates and required documents in the design matrix.','Add negative coverage for a purchase outside RCM and a case with restricted ITC.'],'Signed scenario matrix with expected tax type, accounting and reporting outcomes.','sap'],
+['Tax Determination','Confirm The Access Sequence','The access sequence determines which condition records SAP can find.','SAP S/4HANA · condition configuration',{'SAP reference choices':'JGSI or MWST','Lookup design':'Use approved condition key combinations'},
+ ['Inspect the access sequence selected for your RCM condition types.','Confirm the condition-table key combinations against the approved tax matrix and available invoice attributes.','Record the intended lookup order and check that a normal purchase cannot match an RCM record by accident.'],'The approved RCM transaction matches an intended access, and the negative case does not.','sap'],
+['Tax Determination','Maintain RCM Condition Types','Configure the tax components required by the scenario.','SAP S/4HANA · OBQ1',{'IGST':'JIIR','CGST / SGST':'JICR / JISR','UTGST / Cess':'JIUR / JCIR'},
+ ['Inspect the relevant condition types in OBQ1 and reuse existing approved content where applicable.','Verify the access assignment and condition behavior for the selected components.','Design the non-deductible scenario separately. SAP documents customer-defined negative RCM condition types modeled on deductible conditions, with separate keys and accounts.'],'Save and document the condition settings used for the imported-service test.','sap'],
+['Tax Determination','Assign Conditions In TAXINN','Connect each RCM condition to the tax calculation procedure.','SAP S/4HANA · OBQ3',{'Procedure':'TAXINN','Example condition':'JIIR','Example accounting key':'JRI'},
+ ['Open the approved tax procedure and inspect its existing condition lines.','Review or add approved RCM lines, including their sequence, base and requirements per your design.','Associate the correct accounting key. Regression-test a forward-charge purchase before transport.'],'The RCM line appears once and calculates from the intended base.','sap'],
+['Accounting','Maintain Accounting Keys And G/L Mapping','Tie the tax component to an approved interim account.','SAP S/4HANA · OV34 and J_1IT030K_V',{'IGST':'JRI','CGST / SGST':'JRC / JRS','UTGST / Cess':'JRU / JCR','Interim G/L':'Use approved company chart-of-accounts mapping'},
+ ['Review the accounting keys SAP lists for the RCM conditions using OV34.','Maintain the separate RCM G/L mapping using J_1IT030K_V as documented for this scenario.','Check the chart of accounts and separate mappings for the approved non-deductible design.'],'Each configured component resolves to the intended account in the test FI document.','sap'],
+['Accounting','Classify The Condition Types','Maintain the India localization classification used by the RCM solution.','SAP S/4HANA · J_1IEXCDEFN',{'Classification scope':'Approved RCM conditions','Configuration object':'J_1IEXCDEFN'},
+ ['Inspect how the current system classifies the relevant condition types.','Maintain the RCM condition classification according to SAP documentation and the approved design.','Capture the configuration and check it alongside the reporting extract.'],'The condition classification is present and the invoice can be traced to the expected reporting population.','sap'],
+['Accounting','Maintain Effective-Dated Records','Provide the lookup key and rate the invoice will use.','SAP S/4HANA · FV11',{'Example condition':'JIIR','Example rate':'18% IGST','Validity':'Approved effective dates'},
+ ['Maintain the applicable condition records in FV11 using the configured key combination.','Check validity dates, correct rate units and absence of unintended overlaps.','Run condition analysis on a matching test invoice, then change the relevant input to confirm the negative case.'],'Capture the selected condition record, validity dates and resulting tax amount.','sap'],
+['Invoice And Close','Post The Test Invoice','Prove the link between purchasing, AP and the FI journal.','SAP S/4HANA · MM Invoice Verification or FI-AP',{'Test route':'PO invoice or approved non-PO path','Vendor base':'₹1,00,000 in this example','Expected RCM':'₹18,000 IGST to mapped interim G/L'},
+ ['For a PO scenario use the approved invoice-verification path and reference the receipt or service entry. For a non-PO scenario use the approved FI-AP posting path.','Enter the approved tax treatment and simulate the document. Inspect the tax calculation and balanced journal before posting in the test client.','Post and record invoice, FI document, GSTIN, tax period and relevant statutory document references.'],'Document trace ties the supplier amount, tax base, RCM condition and interim G/L amount together.','sap'],
+['Invoice And Close','Validate Reporting And Cash Discharge','Reconcile the posted transactions to the GST return and payment evidence.','SAP reporting / DRC or equivalent · GST portal',{'RCM liability':'GSTR-3B Table 3.1(d)','Eligible ITC on services imports':'Table 4(A)(2)','Other eligible RCM ITC':'Table 4(A)(3)'},
+ ['Reconcile the GSTIN-wise RCM population to invoice and G/L totals. Validate mapping to the reporting tool and return.','Trace the approved cash-ledger discharge and link the filing evidence.','Check eligibility and documentation before mapping credit to the corresponding field and reporting period.'],'The test pack reconciles the liability, discharge evidence, eligible ITC and pending or ineligible amounts.','gst'],
+['Invoice And Close','Complete Regression And Transport','Verify the design across the scenarios the business actually uses.','SAP S/4HANA QA · FI, AP, MM and Tax approval',{'Positive tests':'Import of services and domestic RCM','Exception tests':'Outside RCM, restricted ITC, reversal','Release evidence':'Configuration transport and signed reconciliation'},
+ ['Replay positive and negative cases and verify condition determination, G/L posting and reporting.','Test effective-date boundaries and reversals in QA. Record defects and retest after corrections.','Get Tax, AP and Finance Close sign-off and promote configuration through the approved transport path.'],'Evidence includes test inputs, SAP document references, actual results and approver sign-off.','sap']
+];
+const stories=[
+ ['Choose The Right Rulebook','Maya runs a school fair. Before counting any coins, she checks which rulebook her school uses. Another school has a different book. In SAP, the first step is the same. Check which version and tax procedure your system uses before following the setup steps.'],
+ ['Who Pays The Fair Fee?','Maya buys a drawing lesson from a teacher overseas. The fair’s rulebook says the buyer handles the fee for this kind of purchase. Maya writes down who pays, which fair stall the purchase belongs to, and how much to calculate. That is what the Tax team confirms before SAP is configured.'],
+ ['Find The Right Drawer','Maya sorts fee cards into labeled drawers. Her helper checks the labels in a set order until they find the card that matches the purchase. An SAP access sequence tells the system which drawers to check and in what order.'],
+ ['Choose The Right Fee Label','Maya has separate stickers for different kinds of fees. She puts only the matching sticker on each receipt. In SAP, the condition type is that sticker. For this example Maya chooses the IGST reverse-charge sticker, called JIIR.'],
+ ['Put The Sticker In The Recipe','Maya’s helper uses a recipe to count the fee. First find the amount for the lesson, then use the matching sticker to calculate the fee. TAXINN is SAP’s recipe. It needs the right condition in the right place so SAP calculates the fee once from the right amount.'],
+ ['Send The Coins To The Right Box','Maya keeps money for lessons apart from money set aside for fees. The fee sticker points to the right labeled box. SAP uses an accounting key and a G/L mapping to do this, so the fee lands in the correct account.'],
+ ['Mark The Fee For The Report','At the end of the day, Maya looks for a special mark that tells her which receipts belong in the fair’s fee report. The India localization classification fills that role in SAP. It identifies how the condition should be treated by the localization process.'],
+ ['Use The Card That Is Valid Today','Maya’s fee card says it works only during the school fair. She checks today’s date before using the amount printed on it. SAP does the same with condition records. It checks which key matches and which record is valid that day.'],
+ ['Try One Receipt First','Maya buys a pretend lesson in her practice fair. She checks what she owes the teacher and what she owes for the fee. Then she saves the practice receipt and checks both entries. SAP teams simulate the invoice and review the tax and the accounting lines before test posting.'],
+ ['Pay The Fee And Keep The Proof','Maya moves the fee coins to the fair office and keeps the receipt. She compares it with her fee notebook, then checks whether she can use any of that fee as credit. In real work, Finance checks the SAP register against the GST cash ledger and return before recording eligible credit.'],
+ ['Test The Other Stalls Too','Before the fair opens, Maya tries several purchases. One has the fee, another does not, and one has to be undone. Her helpers check each answer and sign off. SAP teams do the same in QA before moving the approved configuration forward.']
+];
+const el=id=>document.getElementById(id);
+const progress=el('progress'), complete=el('complete');
+let index=0;
+let narration=null;
+const canSpeak='speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const readButton=el('readStory');
+readButton.hidden=!canSpeak;
+function stopStory(){
+ if(!narration)return;
+ narration=null;
+ window.speechSynthesis.cancel();
+ readButton.textContent='Read Aloud';
+}
+readButton.onclick=()=>{
+ if(!canSpeak)return;
+ if(narration){stopStory();return;}
+ const utterance=new SpeechSynthesisUtterance(el('story').textContent);
+ utterance.lang='en-IN';
+ narration=utterance;
+ utterance.onend=utterance.onerror=()=>{
+  if(narration===utterance){narration=null;readButton.textContent='Read Aloud';}
+ };
+ readButton.textContent='Stop Reading';
+ window.speechSynthesis.speak(utterance);
+};
+el('elim5').addEventListener('toggle',()=>{if(!el('elim5').open)stopStory();});
+window.addEventListener('pagehide',stopStory);
+const seen=new Set();
+const groups=[...new Set(steps.map(s=>s[0]))];
+const jumps=groups.map(name=>{
+ const first=steps.findIndex(s=>s[0]===name);
+ const button=document.createElement('button');
+ button.type='button';button.textContent=name;
+ button.addEventListener('click',()=>{index=first;render(true);});
+ el('chapters').append(button);return button;
+});
+function row(name,value){
+ const item=document.createElement('div');item.className='row';
+ const term=document.createElement('strong');term.textContent=name;
+ const desc=document.createElement('span');desc.textContent=value;
+ item.append(term,desc);return item;
+}
+function render(focus=false){
+ const [chapter,title,scope,system,fields,actions,evidence,ref]=steps[index];
+ if(el('story').textContent!==stories[index][1])stopStory();
+ [el('storyTitle').textContent,el('story').textContent]=stories[index];
+ el('position').textContent=chapter+' · Step '+(index+1)+' of '+steps.length;
+ el('title').textContent=title;
+ el('scope').textContent=scope;
+ el('system').textContent=system;
+ progress.max=steps.length;progress.value=index+1;
+ el('fields').replaceChildren(...Object.entries(fields).map(([k,v])=>row(k,v)));
+ el('actions').replaceChildren(...actions.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
+ el('evidence').textContent=evidence;
+ const a=document.createElement('a');[a.textContent,a.href]=refs[ref];el('source').replaceChildren(a);
+ jumps.forEach((button,i)=>{if(groups[i]===chapter)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');});
+ el('back').disabled=index===0;
+ el('next').textContent=index===steps.length-1?'Finish Tour':'Next';
+ el('check').setAttribute('aria-pressed',String(seen.has(index)));
+ el('check').textContent=seen.has(index)?'Evidence Reviewed ✓':'Mark Evidence Reviewed';
+ el('reviewed').textContent=seen.size+' of '+steps.length+' evidence checks marked reviewed';
+ if(focus)el('title').focus();
+}
+function reset(){if(complete.open)complete.close();index=0;seen.clear();render(true);}
+el('back').onclick=()=>{if(index>0){index--;render(true);}};
+el('next').onclick=()=>{if(index<steps.length-1){index++;render(true);}else{stopStory();el('finishStatus').textContent=seen.size+' of '+steps.length+' evidence checks marked reviewed. Use the calculator and process walkthrough to apply the configuration to the sample case.';complete.showModal();}};
+el('check').onclick=()=>{if(seen.has(index))seen.delete(index);else seen.add(index);render();};
+el('reset').onclick=el('restartFinish').onclick=reset;
+el('closeFinish').onclick=()=>complete.close();
+complete.addEventListener('close',()=>el('next').focus());
+render();
+</script><!-- sla-membership-cta-v2:begin -->
+<style id="sla-membership-cta-styles">
+.sla-membership-cta{box-sizing:border-box;position:relative;margin:28px auto 20px;max-width:1200px;padding:18px 22px;background:linear-gradient(115deg,#e8ffd4 0%,#d7f7c6 42%,#f4ffed 100%);color:#173d20;border:1px solid #acd992;border-radius:18px;box-shadow:0 10px 28px rgba(37,91,36,.09);font:500 14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;clear:both}
+.sla-membership-cta *{box-sizing:border-box}
+.sla-membership-cta .sla-membership-eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#3f772e}
+.sla-membership-cta h2{color:#173d20;font-size:clamp(19px,2.6vw,27px);font-weight:800;line-height:1.3;margin:5px 0 6px}
+.sla-membership-cta p{margin:0 0 14px;color:#365340;font-size:14px}
+.sla-membership-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sla-membership-options a{display:flex;min-height:52px;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid #96cb7d;border-radius:11px;background:#fff;color:#194b28!important;font-size:13px;font-weight:750;text-decoration:none!important;line-height:1.3;transition:transform .18s ease,box-shadow .18s ease}
+.sla-membership-options a:hover{transform:translateY(-2px);box-shadow:0 5px 12px rgba(29,86,30,.14);background:#f8fff4}
+.sla-membership-options a:focus-visible{outline:3px solid #17652d;outline-offset:3px}
+.sla-membership-options a[data-tier="diamond"]{background:#205c2a;color:#fff!important;border-color:#205c2a}
+.sla-membership-options a[data-tier="diamond"]:hover{background:#164b21}
+.sla-membership-options a span:last-child{flex:none;font-size:18px}
+@media(max-width:680px){.sla-membership-cta{margin:16px 12px;padding:16px}.sla-membership-options{grid-template-columns:1fr}.sla-membership-options a{min-height:48px}}
+@media(prefers-reduced-motion:reduce){.sla-membership-options a{transition:none}.sla-membership-options a:hover{transform:none}}
+</style><style>
+.sla-cta-bar{position:fixed!important;left:0!important;right:0!important;z-index:2147483000;box-sizing:border-box;background:linear-gradient(110deg,#e8ffd4,#d7f7c6,#f4ffed);color:#173d20;padding:6px 12px;border:1px solid #acd992;font:600 13px/1.3 system-ui,sans-serif;display:flex;align-items:center;gap:8px;justify-content:center}
+.sla-cta-top{top:0}.sla-cta-bottom{bottom:0}.sla-cta-bar .sla-membership-options{flex:1;max-width:1100px}.sla-cta-bar .sla-membership-options a{min-height:34px;padding:6px 10px;font-size:12px}
+.sla-cta-brand{font-weight:800;white-space:nowrap}
+html{scroll-padding-top:var(--sla-top,48px);scroll-padding-bottom:var(--sla-bottom,48px)}
+@media(max-width:680px){.sla-cta-bar{display:block;padding:4px 6px}.sla-cta-brand{display:none}.sla-cta-bar .sla-membership-options{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.sla-cta-bar .sla-membership-options a{font-size:10px;padding:5px;min-height:36px}.sla-cta-bar .sla-membership-options a span:last-child{display:none}}
+@media print{.sla-cta-bar{display:none!important}}
+</style>
+<div class="sla-cta-bar sla-cta-top" role="region" aria-label="Certification header"><span class="sla-cta-brand">SuccessLabs Academy</span><nav class="sla-membership-options" aria-label="SuccessLabs membership and certification pathways">
+    <a data-tier="diamond" href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" target="_blank" rel="noopener noreferrer"><span>Join Diamond Certification</span><span aria-hidden="true">↗</span></a>
+    <a data-tier="gold" href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" target="_blank" rel="noopener noreferrer"><span>Join Gold Certification</span><span aria-hidden="true">↗</span></a>
+    <a data-tier="silver" href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" target="_blank" rel="noopener noreferrer"><span>Join Silver Membership</span><span aria-hidden="true">↗</span></a>
+  </nav></div>
+<div class="sla-cta-bar sla-cta-bottom" role="region" aria-label="Certification footer"><span class="sla-cta-brand">Turn Learning into Career Mastery</span><nav class="sla-membership-options" aria-label="SuccessLabs membership and certification pathways">
+    <a data-tier="diamond" href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" target="_blank" rel="noopener noreferrer"><span>Join Diamond Certification</span><span aria-hidden="true">↗</span></a>
+    <a data-tier="gold" href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" target="_blank" rel="noopener noreferrer"><span>Join Gold Certification</span><span aria-hidden="true">↗</span></a>
+    <a data-tier="silver" href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" target="_blank" rel="noopener noreferrer"><span>Join Silver Membership</span><span aria-hidden="true">↗</span></a>
+  </nav></div>
+<script>
+(()=>{const b=document.body,t=document.querySelector('.sla-cta-top'),f=document.querySelector('.sla-cta-bottom');const s=getComputedStyle(b),pt=parseFloat(s.paddingTop)||0,pb=parseFloat(s.paddingBottom)||0;function fit(){const a=t.offsetHeight,z=f.offsetHeight;b.style.paddingTop=(pt+a)+'px';b.style.paddingBottom=(pb+z)+'px';document.documentElement.style.setProperty('--sla-top',a+'px');document.documentElement.style.setProperty('--sla-bottom',z+'px')}fit();if(window.ResizeObserver){const o=new ResizeObserver(fit);o.observe(t);o.observe(f)}else window.addEventListener('resize',fit)})();
+</script>
+<!-- sla-membership-cta-v2:end -->
+<!-- sla-fi-webinar-invite:begin -->
+<style>
+#sla-fi-webinar-invite[hidden],#sla-fi-webinar-invite [hidden]{display:none!important}
+#sla-fi-webinar-invite{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) calc(var(--sla-bottom,0px) + max(14px,env(safe-area-inset-bottom))) auto;z-index:2147482999;width:min(340px,calc(100vw - 24px));margin:0;padding:8px 12px 14px;border:1px solid #a7ce93;border-radius:16px;background:linear-gradient(128deg,#f5fdec,#e2f4d4 58%,#cee8c0);color:#193c25;box-shadow:0 10px 32px #21422c26;font:500 14px/1.45 system-ui,sans-serif;text-align:left}
+#sla-fi-webinar-invite p{margin:0 0 10px;color:#193c25;font:inherit}
+#sla-fi-webinar-invite strong{display:block;margin-bottom:3px}
+#sla-fi-webinar-invite a{display:inline-block;padding:7px 13px;border-radius:9px;background:#225632;color:#fff!important;text-decoration:none;font-weight:750}
+#sla-fi-webinar-invite[data-side="left"]{right:auto;left:max(12px,env(safe-area-inset-left))}
+#sla-fi-webinar-invite[data-collapsed="true"]{width:auto;padding:6px 8px}
+#sla-fi-webinar-invite .sla-fi-webinar-controls{display:flex;justify-content:flex-end;gap:4px}
+#sla-fi-webinar-invite button{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px;border:0;border-radius:8px;background:transparent;color:#193c25;font:700 12px/1.2 system-ui,sans-serif;cursor:pointer}
+#sla-fi-webinar-invite[data-collapsed="true"] .sla-fi-webinar-controls{justify-content:flex-start}
+#sla-fi-webinar-invite button:hover{background:#ffffff9c}
+#sla-fi-webinar-invite :is(a,button):focus-visible{outline:2px solid #225632;outline-offset:3px}
+@media print{#sla-fi-webinar-invite{display:none!important}}
+</style>
+<aside id="sla-fi-webinar-invite" aria-label="Finance webinar invitation" hidden>
+  <div class="sla-fi-webinar-controls">
+    <button type="button" data-action="side">Move left</button>
+    <button type="button" data-action="toggle" aria-controls="sla-fi-webinar-content" aria-expanded="true">Minimize</button>
+  </div>
+  <div id="sla-fi-webinar-content">
+    <p><strong>Free live Finance webinar</strong>Architecting the Future of Finance in the AI Era</p>
+    <a href="https://finance.successlabsacademy.com/">Join Webinar</a>
+  </div>
+</aside>
+<script>
+(() => {
+  const invite = document.getElementById("sla-fi-webinar-invite");
+  const content = document.getElementById("sla-fi-webinar-content");
+  const side = invite.querySelector('[data-action="side"]');
+  const toggle = invite.querySelector('[data-action="toggle"]');
+  const key = "sla-fi-webinar-position";
+  let position = "right";
+  try { if (localStorage.getItem(key) === "left") position = "left"; } catch {}
+  function place() {
+    invite.dataset.side = position;
+    side.textContent = position === "right" ? "Move left" : "Move right";
+  }
+  function expand(open) {
+    content.hidden = !open;
+    invite.dataset.collapsed = String(!open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "Minimize" : "Join Webinar";
+  }
+  place();
+  side.addEventListener("click", () => {
+    position = position === "right" ? "left" : "right";
+    place();
+    try { localStorage.setItem(key, position); } catch {}
+  });
+  toggle.addEventListener("click", () => { expand(content.hidden); });
+  invite.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !content.hidden) {
+      event.stopPropagation();
+      expand(false);
+      toggle.focus();
+    }
+  });
+  setTimeout(() => { invite.hidden = false; }, 3000);
+})();
+</script>
+<!-- sla-fi-webinar-invite:end -->
+</body></html>
