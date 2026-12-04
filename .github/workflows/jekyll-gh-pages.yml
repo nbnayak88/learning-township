@@ -62,6 +62,9 @@ jobs:
         run: |
           test -s _site/thr81-checklist/index.html
           test -s _site/qualtrics-ex-demo/index.html
+          grep -q 'Enterprise Domains' _site/index.html
+          grep -q 'id="lead-project-management"' _site/hr10/index.html
+          test -s _site/hr10/lead-project-management/qualtrics-sap-activate/index.html
           test -s _site/superlabs/learn/index.html
           test -s _site/superlabs/index.html
           test -s _site/docs/superlabs/index.html
