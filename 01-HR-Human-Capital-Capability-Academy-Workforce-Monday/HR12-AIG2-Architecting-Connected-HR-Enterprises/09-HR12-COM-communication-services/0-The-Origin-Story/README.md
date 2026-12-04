@@ -12,3 +12,9 @@ The authoritative HUB CSV contains Levels 1–5 only. No Level 0 LMS/Pathway ID 
 
 
 [Open the 120-minute Origin Story](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR12-AIG2-Architecting-Connected-HR-Enterprises/09-HR12-COM-communication-services/0-The-Origin-Story/sprint/communication-services-hr12-origin-evolution-sprint.md). [All GICS09 companions](https://github.com/nbnayak88/learning-township/blob/main/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/communication-services-origin-stories.md).
+
+<!-- ic-pack -->
+## Applied SAP Integration Suite for SAP SuccessFactors
+
+- [Practice prompts for this level](sprint/integration-suite-successfactors/index.html)
+- [BootCamp home](../bootcamp-integration-suite-successfactors/index.html)
