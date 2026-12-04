@@ -35,3 +35,9 @@ Fictional Communication Services capstone: **7 surveys and 157 source-derived qu
 - [Fictional enterprise business case](omni-esports-holdings-business-case.md)
 
 Proposed configuration patterns are not tenant-validated. No real client information is published.
+
+<!-- dx-pack -->
+## SAP SuccessFactors Work Zone BootCamp
+
+- [Practice prompts for this level](work-zone-successfactors/index.html)
+- [BootCamp home](../../bootcamp-experience/index.html)

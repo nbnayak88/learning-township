@@ -22,3 +22,9 @@ Teach sector and domain architecture through business outcomes, capabilities, va
 
 ## Publication note
 This is a HUB catalog record, **not proof that a course is live or purchasable**. Township occupancy is not publication status. Allocated member names are intentionally excluded from the public repository for privacy.
+
+<!-- dx-pack -->
+## SAP SuccessFactors Work Zone BootCamp
+
+- [Practice prompts for this level](work-zone-successfactors/index.html)
+- [BootCamp home](../../bootcamp-experience/index.html)
