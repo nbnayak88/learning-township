@@ -86,41 +86,64 @@ FINANCE_ROUTE = re.compile(
 )
 WEBINAR = """<!-- sla-fi-webinar-invite:begin -->
 <style>
-#sla-fi-webinar-invite[hidden]{display:none!important}
-#sla-fi-webinar-invite{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) calc(var(--sla-bottom,0px) + max(14px,env(safe-area-inset-bottom))) auto;z-index:2147482999;width:min(340px,calc(100vw - 24px));margin:0;padding:15px 45px 15px 16px;border:1px solid #a7ce93;border-radius:16px;background:linear-gradient(128deg,#f5fdec,#e2f4d4 58%,#cee8c0);color:#193c25;box-shadow:0 10px 32px #21422c26;font:500 14px/1.45 system-ui,sans-serif;text-align:left}
+#sla-fi-webinar-invite[hidden],#sla-fi-webinar-invite [hidden]{display:none!important}
+#sla-fi-webinar-invite{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) calc(var(--sla-bottom,0px) + max(14px,env(safe-area-inset-bottom))) auto;z-index:2147482999;width:min(340px,calc(100vw - 24px));margin:0;padding:8px 12px 14px;border:1px solid #a7ce93;border-radius:16px;background:linear-gradient(128deg,#f5fdec,#e2f4d4 58%,#cee8c0);color:#193c25;box-shadow:0 10px 32px #21422c26;font:500 14px/1.45 system-ui,sans-serif;text-align:left}
 #sla-fi-webinar-invite p{margin:0 0 10px;color:#193c25;font:inherit}
 #sla-fi-webinar-invite strong{display:block;margin-bottom:3px}
 #sla-fi-webinar-invite a{display:inline-block;padding:7px 13px;border-radius:9px;background:#225632;color:#fff!important;text-decoration:none;font-weight:750}
-#sla-fi-webinar-invite button{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:#193c25;font-size:23px;line-height:1;cursor:pointer}
+#sla-fi-webinar-invite[data-side="left"]{right:auto;left:max(12px,env(safe-area-inset-left))}
+#sla-fi-webinar-invite[data-collapsed="true"]{width:auto;padding:6px 8px}
+#sla-fi-webinar-invite .sla-fi-webinar-controls{display:flex;justify-content:flex-end;gap:4px}
+#sla-fi-webinar-invite button{display:inline-flex;align-items:center;min-height:32px;padding:4px 8px;border:0;border-radius:8px;background:transparent;color:#193c25;font:700 12px/1.2 system-ui,sans-serif;cursor:pointer}
+#sla-fi-webinar-invite[data-collapsed="true"] .sla-fi-webinar-controls{justify-content:flex-start}
 #sla-fi-webinar-invite button:hover{background:#ffffff9c}
 #sla-fi-webinar-invite :is(a,button):focus-visible{outline:2px solid #225632;outline-offset:3px}
 @media print{#sla-fi-webinar-invite{display:none!important}}
 </style>
 <aside id="sla-fi-webinar-invite" aria-label="Finance webinar invitation" hidden>
-  <button type="button" aria-label="Dismiss webinar invitation">×</button>
-  <p><strong>Free live Finance webinar</strong>Architecting the Future of Finance in the AI Era</p>
-  <a href="https://finance.successlabsacademy.com/">Join Webinar</a>
+  <div class="sla-fi-webinar-controls">
+    <button type="button" data-action="side">Move left</button>
+    <button type="button" data-action="toggle" aria-controls="sla-fi-webinar-content" aria-expanded="true">Minimize</button>
+  </div>
+  <div id="sla-fi-webinar-content">
+    <p><strong>Free live Finance webinar</strong>Architecting the Future of Finance in the AI Era</p>
+    <a href="https://finance.successlabsacademy.com/">Join Webinar</a>
+  </div>
 </aside>
 <script>
 (() => {
   const invite = document.getElementById("sla-fi-webinar-invite");
-  const close = invite.querySelector("button");
-  const key = "sla-fi-webinar-invite-seen";
-  try { if (sessionStorage.getItem(key)) return; } catch {}
-  setTimeout(() => {
-    try {
-      if (sessionStorage.getItem(key)) return;
-      sessionStorage.setItem(key, "1");
-    } catch {}
-    invite.hidden = false;
-  }, 3500);
-  close.addEventListener("click", () => { invite.hidden = true; });
+  const content = document.getElementById("sla-fi-webinar-content");
+  const side = invite.querySelector('[data-action="side"]');
+  const toggle = invite.querySelector('[data-action="toggle"]');
+  const key = "sla-fi-webinar-position";
+  let position = "right";
+  try { if (localStorage.getItem(key) === "left") position = "left"; } catch {}
+  function place() {
+    invite.dataset.side = position;
+    side.textContent = position === "right" ? "Move left" : "Move right";
+  }
+  function expand(open) {
+    content.hidden = !open;
+    invite.dataset.collapsed = String(!open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.textContent = open ? "Minimize" : "Join Webinar";
+  }
+  place();
+  side.addEventListener("click", () => {
+    position = position === "right" ? "left" : "right";
+    place();
+    try { localStorage.setItem(key, position); } catch {}
+  });
+  toggle.addEventListener("click", () => { expand(content.hidden); });
   invite.addEventListener("keydown", event => {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && !content.hidden) {
       event.stopPropagation();
-      invite.hidden = true;
+      expand(false);
+      toggle.focus();
     }
   });
+  setTimeout(() => { invite.hidden = false; }, 3000);
 })();
 </script>
 <!-- sla-fi-webinar-invite:end -->"""

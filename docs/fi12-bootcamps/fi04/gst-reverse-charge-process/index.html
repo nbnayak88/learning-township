@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FI04 | GST Reverse Charge Process</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4ed;color:#15362a;font:16px/1.5 system-ui,sans-serif}header{background:#153d30;color:white;padding:26px max(20px,calc((100% - 1300px)/2))}header small{color:#d8f889;font-weight:700}h1{margin:4px 0;font-size:clamp(25px,4vw,42px)}h2{margin:0 0 10px;font-size:21px}p{margin:5px 0 12px}main{max-width:1340px;margin:auto;padding:20px}.card{background:white;border:1px solid #ccdcce;border-radius:15px;padding:16px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:15px;align-items:start}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:15px}select,button{font:inherit;background:white;color:inherit;border:1px solid #547563;border-radius:7px;padding:6px 10px}button{cursor:pointer}#play{background:#d8f889;font-weight:700}button:disabled{opacity:.5;cursor:default}.drawing{overflow:auto;padding:0}svg{width:100%;min-width:1080px;display:block}aside{position:sticky;top:12px}dt{font-size:13px;font-weight:700;margin-top:10px;color:#426451}dd{margin:0}a{color:#15563a}.node rect,.node circle,.node polygon{fill:#fff;stroke:#39624d;stroke-width:2}.node.end circle{stroke-width:4}.node.active rect,.node.active circle,.node.active polygon{fill:#d8f889;stroke:#143a2c;stroke-width:3}.node text{fill:#15362a;font-weight:650;font-size:12px;pointer-events:none}.edge{fill:none;stroke:#547563;stroke-width:1.6;marker-end:url(#arrow)}.edge.active{stroke:#39720f;stroke-width:3}.edgeLabel{font-size:11px;fill:#244835;paint-order:stroke;stroke:#fff;stroke-width:4px}.laneTitle{font-size:13px;font-weight:750;fill:#fff}.laneModule{font-size:10.5px;fill:#d8f889}#packet{fill:#95d32c;stroke:#143a2c;stroke-width:2;pointer-events:none}.legend{font-size:13px}.map{margin-top:15px}th,td{text-align:left;padding:7px;border-bottom:1px solid #dae4dc}table{border-collapse:collapse;width:100%}@media(max-width:950px){.layout{grid-template-columns:1fr}aside{position:static;grid-row:1}}
+</style>
+<header><small>SUCCESSLABS ACADEMY · FI04 / ATX4</small><h1>GST Reverse Charge | BPMN Walkthrough</h1><p>Follow a purchase across its business owners, SAP S/4HANA modules, and GST reporting.</p></header>
+<main>
+<div class="card controls">
+<label for="scenario">Case</label>
+<select id="scenario"><option value="import">Import of services · eligible ITC</option><option value="domestic">Domestic RCM · partial ITC</option><option value="excluded">Outside RCM</option><option value="review">Missing facts resolved before decision</option><option value="pending">RCM paid · ITC evidence pending</option></select>
+<button id="previous" type="button">Previous</button><button id="play" type="button">Play handoffs</button><button id="next" type="button">Next</button><button id="restart" type="button">Reset</button>
+<label for="speed">Pace</label><select id="speed"><option value="2200">Normal</option><option value="3900">Slow</option><option value="1150">Fast</option></select>
+</div>
+<div class="layout">
+<div class="card drawing"><svg id="chart" viewBox="0 0 1350 650" role="img" aria-label="BPMN collaboration within one enterprise pool, with five persona lanes" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#547563"/></marker></defs></svg></div>
+<aside class="card" aria-live="polite"><h2 id="stage"></h2><p id="step"></p><dl><dt>Persona</dt><dd id="owner"></dd><dt>Where the work happens</dt><dd id="system"></dd><dt>Data received</dt><dd id="incoming"></dd><dt>Data produced</dt><dd id="outgoing"></dd><dt>Control or decision</dt><dd id="control"></dd></dl><p id="case" class="legend"></p></aside>
+</div>
+<section class="card map"><h2>How to read the model</h2><p>Rounded boxes are tasks. Circles are start and end events. Diamonds are exclusive gateways. Five horizontal lanes are stacked from buyer at the top to financial controller at the bottom. Solid arrows show sequence. During playback, the moving token marks the active handoff and the detail panel identifies its data.</p><p>The GST portal appears in the handoff details as an external endpoint. SAP Document and Reporting Compliance is an optional integration point, depending on your edition and deployment. Return values, rates, and scenarios are illustrative.</p><p><a href="https://nbnayak88.github.io/learning-township/fi12-bootcamps/fi04/gst-reverse-charge-simulator/">Run the companion FI04 calculator</a></p></section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const lanes = [
+ ['Buyer / Receiver','MM Purchasing and Receiving'],
+ ['Indirect Tax Analyst','FI Tax / India localization'],
+ ['AP Specialist','MM Invoice Verification / FI-AP'],
+ ['Treasury and Tax','FI Bank / GST portal'],
+ ['Financial Controller','FI-GL / Financial Close']
+];
+const nodes = {
+ start:[0,77,'Purchase event','Buyer / Requester','Purchase need or direct invoice','Purchase intake','Capture the receiving legal entity.','event'],
+ buy:[0,140,'Capture purchase|and receipt','Buyer / Receiver · MM','Business Partner, purchase request, contract','PO and goods receipt or service entry sheet. Non-PO cases use invoice intake and acceptance evidence.','Capture supplier location, receiving GSTIN, classification and supply evidence.'],
+ tax:[1,199,'Determine GST|treatment','Indirect Tax Analyst · FI tax','PO or invoice facts, receipt date, payment events, tax rules','Validated facts and approved classification, GSTIN, tax code and reporting period','Apply the effective-dated rule and determine statutory tax period.'],
+ gateway:[1,265,'RCM applies?','Indirect Tax Analyst · FI tax','Classification decision','Yes → RCM posting. No → standard AP.','Supplier registration status is one input to the decision.','gateway'],
+ review:[0,320,'Confirm missing|purchase facts','Requester and Receiver','Missing service acceptance or classification evidence','Confirmed service receipt and supporting attachment','Requester verifies the evidence and returns the case to Indirect Tax for a decision.'],
+ normal:[2,320,'Route to standard|invoice processing','AP Specialist · MM-IV / FI-AP','Approved outside-RCM decision and supplier invoice','Standard supplier invoice workflow and decision evidence','Use the approved forward-charge or other applicable treatment.'],
+ post:[2,416,'Post supplier invoice|and RCM entries','AP Specialist · MM-IV / FI-AP','Approved tax code, supplier invoice, receipt, applicable statutory documents','Supplier open item and linked FI journal with RCM G/L lines','Match PO, receipt and invoice on the PO route. Link self-invoice and payment voucher where applicable.'],
+ report:[1,485,'Reconcile RCM|register for filing','Indirect Tax Analyst · FI tax / reporting','FI journal, tax amounts, GSTIN, invoice records and exceptions','Approved GSTIN-wise RCM liability in GSTR-3B 3.1(d)','Check completeness against SAP and reconcile supplier-reported items where applicable.'],
+ pay:[3,555,'Discharge tax|and file return','Treasury + Tax Filer · FI bank / GST portal','Approved liability and cash-ledger funding requirement','Cash-ledger debit, filed return and filing acknowledgement','Discharge RCM through the electronic cash ledger. Supplier payment is a separate AP clearing flow.'],
+ gate2:[1,629,'ITC ready?','Indirect Tax Analyst · FI tax','Discharge evidence, eligibility share and supporting documents','Release approved credit or create a pending or ineligible status','Verify payment, documentation, and eligibility before releasing ITC.','gateway'],
+ claim:[1,704,'Release eligible|ITC','Indirect Tax Analyst · FI tax / reporting','Eligible share and cleared evidence','ITC claim mapping for 4(A)(2) imports or 4(A)(3) other RCM','Claim only the eligible amount in its applicable reporting period.'],
+ defer:[2,704,'Record pending|or ineligible ITC','Tax Analyst and AP · FI tax / AP','Incomplete evidence or ineligibility decision','Follow-up work item or recorded ineligible amount','Keep pending evidence assigned. Retain the approval for ineligible amounts.'],
+ close:[4,775,'Reconcile G/L,|cash and return','Financial Controller · FI-GL','RCM register, G/L, cash-ledger debit, filed return and ITC status','Signed reconciliation, evidence trail and open-item ownership','Trace liability and credit separately. Carry any approved open items into follow-up.'],
+ end:[4,849,'Close evidence retained','Financial Controller · FI-GL','Signed reconciliation','Audit evidence retained','Record the final case outcome.','end'],
+ normalEnd:[2,320,'Outside RCM','AP Specialist · FI-AP','Standard invoice routing','RCM branch closed','Retain Tax’s classification decision.','end']
+};
+const laneHeight = 130;
+const positions = {
+ start:[156,53], buy:[267,53], review:[453,53],
+ tax:[453,181], gateway:[587,181], report:[833,181], gate2:[991,181], claim:[1115,181],
+ normal:[521,311], normalEnd:[654,311], post:[741,311], defer:[1085,311],
+ pay:[922,443], close:[1130,571], end:[1285,571]
+};
+const systems = {
+ start:['Manual','Buyer identifies the purchase need or AP receives a direct invoice.'],
+ buy:['SAP S/4HANA MM / SAP Business Partner','Create or reference the PO, goods receipt, or service entry sheet. For a non-PO invoice, capture receipt evidence manually and attach it to the invoice workflow.'],
+ review:['Manual verification → SAP S/4HANA MM','Confirm facts with the requester or supplier. Update the PO, receipt, or service entry and attach the supporting record in SAP.'],
+ tax:['Manual tax judgment → SAP S/4HANA FI Tax','Review applicable rules manually and record the approved decision, tax code, and reporting period in the SAP workflow or tax register.'],
+ gateway:['SAP S/4HANA FI Tax or equivalent rules workflow','Route using the approved Yes/No decision. Resolve incomplete purchase facts during intake before reaching this gateway.'],
+ normal:['SAP S/4HANA MM Invoice Verification / FI-AP','Process a PO invoice through MM Invoice Verification or a non-PO invoice through FI-AP.'],
+ normalEnd:['SAP S/4HANA FI-AP','Retain tax decision evidence with the AP record.'],
+ post:['SAP S/4HANA MM-IV / FI-AP / FI-GL','Post the supplier invoice and linked RCM accounting entries. Generate or attach applicable statutory documents using the configured localization or equivalent workflow.'],
+ report:['SAP S/4HANA FI Tax / SAP DRC or equivalent reporting','Extract the GSTIN-wise register, perform the manual exception review and prepare the return figures.'],
+ pay:['Bank portal → GST portal → SAP S/4HANA FI','Treasury funds the cash ledger via its bank when needed. Tax discharges liability and files on the GST portal, directly or through a configured reporting integration. Record evidence in SAP.'],
+ gate2:['SAP FI Tax / manual evidence review','Tax verifies the cash discharge, documents and eligibility in SAP or the equivalent RCM register.'],
+ claim:['SAP FI Tax / SAP DRC or equivalent → GST portal','Prepare eligible ITC in the reporting solution and file it through the GST portal or configured integration.'],
+ defer:['SAP S/4HANA FI / equivalent RCM register','Record pending credit or an ineligibility decision and assign follow-up where needed.'],
+ close:['SAP S/4HANA FI-GL + manual review','Compare SAP balances and the register to GST portal records. The controller signs the reconciliation.'],
+ end:['SAP attachment or enterprise records repository','Retain the approved reconciliation and filing evidence.']
+};
+const edges = {
+ 'start-buy':['M167 53 H194'], 'buy-review':['M340 53 H380'],
+ 'buy-tax':['M267 75 V181 H380'], 'review-tax':['M453 75 V159'],
+ 'tax-gateway':['M526 181 H566'], 'gateway-normal':['M587 202 V247 H521 V289','No',550,240],
+ 'normal-normalEnd':['M594 311 H643'], 'gateway-post':['M608 181 H690 V274 H741 V289','Yes',653,169],
+ 'post-report':['M814 311 H833 V203'], 'report-pay':['M906 181 H922 V421'],
+ 'pay-gate2':['M995 443 H1008 V223 L991 202'], 'gate2-claim':['M1012 181 H1042','Yes',1023,164],
+ 'gate2-defer':['M991 202 V260 H1085 V289','No',1051,250],
+ 'claim-close':['M1188 181 H1222 V530 H1130 V549'],
+ 'defer-close':['M1085 333 V518 H1130 V549'],
+ 'close-end':['M1203 571 H1274']
+};
+const scenarios = {
+ import:['start buy tax gateway post report pay gate2 claim close end','Illustrative import of services. ₹1,00,000 base × 18% = ₹18,000 IGST. Full eligibility after discharge and evidence verification.'],
+ domestic:['start buy tax gateway post report pay gate2 claim close end','Illustrative intra-state RCM. ₹50,000 × 18% = ₹9,000, split equally between CGST and SGST. At 50% eligibility, claim ₹4,500 after discharge. The balance is ineligible.'],
+ excluded:['start buy tax gateway normal normalEnd','Tax finds no applicable RCM rule. AP follows the approved standard invoice route.'],
+ review:['start buy review tax gateway post report pay gate2 claim close end','Service receipt evidence is missing at intake. The requester corrects the record before Tax confirms RCM. Illustrative IGST is ₹18,000.'],
+ pending:['start buy tax gateway post report pay gate2 defer close end','Illustrative import with ₹18,000 discharged. ITC remains pending because the required evidence is incomplete.']
+};
+function shape(tag, attrs={}, text) {
+ const e = document.createElementNS('http://www.w3.org/2000/svg',tag);
+ Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));
+ if(text) e.textContent=text;
+ return e;
+}
+const svg=$('chart');
+lanes.forEach(([label,module],i)=>{
+ const y=i*laneHeight;
+ svg.append(shape('rect',{x:0,y,width:1350,height:laneHeight,fill:i%2?'#f0f6ef':'#fafcf9',stroke:'#d4e1d4'}));
+ svg.append(shape('rect',{x:0,y,width:132,height:laneHeight,fill:'#21503b'}));
+ const titles=['Buyer / Receiver','Indirect Tax','AP Specialist','Treasury + Tax','Financial Controller'];
+ svg.append(shape('text',{x:10,y:y+50,class:'laneTitle'},titles[i]));
+ const modules=[['SAP MM','Manual intake'],['SAP FI Tax','DRC / equivalent'],['SAP MM-IV','SAP FI-AP'],['Bank + GST portals','SAP FI'],['SAP FI-GL','Manual review']];
+ modules[i].forEach((line,j)=>svg.append(shape('text',{x:10,y:y+72+15*j,class:'laneModule'},line)));
+});
+Object.entries(edges).forEach(([id,[d,label,x,y]])=>{
+ svg.append(shape('path',{id:'edge-'+id,d,class:'edge'}));
+ if(label) svg.append(shape('text',{x,y,class:'edgeLabel'},label));
+});
+Object.entries(nodes).forEach(([id,[,,label,,,,,kind]])=>{
+ const [x,y]=positions[id];
+ const g=shape('g',{id:'node-'+id,class:'node '+(kind||'')});
+ if(kind==='event'||kind==='end'){
+  g.append(shape('circle',{cx:x,cy:y,r:11}));
+  g.append(shape('text',{x,y:y+27,'text-anchor':'middle'},label));
+ } else if(kind==='gateway'){
+  g.append(shape('polygon',{points:[x+','+(y-21),(x+21)+','+y,x+','+(y+21),(x-21)+','+y].join(' ')}));
+  g.append(shape('text',{x,y:y+5,'text-anchor':'middle'},'×'));
+  g.append(shape('text',{x,y:y+36,'text-anchor':'middle'},label));
+ } else {
+  g.append(shape('rect',{x:x-73,y:y-22,width:146,height:44,rx:9}));
+  const lines=label.split('|');
+  lines.forEach((line,i)=>g.append(shape('text',{x,y:y+(lines.length===1?4:(i===0?-3:13)),'text-anchor':'middle'},line)));
+ }
+ svg.append(g);
+});
+const packet=shape('circle',{id:'packet',r:7,visibility:'hidden'});
+svg.append(packet);
+let index=0, timer=null, frame=0;
+const route=()=>scenarios[$('scenario').value][0].split(' ');
+function render(from) {
+ cancelAnimationFrame(frame);
+ const list=route(), id=list[index], n=nodes[id];
+ svg.querySelectorAll('.active').forEach(e=>e.classList.remove('active'));
+ $('node-'+id).classList.add('active');
+ const line=from && ($('edge-'+from+'-'+id)||$('edge-'+id+'-'+from));
+ packet.setAttribute('visibility','hidden');
+ if(line){
+  line.classList.add('active');
+  const reverse=line.id==='edge-'+id+'-'+from;
+  const start=performance.now(),duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:850;
+  function move(now){
+   const f=duration?Math.min((now-start)/duration,1):1;
+   const p=line.getPointAtLength(line.getTotalLength()*(reverse?1-f:f));
+   packet.setAttribute('cx',p.x); packet.setAttribute('cy',p.y);
+   packet.setAttribute('visibility',f<1?'visible':'hidden');
+   if(f<1) frame=requestAnimationFrame(move);
+  }
+  frame=requestAnimationFrame(move);
+ }
+ $('stage').textContent=n[2].replace('|',' ');
+ $('step').textContent='Step '+(index+1)+' of '+list.length;
+ ['owner','incoming','outgoing','control'].forEach((key,i)=>{$(key).textContent=n[3+i].split(' · ')[0];});
+ $('system').textContent=systems[id].join(' — ');
+ $('case').textContent=scenarios[$('scenario').value][1];
+ $('previous').disabled=index===0; $('next').disabled=index===list.length-1;
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play handoffs';}
+function advance(delta){
+ const list=route(), old=index;
+ index=Math.max(0,Math.min(list.length-1,index+delta));
+ if(index!==old) render(list[old]);
+ if(index===list.length-1) stop();
+}
+function play(){
+ if(timer){stop();return;}
+ if(index===route().length-1){index=0;render();}
+ $('play').textContent='Pause';
+ timer=setInterval(()=>advance(1),Number($('speed').value));
+}
+$('play').onclick=play;
+$('next').onclick=()=>{stop();advance(1);};
+$('previous').onclick=()=>{stop();advance(-1);};
+$('restart').onclick=$('scenario').onchange=()=>{stop();index=0;render();};
+$('speed').onchange=()=>{if(timer){stop();play();}};
+render();
+</script>
+</html>
