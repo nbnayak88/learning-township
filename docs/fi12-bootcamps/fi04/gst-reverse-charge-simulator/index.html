@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuccessLabs Academy | GST Reverse Charge Simulator</title>
+<style>
+:root{color-scheme:light;--ink:#172c22;--muted:#40584b;--line:#ccdbce;--accent:#d8f886;--dark:#133b2b}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f1f5ee;font:16px/1.5 system-ui,sans-serif}header{background:linear-gradient(110deg,#12362b,#235641);color:#fff;padding:36px max(24px,calc((100% - 1120px)/2))}header small{color:var(--accent);font-weight:700}h1{font-size:clamp(28px,5vw,52px);line-height:1.1;margin:10px 0}h2{margin:0 0 12px;font-size:22px}p{margin:8px 0}main{max-width:1168px;margin:auto;padding:24px}.card{padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:18px}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}.fields,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:grid;gap:4px;font-size:14px;font-weight:650}input,select,button{font:inherit;color:inherit;border:1px solid #809887;border-radius:8px;padding:9px;background:#fff;width:100%}button{cursor:pointer;font-weight:700}button[aria-pressed=true],button[type=submit]{background:var(--accent);border-color:#516c3b}nav{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}nav button{font-size:14px}article{padding:12px;background:#eaf2e5;border-radius:10px}article span{display:block;color:var(--muted);font-size:13px}strong.amount{font-size:22px;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;margin-top:10px;text-align:left}td,th{padding:8px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right}a{color:#16533a}.hint{font-size:14px;color:var(--muted)}#message{color:#8c3520;font-weight:650}details{margin-top:12px}summary{cursor:pointer;font-weight:700}@media(max-width:760px){.grid{grid-template-columns:1fr}nav{grid-template-columns:repeat(2,1fr)}}@media(max-width:380px){.fields,.metrics{grid-template-columns:1fr}}
+</style>
+<header><small>SUCCESSLABS ACADEMY · FI04 / ATX4</small><h1>GST Reverse Charge Simulator</h1><p>Follow one purchase from tax determination to payment, input tax credit, and close.</p></header>
+<main>
+<section class="card"><h2>Process flow</h2><nav aria-label="Simulation stages" id="stages"></nav><div id="stageContent" aria-live="polite"></div></section>
+<div class="grid">
+<section class="card"><h2>Scenario and calculator</h2>
+<form id="calculator">
+<label>Practice scenario<select id="scenario"><option value="import">Imported consulting service</option><option value="domestic">Domestic RCM with partial ITC</option><option value="excluded">Purchase outside RCM</option><option value="review">Applicability under review</option></select></label>
+<p id="scenarioNote" class="hint"></p>
+<div class="fields">
+<label>Tax approval<select id="decision"><option value="yes">RCM applies</option><option value="no">Outside RCM</option><option value="review">Pending review</option></select></label>
+<label>Tax classification<select id="taxType"><option value="import">Import of services · IGST</option><option value="igst">Domestic inter-state · IGST</option><option value="sgst">Domestic intra-state · CGST + SGST</option><option value="utgst">Domestic intra-UT · CGST + UTGST</option></select></label>
+<label>Taxable value in INR<input id="value" type="number" min="0" max="100000000000" step=".01" required></label>
+<label>Total GST rate (%)<input id="rate" type="number" min="0" max="100" step=".01" required></label>
+<label>Eligible ITC share (%)<input id="share" type="number" min="0" max="100" step=".01" required></label>
+<label>Liability discharged?<select id="paid"><option value="no">Pending cash discharge</option><option value="yes">Fully discharged in cash</option></select></label>
+<label>ITC evidence verified?<select id="evidence"><option value="no">Pending verification</option><option value="yes">Verified</option></select></label>
+<label>Tax-approved reporting period<input id="period" type="month" required></label>
+</div>
+<p class="hint">Use the approved taxable value and tax period. Presets use illustrative rates and case assumptions. The lab models a single transaction and full cash discharge.</p>
+<button type="submit">Calculate scenario</button>
+</form>
+</section>
+<section class="card"><h2>Calculation results</h2><div id="results" aria-live="polite"></div></section>
+</div>
+<section class="card"><h2>SAP posting and return trace</h2><div id="trace"></div>
+<details><summary>Calculation and scope</summary><p>Liability = taxable value × GST rate. Intra-state and intra-UT examples split the total rate equally across the two tax components. Each component is rounded to paise. Eligible ITC is calculated per component. Claimable ITC requires full cash discharge and verified evidence in this lab.</p><p>The model uses a Tax-approved RCM decision and reporting period. It supports practice with accounting concepts and return fields. Live SAP account determination, statutory time-of-supply rules, document generation, and return filing sit outside this calculator.</p></details>
+<details><summary>Reference documentation</summary><p><a href="https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/240fcdcc71c640ea9aa9691500b34889/f26b35b3677147ca972f169085be2744.html">SAP Help · Reverse Charge Mechanism</a></p><p><a href="https://tutorial.gst.gov.in/userguide/returns/Create_and_Submit_GSTR3B.htm">GST Portal · Create and Submit GSTR-3B</a></p></details>
+</section>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const money = new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'});
+const fmt = paise => money.format(paise / 100);
+const presets = {
+ import: ['yes','import',100000,18,100,'no','no','An Indian entity buys overseas consulting. Assume Tax has confirmed that import-of-services RCM applies.'],
+ domestic: ['yes','sgst',50000,18,50,'yes','yes','Assume a notified domestic service within the same state and a Tax-approved 50% ITC share.'],
+ excluded: ['no','sgst',25000,18,0,'no','no','Tax reviewed this purchase from an unregistered supplier and found no applicable RCM rule.'],
+ review: ['review','igst',75000,18,100,'no','no','The business has raised a purchase with incomplete tax classification. Tax review is required before posting RCM.']
+};
+const inputs = ['decision','taxType','value','rate','share','paid','evidence'];
+let activeStage = 0;
+function calculate(input) {
+  const {decision,taxType,value,rate,share,paid,evidence} = input;
+  const split = taxType === 'sgst' || taxType === 'utgst';
+  const names = split ? ['CGST',taxType.toUpperCase()] : ['IGST'];
+  const components = decision === 'yes' ? names.map(name => {
+    const tax = Math.round(value * rate / names.length + 1e-7);
+    const eligible = Math.round(tax * share / 100 + 1e-7);
+    return {name,tax,eligible};
+  }) : [];
+  const liability = components.reduce((sum,row) => sum + row.tax,0);
+  const eligible = components.reduce((sum,row) => sum + row.eligible,0);
+  const discharged = paid === 'yes' ? liability : 0;
+  const claimable = paid === 'yes' && evidence === 'yes' ? eligible : 0;
+  return {components,liability,eligible,discharged,claimable,pending:eligible-claimable,ineligible:liability-eligible};
+}
+function render() {
+  const form = el('calculator');
+  if (!form.checkValidity()) {
+    el('results').innerHTML = '<p id="message">Enter a valid taxable value, rate, ITC share, and reporting period.</p>';
+    el('trace').textContent = 'Complete the calculator inputs to generate a posting trace.';
+    el('stageContent').textContent = 'Complete the calculator inputs to evaluate this stage.';
+    return;
+  }
+  const [decision,taxType,value,rate,share,paid,evidence] = inputs.map(id => el(id).value);
+  const period = el('period').value;
+  const r = calculate({decision,taxType,value:Number(value),rate:Number(rate),share:Number(share),paid,evidence});
+  const status = {yes:'RCM confirmed',no:'Outside RCM',review:'Tax review required'}[decision];
+  const itcField = taxType === 'import' ? '4(A)(2)' : '4(A)(3)';
+  const metrics = [
+    ['RCM liability',r.liability],['Cash still to discharge',r.liability-r.discharged],
+    ['ITC claimable',r.claimable],['Eligible ITC pending',r.pending],['Ineligible GST',r.ineligible]
+  ];
+  const stages = [
+    ['01 Purchase','Procurement · Capture supplier, receiving GSTIN, invoice, and receipt or service evidence. Enter the approved taxable value.'],
+    ['02 Determine','FI04 · ' + status + '. Review supply classification, tax code, recipient GSTIN, and reporting period ' + period + '.'],
+    ['03 Post','FI02 · ' + (decision === 'yes' ? 'Link the supplier invoice and applicable statutory documents. Check the tax component breakdown against the SAP journal.' : 'Route the transaction according to the tax decision.')],
+    ['04 Discharge','FI04 + FI05 · ' + (decision === 'yes' ? 'Declare ' + fmt(r.liability) + ' in 3.1(d). Remaining cash obligation is ' + fmt(r.liability-r.discharged) + '.' : 'The RCM reporting path requires Tax confirmation of applicability.')],
+    ['05 Credit & close','FI04 + FI01 · ' + (decision === 'yes' ? 'ITC available to claim in ' + itcField + ' is ' + fmt(r.claimable) + '. Reconcile the register, SAP G/L, cash discharge, and return.' : 'Retain the decision and resolve any open tax exception.')],
+  ];
+  el('stageContent').textContent = stages[activeStage][1];
+  el('results').innerHTML = '<p><b>' + status + '</b></p>';
+  if (decision !== 'yes') {
+    el('results').innerHTML += '<p>' + (decision === 'no' ? 'RCM liability and RCM ITC are ₹0.00. Any forward-charge GST is outside the scenario.' : 'Send the case to Indirect Tax. Amounts remain undetermined until a decision is recorded.') + '</p>';
+    el('trace').textContent = decision === 'no' ? 'Retain the classification evidence with the supplier invoice.' : 'Hold RCM posting and return mapping pending tax classification.';
+    return;
+  }
+  el('results').innerHTML += '<div class="metrics">' + metrics.map(([label,amount]) =>
+    '<article><span>' + label + '</span><strong class="amount">' + fmt(amount) + '</strong></article>').join('') + '</div>' +
+    '<table><thead><tr><th>Component</th><th>RCM tax</th></tr></thead><tbody>' +
+    r.components.map(row => '<tr><td>' + row.name + '</td><td>' + fmt(row.tax) + '</td></tr>').join('') + '</tbody></table>';
+  el('trace').innerHTML =
+    '<table><tbody>' +
+    '<tr><th scope="row">Approved tax period</th><td>' + period + '</td></tr>' +
+    '<tr><th scope="row">Supplier posting · illustrative base</th><td>' + fmt(Math.round(Number(value)*100)) + '</td></tr>' +
+    '<tr><th scope="row">RCM tax posting · GST accounts</th><td>' + fmt(r.liability) + '</td></tr>' +
+    '<tr><th scope="row">GSTR-3B 3.1(d) · liability</th><td>' + fmt(r.liability) + '</td></tr>' +
+    '<tr><th scope="row">Cash discharge recorded</th><td>' + fmt(r.discharged) + '</td></tr>' +
+    '<tr><th scope="row">GSTR-3B ' + itcField + ' · ITC claimable</th><td>' + fmt(r.claimable) + '</td></tr></tbody></table>' +
+    '<p class="hint">The example assumes the supplier invoice base equals the taxable value. The return trace shows liability and ITC categories. Any later credit claim follows its own eligible reporting period.</p>';
+}
+function loadPreset() {
+  const preset = presets[el('scenario').value];
+  inputs.forEach((id,index) => { el(id).value = preset[index]; });
+  el('period').value = '2026-12';
+  el('scenarioNote').textContent = preset[7];
+  render();
+}
+['01 Purchase','02 Determine','03 Post','04 Discharge','05 Credit & close'].forEach((name,index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = name;
+  button.setAttribute('aria-pressed',String(index === 0));
+  button.addEventListener('click',() => {
+    activeStage = index;
+    for (const item of el('stages').children) item.setAttribute('aria-pressed',String(item === button));
+    render();
+  });
+  el('stages').append(button);
+});
+el('scenario').addEventListener('change',loadPreset);
+el('calculator').addEventListener('input',event => { if (event.target.id !== 'scenario') render(); });
+el('calculator').addEventListener('submit',event => { event.preventDefault(); render(); });
+loadPreset();
+</script>
+</html>
