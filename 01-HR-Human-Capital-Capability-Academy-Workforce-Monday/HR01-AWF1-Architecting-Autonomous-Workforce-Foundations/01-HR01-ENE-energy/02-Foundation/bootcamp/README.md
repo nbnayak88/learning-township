@@ -45,3 +45,9 @@ Apply the Architecture Cohort's Application Architect path to Township → HR Ac
 - Existing canonical source: [Global Benefits Implementation Bootcamp — SAP Cloud ALM + SF EC Global Benefits](https://github.com/nbnayak88/successlabs-hr-autonomous-workforce/blob/main/learning/global-benefits/configuration-sequence-engine/README.md).
 - GitHub: source of truth. Notion: knowledge management. TagMango HUB: Knowledge Engine and live sessions. Zenler SCHOOL: All-Activity Center and recordings.
 - The canonical source includes the eight starting bootcamp flavors, generic dual-platform curriculum and per-flavor 90-day engagement plans. Those specifications do not mean platform courses or campaigns are already published.
+
+<!-- ec-pack -->
+## SAP SuccessFactors Employee Central BootCamp
+
+- [Practice prompts for this level](employee-central-successfactors/index.html)
+- [BootCamp home](../../bootcamp-employee-central/index.html)
