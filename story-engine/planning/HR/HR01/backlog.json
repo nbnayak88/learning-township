@@ -1,0 +1,978 @@
+{
+  "stream": "HR01",
+  "name": "Autonomous Workforce Foundation",
+  "stories": [
+    {
+      "id": "HR01-ST001",
+      "category": "Ghost employee",
+      "region": "US",
+      "title": "What would you do when ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST002",
+      "category": "Ghost employee",
+      "region": "Canada",
+      "title": "Who notices when ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST003",
+      "category": "Ghost employee",
+      "region": "UK",
+      "title": "Can the architect prevent ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST004",
+      "category": "Ghost employee",
+      "region": "EU",
+      "title": "What breaks first during ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST005",
+      "category": "Ghost employee",
+      "region": "India",
+      "title": "Why did nobody catch ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST006",
+      "category": "Ghost employee",
+      "region": "GCC",
+      "title": "How could controls miss ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST007",
+      "category": "Ghost employee",
+      "region": "ANZ",
+      "title": "Who owns the truth about ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST008",
+      "category": "Ghost employee",
+      "region": "China",
+      "title": "What happens after ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST009",
+      "category": "Ghost employee",
+      "region": "Japan and Korea",
+      "title": "Can technology solve ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST010",
+      "category": "Ghost employee",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST011",
+      "category": "Ghost employee",
+      "region": "Africa",
+      "title": "What would an auditor uncover about ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST012",
+      "category": "Ghost employee",
+      "region": "Latin America",
+      "title": "Could a redesign prevent ghost employee?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST013",
+      "category": "Duplicate identity",
+      "region": "US",
+      "title": "What would you do when duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST014",
+      "category": "Duplicate identity",
+      "region": "Canada",
+      "title": "Who notices when duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST015",
+      "category": "Duplicate identity",
+      "region": "UK",
+      "title": "Can the architect prevent duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST016",
+      "category": "Duplicate identity",
+      "region": "EU",
+      "title": "What breaks first during duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST017",
+      "category": "Duplicate identity",
+      "region": "India",
+      "title": "Why did nobody catch duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST018",
+      "category": "Duplicate identity",
+      "region": "GCC",
+      "title": "How could controls miss duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST019",
+      "category": "Duplicate identity",
+      "region": "ANZ",
+      "title": "Who owns the truth about duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST020",
+      "category": "Duplicate identity",
+      "region": "China",
+      "title": "What happens after duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST021",
+      "category": "Duplicate identity",
+      "region": "Japan and Korea",
+      "title": "Can technology solve duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST022",
+      "category": "Duplicate identity",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST023",
+      "category": "Duplicate identity",
+      "region": "Africa",
+      "title": "What would an auditor uncover about duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST024",
+      "category": "Duplicate identity",
+      "region": "Latin America",
+      "title": "Could a redesign prevent duplicate identity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST025",
+      "category": "Broken position hierarchy",
+      "region": "US",
+      "title": "What would you do when broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST026",
+      "category": "Broken position hierarchy",
+      "region": "Canada",
+      "title": "Who notices when broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST027",
+      "category": "Broken position hierarchy",
+      "region": "UK",
+      "title": "Can the architect prevent broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST028",
+      "category": "Broken position hierarchy",
+      "region": "EU",
+      "title": "What breaks first during broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST029",
+      "category": "Broken position hierarchy",
+      "region": "India",
+      "title": "Why did nobody catch broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST030",
+      "category": "Broken position hierarchy",
+      "region": "GCC",
+      "title": "How could controls miss broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST031",
+      "category": "Broken position hierarchy",
+      "region": "ANZ",
+      "title": "Who owns the truth about broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST032",
+      "category": "Broken position hierarchy",
+      "region": "China",
+      "title": "What happens after broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST033",
+      "category": "Broken position hierarchy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST034",
+      "category": "Broken position hierarchy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST035",
+      "category": "Broken position hierarchy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST036",
+      "category": "Broken position hierarchy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent broken position hierarchy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST037",
+      "category": "Missing legal entity",
+      "region": "US",
+      "title": "What would you do when missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST038",
+      "category": "Missing legal entity",
+      "region": "Canada",
+      "title": "Who notices when missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST039",
+      "category": "Missing legal entity",
+      "region": "UK",
+      "title": "Can the architect prevent missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST040",
+      "category": "Missing legal entity",
+      "region": "EU",
+      "title": "What breaks first during missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST041",
+      "category": "Missing legal entity",
+      "region": "India",
+      "title": "Why did nobody catch missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST042",
+      "category": "Missing legal entity",
+      "region": "GCC",
+      "title": "How could controls miss missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST043",
+      "category": "Missing legal entity",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST044",
+      "category": "Missing legal entity",
+      "region": "China",
+      "title": "What happens after missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST045",
+      "category": "Missing legal entity",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST046",
+      "category": "Missing legal entity",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST047",
+      "category": "Missing legal entity",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST048",
+      "category": "Missing legal entity",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing legal entity?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST049",
+      "category": "Wrong cost centre",
+      "region": "US",
+      "title": "What would you do when wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST050",
+      "category": "Wrong cost centre",
+      "region": "Canada",
+      "title": "Who notices when wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST051",
+      "category": "Wrong cost centre",
+      "region": "UK",
+      "title": "Can the architect prevent wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST052",
+      "category": "Wrong cost centre",
+      "region": "EU",
+      "title": "What breaks first during wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST053",
+      "category": "Wrong cost centre",
+      "region": "India",
+      "title": "Why did nobody catch wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST054",
+      "category": "Wrong cost centre",
+      "region": "GCC",
+      "title": "How could controls miss wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST055",
+      "category": "Wrong cost centre",
+      "region": "ANZ",
+      "title": "Who owns the truth about wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST056",
+      "category": "Wrong cost centre",
+      "region": "China",
+      "title": "What happens after wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST057",
+      "category": "Wrong cost centre",
+      "region": "Japan and Korea",
+      "title": "Can technology solve wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST058",
+      "category": "Wrong cost centre",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST059",
+      "category": "Wrong cost centre",
+      "region": "Africa",
+      "title": "What would an auditor uncover about wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST060",
+      "category": "Wrong cost centre",
+      "region": "Latin America",
+      "title": "Could a redesign prevent wrong cost centre?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST061",
+      "category": "Contingent worker",
+      "region": "US",
+      "title": "What would you do when contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST062",
+      "category": "Contingent worker",
+      "region": "Canada",
+      "title": "Who notices when contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST063",
+      "category": "Contingent worker",
+      "region": "UK",
+      "title": "Can the architect prevent contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST064",
+      "category": "Contingent worker",
+      "region": "EU",
+      "title": "What breaks first during contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST065",
+      "category": "Contingent worker",
+      "region": "India",
+      "title": "Why did nobody catch contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST066",
+      "category": "Contingent worker",
+      "region": "GCC",
+      "title": "How could controls miss contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST067",
+      "category": "Contingent worker",
+      "region": "ANZ",
+      "title": "Who owns the truth about contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST068",
+      "category": "Contingent worker",
+      "region": "China",
+      "title": "What happens after contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST069",
+      "category": "Contingent worker",
+      "region": "Japan and Korea",
+      "title": "Can technology solve contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST070",
+      "category": "Contingent worker",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST071",
+      "category": "Contingent worker",
+      "region": "Africa",
+      "title": "What would an auditor uncover about contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST072",
+      "category": "Contingent worker",
+      "region": "Latin America",
+      "title": "Could a redesign prevent contingent worker?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST073",
+      "category": "Cross-border transfer",
+      "region": "US",
+      "title": "What would you do when cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST074",
+      "category": "Cross-border transfer",
+      "region": "Canada",
+      "title": "Who notices when cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST075",
+      "category": "Cross-border transfer",
+      "region": "UK",
+      "title": "Can the architect prevent cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST076",
+      "category": "Cross-border transfer",
+      "region": "EU",
+      "title": "What breaks first during cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST077",
+      "category": "Cross-border transfer",
+      "region": "India",
+      "title": "Why did nobody catch cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST078",
+      "category": "Cross-border transfer",
+      "region": "GCC",
+      "title": "How could controls miss cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST079",
+      "category": "Cross-border transfer",
+      "region": "ANZ",
+      "title": "Who owns the truth about cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST080",
+      "category": "Cross-border transfer",
+      "region": "China",
+      "title": "What happens after cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST081",
+      "category": "Cross-border transfer",
+      "region": "Japan and Korea",
+      "title": "Can technology solve cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST082",
+      "category": "Cross-border transfer",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST083",
+      "category": "Cross-border transfer",
+      "region": "Africa",
+      "title": "What would an auditor uncover about cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST084",
+      "category": "Cross-border transfer",
+      "region": "Latin America",
+      "title": "Could a redesign prevent cross-border transfer?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST085",
+      "category": "Merger master data",
+      "region": "US",
+      "title": "What would you do when merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST086",
+      "category": "Merger master data",
+      "region": "Canada",
+      "title": "Who notices when merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST087",
+      "category": "Merger master data",
+      "region": "UK",
+      "title": "Can the architect prevent merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST088",
+      "category": "Merger master data",
+      "region": "EU",
+      "title": "What breaks first during merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST089",
+      "category": "Merger master data",
+      "region": "India",
+      "title": "Why did nobody catch merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST090",
+      "category": "Merger master data",
+      "region": "GCC",
+      "title": "How could controls miss merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST091",
+      "category": "Merger master data",
+      "region": "ANZ",
+      "title": "Who owns the truth about merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST092",
+      "category": "Merger master data",
+      "region": "China",
+      "title": "What happens after merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST093",
+      "category": "Merger master data",
+      "region": "Japan and Korea",
+      "title": "Can technology solve merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST094",
+      "category": "Merger master data",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST095",
+      "category": "Merger master data",
+      "region": "Africa",
+      "title": "What would an auditor uncover about merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST096",
+      "category": "Merger master data",
+      "region": "Latin America",
+      "title": "Could a redesign prevent merger master data?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST097",
+      "category": "Unauthorized master-data change",
+      "region": "US",
+      "title": "What would you do when unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST098",
+      "category": "Unauthorized master-data change",
+      "region": "Canada",
+      "title": "Who notices when unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST099",
+      "category": "Unauthorized master-data change",
+      "region": "UK",
+      "title": "Can the architect prevent unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST100",
+      "category": "Unauthorized master-data change",
+      "region": "EU",
+      "title": "What breaks first during unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST101",
+      "category": "Unauthorized master-data change",
+      "region": "India",
+      "title": "Why did nobody catch unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST102",
+      "category": "Unauthorized master-data change",
+      "region": "GCC",
+      "title": "How could controls miss unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST103",
+      "category": "Unauthorized master-data change",
+      "region": "ANZ",
+      "title": "Who owns the truth about unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST104",
+      "category": "Unauthorized master-data change",
+      "region": "China",
+      "title": "What happens after unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST105",
+      "category": "Unauthorized master-data change",
+      "region": "Japan and Korea",
+      "title": "Can technology solve unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST106",
+      "category": "Unauthorized master-data change",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST107",
+      "category": "Unauthorized master-data change",
+      "region": "Africa",
+      "title": "What would an auditor uncover about unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR01-ST108",
+      "category": "Unauthorized master-data change",
+      "region": "Latin America",
+      "title": "Could a redesign prevent unauthorized master-data change?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
