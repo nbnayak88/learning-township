@@ -1,0 +1,978 @@
+{
+  "stream": "HR10",
+  "name": "Digital Employee Experience",
+  "stories": [
+    {
+      "id": "HR10-ST001",
+      "category": "Ignored feedback",
+      "region": "US",
+      "title": "What would you do when ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST002",
+      "category": "Ignored feedback",
+      "region": "Canada",
+      "title": "Who notices when ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST003",
+      "category": "Ignored feedback",
+      "region": "UK",
+      "title": "Can the architect prevent ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST004",
+      "category": "Ignored feedback",
+      "region": "EU",
+      "title": "What breaks first during ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST005",
+      "category": "Ignored feedback",
+      "region": "India",
+      "title": "Why did nobody catch ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST006",
+      "category": "Ignored feedback",
+      "region": "GCC",
+      "title": "How could controls miss ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST007",
+      "category": "Ignored feedback",
+      "region": "ANZ",
+      "title": "Who owns the truth about ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST008",
+      "category": "Ignored feedback",
+      "region": "China",
+      "title": "What happens after ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST009",
+      "category": "Ignored feedback",
+      "region": "Japan and Korea",
+      "title": "Can technology solve ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST010",
+      "category": "Ignored feedback",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST011",
+      "category": "Ignored feedback",
+      "region": "Africa",
+      "title": "What would an auditor uncover about ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST012",
+      "category": "Ignored feedback",
+      "region": "Latin America",
+      "title": "Could a redesign prevent ignored feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST013",
+      "category": "Survey inaction",
+      "region": "US",
+      "title": "What would you do when survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST014",
+      "category": "Survey inaction",
+      "region": "Canada",
+      "title": "Who notices when survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST015",
+      "category": "Survey inaction",
+      "region": "UK",
+      "title": "Can the architect prevent survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST016",
+      "category": "Survey inaction",
+      "region": "EU",
+      "title": "What breaks first during survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST017",
+      "category": "Survey inaction",
+      "region": "India",
+      "title": "Why did nobody catch survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST018",
+      "category": "Survey inaction",
+      "region": "GCC",
+      "title": "How could controls miss survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST019",
+      "category": "Survey inaction",
+      "region": "ANZ",
+      "title": "Who owns the truth about survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST020",
+      "category": "Survey inaction",
+      "region": "China",
+      "title": "What happens after survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST021",
+      "category": "Survey inaction",
+      "region": "Japan and Korea",
+      "title": "Can technology solve survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST022",
+      "category": "Survey inaction",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST023",
+      "category": "Survey inaction",
+      "region": "Africa",
+      "title": "What would an auditor uncover about survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST024",
+      "category": "Survey inaction",
+      "region": "Latin America",
+      "title": "Could a redesign prevent survey inaction?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST025",
+      "category": "Toxic workplace",
+      "region": "US",
+      "title": "What would you do when toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST026",
+      "category": "Toxic workplace",
+      "region": "Canada",
+      "title": "Who notices when toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST027",
+      "category": "Toxic workplace",
+      "region": "UK",
+      "title": "Can the architect prevent toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST028",
+      "category": "Toxic workplace",
+      "region": "EU",
+      "title": "What breaks first during toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST029",
+      "category": "Toxic workplace",
+      "region": "India",
+      "title": "Why did nobody catch toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST030",
+      "category": "Toxic workplace",
+      "region": "GCC",
+      "title": "How could controls miss toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST031",
+      "category": "Toxic workplace",
+      "region": "ANZ",
+      "title": "Who owns the truth about toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST032",
+      "category": "Toxic workplace",
+      "region": "China",
+      "title": "What happens after toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST033",
+      "category": "Toxic workplace",
+      "region": "Japan and Korea",
+      "title": "Can technology solve toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST034",
+      "category": "Toxic workplace",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST035",
+      "category": "Toxic workplace",
+      "region": "Africa",
+      "title": "What would an auditor uncover about toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST036",
+      "category": "Toxic workplace",
+      "region": "Latin America",
+      "title": "Could a redesign prevent toxic workplace?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST037",
+      "category": "Service desk loop",
+      "region": "US",
+      "title": "What would you do when service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST038",
+      "category": "Service desk loop",
+      "region": "Canada",
+      "title": "Who notices when service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST039",
+      "category": "Service desk loop",
+      "region": "UK",
+      "title": "Can the architect prevent service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST040",
+      "category": "Service desk loop",
+      "region": "EU",
+      "title": "What breaks first during service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST041",
+      "category": "Service desk loop",
+      "region": "India",
+      "title": "Why did nobody catch service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST042",
+      "category": "Service desk loop",
+      "region": "GCC",
+      "title": "How could controls miss service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST043",
+      "category": "Service desk loop",
+      "region": "ANZ",
+      "title": "Who owns the truth about service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST044",
+      "category": "Service desk loop",
+      "region": "China",
+      "title": "What happens after service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST045",
+      "category": "Service desk loop",
+      "region": "Japan and Korea",
+      "title": "Can technology solve service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST046",
+      "category": "Service desk loop",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST047",
+      "category": "Service desk loop",
+      "region": "Africa",
+      "title": "What would an auditor uncover about service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST048",
+      "category": "Service desk loop",
+      "region": "Latin America",
+      "title": "Could a redesign prevent service desk loop?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST049",
+      "category": "Inaccessible portal",
+      "region": "US",
+      "title": "What would you do when inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST050",
+      "category": "Inaccessible portal",
+      "region": "Canada",
+      "title": "Who notices when inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST051",
+      "category": "Inaccessible portal",
+      "region": "UK",
+      "title": "Can the architect prevent inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST052",
+      "category": "Inaccessible portal",
+      "region": "EU",
+      "title": "What breaks first during inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST053",
+      "category": "Inaccessible portal",
+      "region": "India",
+      "title": "Why did nobody catch inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST054",
+      "category": "Inaccessible portal",
+      "region": "GCC",
+      "title": "How could controls miss inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST055",
+      "category": "Inaccessible portal",
+      "region": "ANZ",
+      "title": "Who owns the truth about inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST056",
+      "category": "Inaccessible portal",
+      "region": "China",
+      "title": "What happens after inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST057",
+      "category": "Inaccessible portal",
+      "region": "Japan and Korea",
+      "title": "Can technology solve inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST058",
+      "category": "Inaccessible portal",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST059",
+      "category": "Inaccessible portal",
+      "region": "Africa",
+      "title": "What would an auditor uncover about inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST060",
+      "category": "Inaccessible portal",
+      "region": "Latin America",
+      "title": "Could a redesign prevent inaccessible portal?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST061",
+      "category": "Burnout",
+      "region": "US",
+      "title": "What would you do when burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST062",
+      "category": "Burnout",
+      "region": "Canada",
+      "title": "Who notices when burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST063",
+      "category": "Burnout",
+      "region": "UK",
+      "title": "Can the architect prevent burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST064",
+      "category": "Burnout",
+      "region": "EU",
+      "title": "What breaks first during burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST065",
+      "category": "Burnout",
+      "region": "India",
+      "title": "Why did nobody catch burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST066",
+      "category": "Burnout",
+      "region": "GCC",
+      "title": "How could controls miss burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST067",
+      "category": "Burnout",
+      "region": "ANZ",
+      "title": "Who owns the truth about burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST068",
+      "category": "Burnout",
+      "region": "China",
+      "title": "What happens after burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST069",
+      "category": "Burnout",
+      "region": "Japan and Korea",
+      "title": "Can technology solve burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST070",
+      "category": "Burnout",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST071",
+      "category": "Burnout",
+      "region": "Africa",
+      "title": "What would an auditor uncover about burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST072",
+      "category": "Burnout",
+      "region": "Latin America",
+      "title": "Could a redesign prevent burnout?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST073",
+      "category": "Recognition distrust",
+      "region": "US",
+      "title": "What would you do when recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST074",
+      "category": "Recognition distrust",
+      "region": "Canada",
+      "title": "Who notices when recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST075",
+      "category": "Recognition distrust",
+      "region": "UK",
+      "title": "Can the architect prevent recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST076",
+      "category": "Recognition distrust",
+      "region": "EU",
+      "title": "What breaks first during recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST077",
+      "category": "Recognition distrust",
+      "region": "India",
+      "title": "Why did nobody catch recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST078",
+      "category": "Recognition distrust",
+      "region": "GCC",
+      "title": "How could controls miss recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST079",
+      "category": "Recognition distrust",
+      "region": "ANZ",
+      "title": "Who owns the truth about recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST080",
+      "category": "Recognition distrust",
+      "region": "China",
+      "title": "What happens after recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST081",
+      "category": "Recognition distrust",
+      "region": "Japan and Korea",
+      "title": "Can technology solve recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST082",
+      "category": "Recognition distrust",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST083",
+      "category": "Recognition distrust",
+      "region": "Africa",
+      "title": "What would an auditor uncover about recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST084",
+      "category": "Recognition distrust",
+      "region": "Latin America",
+      "title": "Could a redesign prevent recognition distrust?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST085",
+      "category": "Sentiment privacy",
+      "region": "US",
+      "title": "What would you do when sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST086",
+      "category": "Sentiment privacy",
+      "region": "Canada",
+      "title": "Who notices when sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST087",
+      "category": "Sentiment privacy",
+      "region": "UK",
+      "title": "Can the architect prevent sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST088",
+      "category": "Sentiment privacy",
+      "region": "EU",
+      "title": "What breaks first during sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST089",
+      "category": "Sentiment privacy",
+      "region": "India",
+      "title": "Why did nobody catch sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST090",
+      "category": "Sentiment privacy",
+      "region": "GCC",
+      "title": "How could controls miss sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST091",
+      "category": "Sentiment privacy",
+      "region": "ANZ",
+      "title": "Who owns the truth about sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST092",
+      "category": "Sentiment privacy",
+      "region": "China",
+      "title": "What happens after sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST093",
+      "category": "Sentiment privacy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST094",
+      "category": "Sentiment privacy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST095",
+      "category": "Sentiment privacy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST096",
+      "category": "Sentiment privacy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent sentiment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST097",
+      "category": "Employee journey",
+      "region": "US",
+      "title": "What would you do when employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST098",
+      "category": "Employee journey",
+      "region": "Canada",
+      "title": "Who notices when employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST099",
+      "category": "Employee journey",
+      "region": "UK",
+      "title": "Can the architect prevent employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST100",
+      "category": "Employee journey",
+      "region": "EU",
+      "title": "What breaks first during employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST101",
+      "category": "Employee journey",
+      "region": "India",
+      "title": "Why did nobody catch employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST102",
+      "category": "Employee journey",
+      "region": "GCC",
+      "title": "How could controls miss employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST103",
+      "category": "Employee journey",
+      "region": "ANZ",
+      "title": "Who owns the truth about employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST104",
+      "category": "Employee journey",
+      "region": "China",
+      "title": "What happens after employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST105",
+      "category": "Employee journey",
+      "region": "Japan and Korea",
+      "title": "Can technology solve employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST106",
+      "category": "Employee journey",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST107",
+      "category": "Employee journey",
+      "region": "Africa",
+      "title": "What would an auditor uncover about employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR10-ST108",
+      "category": "Employee journey",
+      "region": "Latin America",
+      "title": "Could a redesign prevent employee journey?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
