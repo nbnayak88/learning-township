@@ -1,0 +1,978 @@
+{
+  "stream": "HR11",
+  "name": "AI-Powered HR Enterprise",
+  "stories": [
+    {
+      "id": "HR11-ST001",
+      "category": "Excessive agent access",
+      "region": "US",
+      "title": "What would you do when excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST002",
+      "category": "Excessive agent access",
+      "region": "Canada",
+      "title": "Who notices when excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST003",
+      "category": "Excessive agent access",
+      "region": "UK",
+      "title": "Can the architect prevent excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST004",
+      "category": "Excessive agent access",
+      "region": "EU",
+      "title": "What breaks first during excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST005",
+      "category": "Excessive agent access",
+      "region": "India",
+      "title": "Why did nobody catch excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST006",
+      "category": "Excessive agent access",
+      "region": "GCC",
+      "title": "How could controls miss excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST007",
+      "category": "Excessive agent access",
+      "region": "ANZ",
+      "title": "Who owns the truth about excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST008",
+      "category": "Excessive agent access",
+      "region": "China",
+      "title": "What happens after excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST009",
+      "category": "Excessive agent access",
+      "region": "Japan and Korea",
+      "title": "Can technology solve excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST010",
+      "category": "Excessive agent access",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST011",
+      "category": "Excessive agent access",
+      "region": "Africa",
+      "title": "What would an auditor uncover about excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST012",
+      "category": "Excessive agent access",
+      "region": "Latin America",
+      "title": "Could a redesign prevent excessive agent access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST013",
+      "category": "Hallucinated policy",
+      "region": "US",
+      "title": "What would you do when hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST014",
+      "category": "Hallucinated policy",
+      "region": "Canada",
+      "title": "Who notices when hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST015",
+      "category": "Hallucinated policy",
+      "region": "UK",
+      "title": "Can the architect prevent hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST016",
+      "category": "Hallucinated policy",
+      "region": "EU",
+      "title": "What breaks first during hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST017",
+      "category": "Hallucinated policy",
+      "region": "India",
+      "title": "Why did nobody catch hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST018",
+      "category": "Hallucinated policy",
+      "region": "GCC",
+      "title": "How could controls miss hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST019",
+      "category": "Hallucinated policy",
+      "region": "ANZ",
+      "title": "Who owns the truth about hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST020",
+      "category": "Hallucinated policy",
+      "region": "China",
+      "title": "What happens after hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST021",
+      "category": "Hallucinated policy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST022",
+      "category": "Hallucinated policy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST023",
+      "category": "Hallucinated policy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST024",
+      "category": "Hallucinated policy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent hallucinated policy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST025",
+      "category": "Biased recommendation",
+      "region": "US",
+      "title": "What would you do when biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST026",
+      "category": "Biased recommendation",
+      "region": "Canada",
+      "title": "Who notices when biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST027",
+      "category": "Biased recommendation",
+      "region": "UK",
+      "title": "Can the architect prevent biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST028",
+      "category": "Biased recommendation",
+      "region": "EU",
+      "title": "What breaks first during biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST029",
+      "category": "Biased recommendation",
+      "region": "India",
+      "title": "Why did nobody catch biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST030",
+      "category": "Biased recommendation",
+      "region": "GCC",
+      "title": "How could controls miss biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST031",
+      "category": "Biased recommendation",
+      "region": "ANZ",
+      "title": "Who owns the truth about biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST032",
+      "category": "Biased recommendation",
+      "region": "China",
+      "title": "What happens after biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST033",
+      "category": "Biased recommendation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST034",
+      "category": "Biased recommendation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST035",
+      "category": "Biased recommendation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST036",
+      "category": "Biased recommendation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent biased recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST037",
+      "category": "Prompt injection",
+      "region": "US",
+      "title": "What would you do when prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST038",
+      "category": "Prompt injection",
+      "region": "Canada",
+      "title": "Who notices when prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST039",
+      "category": "Prompt injection",
+      "region": "UK",
+      "title": "Can the architect prevent prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST040",
+      "category": "Prompt injection",
+      "region": "EU",
+      "title": "What breaks first during prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST041",
+      "category": "Prompt injection",
+      "region": "India",
+      "title": "Why did nobody catch prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST042",
+      "category": "Prompt injection",
+      "region": "GCC",
+      "title": "How could controls miss prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST043",
+      "category": "Prompt injection",
+      "region": "ANZ",
+      "title": "Who owns the truth about prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST044",
+      "category": "Prompt injection",
+      "region": "China",
+      "title": "What happens after prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST045",
+      "category": "Prompt injection",
+      "region": "Japan and Korea",
+      "title": "Can technology solve prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST046",
+      "category": "Prompt injection",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST047",
+      "category": "Prompt injection",
+      "region": "Africa",
+      "title": "What would an auditor uncover about prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST048",
+      "category": "Prompt injection",
+      "region": "Latin America",
+      "title": "Could a redesign prevent prompt injection?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST049",
+      "category": "Unapproved automation",
+      "region": "US",
+      "title": "What would you do when unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST050",
+      "category": "Unapproved automation",
+      "region": "Canada",
+      "title": "Who notices when unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST051",
+      "category": "Unapproved automation",
+      "region": "UK",
+      "title": "Can the architect prevent unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST052",
+      "category": "Unapproved automation",
+      "region": "EU",
+      "title": "What breaks first during unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST053",
+      "category": "Unapproved automation",
+      "region": "India",
+      "title": "Why did nobody catch unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST054",
+      "category": "Unapproved automation",
+      "region": "GCC",
+      "title": "How could controls miss unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST055",
+      "category": "Unapproved automation",
+      "region": "ANZ",
+      "title": "Who owns the truth about unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST056",
+      "category": "Unapproved automation",
+      "region": "China",
+      "title": "What happens after unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST057",
+      "category": "Unapproved automation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST058",
+      "category": "Unapproved automation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST059",
+      "category": "Unapproved automation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST060",
+      "category": "Unapproved automation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent unapproved automation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST061",
+      "category": "Human oversight",
+      "region": "US",
+      "title": "What would you do when human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST062",
+      "category": "Human oversight",
+      "region": "Canada",
+      "title": "Who notices when human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST063",
+      "category": "Human oversight",
+      "region": "UK",
+      "title": "Can the architect prevent human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST064",
+      "category": "Human oversight",
+      "region": "EU",
+      "title": "What breaks first during human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST065",
+      "category": "Human oversight",
+      "region": "India",
+      "title": "Why did nobody catch human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST066",
+      "category": "Human oversight",
+      "region": "GCC",
+      "title": "How could controls miss human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST067",
+      "category": "Human oversight",
+      "region": "ANZ",
+      "title": "Who owns the truth about human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST068",
+      "category": "Human oversight",
+      "region": "China",
+      "title": "What happens after human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST069",
+      "category": "Human oversight",
+      "region": "Japan and Korea",
+      "title": "Can technology solve human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST070",
+      "category": "Human oversight",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST071",
+      "category": "Human oversight",
+      "region": "Africa",
+      "title": "What would an auditor uncover about human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST072",
+      "category": "Human oversight",
+      "region": "Latin America",
+      "title": "Could a redesign prevent human oversight?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST073",
+      "category": "AI data leakage",
+      "region": "US",
+      "title": "What would you do when ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST074",
+      "category": "AI data leakage",
+      "region": "Canada",
+      "title": "Who notices when ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST075",
+      "category": "AI data leakage",
+      "region": "UK",
+      "title": "Can the architect prevent ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST076",
+      "category": "AI data leakage",
+      "region": "EU",
+      "title": "What breaks first during ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST077",
+      "category": "AI data leakage",
+      "region": "India",
+      "title": "Why did nobody catch ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST078",
+      "category": "AI data leakage",
+      "region": "GCC",
+      "title": "How could controls miss ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST079",
+      "category": "AI data leakage",
+      "region": "ANZ",
+      "title": "Who owns the truth about ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST080",
+      "category": "AI data leakage",
+      "region": "China",
+      "title": "What happens after ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST081",
+      "category": "AI data leakage",
+      "region": "Japan and Korea",
+      "title": "Can technology solve ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST082",
+      "category": "AI data leakage",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST083",
+      "category": "AI data leakage",
+      "region": "Africa",
+      "title": "What would an auditor uncover about ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST084",
+      "category": "AI data leakage",
+      "region": "Latin America",
+      "title": "Could a redesign prevent ai data leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST085",
+      "category": "Model drift",
+      "region": "US",
+      "title": "What would you do when model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST086",
+      "category": "Model drift",
+      "region": "Canada",
+      "title": "Who notices when model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST087",
+      "category": "Model drift",
+      "region": "UK",
+      "title": "Can the architect prevent model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST088",
+      "category": "Model drift",
+      "region": "EU",
+      "title": "What breaks first during model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST089",
+      "category": "Model drift",
+      "region": "India",
+      "title": "Why did nobody catch model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST090",
+      "category": "Model drift",
+      "region": "GCC",
+      "title": "How could controls miss model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST091",
+      "category": "Model drift",
+      "region": "ANZ",
+      "title": "Who owns the truth about model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST092",
+      "category": "Model drift",
+      "region": "China",
+      "title": "What happens after model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST093",
+      "category": "Model drift",
+      "region": "Japan and Korea",
+      "title": "Can technology solve model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST094",
+      "category": "Model drift",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST095",
+      "category": "Model drift",
+      "region": "Africa",
+      "title": "What would an auditor uncover about model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST096",
+      "category": "Model drift",
+      "region": "Latin America",
+      "title": "Could a redesign prevent model drift?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST097",
+      "category": "Agent auditability",
+      "region": "US",
+      "title": "What would you do when agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST098",
+      "category": "Agent auditability",
+      "region": "Canada",
+      "title": "Who notices when agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST099",
+      "category": "Agent auditability",
+      "region": "UK",
+      "title": "Can the architect prevent agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST100",
+      "category": "Agent auditability",
+      "region": "EU",
+      "title": "What breaks first during agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST101",
+      "category": "Agent auditability",
+      "region": "India",
+      "title": "Why did nobody catch agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST102",
+      "category": "Agent auditability",
+      "region": "GCC",
+      "title": "How could controls miss agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST103",
+      "category": "Agent auditability",
+      "region": "ANZ",
+      "title": "Who owns the truth about agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST104",
+      "category": "Agent auditability",
+      "region": "China",
+      "title": "What happens after agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST105",
+      "category": "Agent auditability",
+      "region": "Japan and Korea",
+      "title": "Can technology solve agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST106",
+      "category": "Agent auditability",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST107",
+      "category": "Agent auditability",
+      "region": "Africa",
+      "title": "What would an auditor uncover about agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR11-ST108",
+      "category": "Agent auditability",
+      "region": "Latin America",
+      "title": "Could a redesign prevent agent auditability?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
