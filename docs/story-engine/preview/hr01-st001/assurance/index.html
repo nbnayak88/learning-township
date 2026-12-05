@@ -1,0 +1,656 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Continuous Assurance Demo (nine audit processes) – illustrative prototype</title>
+<style>
+:root{color-scheme:light;--blk:#0B0B0B;--grn:#78B62E;--grn2:#92D337;--pink:#ED547C;--sky:#B9D8F2;--navy:#496592;--light:#EEF6E3;--grey:#5B6770;--amber:#FFF3D6}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,Segoe UI,Arial,sans-serif;color:var(--blk);background:#fafbfa}
+header{background:var(--blk);color:#fff;padding:10px 22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header img{height:36px}header b{color:var(--grn2)}header small{color:#cfd6cc}
+.banner{background:var(--amber);border-bottom:1px solid #E0A526;padding:6px 22px;font-size:12.5px}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:10px 22px;background:#fff;border-bottom:1px solid #e3e8e0;position:sticky;top:0;z-index:5}
+nav button{color:var(--blk);border:1px solid #cfd8c8;background:#fff;border-radius:18px;padding:5px 12px;cursor:pointer;font:inherit}
+nav .case-studio-link{display:inline-flex;align-items:center;border:1px solid #598c46;border-radius:18px;padding:5px 12px;color:#173d20;background:#e7f7dd;font-weight:700;text-decoration:none}
+nav button.on{background:var(--blk);color:var(--grn2);border-color:var(--blk)}nav button small{color:inherit}nav button small{opacity:.7;margin-left:4px}
+main{max-width:1180px;margin:0 auto;padding:16px 22px 60px}
+h2{margin:6px 0 4px}.sub{color:var(--grey);margin:0 0 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}.chip{font-size:11.5px;border-radius:12px;padding:2px 9px;border:1px solid #cfd8c8;background:#fff}
+.chip.av{background:var(--light);border-color:var(--grn)}.chip.beta{background:var(--amber);border-color:#E0A526}.chip.proto{background:#e8eef7;border-color:var(--navy)}
+.grid{display:grid;gap:12px}.g3{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{color:var(--blk);background:#fff;border:1px solid #dfe6da;border-radius:10px;padding:12px 14px}
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.kpi div{background:#fff;border:1px solid #dfe6da;border-radius:10px;padding:8px 14px;min-width:130px}
+.kpi b{font-size:22px;display:block}.kpi span{color:var(--grey);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;color:var(--blk)}td{background:#fff}th{background:var(--blk);color:var(--grn2);text-align:left}th,td{border:1px solid #e1e6dd;padding:5px 8px;vertical-align:top}
+tr.clk{cursor:pointer}tr.clk:hover td{background:var(--light)}tr.sel td{background:#dff0c6}
+.bar{height:10px;background:var(--grn);border-radius:5px;display:inline-block;vertical-align:middle}.bar.p{background:var(--pink)}
+.fit-Strong{background:#d9efc0}.fit-Partial{background:var(--amber)}.fit-Limited{background:#f6d6de}
+.dom{cursor:pointer}.dom.sel{outline:3px solid var(--blk)}
+button.act{background:var(--blk);color:var(--grn2);border:0;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}button.act[disabled]{opacity:.4;cursor:default}
+select,input,textarea{color:var(--blk);background:#fff;font:inherit;padding:5px 7px;border:1px solid #cfd8c8;border-radius:6px}
+.note{background:var(--amber);border:1px solid #E0A526;border-radius:8px;padding:8px 12px;font-size:12.5px;margin:10px 0}
+.pill{border-radius:10px;padding:1px 8px;font-size:11.5px;background:#eee}.pill.ok{background:#d9efc0}.pill.open{background:#fbe3a6}
+svg text{font-family:system-ui,Arial,sans-serif}.q{margin:4px 4px 0 0}
+footer{color:var(--grey);font-size:12px;max-width:1180px;margin:0 auto;padding:0 22px 40px}
+</style><style>[data-sla-promo-removed]{display:none!important}</style><script id="sla-no-membership-promo">(function(){function clean(){for(const a of document.querySelectorAll('a,button')){if(!/\\b(?:join\\s+)?(?:diamond|gold|silver)\\s+(?:certification|membership|subscription)\\b/i.test(a.textContent.trim()))continue;let p=a;while(p.parentElement&&p.parentElement!==document.body){const q=p.parentElement;if(q.querySelector('main,article,section')||q.textContent.trim().length>600)break;if(/diamond/i.test(q.textContent)&&/gold/i.test(q.textContent)&&/silver/i.test(q.textContent)){p=q;break}p=q}a.setAttribute('data-sla-promo-removed','');if(p!==a&&/diamond/i.test(p.textContent)&&/gold/i.test(p.textContent)&&/silver/i.test(p.textContent))p.setAttribute('data-sla-promo-removed','')}}function init(){clean();new MutationObserver(clean).observe(document.body,{childList:true,subtree:true})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();</script><link rel="stylesheet" href="payroll-tours/tour.css"><script src="payroll-tours/content.js"></script><script src="payroll-tours/tour.js?presenter=1"></script><link rel="stylesheet" href="presenter.css?v=bodha-answers"><script src="bodha-terms.js?v=answers"></script><script src="presenter.js?v=bodha-answers"></script><style>
+.assurance-nav{display:flex;flex-wrap:wrap;gap:.5rem;padding:.5rem 0;margin:0 0 .75rem;background:transparent;border:0;position:static}
+.assurance-nav a{display:inline-block;padding:.35rem .75rem;border:1px solid #598c46;border-radius:1rem;background:#e7f7dd;color:#173d20;font-weight:700;text-decoration:none}
+.assurance-nav a:hover,.assurance-nav a:focus-visible{text-decoration:underline}
+.assurance-nav a[aria-current="page"]{background:#173d20;color:#fff}
+.assurance-nav{box-sizing:border-box;max-width:1180px;margin:0 auto .75rem;padding:.5rem 22px}
+</style>
+<style>.discovery-live,.variant-live{background:#f4faee;border-color:#a9c9a5}.variant-live .bar,.variant-live .bar.p{background:linear-gradient(90deg,#b7e473,#387d4a)}.variant-table{overflow:auto}</style></head><body>
+<h1 style="margin:20px auto;max-width:1180px;padding:0 22px">Continuous Assurance Demo: Nine Audit Processes</h1>
+<nav class="assurance-nav" aria-label="Continuous assurance pages">
+  <a href="../">Overview</a>
+  <a href="../demo/" aria-current="page">Demo</a>
+  <a href="../demo/case-studios/">Case Studios</a>
+</nav>
+<div class="banner"><b>Read this first:</b> this is a prototype built to show the design. It is <b>not SAP Signavio</b> and not an SAP product. All data is synthetic. Each screen names the Signavio component it stands for and its public status (available / beta / roadmap). Confirm status with SAP.</div>
+<nav id="nav"></nav><main id="main"></main><aside id="presenter" aria-label="Presenter controls"></aside>
+<footer>Every number on every screen is computed live in your browser from synthetic event logs (12,000 purchase orders for P2P and 6,000 records for each other process; fixed seeds, so results are identical on each load). Deviations are planted on purpose so the tests have something to find. The other eight processes use invented rates and are for illustration only. "Suggested drivers" use a simple concentration measure, not machine learning. The question box is scripted, not a language model.</footer>
+<script>// ---- Synthetic P2P data and analysis (pure JS, no DOM) ----
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const R=mulberry32(20261124);
+const rnd=(a,b)=>a+R()*(b-a), ri=(a,b)=>Math.floor(rnd(a,b+1));
+function pickW(items,w){let s=w.reduce((x,y)=>x+y,0),r=R()*s;for(let i=0;i<items.length;i++){r-=w[i];if(r<=0)return items[i]}return items[items.length-1]}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const PLANTS=["P1","P2","P3","P4","P5"], VGROUPS=["V1","V2","V3","V4"];
+const ACT={A:"Create PO",B:"Approve PO",C:"Change PO",D:"Goods Receipt",E:"Invoice Receipt",F:"Block Invoice",G:"Release Block",H:"Reverse Invoice",I:"Payment"};
+const VARIANTS=[
+ {id:"A",name:"Standard three-way",seq:"ABDEI",n:4560,conf:true},
+ {id:"B",name:"Invoice before receipt",seq:"ABEDI",n:2400,conf:true},
+ {id:"C",name:"PO changed after approval",seq:"ABCDEI",n:1560,conf:true},
+ {id:"D",name:"Invoice blocked and released",seq:"ABDEFGI",n:1080,conf:false},
+ {id:"H",name:"Invoice reversed and re-entered",seq:"ABDEHEI",n:1060,conf:false},
+ {id:"G",name:"Paid without goods receipt",seq:"ABEI",n:720,conf:false},
+ {id:"E",name:"No approval step",seq:"ADEI",n:480,conf:false},
+ {id:"F",name:"After-the-fact PO",seq:"EABDI",n:140,conf:false}];
+const START=Date.UTC(2026,0,1), DAY=86400000;
+function build(){
+ const N=12000, recs=[];
+ let vlist=[];VARIANTS.forEach(v=>{for(let i=0;i<v.n;i++)vlist.push(v.id)});shuffle(vlist);
+ const vendorBank={};
+ for(let i=0;i<N;i++){
+  const vid=vlist[i], v=VARIANTS.find(x=>x.id===vid);
+  let plant=pickW(PLANTS,[.25,.2,.2,.2,.15]), vg=pickW(VGROUPS,[.3,.25,.25,.2]);
+  let day=ri(0,270);
+  if(vid==="G"){ if(R()<.72)plant="P3"; if(R()<.7)vg="V2"; }
+  if(vid==="F"){ if(R()<.8)plant="P3"; if(R()<.35)vg="V2"; const m=ri(0,8); day=Math.min(270,Math.round(m*30.4+ri(25,29))); }
+  const vendor=vg+"-"+String(ri(1,40)).padStart(2,"0");
+  let amount=Math.round(Math.exp(rnd(6.2,10.3)));
+  if(amount>=9000&&amount<=9999)amount+=1100;
+  const creator="U"+String(ri(1,20)).padStart(2,"0");
+  let approver="U"+String(ri(21,30)).padStart(2,"0");
+  const r={id:"PO-"+String(100000+i),variant:vid,plant,vg,vendor,amount,creator,approver,day,t:{},users:{},flags:{}};
+  const t0=START+day*DAY;let t=t0;
+  const add=(a,dt,u)=>{t+=dt*DAY;r.t[a]=t;r.users[a]=u};
+  const seq=v.seq.split("");
+  if(vid==="F"){ // invoice first
+    r.t.E=t0-ri(2,10)*DAY; r.users.E="U40"; t=t0; add("A",0,creator); add("B",rnd(0,2),approver); add("D",rnd(2,12),"U50"); add("I",rnd(10,25),"U60");
+  } else {
+    for(const a0 of seq){
+      const a=(a0==="E"&&r.t.E)?"E2":a0;
+      if(a==="A")add(a,0,creator);
+      else if(a==="B")add(a,rnd(0,2),approver);
+      else if(a==="C"){add(a,rnd(1,6),creator); r.chg=R()<.041?rnd(10.5,25):rnd(0,9.5);}
+      else if(a==="D")add(a,rnd(2,14),"U50");
+      else if(a==="E"||a==="E2")add(a,rnd(1,9),"U40");
+      else if(a==="F")add(a,rnd(0,1),"U40");
+      else if(a==="G"){add(a,rnd(4,14),"U"+String(ri(31,36)).padStart(2,"0"));}
+      else if(a==="H")add(a,rnd(1,4),"U40");
+      else if(a==="I")add(a,rnd(8,26),"U60");
+    }
+  }
+  recs.push(r);
+ }
+ const pool=recs.filter(r=>"ABC".includes(r.variant));
+ shuffle(pool);
+ let k=0;
+ for(let i=0;i<9;i++){const p=pool[k++];p.approver=p.creator;p.users.B=p.creator;}   // SoD
+ // duplicate invoices: 23 pairs
+ for(let i=0;i<23;i++){const a=pool[k++],b=pool[k++];b.vendor=a.vendor;b.amount=a.amount;b.invRef="INV-"+(9000+i);a.invRef="INV-"+(9000+i);b.day=a.day+ri(3,20);b.t={};Object.keys(a.t).forEach(x=>b.t[x]=a.t[x]+(b.day-a.day)*DAY);}
+ // split orders: 8 clusters, 31 POs
+ const sizes=[4,4,4,4,4,4,4,3];
+ sizes.forEach((sz,ci)=>{const base=ri(10,250),vend="V3-"+(80+ci);for(let j=0;j<sz;j++){const p=pool[k++];p.vendor=vend;p.vg="V3";p.amount=ri(9200,9950);const shift=(base+ri(0,3))-p.day;p.day+=shift;Object.keys(p.t).forEach(x=>p.t[x]+=shift*DAY);p.split=true;}});
+ // block-release by creator (SoD on release) in variant D
+ const dRecs=shuffle(recs.filter(r=>r.variant==="D"));for(let i=0;i<38;i++)dRecs[i].users.G=dRecs[i].creator;
+ // vendor bank changes: 12 vendors
+ const bankVendors=shuffle([...new Set(recs.map(r=>r.vendor))]).slice(0,12);
+ bankVendors.forEach(v=>{const rs=recs.filter(r=>r.vendor===v&&r.t.I);rs.sort((a,b)=>a.t.I-b.t.I);const m=rs[Math.floor(rs.length/2)];vendorBank[v]=m.t.I-ri(1,5)*DAY;});
+ return {recs,vendorBank};
+}
+// ---- tests (BRL-01..08) computed from the records ----
+function runTests(D){
+ const {recs,vendorBank}=D, T={};
+ T["BRL-01"]={name:"Payment without matching goods receipt (three-way match)",hits:recs.filter(r=>r.t.I&&!r.t.D).map(r=>r.id)};
+ const g={};recs.forEach(r=>{if(!r.invRef)return;(g[r.vendor+"|"+r.amount+"|"+r.invRef]=g[r.vendor+"|"+r.amount+"|"+r.invRef]||[]).push(r)});
+ T["BRL-02"]={name:"Possible duplicate payment (same vendor, amount, reference)",hits:Object.values(g).filter(a=>a.length>1).map(a=>a[1].id)};
+ T["BRL-03"]={name:"PO created and approved by the same person",hits:recs.filter(r=>r.t.B&&r.users.A===r.users.B).map(r=>r.id)};
+ T["BRL-04"]={name:"After-the-fact PO (invoice before PO)",hits:recs.filter(r=>r.t.E&&r.t.A&&r.t.E<r.t.A).map(r=>r.id)};
+ const byV={};recs.filter(r=>r.amount>=9000&&r.amount<=9999).forEach(r=>(byV[r.vendor]=byV[r.vendor]||[]).push(r));
+ const sp=[];Object.values(byV).forEach(a=>{a.sort((x,y)=>x.day-y.day);for(let i=0;i<a.length;i++){const w=a.filter(y=>Math.abs(y.day-a[i].day)<=5);if(w.length>=3)w.forEach(y=>{if(!sp.includes(y.id))sp.push(y.id)})}});
+ T["BRL-05"]={name:"Split orders just below the approval limit",hits:sp};
+ T["BRL-06"]={name:"Vendor bank change shortly before payment",hits:recs.filter(r=>{const b=vendorBank[r.vendor];return b&&r.t.I&&r.t.I>=b&&r.t.I-b<=7*DAY}).map(r=>r.id)};
+ T["BRL-07"]={name:"Invoice block released by the PO creator",hits:recs.filter(r=>r.t.G&&r.users.G===r.users.A).map(r=>r.id)};
+ T["BRL-08"]={name:"Price or quantity change after approval above tolerance",hits:recs.filter(r=>r.chg>10).map(r=>r.id)};
+ return T;
+}
+function dfg(recs){
+ const e={},n={};
+ recs.forEach(r=>{
+  const ev=[];
+  for(const [a,ts] of Object.entries(r.t)){const k=a==="E2"?"E":a;ev.push([k,ts,a])}
+  ev.sort((x,y)=>x[1]-y[1]);
+  for(let i=0;i<ev.length;i++){n[ev[i][0]]=(n[ev[i][0]]||0)+1;if(i<ev.length-1){const k=ev[i][0]+ev[i+1][0];e[k]=(e[k]||0)+1}}
+ });
+ return {edges:e,nodes:n};
+}
+function variantStats(recs){
+ return VARIANTS.map(v=>{const rs=recs.filter(r=>r.variant===v.id);const d=rs.reduce((s,r)=>s+(r.t.I-Math.min(...Object.values(r.t)))/DAY,0)/rs.length;return {...v,count:rs.length,days:d}});
+}
+function lift(recs,flagIds,dim){
+ const set=new Set(flagIds);const tot={},hit={};
+ recs.forEach(r=>{const k=dim(r);tot[k]=(tot[k]||0)+1;if(set.has(r.id))hit[k]=(hit[k]||0)+1});
+ const H=flagIds.length||1,N=recs.length;
+ return Object.keys(tot).map(k=>({key:k,share:(hit[k]||0)/H,base:tot[k]/N,lift:((hit[k]||0)/H)/(tot[k]/N),n:hit[k]||0})).sort((a,b)=>b.lift-a.lift);
+}
+</script>
+<script>// ---- Generic synthetic process engine for the other audit domains ----
+const DM={
+"AU-02":{seed:202,N:6000,unit:"journal entries",
+ acts:{A:"Create journal",B:"Review",C:"Approve",D:"Post",E:"Reconcile",F:"Close period",X:"Reverse entry"},
+ gaps:{A:[0,1],B:[0,2],C:[0,2],D:[0,3],E:[2,8],F:[1,5],X:[1,5]},
+ dims:[["Company code",["C1","C2","C3","C4"],[.3,.3,.2,.2]],["Account group",["Revenue","Payables","Payroll","Other"],[.25,.3,.2,.25]]],
+ variants:[["1","Standard","ABCDEF",.66,1],["2","Rework after review","ABABCDEF",.10,1],["3","Review skipped","ACDEF",.05,0,{c:[[0,"C3",.6]]}],["4","Reversal after posting","ABCDXEF",.07,0],["5","Reconciled after close","ABCDFE",.06,0,{c:[[0,"C3",.5]],me:.7}],["6","Posted before approval","ABDCEF",.03,0],["7","Reconciliation skipped","ABCDF",.03,0]],
+ tests:{"AT-FI-1":{type:"sod",a:"A",b:"C",k:18,pool:["1","2"],rec:["Segregate create and approve by role","Low"]},
+  "AT-FI-2":{type:"gap",a:"A",b:"D",days:12,k:80,pool:["1","2"],c:[[0,"C3",.65]],me:.7,rec:["Lock posting dates after period cut-off","Medium"]},
+  "AT-FI-3":{type:"flag",k:55,pool:["1","2"],c:[[1,"Payroll",.7]],rec:["Second review for manual entries to sensitive accounts","Low"]},
+  "AT-FI-4":{type:"before",a:"F",b:"E",rec:["Block close until reconciliation is complete","Low"]},
+  "AT-FI-5":{type:"flag",k:130,pool:["4"],rec:["Require link to the original document on reversal","Low"]}}},
+"AU-03":{seed:303,N:6000,unit:"sales orders",
+ acts:{A:"Create order",B:"Credit check",C:"Deliver",D:"Invoice",E:"Receive cash",X:"Credit block",Y:"Release block",Z:"Credit note",P:"Change price"},
+ gaps:{A:[0,1],B:[0,1],C:[1,6],D:[0,3],E:[3,25],X:[0,1],Y:[1,5],Z:[2,10],P:[0,2]},
+ dims:[["Sales org",["S1","S2","S3","S4"],[.3,.25,.25,.2]],["Customer segment",["Retail","Wholesale","Public","Key account"],[.3,.3,.2,.2]]],
+ variants:[["1","Standard","ABCDE",.62,1],["2","Credit block, released","ABXYCDE",.07,1],["3","Delivered despite credit block","ABXCDE",.03,0,{c:[[0,"S2",.6]]}],["4","Invoice without delivery","ABDE",.03,0],["5","Price changed after order","APBCDE",.06,1],["6","Credit note issued","ABCDZE",.09,1],["7","Credit check skipped","ACDE",.04,0],["8","Re-invoiced after correction","ABCDZDE",.06,0]],
+ tests:{"AT-OC-1":{type:"varset",set:["3"],rec:["Hard-stop delivery while a credit block is open","Medium"]},
+  "AT-OC-2":{type:"missing",a:"D",b:"C",rec:["Billing only from a confirmed delivery","Low"]},
+  "AT-OC-3":{type:"flag",k:95,pool:["6"],c:[[1,"Key account",.6]],rec:["Second approval above the credit-note limit","Low"]},
+  "AT-OC-4":{type:"flag",k:150,pool:["5"],c:[[0,"S2",.6]],rec:["Re-approval when price changes after order","Low"]},
+  "AT-OC-5":{type:"gap",a:"D",b:"E",days:40,k:200,pool:["1","6"],c:[[1,"Public",.6]],rec:["Dunning and cash-application target by segment","Medium"]}}},
+"AU-04":{seed:404,N:6000,unit:"employee records",
+ acts:{A:"Requisition",B:"Approve requisition",C:"Hire",D:"Change pay",E:"Approve pay change",F:"Payroll run",G:"Exit",H:"Pay after exit"},
+ gaps:{A:[0,1],B:[1,5],C:[5,20],D:[10,40],E:[0,3],F:[5,15],G:[20,60],H:[3,10]},
+ dims:[["Department",["Operations","Finance","Sales","IT"],[.35,.2,.25,.2]],["Grade band",["Junior","Mid","Senior","Executive"],[.3,.35,.25,.1]]],
+ variants:[["1","Standard","ABCFG",.55,1],["2","With approved pay change","ABCDEFG",.20,1],["3","Pay change not approved","ABCDFG",.05,0,{c:[[0,"Operations",.6]]}],["4","Hired before approval","ACBFG",.03,0],["5","Paid after exit","ABCFGH",.02,0],["6","Hire without requisition","CFG",.03,0],["8","Two pay changes","ABCDEDEFG",.12,1]],
+ tests:{"AT-HR-1":{type:"varset",set:["5"],rec:["Stop payroll automatically on the exit date","Medium"]},
+  "AT-HR-2":{type:"missing",a:"D",b:"E",rec:["Make pay-change approval mandatory in the workflow","Low"]},
+  "AT-HR-3":{type:"before",a:"C",b:"B",rec:["Block hire until the requisition is approved","Low"]},
+  "AT-HR-4":{type:"sod",a:"D",b:"E",k:14,pool:["2","8"],rec:["Different approver for pay and bank changes","Low"]},
+  "AT-HR-5":{type:"flag",k:150,pool:["1","2","8"],c:[[0,"Operations",.65]],rec:["Overtime approval limit and monthly report","Medium"]}}},
+"AU-05":{seed:505,N:6000,unit:"supply orders",
+ acts:{A:"Plan demand",B:"Order material",C:"Receive material",D:"Produce",E:"Move stock",F:"Deliver",X:"Adjust stock",Y:"Reschedule order"},
+ gaps:{A:[0,1],B:[1,3],C:[3,12],D:[2,8],E:[1,4],F:[1,5],X:[1,4],Y:[1,4]},
+ dims:[["Plant",["P1","P2","P3","P4"],[.3,.25,.25,.2]],["Product group",["Raw","Components","Finished","Spares"],[.2,.3,.35,.15]]],
+ variants:[["1","Standard","ABCDEF",.60,1],["2","Rescheduled once","ABYCDEF",.12,1],["3","Rescheduled repeatedly","ABYYYCDEF",.06,0,{c:[[0,"P2",.6]]}],["4","Stock adjusted","ABCDEXF",.06,1],["5","Goods issue without order","ACEF",.04,0],["6","Delivered before production","ABCFDE",.03,0],["7","Direct from production","ABDEF",.05,1],["8","Double movement","ABCDEEF",.04,0]],
+ tests:{"AT-SC-1":{type:"flag",k:90,pool:["4"],c:[[0,"P3",.6]],rec:["Second user to approve stock adjustments above the limit","Low"]},
+  "AT-SC-2":{type:"missing",a:"E",b:"B",rec:["Block goods movements without an order","Low"]},
+  "AT-SC-3":{type:"gap",a:"C",b:"D",days:30,k:130,pool:["1","2","7"].slice(0,2),c:[[1,"Spares",.6]],rec:["Review idle stock monthly","Medium"]},
+  "AT-SC-4":{type:"gap",a:"E",b:"F",days:10,k:420,pool:["1","2"],c:[[0,"P2",.6]],rec:["Carrier and plant delivery-time targets","Medium"]},
+  "AT-SC-5":{type:"varset",set:["3"],rec:["Limit reschedules per order; escalate after two","Low"]}}},
+"AU-06":{seed:606,N:6000,unit:"sustainability metrics",
+ acts:{A:"Capture data",B:"Validate",C:"Approve",D:"Aggregate",E:"Report",X:"Edit after approval",Y:"Supplier declaration"},
+ gaps:{A:[0,1],B:[0,3],C:[1,4],D:[1,4],E:[1,5],X:[1,6],Y:[1,3]},
+ dims:[["Site",["S1","S2","S3","S4","S5"],[.25,.2,.2,.2,.15]],["Metric type",["Emissions","Energy","Water","Safety"],[.35,.3,.2,.15]]],
+ variants:[["1","Standard","ABCDE",.62,1],["2","Corrected before approval","ABABCDE",.14,1],["3","Edited after approval","ABCXDE",.05,0,{c:[[1,"Emissions",.7]]}],["5","Validation skipped","ACDE",.04,0],["6","With supplier declaration","YABCDE",.08,1],["8","Approval skipped","ABDE",.03,0],["9","Reported before approval","ABDCE",.04,0]],
+ tests:{"AT-ES-1":{type:"varset",set:["3"],rec:["Lock metrics after approval; changes need a new version","Low"]},
+  "AT-ES-2":{type:"flag",k:160,pool:["1","2"],c:[[1,"Emissions",.6]],rec:["Require supplier declaration above the spend threshold","Medium"]},
+  "AT-ES-3":{type:"gap",a:"A",b:"B",days:8,k:190,pool:["1","2"],c:[[0,"S4",.65]],me:.6,rec:["Reporting calendar with reminders per site","Low"]},
+  "AT-ES-4":{type:"flag",k:140,pool:["1","2","6"],c:[[0,"S4",.5]],rec:["Mandatory source link per metric","Low"]}}},
+"AU-07":{seed:707,N:6000,unit:"customer complaints",
+ acts:{A:"Receive complaint",B:"Triage",C:"Resolve",D:"Contact customer",E:"Close",X:"Reopen",Y:"Approve refund",Z:"Issue refund"},
+ gaps:{A:[0,1],B:[0,1],C:[1,2],D:[0,1],E:[0,2],X:[1,5],Y:[0,2],Z:[0,2]},
+ dims:[["Channel",["Phone","Email","Chat","Social"],[.3,.3,.25,.15]],["Region",["North","South","East","West"],[.25,.25,.25,.25]]],
+ variants:[["1","Standard","ABCDE",.55,1],["2","Reopened once","ABCDEXCDE",.10,1],["3","Reopened repeatedly","ABCDEXCDEXCDE",.04,0,{c:[[0,"Social",.5]]}],["4","Refund approved","ABCYZDE",.07,1],["5","Refund without approval","ABCZDE",.03,0],["6","Closed without contact","ABCE",.05,0],["7","Triage skipped","ACDE",.04,0],["8","Escalated","ABBCDE",.12,1]],
+ tests:{"AT-CX-1":{type:"gap",a:"A",b:"C",days:6,k:330,pool:["1","8"],c:[[0,"Email",.6]],rec:["Service-level alerts before breach","Medium"]},
+  "AT-CX-2":{type:"varset",set:["3"],rec:["Root-cause review after the second reopening","Low"]},
+  "AT-CX-3":{type:"missing",a:"Z",b:"Y",rec:["Refund approval as a hard step","Low"]},
+  "AT-CX-4":{type:"missing",a:"E",b:"D",rec:["Closure requires a recorded customer contact","Low"]}}},
+"AU-08":{seed:808,N:6000,unit:"IT changes",
+ acts:{A:"Request change",B:"Approve change",C:"Test",D:"Release",E:"Review access",F:"Close",X:"Emergency fast-track"},
+ gaps:{A:[0,1],B:[0,2],C:[1,3],D:[1,3],E:[1,4],F:[0,2],X:[0,1]},
+ dims:[["Environment",["Prod","Test","Dev","DR"],[.4,.25,.25,.1]],["Team",["Infra","Apps","Security","Data"],[.3,.3,.2,.2]]],
+ variants:[["1","Standard","ABCDEF",.60,1],["2","Rework after test","ABCCDEF",.10,1],["3","Released before approval","ACDBEF",.03,0,{c:[[1,"Apps",.6]]}],["4","Emergency fast-track","AXDEF",.07,0,{c:[[0,"Prod",.7]]}],["5","No testing","ABDEF",.05,0],["6","Access review skipped","ABCDF",.08,0],["7","Closed before access review","ABCDFE",.04,0],["8","Approval rework","ABBCDEF",.03,1]],
+ tests:{"AT-IT-1":{type:"before",a:"D",b:"B",rec:["Block release until approval is recorded","Low"]},
+  "AT-IT-2":{type:"flag",k:120,pool:["6","7"],c:[[1,"Security",.5]],rec:["Automatic access removal from the leaver list","Medium"]},
+  "AT-IT-3":{type:"varset",set:["4"],rec:["Post-implementation review of every emergency change","Low"]},
+  "AT-IT-4":{type:"gap",a:"A",b:"F",days:21,k:300,pool:["1","2"],c:[[1,"Data",.6]],rec:["Priority-based resolution targets with alerts","Medium"]},
+  "AT-IT-5":{type:"missing",a:"F",b:"E",rec:["Quarterly privileged-access review as a closure step","Low"]}}},
+"AU-09":{seed:909,N:6000,unit:"master-data changes",
+ acts:{A:"Request change",B:"Review",C:"Approve",D:"Update record",E:"First use",X:"Bank-detail change",Y:"Duplicate check"},
+ gaps:{A:[0,1],B:[0,2],C:[0,2],D:[0,2],E:[1,10],X:[0,1],Y:[0,1]},
+ dims:[["Object type",["Vendor","Customer","Material","Employee"],[.3,.3,.3,.1]],["Region",["North","South","East","West"],[.25,.25,.25,.25]]],
+ variants:[["1","Standard","ABCDE",.45,1],["2","With duplicate check","AYBCDE",.30,1],["3","Review skipped","ACDE",.05,0,{c:[[0,"Vendor",.7]]}],["4","Updated before approval","ABDCE",.03,0],["5","Used before review","ADEBC",.03,0],["6","Rework","ABABCDE",.10,1],["7","Bank-detail change","AXBCDE",.04,1]],
+ tests:{"AT-MD-1":{type:"flag",k:70,pool:["7"],rec:["Callback verification before a bank change takes effect","Medium"]},
+  "AT-MD-2":{type:"flag",k:140,pool:["1"],c:[[0,"Vendor",.6]],rec:["Mandatory duplicate check on creation","Low"]},
+  "AT-MD-3":{type:"sod",a:"A",b:"E",k:45,pool:["1","2","6"],rec:["Different users for creating and first using a record","Low"]},
+  "AT-MD-4":{type:"missing",a:"D",b:"B",rec:["Review step mandatory for sensitive fields","Low"]}}}
+};
+function genDomain(id){
+ const cfg=DM[id],R=mulberry32(cfg.seed),rnd=(a,b)=>a+R()*(b-a),ri=(a,b)=>Math.floor(rnd(a,b+1));
+ const pick=(items,w)=>{let s=w.reduce((x,y)=>x+y,0),r=R()*s;for(let i=0;i<items.length;i++){r-=w[i];if(r<=0)return items[i]}return items[items.length-1]};
+ const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const codes=Object.keys(cfg.acts),N=cfg.N;
+ let vl=[];cfg.variants.forEach(v=>{for(let i=0;i<Math.round(v[3]*N);i++)vl.push(v[0])});
+ while(vl.length<N)vl.push(cfg.variants[0][0]);vl=sh(vl).slice(0,N);
+ const recs=[];
+ for(let i=0;i<N;i++){
+  const v=cfg.variants.find(x=>x[0]===vl[i]),bias=v[5]||{};
+  const d=cfg.dims.map(dm=>pick(dm[1],dm[2]));
+  (bias.c||[]).forEach(([di,val,p])=>{if(R()<p)d[di]=val});
+  let day=ri(0,270);if(bias.me&&R()<bias.me)day=Math.min(270,Math.round(ri(0,8)*30.4+ri(25,29)));
+  let t=START+day*DAY;const ev=[],tt={},us={};
+  v[2].split("").forEach((c,j)=>{const g=cfg.gaps[c]||[1,5];if(j>0)t+=rnd(g[0],g[1])*DAY;ev.push([c,t]);if(!(c in tt)){tt[c]=t;us[c]="U"+(codes.indexOf(c)+1)+"-"+String(ri(1,9)).padStart(2,"0")}});
+  recs.push({id:id.replace("AU-","C")+"-"+String(10000+i),variant:v[0],d,day,ev,t:tt,users:us,flags:{},amount:Math.round(Math.exp(rnd(6,10)))});
+ }
+ const conf=new Set(cfg.variants.filter(v=>v[4]).map(v=>v[0]));
+ const refresh=r=>{r.t={};r.ev.sort((a,b)=>a[1]-b[1]);r.ev.forEach(e=>{if(!(e[0] in r.t))r.t[e[0]]=e[1]})};
+ const seeded={};
+ Object.entries(cfg.tests).forEach(([tid,s])=>{
+  if(!["sod","gap","flag"].includes(s.type))return;
+  let pool=recs.filter(r=>(s.pool||[...conf]).includes(r.variant)&&(s.type==="flag"||(r.t[s.a]&&r.t[s.b])));
+  pool=sh(pool);const used=new Set();
+  for(let n=0;n<s.k&&n<pool.length;n++){
+   let r=null;
+   if(s.c&&R()<s.c[0][2]){r=pool.find(x=>!used.has(x.id)&&x.d[s.c[0][0]]===s.c[0][1]&&(!s.me||(new Date(x.ev[0][1]).getUTCDate()>=25||R()>s.me)))}
+   if(!r)r=pool.find(x=>!used.has(x.id));
+   if(!r)break;used.add(r.id);
+   if(s.type==="sod")r.users[s.b]=r.users[s.a];
+   else if(s.type==="flag")r.flags[tid]=1;
+   else{const old=r.t[s.b],cur=(old-r.t[s.a])/DAY,ng=s.days+rnd(2,10),delta=(ng-cur)*DAY;r.ev.forEach(e=>{if(e[1]>=old)e[1]+=delta});refresh(r)}
+  }
+ });
+ const nm=tid=>{const r=TESTS.find(x=>x[0]===tid);return r?r[2]:tid};
+ const T={},recText={};
+ Object.entries(cfg.tests).forEach(([tid,s])=>{
+  const f={sod:r=>r.users[s.a]&&r.users[s.a]===r.users[s.b],gap:r=>r.t[s.a]&&r.t[s.b]&&(r.t[s.b]-r.t[s.a])/DAY>s.days,before:r=>r.t[s.a]&&r.t[s.b]&&r.t[s.a]<r.t[s.b],missing:r=>r.t[s.a]&&!r.t[s.b],varset:r=>s.set.includes(r.variant),flag:r=>r.flags[tid]}[s.type];
+  T[tid]={name:nm(tid),hits:recs.filter(f).map(r=>r.id)};recText[tid]=s.rec;
+ });
+ const hitMap={};Object.entries(T).forEach(([k,t])=>t.hits.forEach(x=>(hitMap[x]=hitMap[x]||[]).push(k)));
+ recs.forEach(r=>{r.hits=hitMap[r.id]||[]});
+ const variants=cfg.variants.map(v=>({id:v[0],name:v[1],seq:v[2],conf:!!v[4],count:recs.filter(r=>r.variant===v[0]).length}));
+ variants.forEach(v=>{const rs=recs.filter(r=>r.variant===v.id);v.days=rs.reduce((s,r)=>s+(r.ev[r.ev.length-1][1]-r.ev[0][1])/DAY,0)/rs.length});
+ return {id,name:DOMAINS.find(d=>d[0]===id)[1],unit:cfg.unit,N,recs,T,recText,variants,acts:cfg.acts,dimNames:cfg.dims.map(d=>d[0]),standard:cfg.variants[0][2]};
+}
+function p2pCtx(recs,T,D){
+ const names={AT:0};const act=ACT;
+ const rt={"BRL-01":["Block payment when goods receipt is missing","Medium"],"BRL-02":["Duplicate-invoice check at entry","Low"],"BRL-03":["Segregation-of-duties limits on create and approve","Low"],"BRL-04":["Enforce 'no PO, no pay'","Low"],"BRL-05":["Order-limit monitoring for split orders","Medium"],"BRL-06":["Review vendor bank changes before the next payment","Medium"],"BRL-07":["Second approver for invoice-block release","Low"],"BRL-08":["Re-approval when price rises above tolerance","Low"]};
+ recs.forEach(r=>{r.d=[r.plant,r.vg];r.ev=[];Object.entries(r.t).forEach(([k,ts])=>r.ev.push([k==="E2"?"E":k,ts]));r.ev.sort((a,b)=>a[1]-b[1]);r.hits=[]});
+ const hm={};Object.entries(T).forEach(([k,t])=>t.hits.forEach(x=>(hm[x]=hm[x]||[]).push(k)));recs.forEach(r=>r.hits=hm[r.id]||[]);
+ const variants=variantStats(recs).map(v=>({id:v.id,name:v.name,seq:v.seq,conf:v.conf,count:v.count,days:v.days}));
+ return {id:"AU-01",name:"Procurement (P2P)",unit:"purchase orders",N:recs.length,recs,T,recText:rt,variants,acts:ACT,dimNames:["Plant","Vendor group"],standard:"ABDEI"};
+}
+</script>
+
+<script>
+const DOMAINS=[["AU-01", "Procurement (P2P)", "Requisition to payment", "Are we paying only for what we ordered and received, with proper approval?", "SAP S/4HANA or ECC purchasing and finance tables; change logs", "Strong", "Baseline of this pack; templated P2P content exists", "Wave 1"], ["AU-02", "Finance (record-to-report)", "Journal entry to financial close", "Are journals posted, approved and reversed under policy? Is close on time?", "SAP general ledger, journal headers, change documents, close calendar", "Partial", "Event log built from journal and close task data; no standard template assumed", "Wave 2"], ["AU-03", "Revenue (order-to-cash)", "Order to cash receipt", "Are orders, credit holds, deliveries, invoices and receipts consistent? Are credit notes controlled?", "SAP sales, delivery, billing and receivables tables", "Strong", "Templated O2C content exists", "Wave 2"], ["AU-04", "HR (hire-to-retire)", "Vacancy to exit, including payroll changes", "Are hires, pay changes and exits approved? Is anyone paid after leaving?", "HR system change history; payroll results; time and attendance", "Partial", "Event log custom-built from HR change history; heavy personal data", "Wave 3"], ["AU-05", "Supply chain (plan-to-deliver)", "Demand to delivery and stock", "Are stock counts, adjustments and deliveries accurate and authorised?", "SAP materials, inventory documents, deliveries, production orders", "Strong", "Same object-centric approach as P2P; many linked objects", "Wave 2"], ["AU-06", "ESG and sustainability", "Data capture to reported metric", "Is reported emissions or safety data complete, traceable and approved?", "Sustainability data store, meters, supplier declarations, SAP source data", "Limited", "Process view of data capture and approval; the metric itself is analysed outside the mining tool", "Wave 4"], ["AU-07", "Customer experience (CX)", "Request or complaint to resolution", "Are complaints, refunds and service levels handled as promised?", "CRM, service tickets, contact-centre and refund records", "Partial", "Service-ticket flow suits mining; templated IT-service content can be adapted", "Wave 3"], ["AU-08", "IT (service and access)", "Incident, change and access request to closure", "Are changes approved before release? Are access rights granted and removed on time?", "IT service-management tools, identity and access records, SAP user logs", "Strong", "Templated IT-service content exists; access logs need custom build", "Wave 2"], ["AU-09", "Master data", "Create or change of vendor, customer, material, employee", "Are sensitive master-data changes reviewed? Are duplicates controlled?", "SAP master data and change logs", "Strong", "Feeds every other audit; reuse the change-log extract from P2P", "Wave 1"]], TESTS=[["AT-FI-1", "Finance (record-to-report)", "Journal posted by its approver", "Poster and approver are the same masked user", "Journal, user", "Control library in Process Intelligence", "Strong"], ["AT-FI-2", "Finance (record-to-report)", "Back-dated or period-end journal", "Posting date far from entry date near close", "Journal, close calendar", "Control library", "Strong"], ["AT-FI-3", "Finance (record-to-report)", "Unusual manual journal to sensitive account", "Manual entry to listed accounts above threshold", "Journal, account", "Control library", "Strong"], ["AT-FI-4", "Finance (record-to-report)", "Late close task", "Close task finished after due date", "Close task", "Process Intelligence KPI", "Strong"], ["AT-FI-5", "Finance (record-to-report)", "Reversal without original", "Reversal document with no linked original", "Journal", "Control library", "Partial"], ["AT-OC-1", "Revenue (order-to-cash)", "Delivery despite credit block", "Goods issue after credit hold and before release", "Order, delivery, credit block", "Control library", "Strong"], ["AT-OC-2", "Revenue (order-to-cash)", "Invoice without delivery", "Billing with no matching delivery", "Order, delivery, invoice", "Control library", "Strong"], ["AT-OC-3", "Revenue (order-to-cash)", "Credit note above limit", "Credit note larger than policy with no second approval", "Credit note, approver", "Control library", "Strong"], ["AT-OC-4", "Revenue (order-to-cash)", "Price change before billing", "Price edited after order approval", "Order item, change log", "Control library", "Strong"], ["AT-OC-5", "Revenue (order-to-cash)", "Late cash application", "Receipt posted long after bank date", "Receipt, invoice", "Process Intelligence KPI", "Partial"], ["AT-HR-1", "HR (hire-to-retire)", "Pay after exit", "Payroll run for a person after termination date", "Employee, payroll", "Control library", "Partial"], ["AT-HR-2", "HR (hire-to-retire)", "Pay change without approval", "Compensation change with no approval event", "Employee, change history", "Control library", "Partial"], ["AT-HR-3", "HR (hire-to-retire)", "Hire before approval", "Start event before requisition approval", "Requisition, hire", "Control library", "Partial"], ["AT-HR-4", "HR (hire-to-retire)", "Same person creates and approves a bank change", "Bank detail changed and approved by one user", "Employee, change log", "Control library", "Partial"], ["AT-HR-5", "HR (hire-to-retire)", "Excess overtime pattern", "Overtime above policy for a period", "Time record", "Process Intelligence KPI", "Limited"], ["AT-SC-1", "Supply chain (plan-to-deliver)", "Stock adjustment without approval", "Inventory adjustment above limit with no second user", "Inventory document, user", "Control library", "Strong"], ["AT-SC-2", "Supply chain (plan-to-deliver)", "Goods issue without order", "Movement with no linked production or sales order", "Inventory document", "Control library", "Strong"], ["AT-SC-3", "Supply chain (plan-to-deliver)", "Long-idle stock", "No movement for longer than policy", "Material, stock", "Process Intelligence KPI", "Strong"], ["AT-SC-4", "Supply chain (plan-to-deliver)", "Late delivery pattern", "Delivery later than promise, by plant or carrier", "Delivery", "Process Intelligence KPI", "Strong"], ["AT-SC-5", "Supply chain (plan-to-deliver)", "Frequent order rescheduling", "Same order date changed repeatedly", "Order, change log", "Control library", "Strong"], ["AT-ES-1", "ESG and sustainability", "Emissions figure changed after approval", "Metric edited after sign-off", "Metric, approval, change log", "Control library", "Limited"], ["AT-ES-2", "ESG and sustainability", "Missing supplier declaration", "Supplier above spend threshold with no declaration", "Supplier, declaration", "Cross-check with P2P data", "Limited"], ["AT-ES-3", "ESG and sustainability", "Late data submission", "Site data submitted after reporting deadline", "Submission", "Process Intelligence KPI", "Partial"], ["AT-ES-4", "ESG and sustainability", "Metric with no source link", "Reported value with no linked source record", "Metric, source", "Control library", "Limited"], ["AT-CX-1", "Customer experience (CX)", "Complaint breaches service level", "Resolution time above promised level", "Ticket", "Process Intelligence KPI", "Strong"], ["AT-CX-2", "Customer experience (CX)", "Repeated reopening", "Ticket reopened more than twice", "Ticket", "Process Intelligence variants", "Strong"], ["AT-CX-3", "Customer experience (CX)", "Refund without approval", "Refund above limit with no approval", "Refund, approver", "Control library", "Partial"], ["AT-CX-4", "Customer experience (CX)", "Complaint closed without contact", "Closed with no customer contact event", "Ticket, contact", "Control library", "Partial"], ["AT-IT-1", "IT (service and access)", "Change released before approval", "Deployment event before change approval", "Change, release", "Control library", "Strong"], ["AT-IT-2", "IT (service and access)", "Access not removed after exit", "Active access after leaver date", "User, access, leaver list", "Control library with HR feed", "Partial"], ["AT-IT-3", "IT (service and access)", "Emergency change overuse", "Share of emergency changes above norm", "Change", "Process Intelligence KPI", "Strong"], ["AT-IT-4", "IT (service and access)", "Incident breaches resolution target", "Incident open longer than target by priority", "Incident", "Process Intelligence KPI", "Strong"], ["AT-IT-5", "IT (service and access)", "Privileged access without review", "Privileged role with no review in the period", "User, role, review", "Control library", "Partial"], ["AT-MD-1", "Master data", "Vendor bank change then payment", "Bank change within window before payment", "Vendor, change log, payment", "Control library", "Strong"], ["AT-MD-2", "Master data", "Duplicate vendor or customer", "Same tax ID or bank account on two records", "Vendor, customer", "Control library", "Strong"], ["AT-MD-3", "Master data", "Master data created and used by one user", "Same user creates and first uses a record", "Vendor, user", "Control library", "Strong"], ["AT-MD-4", "Master data", "Unreviewed change to sensitive field", "Sensitive field edited with no review event", "Change log", "Control library", "Strong"]];
+const fmt=n=>n.toLocaleString("en-US"), pct=(a,b)=>b?(100*a/b).toFixed(1)+"%":"0%";
+const STEPS=[
+ ["story","0 Story","the case","OmniVerse Energy (fictional) case study","proto"],
+ ["landscape","1 Landscape","intro","Process Intelligence + landscape view","proto"],
+ ["sim","1b Simulate","live flow","Process flow replay (illustrative)","proto"],
+ ["discover","2 Discover","0:00–2:00","Process Intelligence (discovery)","av"],
+ ["variants","3 Variants","2:00–4:00","Process Intelligence (variant explorer)","av"],
+ ["conf","4 Conformance","4:00–6:00","Process Intelligence + Process Manager target model","av"],
+ ["tests","5 Control tests","6:00–9:00","Control test library (configuration)","av"],
+ ["invest","6 Investigate","9:00–12:00","Joule / Consulting Agent (available); AI root cause (beta)","beta"],
+ ["act","7 Act","12:00–14:00","Process Governance (workflow)","av"],
+ ["rec","8 Recommend","14:00–15:00","Process Intelligence + assistant","av"]];
+let cur="story",dom="AU-01",selTest=null,selDom=null,tasks=[],taskSeq=1;
+const CTX={};
+function ctx(id){
+ if(CTX[id])return CTX[id];
+ let C;
+ if(id==="AU-01"){const D=build(),T=runTests(D);C=p2pCtx(D.recs,T,D)}else C=genDomain(id);
+ C.row=DOMAINS.find(d=>d[0]===id);C.geo=layout(C);CTX[id]=C;return C;
+}
+const nav=document.getElementById("nav"),main=document.getElementById("main");
+const studioRoutes=["procurement","finance","revenue","hr","supply-chain","esg","cx","it","master-data"];
+const hrRoutes={payroll:"#hr-payroll-bpmn",build:"#hr-payroll-build",ops:"#hr-payroll-ops"};
+function drawNav(){
+ const steps=dom==="AU-04"
+   ? [...STEPS.slice(0,3),["payroll","1c Payroll BPMN","post-exit replay","SAP system handoffs (illustrative)","proto"],["build","BUILD Tour","configure","Implementation Intelligence Lab","proto"],["ops","Ops/Run Tour","operate","Operations Optimization Lab","proto"],...STEPS.slice(3)]
+   : STEPS;
+ const opts=DOMAINS.map(d=>`<option value="${d[0]}" ${d[0]===dom?"selected":""}>${d[1]}</option>`).join("");
+ nav.innerHTML=`<label style="display:flex;align-items:center;gap:6px;margin-right:8px;color:#0B0B0B"><b>Process</b><select onchange="setDom(this.value)">${opts}</select></label>`+steps.map(s=>`<button class="${s[0]===cur?"on":""}" onclick="go('${s[0]}')">${s[1]}<small>${s[2]}</small></button>`).join("")+`<a class="case-studio-link" href="case-studios/#${studioRoutes[DOMAINS.findIndex(row=>row[0]===dom)]}">Case Studios</a>`;
+}
+function setDom(id){dom=id;selTest=null;if(hrRoutes[cur] && id!=="AU-04"){go("sim");return}drawNav();render()}
+function go(k){cur=k;
+ if(hrRoutes[k] || Object.values(hrRoutes).includes(location.hash)){
+   history.replaceState(null,"",hrRoutes[k] || location.pathname+location.search);
+ }
+ drawNav();render();window.scrollTo(0,0)}
+function head(t,sub){const s=STEPS.find(x=>x[0]===cur);const st=s[4]==="av"?"Status: available":s[4]==="beta"?"Status: mixed (available + beta)":"Prototype only";return `<h2>${t}</h2><p class="sub">${sub}</p><div class="chips"><span class="chip ${s[4]}">${st}</span><span class="chip">Stands for: ${s[3]}</span><span class="chip">Process: ${ctx(dom).name}</span></div>`}
+const pathText=(C,seq)=>seq.split("").map(x=>C.acts[x]||x).join(" → ");
+const vOf=(C,id)=>C.variants.find(v=>v.id===id);
+function firstDefault(C){if(!selTest||!C.T[selTest])selTest=Object.keys(C.T)[0];return selTest}
+
+// ---------- layout shared by Discover and Simulate
+function dfgC(recs){
+ const e={},n={};
+ recs.forEach(r=>{const ev=r.ev;for(let i=0;i<ev.length;i++){const a=ev[i][0];n[a]=(n[a]||0)+1;if(i<ev.length-1&&ev[i+1][0]!==a){const k=a+"|"+ev[i+1][0];e[k]=(e[k]||0)+1}}});
+ return {edges:e,nodes:n};
+}
+function layout(C){
+ const g=dfgC(C.recs),mainC=[...new Set(C.standard.split(""))],all=Object.keys(g.nodes),off=all.filter(c=>!mainC.includes(c));
+ const n=mainC.length,W=n>5?106:116,H=40,x0=75,x1=925,MY=150,pos={};
+ mainC.forEach((c,i)=>pos[c]=[n>1?x0+i*(x1-x0)/(n-1):480,MY]);
+ const nb={};off.forEach(c=>nb[c]=[]);
+ Object.keys(g.edges).forEach(k=>{const [a,b]=k.split("|");if(off.includes(a)&&mainC.includes(b))nb[a].push(pos[b][0]);if(off.includes(b)&&mainC.includes(a))nb[b].push(pos[a][0])});
+ const xs=off.map(c=>({c,x:nb[c].length?nb[c].reduce((p,q)=>p+q,0)/nb[c].length:480})).sort((a,b)=>a.x-b.x);
+ const rows=[[],[],[]];let maxRow=-1;
+ xs.forEach(o=>{let r=0;while(r<2&&rows[r].some(z=>Math.abs(z-o.x)<W+14))r++;rows[r].push(o.x);pos[o.c]=[Math.max(W/2+8,Math.min(1000-W/2-8,o.x)),270+r*80];maxRow=Math.max(maxRow,r)});
+ const svgH=(maxRow<0?MY+50:270+maxRow*80+40)+10;
+ const mx=Math.max(1,...Object.values(g.edges)),thr=Math.max(6,C.N*.006);
+ const clip=(c,to)=>{const p=pos[c],q=to,dx=q[0]-p[0],dy=q[1]-p[1];const t=Math.min(dx?(W/2)/Math.abs(dx):1e9,dy?(H/2)/Math.abs(dy):1e9);return [p[0]+dx*t,p[1]+dy*t]};
+ function geom(a,b){
+  const pa=pos[a],pb=pos[b],ia=mainC.indexOf(a),ib=mainC.indexOf(b),rev=!!g.edges[b+"|"+a];
+  if(ia>=0&&ib>=0&&Math.abs(ia-ib)===1){const f=ib>ia?1:-1,o=rev?(f>0?-6:6):0;return {t:"L",p:[[pa[0]+f*W/2,pa[1]+o],[pb[0]-f*W/2,pb[1]+o]],lab:[(pa[0]+pb[0])/2,pa[1]+o+(f>0?-7:19)]}}
+  if(ia>=0&&ib>=0){const span=Math.abs(ia-ib),f=ib>ia?1:-1,h=Math.min(105,16+19*span)+(f<0?10:0),s=f>0?8:-8,y0=pa[1]-H/2;
+   const p0=[pa[0]+s,y0],p1=[pb[0]-s,y0],c=[(p0[0]+p1[0])/2,y0-2*h];return {t:"Q",p:[p0,c,p1],lab:[c[0],y0-h-3],back:f<0}}
+  const ca=pa,cb=pb;let A=clip(a,cb),B=clip(b,ca);
+  if(rev){const dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy)||1,nx=-dy/L*6,ny=dx/L*6;A=[A[0]+nx,A[1]+ny];B=[B[0]+nx,B[1]+ny]}
+  return {t:"L",p:[A,B],lab:[(A[0]+B[0])/2+(rev?(A[1]<B[1]?-18:18):0),(A[1]+B[1])/2-4]};
+ }
+ const G={};Object.keys(g.edges).forEach(k=>{const [a,b]=k.split("|");if(pos[a]&&pos[b])G[k]=geom(a,b)});
+ const sample=ge=>{if(ge.t==="L")return [ge.p[0],ge.p[1]];const [p0,c,p1]=ge.p,out=[];for(let i=0;i<=14;i++){const t=i/14;out.push([(1-t)*(1-t)*p0[0]+2*(1-t)*t*c[0]+t*t*p1[0],(1-t)*(1-t)*p0[1]+2*(1-t)*t*c[1]+t*t*p1[1]])}return out};
+ return {g,mainC,off,pos,W,H,MY,svgH,mx,thr,G,sample};
+}
+function lines(t){if(t.length<=14||!t.includes(" "))return [t];const w=t.split(" ");let best=1,bd=1e9;for(let i=1;i<w.length;i++){const d=Math.abs(w.slice(0,i).join(" ").length-w.slice(i).join(" ").length);if(d<bd){bd=d;best=i}}return [w.slice(0,best).join(" "),w.slice(best).join(" ")]}
+function nodeSvg(C,c,sub,id,discovery=false){
+ const L=C.geo,p=L.pos[c],bad=L.off.includes(c),ls=lines(C.acts[c]||c),y=p[1]-(ls.length>1?5:0);
+ return `<rect x="${p[0]-L.W/2}" y="${p[1]-L.H/2}" width="${L.W}" height="${L.H}" rx="9" fill="${discovery?"url(#discover-node)":bad?"#fff3d6":"#eef6e3"}" stroke="${discovery?"#498354":bad?"#E0A526":"#78B62E"}" ${discovery&&bad?'stroke-dasharray="4 3"':""} stroke-width="1.5"/>`+ls.map((t,i)=>`<text x="${p[0]}" y="${y-1+i*12}" text-anchor="middle" font-size="11" font-weight="600">${t}</text>`).join("")+`<text ${id?`id="${id}"`:""} x="${p[0]}" y="${p[1]+(ls.length>1?18:12)}" text-anchor="middle" font-size="10" fill="#5B6770">${sub}</text>`;
+}
+const MARK=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1L10,5L0,9z" fill="#496592"/></marker><marker id="arp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1L10,5L0,9z" fill="#ED547C"/></marker><marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1L10,5L0,9z" fill="#B7C2B0"/></marker></defs>`;
+function edgePath(ge){return ge.t==="L"?`M${ge.p[0][0]},${ge.p[0][1]} L${ge.p[1][0]},${ge.p[1][1]}`:`M${ge.p[0][0]},${ge.p[0][1]} Q${ge.p[1][0]},${ge.p[1][1]} ${ge.p[2][0]},${ge.p[2][1]}`}
+
+
+// ---------- 0 story (OmniVerse Energy, fictional)
+const OLD={"AU-01":"60 purchase orders sampled; three-way match checked by hand","AU-02":"Year-end sample of journals; close checklist reviewed once","AU-03":"Sample of invoices matched to deliveries; credit blocks read from an exception report","AU-04":"Payroll tested for a sample of employees; leavers reconciled yearly","AU-05":"Stock counts plus a sample of adjustments","AU-06":"Annual report sampled once, after the draft was written","AU-07":"Sample of complaints and a monthly service-level report","AU-08":"Sample of change tickets; yearly access review","AU-09":"Sample of vendor and customer changes"};
+const CMP=[["Coverage","A sample of transactions, often a small share","Every transaction tested"],["Timing","Periodic (quarterly or yearly), looking back","Ongoing, close to real time"],["Detection speed","Deviations found months after they happen","Deviations flagged within days or hours"],["Evidence collection","Manual extracts, spreadsheets, emails","Automatic from the system event log"],["Process view","Fragmented, one document or report at a time","End-to-end view of how the process really runs"],["Risk approach","Reactive: the issue is found after the damage","Proactive: patterns and root causes show where to act"],["Control testing","Tests the controls someone chose to look at","Every control rule runs on all cases, repeatably"],["Effort","High, repeated for each audit cycle","High to set up, then low per cycle"],["Result","A report with sampled findings","A live view with a task and a recorded decision for each deviation"],["Role of the auditor","Collects and checks evidence","Investigates exceptions and judges the cause"]];
+const STORIES={
+"AU-01":{"ctx":"purchase orders","old":"Each year the team pulled 60 purchase orders out of 12,000 (half of one percent), asked the business for the paperwork and tested each by hand. The report said: no material findings. Six weeks of work, out of date the day it was signed.","wake":"A supplier asked why a payment had gone to a new bank account. The bank change and the payment sat in two systems and two reports, so audit had never seen them together. The board asked: how many more have we not looked at?","shift":"The purchase-to-pay process is read from the event log, not from a sample. Eight control rules run on every order. Each deviation becomes a task for the process owner."},
+"AU-02":{"ctx":"journal entries","old":"At year end the team sampled 60 journal entries out of 6,000 (1%) and reviewed the close checklist once. Findings arrived after the books were closed, so nothing could be fixed in the period.","wake":"The external auditor found a large journal posted days after period close, approved by the person who posted it. Internal audit had missed it: posting dates and approvers sat in different reports and nobody had joined them.","shift":"Every journal is read as a sequence of events: create, review, approve, post, reconcile, close. Five rules run on all journals each night, so a late or self-approved entry is flagged the same week."},
+"AU-03":{"ctx":"sales orders","old":"The team sampled 60 invoices out of 6,000 (1%), matched them to deliveries, and read credit blocks from a monthly exception report. Orders that skipped a step rarely landed in the sample.","wake":"A large customer on credit block received a delivery. Sales said the block was released by phone, but no release event existed. Finance learned about it only when the invoice went unpaid.","shift":"Order, credit check, delivery, invoice and cash are read from the event log. Rules catch delivery despite a block, billing without delivery and credit notes above limit on every order."},
+"AU-04":{"ctx":"employee records","old":"Payroll was tested for a sample of 60 employees out of 6,000 (1%) and leavers were reconciled once a year. A pay error could run for months before anyone looked.","wake":"Payroll paid a former employee for two months. The exit was recorded in one system and the payroll run read another. The yearly reconciliation would have found it, ten months later.","shift":"Requisition, approval, hire, pay change, payroll run and exit are read as one flow. Rules flag pay after exit, pay changes with no approval and hire before approval, on every record."},
+"AU-05":{"ctx":"supply orders","old":"The team observed stock counts and sampled 60 stock adjustments out of 6,000 (1%). Adjustments between counts were never systematically checked.","wake":"A plant wrote off valuable spares with a stock adjustment and no second approver. It surfaced only at the year-end count, after the parts were gone.","shift":"Planning, ordering, receipt, production, movement and delivery are read from the event log. Rules flag adjustments without a second approver, goods issues without an order and orders rescheduled again and again."},
+"AU-06":{"ctx":"sustainability metrics","old":"The sustainability report was sampled once, after the draft was written: 60 metrics out of 6,000 (1%) traced back to their sources by hand.","wake":"An emissions figure in the draft report changed after sign-off, and the team could not show who changed it or why. The assurance provider asked for the evidence trail and there was none.","shift":"Each metric is tracked from capture to validation, approval, aggregation and report. Rules flag edits after approval, missing supplier declarations, late submissions and metrics with no source link."},
+"AU-07":{"ctx":"customer complaints","old":"The team sampled 60 complaints out of 6,000 (1%) and read a monthly service-level report. The monthly average hid the slowest cases.","wake":"A regulator asked about complaint handling times. The monthly report showed a healthy average, but hundreds of complaints had run far past the promised time and many had been reopened.","shift":"Each complaint is read from receipt, triage and resolution to customer contact and close. Rules flag service-level breaches, repeated reopening, refunds without approval and closure without contact."},
+"AU-08":{"ctx":"IT changes","old":"The team sampled 60 change tickets out of 6,000 (1%) and ran an access review once a year. Emergency changes were hard to see among the routine ones.","wake":"An emergency change reached production without approval and caused an outage. The review later found privileged access still active for people who had left.","shift":"Request, approval, test, release, access review and close are read as one flow. Rules flag release before approval, emergency-change overuse, missing access reviews and incidents past target."},
+"AU-09":{"ctx":"master-data changes","old":"The team sampled 60 vendor and customer changes out of 6,000 (1%). Duplicates and bank-detail changes are rare, so the sample almost never held one.","wake":"A duplicate vendor record, created and used by the same person, received a payment. The duplicate had been in the system for months and nobody looked at records, only at transactions.","shift":"Every master-data change is read from request and review to approval, update and first use. Rules flag bank changes followed by payment, duplicate records, self-created and self-used records and unreviewed sensitive changes."}
+}
+;
+function vStory(){
+ const C=ctx(dom),S=STORIES[dom],N=C.N,name=C.name,conf=C.recs.filter(r=>vOf(C,r.variant).conf).length,any=new Set(Object.values(C.T).flatMap(t=>t.hits)).size;
+ const all=Object.entries(C.T).map(([id,t])=>({id,n:t.name,k:t.hits.length}));
+ const pick=dom==="AU-01"?["BRL-03","BRL-02","BRL-04","BRL-01"].map(id=>all.find(x=>x.id===id)):[...all].sort((a,b)=>a.k-b.k).slice(0,4);
+ const miss=pick.map(x=>({n:x.n,k:x.k,p:100*(1-Math.pow(1-x.k/N,60))}));
+ const top=[...all].sort((a,b)=>b.k-a.k);
+ const cases=DOMAINS.map(d=>{const C2=ctx(d[0]),tp=Object.entries(C2.T).sort((a,b)=>b[1].hits.length-a[1].hits.length),t3=tp.slice(0,3),act=C2.recText[tp[0][0]][0];
+  return `<div class="card ${dom===d[0]?"sel":""}" style="${dom===d[0]?"outline:3px solid #0B0B0B":""}"><b>${d[1]}</b><br><small><b>Old way:</b> ${OLD[d[0]]}</small><br><small><b>Full run:</b> ${t3.map(([id,t])=>fmt(t.hits.length)+" "+t.name.toLowerCase()).join("; ")}</small><br><small><b>First action:</b> ${act}</small><p style="margin:6px 0 0"><button class="act" onclick="setDom('${d[0]}');render()">Show this story</button> <button class="act" onclick="setDom('${d[0]}');go('discover')">Open this case</button> <button class="act" onclick="setDom('${d[0]}');go('sim')">Simulate</button></p></div>`}).join("");
+ return head("The OmniVerse Energy story: "+name,"A fictional case: one imagined energy company moves this process from a yearly sample-based audit to continuous control audit. Pick another process in the Process box to read its story. Every number is computed from the synthetic data in this demo.")+
+ `<div class="note"><b>Fictional company.</b> OmniVerse Energy Ltd. does not exist. No real organisation, person or result is described.</div>
+ <p><a href="../sector-stories/">Open the Sector / Industry Story Card</a></p>
+ <div class="grid g2">
+ <div class="card"><b>Act 1. The old way</b><br>${S.old}</div>
+ <div class="card"><b>Act 3. The wake-up call</b><br>${S.wake}</div>
+ <div class="card"><b>Act 4. The shift</b><br>${S.shift} AI suggests; people decide.</div>
+ <div class="card"><b>Act 5. First full run</b><br>All ${fmt(N)} ${C.unit} tested. Only ${pct(conf,N)} followed an approved path. ${fmt(any)} (${pct(any,N)}) failed at least one test, most often: ${top.slice(0,3).map(x=>fmt(x.k)+" "+x.n.toLowerCase()).join("; ")}. The assistant pointed to ${archDriver(C)}; an analyst confirmed the cause. <b>First action:</b> ${C.recText[top[0].id][0]}.</div></div>
+ <div class="card" style="margin-top:12px"><b>Act 2. What the sample could not see</b><br><small>Chance that a random sample of 60 ${C.unit} contains at least one case of each problem:</small><table style="margin-top:6px"><tr><th>Problem</th><th>Cases in ${fmt(N)} ${C.unit}</th><th>Chance a 60-case sample catches one</th></tr>${miss.map(m=>`<tr><td>${m.n}</td><td>${fmt(m.k)}</td><td>${m.p.toFixed(0)}% <span class="bar${m.p<60?" p":""}" style="width:${Math.max(3,m.p*1.2)}px"></span></td></tr>`).join("")}</table><small>Sampling finds what is common and misses what is rare. Rare is where fraud and serious error live.</small></div>
+ <h3 style="margin:16px 0 6px">Act 6. One blueprint, nine audit cases</h3><div class="grid g2">${cases}</div>
+ <h3 style="margin:16px 0 6px">Sample-based audit and continuous control audit side by side</h3><div class="card"><table><tr><th>Aspect</th><th>Traditional sample-based audit</th><th>Continuous control audit</th></tr>${CMP.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("")}</table></div>
+ <div class="note"><b>Limits.</b> Continuous auditing does not remove the auditor. A person still confirms the cause and decides. It also needs trusted data and clear control rules before it pays off.</div>`}
+// ---------- 1 landscape
+function vLandscape(){
+ const cards=DOMAINS.map(d=>{const n=d[0]==='AU-01'?8:Object.keys(DM[d[0]].tests).length;return `<div class="card dom fit-${d[5]} ${selDom===d[0]?"sel":""}" onclick="selDom='${d[0]}';render()"><b>${d[1]}</b><br><small>${d[2]}</small><br><span class="pill">Fit: ${d[5]}</span> <span class="pill">${d[7]}</span> <span class="pill">${n} live tests</span></div>`}).join("");
+ let det="";
+ if(selDom){const d=DOMAINS.find(x=>x[0]===selDom),C=ctx(selDom);
+  det=`<div class="card" style="margin-top:12px"><b>${d[1]}</b>: ${d[3]}<br><small><b>Sources:</b> ${d[4]}<br><b>What differs from P2P:</b> ${d[6]}</small><table style="margin-top:8px"><tr><th>ID</th><th>Control test</th><th>Logic</th><th>Deviations in demo</th></tr>${Object.entries(C.T).map(([id,t])=>{const r=TESTS.find(x=>x[0]===id);return `<tr><td>${id}</td><td>${t.name}</td><td><small>${r?r[3]:""}</small></td><td>${fmt(t.hits.length)} of ${fmt(C.N)} ${C.unit}</td></tr>`}).join("")}</table><p><button class="act" onclick="setDom('${d[0]}');go('discover')">Open this process in the demo</button> <button class="act" onclick="setDom('${d[0]}');go('sim')">Simulate this process</button></p></div>`}
+ return head("Audit landscape","Nine audit processes run through the same blueprint and the same eight screens. Pick a process here or in the Process box above; every tab then shows that process.")+`<div class="grid g3">${cards}</div>${det}<div class="note">Fit is a design judgement from public product information, not a vendor statement. Data for every process is synthetic. P2P uses 12,000 orders; the other eight use 6,000 records each with invented deviation rates.</div>`}
+// ---------- 2 discover
+const discoveryDefs=`<defs>
+ <linearGradient id="discover-node" x2="100%" y2="100%"><stop stop-color="#edf8c2"/><stop offset="1" stop-color="#b8e4b3"/></linearGradient>
+ <marker id="discover-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#28633f"/></marker>
+ </defs>`;
+function vDiscover(){
+ const C=ctx(dom),L=C.geo,g=L.g;
+ let svg=`<svg viewBox="0 0 1000 ${L.svgH}" width="100%">${discoveryDefs}`,labels="";
+ Object.entries(L.G).forEach(([k,ge])=>{const v=g.edges[k];if(v<L.thr)return;const sw=1+4*Math.log(v+1)/Math.log(L.mx+1),col=ge.back?"#739444":"#28633f";
+  svg+=`<path d="${edgePath(ge)}" fill="none" stroke="${col}" stroke-width="${sw.toFixed(1)}" opacity=".75" ${ge.back?'stroke-dasharray="7 4"':""} marker-end="url(#discover-arrow)"/>`;
+  labels+=`<rect x="${ge.lab[0]-17}" y="${ge.lab[1]-10}" width="34" height="15" rx="4" fill="#fff" opacity=".92"/><text x="${ge.lab[0]}" y="${ge.lab[1]+2}" font-size="10.5" text-anchor="middle">${fmt(v)}</text>`});
+ svg+=labels;Object.keys(L.pos).forEach(c=>{svg+=nodeSvg(C,c,fmt(g.nodes[c]||0)+" events",undefined,true)});svg+="</svg>";
+ const ev=Object.values(g.nodes).reduce((a,b)=>a+b,0),d0=new Set(C.recs.map(r=>r.d[0])).size;
+ return head("Discover: how "+C.name+" really runs","Process map built from the event log. Line thickness shows how often one step follows another. Dashed activity borders mark steps exclusive to exception paths. Dashed arrows return to earlier activities.")+
+ `<div class="kpi"><div><b>${fmt(C.N)}</b><span>${C.unit}</span></div><div><b>${fmt(ev)}</b><span>events</span></div><div><b>${C.variants.length}</b><span>distinct paths</span></div><div><b>${d0}</b><span>${C.dimNames[0].toLowerCase()} values</span></div></div><div class="card discovery-live">${svg}<p><button class="act" onclick="go('variants')">Open Variant Explorer</button></p><small>The map shows transitions with at least ${Math.ceil(L.thr)} recorded occurrences. A case can contribute more than one occurrence.</small></div>`}
+// ---------- 3 variants
+function vVariants(){
+ const C=ctx(dom),vs=[...C.variants].sort((a,b)=>b.count-a.count),mx=vs[0].count;
+ const std=vs.find(v=>v.seq===C.standard)||vs[0],dev=vs.filter(v=>!v.conf);const dd=dev.reduce((s,v)=>s+v.days*v.count,0)/Math.max(1,dev.reduce((s,v)=>s+v.count,0));
+ return head("Variant Explorer","Each variant is one distinct path through the process. Compare how often each occurs and how long it takes.")+
+ `<div class="card variant-live"><p><button class="act" onclick="go('discover')">Open Process Discovery</button></p><div class="variant-table"><table><tr><th>Rank</th><th>Variant</th><th>Path</th><th>${C.unit}</th><th>Share</th><th>Avg days, first to last event</th><th>Target model</th></tr>${vs.map((v,i)=>`<tr><td>${i+1}</td><td><b>${v.name}</b></td><td><small>${pathText(C,v.seq)}</small></td><td>${fmt(v.count)} <span class="bar${v.conf?"":" p"}" style="width:${Math.max(4,v.count/mx*90)}px"></span></td><td>${pct(v.count,C.N)}</td><td>${v.days.toFixed(1)}</td><td>${v.conf?'<span class="pill ok">conforms</span>':'<span class="pill open">deviates</span>'}</td></tr>`).join("")}</table></div></div><div class="note">The standard path covers ${pct(std.count,C.N)} of ${C.unit}. Deviating paths take ${dd.toFixed(1)} days on average against ${std.days.toFixed(1)} for the standard path.</div>`}
+// ---------- 4 conformance
+function vConf(){
+ const C=ctx(dom),conf=C.recs.filter(r=>vOf(C,r.variant).conf).length,bad=C.variants.filter(v=>!v.conf).sort((a,b)=>b.count-a.count),mx=bad[0]?bad[0].count:1;
+ const top=Object.entries(C.T).sort((a,b)=>b[1].hits.length-a[1].hits.length).slice(0,4);
+ return head("Conformance against the target model","The target model (kept in the model manager) allows a few approved paths. Everything else is non-conforming. Which paths are approved is a design choice you can change.")+
+ `<div class="kpi"><div><b>${pct(conf,C.N)}</b><span>conformance rate</span></div><div><b>${fmt(C.N-conf)}</b><span>non-conforming ${C.unit}</span></div></div>
+ <div class="grid g2"><div class="card"><b>Allowed by the target model</b><ol>${C.variants.filter(v=>v.conf).map(v=>`<li>${pathText(C,v.seq)} <small>(${v.name})</small></li>`).join("")}</ol></div>
+ <div class="card"><b>Why ${C.unit} do not conform</b><table>${bad.map(v=>`<tr><td>${v.name}</td><td>${fmt(v.count)}</td><td><span class="bar p" style="width:${Math.max(3,v.count/mx*120)}px"></span></td></tr>`).join("")}</table><small>Each case follows exactly one path, so these rows add up to the non-conforming total.</small></div></div>
+ <div class="card" style="margin-top:12px"><b>Control tests that fire most</b><table>${top.map(([id,t])=>`<tr><td>${id}</td><td>${t.name}</td><td>${fmt(t.hits.length)}</td></tr>`).join("")}</table></div>`}
+// ---------- 5 tests
+function vTests(){
+ const C=ctx(dom);firstDefault(C);
+ const rows=Object.entries(C.T).map(([id,t])=>`<tr class="clk ${selTest===id?"sel":""}" onclick="selTest='${id}';render()"><td>${id}</td><td>${t.name}</td><td>${fmt(t.hits.length)}</td><td>${pct(t.hits.length,C.N)}</td></tr>`).join("");
+ const sel=C.T[selTest],byId=new Map(C.recs.map(r=>[r.id,r])),set=sel.hits.slice(0,8).map(id=>byId.get(id));
+ return head("Control tests on every record",Object.keys(C.T).length+" tests run on all "+fmt(C.N)+" "+C.unit+" (not a sample). Thresholds are parameters in the control library. Click a test to see example records.")+
+ `<div class="card"><table><tr><th>ID</th><th>Test</th><th>Deviations</th><th>% of ${C.unit}</th></tr>${rows}</table></div>
+ <div class="card" style="margin-top:12px"><b>${selTest}: ${sel.name}</b> · first ${set.length} of ${fmt(sel.hits.length)}<table style="margin-top:6px"><tr><th>Record</th><th>${C.dimNames[0]}</th><th>${C.dimNames[1]}</th><th>Amount</th><th>Path</th></tr>${set.map(r=>`<tr><td>${r.id}</td><td>${r.d[0]}</td><td>${r.d[1]}</td><td>${fmt(r.amount)}</td><td><small>${pathText(C,vOf(C,r.variant).seq)}</small></td></tr>`).join("")}</table><small>Identifiers are masked. Real use: drill from here to the source documents.</small></div>`}
+// ---------- 6 investigate
+function dimsOf(C){const o={};C.dimNames.forEach((n,i)=>o[n]=r=>r.d[i]);o["Period"]=r=>new Date(r.ev[0][1]).getUTCDate()>=25?"month-end":"rest of month";return o}
+function vInvest(){
+ const C=ctx(dom);firstDefault(C);const hits=C.T[selTest].hits,DIMS=dimsOf(C);
+ const opts=Object.entries(C.T).map(([id,t])=>`<option value="${id}" ${id===selTest?"selected":""}>${id}: ${t.name}</option>`).join("");
+ let out="";Object.entries(DIMS).forEach(([n,f])=>{const L=lift(C.recs,hits,f).filter(x=>x.n>0).slice(0,3);out+=`<div class="card"><b>${n}</b><table>${L.length?L.map(x=>`<tr><td>${x.key}</td><td>${(x.share*100).toFixed(0)}% of deviations vs ${(x.base*100).toFixed(0)}% of ${C.unit}</td><td>${x.lift>=1.5?`<span class="pill open">×${x.lift.toFixed(1)}</span>`:`<span class="pill">×${x.lift.toFixed(1)}</span>`}</td></tr>`).join(""):"<tr><td>No deviations</td></tr>"}</table></div>`});
+ const ranked=Object.entries(C.T).sort((a,b)=>b[1].hits.length-a[1].hits.length);
+ const anyHit=new Set(Object.values(C.T).flatMap(t=>t.hits)).size;
+ const std=C.variants.find(v=>v.seq===C.standard)||C.variants[0],dev=C.variants.filter(v=>!v.conf),dd=dev.reduce((s,v)=>s+v.days*v.count,0)/Math.max(1,dev.reduce((s,v)=>s+v.count,0));
+ const Q=[];
+ ranked.slice(0,2).forEach(([id,t])=>Q.push([`Where does "${t.name}" concentrate?`,()=>{const L=Object.entries(DIMS).map(([n,f])=>({n,x:lift(C.recs,t.hits,f)[0]})).sort((a,b)=>b.x.lift-a.x.lift)[0];return `${L.n} = ${L.x.key}: ${(L.x.share*100).toFixed(0)}% of its ${fmt(t.hits.length)} deviations against ${(L.x.base*100).toFixed(0)}% of all ${C.unit} (×${L.x.lift.toFixed(1)}).`}]));
+ Q.push([`How many ${C.unit} fail at least one test?`,()=>`${fmt(anyHit)} of ${fmt(C.N)} (${pct(anyHit,C.N)}).`]);
+ Q.push(["Which test fires most, and which least?",()=>`Most: ${ranked[0][0]} (${fmt(ranked[0][1].hits.length)}). Least: ${ranked[ranked.length-1][0]} (${fmt(ranked[ranked.length-1][1].hits.length)}).`]);
+ Q.push(["Do deviating paths take longer?",()=>`${dd.toFixed(1)} days on average against ${std.days.toFixed(1)} on the standard path.`]);
+ window._Q=Q;
+ const sug=(()=>{const L=lift(C.recs,hits,r=>C.dimNames[0]+" "+r.d[0]+" + "+C.dimNames[1]+" "+r.d[1]).filter(x=>x.n>=Math.max(5,hits.length*.03))[0];return L?`concentration in ${L.key} (×${L.lift.toFixed(1)}).`:"no clear concentration."})();
+ return head("Investigate","Pick a deviation test and see where it concentrates. A person reads the suggestion and confirms or rejects the cause.")+
+ `<p>Test: <select onchange="selTest=this.value;render()">${opts}</select> <span class="pill">${fmt(hits.length)} deviations</span></p><div class="grid g3">${out}</div>
+ <div class="note"><b>Suggested driver (to be confirmed by an analyst):</b> ${sug} <i>This is a simple concentration measure on synthetic data. The suite's AI root-cause analysis is shown by SAP as beta.</i></div>
+ <div class="card"><b>Ask a question (scripted answers)</b><div style="margin:6px 0">${Q.map((q,i)=>`<button class="act q" onclick="ask(${i})">${q[0]}</button>`).join("")}</div><div id="ans" class="note" style="display:none"></div></div>`}
+function ask(i){const a=document.getElementById("ans");a.style.display="block";a.innerHTML="<b>Answer:</b> "+window._Q[i][1]()+" <small>(computed from the data above; not a language model)</small>"}
+// ---------- 7 act
+function vAct(){
+ const C=ctx(dom);
+ const opts=Object.entries(C.T).map(([id,t])=>`<option value="${id}">${id}: ${t.name}</option>`).join("");
+ const mine=tasks.map((t,i)=>({t,i})).filter(x=>x.t.dom===dom);
+ const rows=mine.map(({t,i})=>`<tr><td>DV-${String(t.n).padStart(3,"0")}</td><td>${t.test}</td><td>${t.order}</td><td>${t.owner}</td><td>${t.status==="Closed"?`<span class="pill ok">Closed</span>`:`<span class="pill open">${t.status}</span>`}</td><td>${t.status==="Closed"?`${t.cause} / ${t.disp}`:`<input id="c${i}" placeholder="Confirmed cause" size="20"> <select id="d${i}"><option>Confirmed</option><option>False positive</option><option>Accepted</option><option>Remediated</option></select> <button class="act" onclick="closeT(${i})">Close</button>`}</td></tr>`).join("");
+ return head("Act: route, decide, close","Each deviation becomes a task for the process owner. It can be closed only with a recorded cause and a disposition (rule BRL-09). Nothing is closed by AI.")+
+ `<div class="card"><p>Raise a task from test: <select id="rt">${opts}</select> <button class="act" onclick="raise()">Raise task</button></p>
+ <table><tr><th>Task</th><th>Test</th><th>Record</th><th>Owner</th><th>Status</th><th>Decision</th></tr>${rows||'<tr><td colspan="6"><small>No tasks yet for this process. Raise one above.</small></td></tr>'}</table></div><div class="note">Tasks live only in this browser tab. In the real design they sit in the workflow component, with evidence kept outside the mining tool.</div>`}
+function raise(){const C=ctx(dom),id=document.getElementById("rt").value,h=C.T[id].hits;tasks.push({n:taskSeq++,dom,test:id,order:h.length?h[Math.floor(R()*h.length)]:"n/a",owner:"Process owner ("+C.name.split(" (")[0]+")",status:"Open"});render()}
+function closeT(i){const e=document.getElementById("c"+i),c=e.value.trim();if(!c){e.placeholder="Cause required to close";e.style.borderColor="#ED547C";e.focus();return}tasks[i].cause=c;tasks[i].disp=document.getElementById("d"+i).value;tasks[i].status="Closed";render()}
+// ---------- 8 recommend
+const NEED={Low:"Configuration or workflow rule",Medium:"Process change plus monitoring",High:"Programme of change"};
+function vRec(){
+ const C=ctx(dom);
+ const rows=Object.entries(C.T).filter(([id])=>C.recText[id]).map(([id,t])=>({id,why:t.name,n:t.hits.length,rec:C.recText[id][0],eff:C.recText[id][1]})).sort((a,b)=>b.n-a.n);
+ return head("Recommend: where to change the process","Ranked by deviations that the change would avoid. Effort is a stated assumption, not computed.")+
+ `<div class="card"><table><tr><th>#</th><th>Recommendation</th><th>Addresses</th><th>Deviations affected</th><th>Effort (assumed)</th><th>What it needs</th></tr>${rows.map((r,i)=>`<tr><td>${i+1}</td><td><b>${r.rec}</b></td><td><small>${r.id}: ${r.why}</small></td><td>${fmt(r.n)}</td><td>${r.eff}</td><td>${NEED[r.eff]||""}</td></tr>`).join("")}</table></div>
+ <div class="note">Suggestions are for people to assess. In the suite, an assistant could draft these; the decision stays with the process owner.</div>`}
+
+
+// ---------- multilayer architecture shown during simulation
+const BADGE={"Available":"#d9efc0","Available (configuration)":"#d9efc0","Available (allowance)":"#d9efc0","Beta":"#FFF3D6","Roadmap, no commitment":"#f6d6de","Design choice":"#e8eef7","Existing system":"#eee","Optional, separate product":"#e8eef7","Optional platform":"#e8eef7"};
+function archDef(C){return [
+ {t:"1 Source systems",c:"#eee",items:[{k:"src",n:"SAP source systems",s:"Existing system",d:C.row[4]}]},
+ {t:"2 Extract and mask",c:"#e8eef7",items:[{k:"ext",n:"Read-only extract and masking",s:"Design choice",d:"Thin extract; personal data masked before load. Options: customer-hosted job, SAP Integration Suite or Datasphere."}]},
+ {t:"3 SAP Signavio Process Intelligence",c:"#d9efc0",items:[
+  {k:"etl",n:"Data pipeline and event log",s:"Available",d:"Turns source tables into an object-centric event log."},
+  {k:"disc",n:"Discovery and variants",s:"Available",d:"Draws the process map and counts every path."},
+  {k:"tst",n:"Control tests",s:"Available (configuration)",d:"Runs each rule on every case; thresholds are parameters."}]},
+ {t:"4 SAP Signavio Process Manager and Governance",c:"#d9efc0",items:[
+  {k:"pm",n:"Process Manager: target model",s:"Available",d:"Approved paths used to judge conformance."},
+  {k:"pg",n:"Process Governance: workflow",s:"Available",d:"Each flagged case becomes a task; closing needs a cause."}]},
+ {t:"5 AI and assistants",c:"#FFF3D6",items:[
+  {k:"joule",n:"Joule / Process Consulting Agent",s:"Available (allowance)",d:"Answers questions in plain language on the process data."},
+  {k:"rca",n:"AI root-cause analysis",s:"Beta",d:"Suggests where deviations concentrate; a person confirms."},
+  {k:"agent",n:"Agentic risk mining",s:"Roadmap, no commitment",d:"Outside the core path."}]},
+ {t:"6 Publish and operate",c:"#e8eef7",items:[
+  {k:"hub",n:"Collaboration Hub",s:"Available",d:"Auditors and process owners read the results."},
+  {k:"bpa",n:"SAP Build Process Automation",s:"Optional, separate product",d:"Automates remediation only after approval."},
+  {k:"btp",n:"SAP BTP: identity and hosting",s:"Optional platform",d:"Single sign-on, roles and hosting region."}]}]}
+function archHtml(C){
+ return `<div class="card" style="margin-top:12px"><b>Architecture in action: which component does what</b><br><small>Each box lights up and its counter moves as cases flow through the replay above. Status labels follow public SAP material at the time of writing; confirm with SAP.</small><div style="margin-top:8px">${archDef(C).map(L=>`<div style="display:flex;gap:8px;margin:6px 0;align-items:stretch"><div style="flex:0 0 150px;background:${L.c};border:1px solid #cfd8c8;border-radius:8px;padding:6px 8px;font-weight:600;font-size:12px">${L.t}</div><div style="flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px">${L.items.map(i=>`<div id="a_${i.k}" style="background:#fff;border:1px solid #cfd8c8;border-radius:8px;padding:6px 9px;transition:background .3s,box-shadow .3s"><b style="font-size:12.5px">${i.n}</b> <span class="pill" style="background:${BADGE[i.s]||"#eee"};font-size:10.5px">${i.s}</span><br><small>${i.d}</small><div id="al_${i.k}" style="font-size:12px;font-weight:600;margin-top:3px;color:#2f5d0a">waiting</div></div>`).join("")}</div></div>`).join("")}</div></div>`}
+function archDriver(C){
+ if(C._drv)return C._drv;const top=Object.entries(C.T).sort((a,b)=>b[1].hits.length-a[1].hits.length)[0],D=dimsOf(C);
+ const L=Object.entries(D).map(([n,f])=>({n,x:lift(C.recs,top[1].hits,f)[0]})).sort((a,b)=>b.x.lift-a.x.lift)[0];
+ return C._drv=`${top[1].name.toLowerCase()}: ${L.n} = ${L.x.key} (×${L.x.lift.toFixed(1)})`;
+}
+function archUpdate(){
+ const C=SIM.C,g=id=>document.getElementById(id);if(!g("al_src"))return;
+ const ev=Object.values(SIM.cnt).reduce((a,b)=>a+b,0),fired=Object.values(SIM.fl).reduce((a,b)=>a+b,0),S=SIM.started;
+ const v={src:S?fmt(ev)+" events read":"waiting",ext:S?fmt(S)+" records masked":"waiting",etl:SIM.done?fmt(SIM.done)+" cases in the event log":"waiting",disc:SIM.vs.size?SIM.vs.size+" of "+C.variants.length+" paths seen":"waiting",
+  tst:SIM.done?fmt(SIM.done*Object.keys(C.T).length)+" checks run, "+fmt(fired)+" fired":"waiting",pm:SIM.done?pct(SIM.conf,SIM.done)+" conform to target":"waiting",pg:SIM.flag?fmt(SIM.flag)+" tasks raised":"waiting",
+  joule:S?"ready for questions (see Investigate)":"waiting",rca:SIM.flag>=15?"suggests "+archDriver(C):"needs about 15 flagged cases",agent:"not used in this demo",hub:SIM.done?"live view: "+pct(SIM.flag,SIM.done)+" flagged":"waiting",bpa:"off: remediation stays manual",btp:S?"roles and region checked":"waiting"};
+ Object.keys(v).forEach(k=>{const e=g("al_"+k);if(e&&e.textContent!==v[k]){e.textContent=v[k];const b=g("a_"+k);if(b&&v[k]!=="waiting"&&k!=="agent"&&k!=="bpa"){b.style.background="#EEF6E3";b.style.boxShadow="0 0 0 2px #78B62E";clearTimeout(b._t);b._t=setTimeout(()=>{b.style.background="#fff";b.style.boxShadow="none"},450)}}});
+}
+// ---------- simulate: replay real records over the discovered map
+let SIM=null;
+function vSim(){
+ const C=ctx(dom),L=C.geo;
+ const rows=Object.entries(C.T).map(([id,t])=>`<tr><td>${id}</td><td><small>${t.name}</small></td><td id="c_${id}">0</td><td id="p_${id}">0%</td><td>${pct(t.hits.length,C.N)}</td></tr>`).join("");
+ setTimeout(simInit,0);
+ return head("Simulate the process flow","Each case in the synthetic event log is replayed once along its recorded path. The replay stops after all cases finish. A case is green on the normal path, turns pink when it visits an exception step, and is flagged when a control test fires on it. The totals match the other tabs.")+
+ `<p><button class="act" id="bp" onclick="simPause()">Pause</button> <button class="act" onclick="simReset()">Reset</button> Speed <select id="sp" onchange="SIM.speed=+this.value"><option value="1">1×</option><option value="2">2×</option><option value="5" selected>5×</option><option value="12">12×</option></select> <button class="act" onclick="simBulk()">Replay all ${fmt(C.N)} now</button></p>
+ <div class="kpi"><div><b id="k1">0</b><span>cases started</span></div><div><b id="k2">0</b><span>completed</span></div><div><b id="k3">0</b><span>flagged by a test</span></div><div><b id="k4">0%</b><span>flag rate (full log: ${pct(new Set(Object.values(C.T).flatMap(t=>t.hits)).size,C.N)})</span></div></div>
+ <div class="card"><div id="simsvg"></div><small>Boxes count activity visits. A case can visit the same activity more than once. ${dom==="AU-01"?"":"<b>Deviation rates in this process are invented for illustration.</b> They are not measurements."}</small></div>
+ <div class="card" style="margin-top:12px"><table><tr><th>ID</th><th>Control test</th><th>Fired (live)</th><th>Share of completed</th><th>Share in full log</th></tr>${rows}</table></div>`+archHtml(C)}
+function simInit(){
+ const C=ctx(dom),L=C.geo;if(!document.getElementById("simsvg"))return;
+ if(SIM&&SIM.timer)clearInterval(SIM.timer);
+ let s=`<svg viewBox="0 0 1000 ${L.svgH}" width="100%">${MARK}`;
+ Object.entries(L.G).forEach(([k,ge])=>{if(L.g.edges[k]<L.thr)return;s+=`<path d="${edgePath(ge)}" fill="none" stroke="#B7C2B0" stroke-width="2" marker-end="url(#arg)"/>`});
+ Object.keys(L.pos).forEach(c=>{s+=nodeSvg(C,c,"0 visits","nv_"+c)});
+ s+=`<text x="12" y="${L.MY-30}" font-size="10.5" fill="#5B6770">cases enter</text><line x1="14" y1="${L.MY}" x2="${L.pos[L.mainC[0]][0]-L.W/2-2}" y2="${L.MY}" stroke="#B7C2B0" stroke-width="2" marker-end="url(#arg)"/><g id="tok"></g></svg>`;
+ document.getElementById("simsvg").innerHTML=s;
+ const cnt={},fl={};Object.keys(C.T).forEach(k=>fl[k]=0);Object.keys(L.pos).forEach(k=>cnt[k]=0);
+ SIM={C,queue:shuffle([...C.recs]),vs:new Set(),conf:0,speed:+document.getElementById("sp").value,toks:[],started:0,done:0,flag:0,fl,cnt,acc:0,paused:false,last:performance.now()};
+ SIM.timer=setInterval(simTick,40);
+}
+function simPath(r){
+ const L=SIM.C.geo,pts=[[14,L.MY]],cum=[0],marks=[];let pink=false;
+ const add=p=>{const q=pts[pts.length-1];cum.push(cum[cum.length-1]+Math.hypot(p[0]-q[0],p[1]-q[1]));pts.push(p)};
+ let prev=null;
+ r.ev.forEach(([c])=>{
+  if(prev!==null&&prev!==c){const ge=L.G[prev+"|"+c];const sm=ge?L.sample(ge):[L.pos[prev],L.pos[c]];sm.forEach(p=>add(p))}
+  add(L.pos[c]);marks.push({d:cum[cum.length-1],c});prev=c;
+ });
+ return {pts,cum,marks,total:cum[cum.length-1]};
+}
+function simSpawn(){
+ const r=SIM.queue[SIM.started],svg=document.getElementById("tok");if(!svg)return;
+ const P=simPath(r),c=document.createElementNS("http://www.w3.org/2000/svg","circle");
+ c.setAttribute("r",4.5);c.setAttribute("opacity",".9");c.setAttribute("fill","#78B62E");c.setAttribute("stroke","#0B0B0B");c.setAttribute("stroke-width","1");svg.appendChild(c);
+ SIM.toks.push({c,P,r,d:0,seg:0,mi:0});SIM.started++;
+}
+function simTick(){
+ if(!SIM||!document.getElementById("tok")){if(SIM&&SIM.timer)clearInterval(SIM.timer);return}
+ const now=performance.now(),dt=Math.min(.2,(now-SIM.last)/1000);SIM.last=now;if(SIM.paused)return;
+ const L=SIM.C.geo;
+ SIM.acc+=dt*SIM.speed*3;while(SIM.acc>=1&&SIM.toks.length<140&&SIM.started<SIM.queue.length){SIM.acc-=1;simSpawn()}if(SIM.acc>3)SIM.acc=0;
+ const keep=[];
+ for(const tk of SIM.toks){
+  const P=tk.P;tk.d+=dt*SIM.speed*170;
+  while(tk.mi<P.marks.length&&P.marks[tk.mi].d<=tk.d){const c=P.marks[tk.mi].c;SIM.cnt[c]++;if(L.off.includes(c))tk.c.setAttribute("fill","#ED547C");tk.mi++}
+  if(tk.d>=P.total){tk.c.remove();SIM.done++;SIM.vs.add(tk.r.variant);if(vOf(SIM.C,tk.r.variant).conf)SIM.conf++;if(tk.r.hits.length){SIM.flag++;tk.r.hits.forEach(h=>SIM.fl[h]++)}continue}
+  while(P.cum[tk.seg+1]<tk.d)tk.seg++;
+  const a=P.pts[tk.seg],b=P.pts[tk.seg+1],len=(P.cum[tk.seg+1]-P.cum[tk.seg])||1,t=(tk.d-P.cum[tk.seg])/len;
+  tk.c.setAttribute("cx",a[0]+(b[0]-a[0])*t);tk.c.setAttribute("cy",a[1]+(b[1]-a[1])*t);
+  if(tk.r.hits.length&&tk.d>=P.total*.9)tk.c.setAttribute("fill","#ED547C");
+  keep.push(tk);
+ }
+ SIM.toks=keep;
+ if(SIM.done===SIM.queue.length)SIM.paused=true;
+ simShow();
+}
+function simShow(){
+ const g=id=>document.getElementById(id);if(!g("k1"))return;
+ const complete=SIM.done===SIM.queue.length;
+ g("bp").disabled=complete;g("bp").textContent=complete?"Complete":SIM.paused?"Resume":"Pause";
+ g("k1").textContent=fmt(SIM.started);g("k2").textContent=fmt(SIM.done);g("k3").textContent=fmt(SIM.flag);g("k4").textContent=SIM.done?(100*SIM.flag/SIM.done).toFixed(1)+"%":"0%";
+ Object.keys(SIM.cnt).forEach(k=>{const e=g("nv_"+k);if(e)e.textContent=fmt(SIM.cnt[k])+" visits"});
+ archUpdate();Object.keys(SIM.fl).forEach(k=>{const a=g("c_"+k),b=g("p_"+k);if(a)a.textContent=fmt(SIM.fl[k]);if(b)b.textContent=SIM.done?pct(SIM.fl[k],SIM.done):"0%"});
+}
+function simPause(){if(SIM.done===SIM.queue.length)return;SIM.paused=!SIM.paused;SIM.last=performance.now();simShow()}
+function simReset(){SIM.toks.forEach(t=>t.c.remove());SIM.toks=[];SIM.vs=new Set();SIM.conf=0;SIM.started=SIM.done=SIM.flag=SIM.acc=0;SIM.paused=false;SIM.last=performance.now();Object.keys(SIM.cnt).forEach(k=>SIM.cnt[k]=0);Object.keys(SIM.fl).forEach(k=>SIM.fl[k]=0);simShow()}
+function simBulk(){
+ simReset();const C=SIM.C;SIM.started=SIM.done=C.N;
+ C.recs.forEach(r=>{SIM.vs.add(r.variant);if(vOf(C,r.variant).conf)SIM.conf++;r.ev.forEach(([c])=>SIM.cnt[c]++);if(r.hits.length){SIM.flag++;r.hits.forEach(h=>SIM.fl[h]++)}});
+ SIM.paused=true;simShow();
+}
+
+function sizePayrollFrame(frame){
+ const body=frame.contentDocument.body;
+ const resize=()=>{frame.style.height=body.offsetHeight+"px"};
+ const observer=new ResizeObserver(resize);
+ observer.observe(body);
+ frame.contentWindow.addEventListener("pagehide",()=>observer.disconnect(),{once:true});
+ resize();
+}
+function vPayroll(){
+ return '<iframe title="SAP post-exit payroll BPMN replay" src="post-exit-payroll/?revision=lime-swimlanes" onload="sizePayrollFrame(this)" style="width:100%;height:960px;border:1px solid #adc5db;border-radius:12px"></iframe>';
+}
+const presenter=mountPresenter(document.getElementById("presenter"));
+const presenterLabels={...Object.fromEntries(STEPS.map(([id,label])=>[id,label])),payroll:"Payroll BPMN",build:"BUILD Tour",ops:"Ops/Run Tour"};
+let unmountPayrollTour;
+function render(){
+ if(unmountPayrollTour){unmountPayrollTour();unmountPayrollTour=null}
+ if(cur==="build" || cur==="ops"){
+   presenter.setProcess(dom,ctx(dom));
+   presenter.show("HR (hire-to-retire) · "+presenterLabels[cur],presenterScript(dom,cur,ctx(dom),selTest));
+   unmountPayrollTour=mountPayrollTour(main,cur,(step,position,total)=>{
+     const title=presenterLabels[cur];
+     if(!step){
+       presenter.show(title+" · Summary",["Show the handoff summary and open the companion tour when ready.",payrollTours[cur].handoff]);
+       return;
+     }
+     presenter.show(title+" · Step "+position+" of "+total+" · "+step.title,[
+       "Point to "+step.system+" and the Practice Workspace.",
+       "At this step, I'll walk through "+step.title.toLowerCase()+".",
+       ...step.actions,
+       "Here's how we verify the outcome. "+step.check,
+       ...(step.quiz?[step.quiz.prompt]:[])
+     ]);
+   });
+   return;
+ }
+ const views={payroll:vPayroll,story:vStory,landscape:vLandscape,sim:vSim,discover:vDiscover,variants:vVariants,conf:vConf,tests:vTests,invest:vInvest,act:vAct,rec:vRec};
+ main.innerHTML=views[cur]();
+ const C=ctx(dom);
+ presenter.setProcess(dom,C);
+ presenter.show(C.name+" · "+presenterLabels[cur],presenterScript(dom,cur,C,selTest));
+}
+function applyHrRoute(){
+ const route=Object.keys(hrRoutes).find(id=>hrRoutes[id]===location.hash);
+ if(route){dom="AU-04";cur=route}
+}
+applyHrRoute();
+window.addEventListener("hashchange",()=>{applyHrRoute();drawNav();render()});
+drawNav();render();
+
+</script></body></html>
