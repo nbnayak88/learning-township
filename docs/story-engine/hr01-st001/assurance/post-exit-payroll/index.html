@@ -35,10 +35,10 @@ svg{width:100%;min-width:910px;display:block}
 .edge.visited{stroke:#008867;stroke-width:3.5}
 .step.visited .symbol{fill:#d5f4e9;stroke:#008267;stroke-width:2.5}
 .step.active .symbol{fill:#d8f394;stroke:#245736;stroke-width:3}
-</style>
+body{background:#f5faef;color:#173d27}a{color:#245736}#play{background:linear-gradient(135deg,#245736,#43843b);color:white}#progress{border-color:#78b62e;background:#e7f5d4}.diagram{border-color:#a9c88b}.pool{fill:#f5faee;stroke:#a4c18a}.pool-name,.node-label,.gateway{fill:#173d27}.step.visited .symbol{fill:url(#payroll-task);stroke:#57943b}.step.active .symbol{fill:#c8ef78;stroke:#245736;filter:drop-shadow(0 0 5px #8acb4b)}.edge.visited{stroke:#559c37;stroke-dasharray:10 5;animation:flow .8s linear infinite}@keyframes flow{to{stroke-dashoffset:-15}}@media(prefers-reduced-motion:reduce){.edge.visited{animation:none}}select,button{border-color:#91b57c;color:#173d27}</style>
 </head>
 <body>
-<header><img src="sap-logo.svg" width="76" height="38" alt="SAP"><h1>Post-exit payroll BPMN</h1></header>
+<header><span style="font-weight:800;color:#245736">SAP Landscape</span><h1>Post-exit payroll BPMN</h1></header>
 <p>Trace an employee exit across five BPMN pools. Compare the outcomes for audit test <strong>AT-HR-1 · Pay after exit</strong>.</p>
 <div class="controls">
 <label for="variant">Scenario<select id="variant">
@@ -54,7 +54,7 @@ svg{width:100%;min-width:910px;display:block}
 <p><small>Solid arrow = sequence flow · Dashed arrow = system handoff · Bright lime = current step · Mint green = completed</small></p>
 <div class="diagram" tabindex="0" role="region" aria-label="Scrollable BPMN diagram">
 <svg viewBox="0 0 1120 822" aria-label="Five-pool post-exit payroll BPMN">
-<defs><linearGradient id="payroll-task" x2="1" y2="1"><stop stop-color="#ecf8cb"/><stop offset="1" stop-color="#bde8b6"/></linearGradient><marker id="sequence" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#52667c"/></marker><marker id="message" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="white" stroke="#0873a8"/></marker></defs>
+<defs><linearGradient id="payroll-task" x2="1" y2="1"><stop stop-color="#d9f6a3"/><stop offset="1" stop-color="#91ce65"/></linearGradient><marker id="sequence" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#52667c"/></marker><marker id="message" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="white" stroke="#0873a8"/></marker></defs>
 <rect class="pool" x="1" y="1" width="1118" height="124" rx="10"/>
 <text class="pool-name" x="104" y="48.0"><tspan x="104" dy="0">SAP SuccessFactors</tspan><tspan x="104" dy="15">Employee Central (HR</tspan><tspan x="104" dy="15">Core)</tspan></text>
 <rect class="pool" x="1" y="127" width="1118" height="220" rx="10"/>
