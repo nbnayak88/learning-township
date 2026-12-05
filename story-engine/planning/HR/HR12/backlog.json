@@ -1,0 +1,978 @@
+{
+  "stream": "HR12",
+  "name": "Connected HR Enterprise",
+  "stories": [
+    {
+      "id": "HR12-ST001",
+      "category": "Silent integration failure",
+      "region": "US",
+      "title": "What would you do when silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST002",
+      "category": "Silent integration failure",
+      "region": "Canada",
+      "title": "Who notices when silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST003",
+      "category": "Silent integration failure",
+      "region": "UK",
+      "title": "Can the architect prevent silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST004",
+      "category": "Silent integration failure",
+      "region": "EU",
+      "title": "What breaks first during silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST005",
+      "category": "Silent integration failure",
+      "region": "India",
+      "title": "Why did nobody catch silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST006",
+      "category": "Silent integration failure",
+      "region": "GCC",
+      "title": "How could controls miss silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST007",
+      "category": "Silent integration failure",
+      "region": "ANZ",
+      "title": "Who owns the truth about silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST008",
+      "category": "Silent integration failure",
+      "region": "China",
+      "title": "What happens after silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST009",
+      "category": "Silent integration failure",
+      "region": "Japan and Korea",
+      "title": "Can technology solve silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST010",
+      "category": "Silent integration failure",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST011",
+      "category": "Silent integration failure",
+      "region": "Africa",
+      "title": "What would an auditor uncover about silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST012",
+      "category": "Silent integration failure",
+      "region": "Latin America",
+      "title": "Could a redesign prevent silent integration failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST013",
+      "category": "Duplicate message",
+      "region": "US",
+      "title": "What would you do when duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST014",
+      "category": "Duplicate message",
+      "region": "Canada",
+      "title": "Who notices when duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST015",
+      "category": "Duplicate message",
+      "region": "UK",
+      "title": "Can the architect prevent duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST016",
+      "category": "Duplicate message",
+      "region": "EU",
+      "title": "What breaks first during duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST017",
+      "category": "Duplicate message",
+      "region": "India",
+      "title": "Why did nobody catch duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST018",
+      "category": "Duplicate message",
+      "region": "GCC",
+      "title": "How could controls miss duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST019",
+      "category": "Duplicate message",
+      "region": "ANZ",
+      "title": "Who owns the truth about duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST020",
+      "category": "Duplicate message",
+      "region": "China",
+      "title": "What happens after duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST021",
+      "category": "Duplicate message",
+      "region": "Japan and Korea",
+      "title": "Can technology solve duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST022",
+      "category": "Duplicate message",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST023",
+      "category": "Duplicate message",
+      "region": "Africa",
+      "title": "What would an auditor uncover about duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST024",
+      "category": "Duplicate message",
+      "region": "Latin America",
+      "title": "Could a redesign prevent duplicate message?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST025",
+      "category": "Wrong mapping",
+      "region": "US",
+      "title": "What would you do when wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST026",
+      "category": "Wrong mapping",
+      "region": "Canada",
+      "title": "Who notices when wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST027",
+      "category": "Wrong mapping",
+      "region": "UK",
+      "title": "Can the architect prevent wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST028",
+      "category": "Wrong mapping",
+      "region": "EU",
+      "title": "What breaks first during wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST029",
+      "category": "Wrong mapping",
+      "region": "India",
+      "title": "Why did nobody catch wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST030",
+      "category": "Wrong mapping",
+      "region": "GCC",
+      "title": "How could controls miss wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST031",
+      "category": "Wrong mapping",
+      "region": "ANZ",
+      "title": "Who owns the truth about wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST032",
+      "category": "Wrong mapping",
+      "region": "China",
+      "title": "What happens after wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST033",
+      "category": "Wrong mapping",
+      "region": "Japan and Korea",
+      "title": "Can technology solve wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST034",
+      "category": "Wrong mapping",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST035",
+      "category": "Wrong mapping",
+      "region": "Africa",
+      "title": "What would an auditor uncover about wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST036",
+      "category": "Wrong mapping",
+      "region": "Latin America",
+      "title": "Could a redesign prevent wrong mapping?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST037",
+      "category": "Expired certificate",
+      "region": "US",
+      "title": "What would you do when expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST038",
+      "category": "Expired certificate",
+      "region": "Canada",
+      "title": "Who notices when expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST039",
+      "category": "Expired certificate",
+      "region": "UK",
+      "title": "Can the architect prevent expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST040",
+      "category": "Expired certificate",
+      "region": "EU",
+      "title": "What breaks first during expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST041",
+      "category": "Expired certificate",
+      "region": "India",
+      "title": "Why did nobody catch expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST042",
+      "category": "Expired certificate",
+      "region": "GCC",
+      "title": "How could controls miss expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST043",
+      "category": "Expired certificate",
+      "region": "ANZ",
+      "title": "Who owns the truth about expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST044",
+      "category": "Expired certificate",
+      "region": "China",
+      "title": "What happens after expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST045",
+      "category": "Expired certificate",
+      "region": "Japan and Korea",
+      "title": "Can technology solve expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST046",
+      "category": "Expired certificate",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST047",
+      "category": "Expired certificate",
+      "region": "Africa",
+      "title": "What would an auditor uncover about expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST048",
+      "category": "Expired certificate",
+      "region": "Latin America",
+      "title": "Could a redesign prevent expired certificate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST049",
+      "category": "Missing event",
+      "region": "US",
+      "title": "What would you do when missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST050",
+      "category": "Missing event",
+      "region": "Canada",
+      "title": "Who notices when missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST051",
+      "category": "Missing event",
+      "region": "UK",
+      "title": "Can the architect prevent missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST052",
+      "category": "Missing event",
+      "region": "EU",
+      "title": "What breaks first during missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST053",
+      "category": "Missing event",
+      "region": "India",
+      "title": "Why did nobody catch missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST054",
+      "category": "Missing event",
+      "region": "GCC",
+      "title": "How could controls miss missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST055",
+      "category": "Missing event",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST056",
+      "category": "Missing event",
+      "region": "China",
+      "title": "What happens after missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST057",
+      "category": "Missing event",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST058",
+      "category": "Missing event",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST059",
+      "category": "Missing event",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST060",
+      "category": "Missing event",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing event?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST061",
+      "category": "API throttling",
+      "region": "US",
+      "title": "What would you do when api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST062",
+      "category": "API throttling",
+      "region": "Canada",
+      "title": "Who notices when api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST063",
+      "category": "API throttling",
+      "region": "UK",
+      "title": "Can the architect prevent api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST064",
+      "category": "API throttling",
+      "region": "EU",
+      "title": "What breaks first during api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST065",
+      "category": "API throttling",
+      "region": "India",
+      "title": "Why did nobody catch api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST066",
+      "category": "API throttling",
+      "region": "GCC",
+      "title": "How could controls miss api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST067",
+      "category": "API throttling",
+      "region": "ANZ",
+      "title": "Who owns the truth about api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST068",
+      "category": "API throttling",
+      "region": "China",
+      "title": "What happens after api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST069",
+      "category": "API throttling",
+      "region": "Japan and Korea",
+      "title": "Can technology solve api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST070",
+      "category": "API throttling",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST071",
+      "category": "API throttling",
+      "region": "Africa",
+      "title": "What would an auditor uncover about api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST072",
+      "category": "API throttling",
+      "region": "Latin America",
+      "title": "Could a redesign prevent api throttling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST073",
+      "category": "Data migration",
+      "region": "US",
+      "title": "What would you do when data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST074",
+      "category": "Data migration",
+      "region": "Canada",
+      "title": "Who notices when data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST075",
+      "category": "Data migration",
+      "region": "UK",
+      "title": "Can the architect prevent data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST076",
+      "category": "Data migration",
+      "region": "EU",
+      "title": "What breaks first during data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST077",
+      "category": "Data migration",
+      "region": "India",
+      "title": "Why did nobody catch data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST078",
+      "category": "Data migration",
+      "region": "GCC",
+      "title": "How could controls miss data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST079",
+      "category": "Data migration",
+      "region": "ANZ",
+      "title": "Who owns the truth about data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST080",
+      "category": "Data migration",
+      "region": "China",
+      "title": "What happens after data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST081",
+      "category": "Data migration",
+      "region": "Japan and Korea",
+      "title": "Can technology solve data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST082",
+      "category": "Data migration",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST083",
+      "category": "Data migration",
+      "region": "Africa",
+      "title": "What would an auditor uncover about data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST084",
+      "category": "Data migration",
+      "region": "Latin America",
+      "title": "Could a redesign prevent data migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST085",
+      "category": "Identity federation",
+      "region": "US",
+      "title": "What would you do when identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST086",
+      "category": "Identity federation",
+      "region": "Canada",
+      "title": "Who notices when identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST087",
+      "category": "Identity federation",
+      "region": "UK",
+      "title": "Can the architect prevent identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST088",
+      "category": "Identity federation",
+      "region": "EU",
+      "title": "What breaks first during identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST089",
+      "category": "Identity federation",
+      "region": "India",
+      "title": "Why did nobody catch identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST090",
+      "category": "Identity federation",
+      "region": "GCC",
+      "title": "How could controls miss identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST091",
+      "category": "Identity federation",
+      "region": "ANZ",
+      "title": "Who owns the truth about identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST092",
+      "category": "Identity federation",
+      "region": "China",
+      "title": "What happens after identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST093",
+      "category": "Identity federation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST094",
+      "category": "Identity federation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST095",
+      "category": "Identity federation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST096",
+      "category": "Identity federation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent identity federation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST097",
+      "category": "Cross-system reconciliation",
+      "region": "US",
+      "title": "What would you do when cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST098",
+      "category": "Cross-system reconciliation",
+      "region": "Canada",
+      "title": "Who notices when cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST099",
+      "category": "Cross-system reconciliation",
+      "region": "UK",
+      "title": "Can the architect prevent cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST100",
+      "category": "Cross-system reconciliation",
+      "region": "EU",
+      "title": "What breaks first during cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST101",
+      "category": "Cross-system reconciliation",
+      "region": "India",
+      "title": "Why did nobody catch cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST102",
+      "category": "Cross-system reconciliation",
+      "region": "GCC",
+      "title": "How could controls miss cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST103",
+      "category": "Cross-system reconciliation",
+      "region": "ANZ",
+      "title": "Who owns the truth about cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST104",
+      "category": "Cross-system reconciliation",
+      "region": "China",
+      "title": "What happens after cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST105",
+      "category": "Cross-system reconciliation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST106",
+      "category": "Cross-system reconciliation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST107",
+      "category": "Cross-system reconciliation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR12-ST108",
+      "category": "Cross-system reconciliation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent cross-system reconciliation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
