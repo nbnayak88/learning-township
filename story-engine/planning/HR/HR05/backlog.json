@@ -1,0 +1,978 @@
+{
+  "stream": "HR05",
+  "name": "Rewards",
+  "stories": [
+    {
+      "id": "HR05-ST001",
+      "category": "Pay gap",
+      "region": "US",
+      "title": "What would you do when pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST002",
+      "category": "Pay gap",
+      "region": "Canada",
+      "title": "Who notices when pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST003",
+      "category": "Pay gap",
+      "region": "UK",
+      "title": "Can the architect prevent pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST004",
+      "category": "Pay gap",
+      "region": "EU",
+      "title": "What breaks first during pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST005",
+      "category": "Pay gap",
+      "region": "India",
+      "title": "Why did nobody catch pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST006",
+      "category": "Pay gap",
+      "region": "GCC",
+      "title": "How could controls miss pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST007",
+      "category": "Pay gap",
+      "region": "ANZ",
+      "title": "Who owns the truth about pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST008",
+      "category": "Pay gap",
+      "region": "China",
+      "title": "What happens after pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST009",
+      "category": "Pay gap",
+      "region": "Japan and Korea",
+      "title": "Can technology solve pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST010",
+      "category": "Pay gap",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST011",
+      "category": "Pay gap",
+      "region": "Africa",
+      "title": "What would an auditor uncover about pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST012",
+      "category": "Pay gap",
+      "region": "Latin America",
+      "title": "Could a redesign prevent pay gap?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST013",
+      "category": "Bonus misconduct",
+      "region": "US",
+      "title": "What would you do when bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST014",
+      "category": "Bonus misconduct",
+      "region": "Canada",
+      "title": "Who notices when bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST015",
+      "category": "Bonus misconduct",
+      "region": "UK",
+      "title": "Can the architect prevent bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST016",
+      "category": "Bonus misconduct",
+      "region": "EU",
+      "title": "What breaks first during bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST017",
+      "category": "Bonus misconduct",
+      "region": "India",
+      "title": "Why did nobody catch bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST018",
+      "category": "Bonus misconduct",
+      "region": "GCC",
+      "title": "How could controls miss bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST019",
+      "category": "Bonus misconduct",
+      "region": "ANZ",
+      "title": "Who owns the truth about bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST020",
+      "category": "Bonus misconduct",
+      "region": "China",
+      "title": "What happens after bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST021",
+      "category": "Bonus misconduct",
+      "region": "Japan and Korea",
+      "title": "Can technology solve bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST022",
+      "category": "Bonus misconduct",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST023",
+      "category": "Bonus misconduct",
+      "region": "Africa",
+      "title": "What would an auditor uncover about bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST024",
+      "category": "Bonus misconduct",
+      "region": "Latin America",
+      "title": "Could a redesign prevent bonus misconduct?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST025",
+      "category": "Salary band error",
+      "region": "US",
+      "title": "What would you do when salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST026",
+      "category": "Salary band error",
+      "region": "Canada",
+      "title": "Who notices when salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST027",
+      "category": "Salary band error",
+      "region": "UK",
+      "title": "Can the architect prevent salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST028",
+      "category": "Salary band error",
+      "region": "EU",
+      "title": "What breaks first during salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST029",
+      "category": "Salary band error",
+      "region": "India",
+      "title": "Why did nobody catch salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST030",
+      "category": "Salary band error",
+      "region": "GCC",
+      "title": "How could controls miss salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST031",
+      "category": "Salary band error",
+      "region": "ANZ",
+      "title": "Who owns the truth about salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST032",
+      "category": "Salary band error",
+      "region": "China",
+      "title": "What happens after salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST033",
+      "category": "Salary band error",
+      "region": "Japan and Korea",
+      "title": "Can technology solve salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST034",
+      "category": "Salary band error",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST035",
+      "category": "Salary band error",
+      "region": "Africa",
+      "title": "What would an auditor uncover about salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST036",
+      "category": "Salary band error",
+      "region": "Latin America",
+      "title": "Could a redesign prevent salary band error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST037",
+      "category": "Equity award error",
+      "region": "US",
+      "title": "What would you do when equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST038",
+      "category": "Equity award error",
+      "region": "Canada",
+      "title": "Who notices when equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST039",
+      "category": "Equity award error",
+      "region": "UK",
+      "title": "Can the architect prevent equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST040",
+      "category": "Equity award error",
+      "region": "EU",
+      "title": "What breaks first during equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST041",
+      "category": "Equity award error",
+      "region": "India",
+      "title": "Why did nobody catch equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST042",
+      "category": "Equity award error",
+      "region": "GCC",
+      "title": "How could controls miss equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST043",
+      "category": "Equity award error",
+      "region": "ANZ",
+      "title": "Who owns the truth about equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST044",
+      "category": "Equity award error",
+      "region": "China",
+      "title": "What happens after equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST045",
+      "category": "Equity award error",
+      "region": "Japan and Korea",
+      "title": "Can technology solve equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST046",
+      "category": "Equity award error",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST047",
+      "category": "Equity award error",
+      "region": "Africa",
+      "title": "What would an auditor uncover about equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST048",
+      "category": "Equity award error",
+      "region": "Latin America",
+      "title": "Could a redesign prevent equity award error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST049",
+      "category": "Benefits exclusion",
+      "region": "US",
+      "title": "What would you do when benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST050",
+      "category": "Benefits exclusion",
+      "region": "Canada",
+      "title": "Who notices when benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST051",
+      "category": "Benefits exclusion",
+      "region": "UK",
+      "title": "Can the architect prevent benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST052",
+      "category": "Benefits exclusion",
+      "region": "EU",
+      "title": "What breaks first during benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST053",
+      "category": "Benefits exclusion",
+      "region": "India",
+      "title": "Why did nobody catch benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST054",
+      "category": "Benefits exclusion",
+      "region": "GCC",
+      "title": "How could controls miss benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST055",
+      "category": "Benefits exclusion",
+      "region": "ANZ",
+      "title": "Who owns the truth about benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST056",
+      "category": "Benefits exclusion",
+      "region": "China",
+      "title": "What happens after benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST057",
+      "category": "Benefits exclusion",
+      "region": "Japan and Korea",
+      "title": "Can technology solve benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST058",
+      "category": "Benefits exclusion",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST059",
+      "category": "Benefits exclusion",
+      "region": "Africa",
+      "title": "What would an auditor uncover about benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST060",
+      "category": "Benefits exclusion",
+      "region": "Latin America",
+      "title": "Could a redesign prevent benefits exclusion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST061",
+      "category": "Reward budget",
+      "region": "US",
+      "title": "What would you do when reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST062",
+      "category": "Reward budget",
+      "region": "Canada",
+      "title": "Who notices when reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST063",
+      "category": "Reward budget",
+      "region": "UK",
+      "title": "Can the architect prevent reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST064",
+      "category": "Reward budget",
+      "region": "EU",
+      "title": "What breaks first during reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST065",
+      "category": "Reward budget",
+      "region": "India",
+      "title": "Why did nobody catch reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST066",
+      "category": "Reward budget",
+      "region": "GCC",
+      "title": "How could controls miss reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST067",
+      "category": "Reward budget",
+      "region": "ANZ",
+      "title": "Who owns the truth about reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST068",
+      "category": "Reward budget",
+      "region": "China",
+      "title": "What happens after reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST069",
+      "category": "Reward budget",
+      "region": "Japan and Korea",
+      "title": "Can technology solve reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST070",
+      "category": "Reward budget",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST071",
+      "category": "Reward budget",
+      "region": "Africa",
+      "title": "What would an auditor uncover about reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST072",
+      "category": "Reward budget",
+      "region": "Latin America",
+      "title": "Could a redesign prevent reward budget?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST073",
+      "category": "Currency conversion",
+      "region": "US",
+      "title": "What would you do when currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST074",
+      "category": "Currency conversion",
+      "region": "Canada",
+      "title": "Who notices when currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST075",
+      "category": "Currency conversion",
+      "region": "UK",
+      "title": "Can the architect prevent currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST076",
+      "category": "Currency conversion",
+      "region": "EU",
+      "title": "What breaks first during currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST077",
+      "category": "Currency conversion",
+      "region": "India",
+      "title": "Why did nobody catch currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST078",
+      "category": "Currency conversion",
+      "region": "GCC",
+      "title": "How could controls miss currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST079",
+      "category": "Currency conversion",
+      "region": "ANZ",
+      "title": "Who owns the truth about currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST080",
+      "category": "Currency conversion",
+      "region": "China",
+      "title": "What happens after currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST081",
+      "category": "Currency conversion",
+      "region": "Japan and Korea",
+      "title": "Can technology solve currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST082",
+      "category": "Currency conversion",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST083",
+      "category": "Currency conversion",
+      "region": "Africa",
+      "title": "What would an auditor uncover about currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST084",
+      "category": "Currency conversion",
+      "region": "Latin America",
+      "title": "Could a redesign prevent currency conversion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST085",
+      "category": "Compensation privacy",
+      "region": "US",
+      "title": "What would you do when compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST086",
+      "category": "Compensation privacy",
+      "region": "Canada",
+      "title": "Who notices when compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST087",
+      "category": "Compensation privacy",
+      "region": "UK",
+      "title": "Can the architect prevent compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST088",
+      "category": "Compensation privacy",
+      "region": "EU",
+      "title": "What breaks first during compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST089",
+      "category": "Compensation privacy",
+      "region": "India",
+      "title": "Why did nobody catch compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST090",
+      "category": "Compensation privacy",
+      "region": "GCC",
+      "title": "How could controls miss compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST091",
+      "category": "Compensation privacy",
+      "region": "ANZ",
+      "title": "Who owns the truth about compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST092",
+      "category": "Compensation privacy",
+      "region": "China",
+      "title": "What happens after compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST093",
+      "category": "Compensation privacy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST094",
+      "category": "Compensation privacy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST095",
+      "category": "Compensation privacy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST096",
+      "category": "Compensation privacy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent compensation privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST097",
+      "category": "Pay transparency",
+      "region": "US",
+      "title": "What would you do when pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST098",
+      "category": "Pay transparency",
+      "region": "Canada",
+      "title": "Who notices when pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST099",
+      "category": "Pay transparency",
+      "region": "UK",
+      "title": "Can the architect prevent pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST100",
+      "category": "Pay transparency",
+      "region": "EU",
+      "title": "What breaks first during pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST101",
+      "category": "Pay transparency",
+      "region": "India",
+      "title": "Why did nobody catch pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST102",
+      "category": "Pay transparency",
+      "region": "GCC",
+      "title": "How could controls miss pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST103",
+      "category": "Pay transparency",
+      "region": "ANZ",
+      "title": "Who owns the truth about pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST104",
+      "category": "Pay transparency",
+      "region": "China",
+      "title": "What happens after pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST105",
+      "category": "Pay transparency",
+      "region": "Japan and Korea",
+      "title": "Can technology solve pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST106",
+      "category": "Pay transparency",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST107",
+      "category": "Pay transparency",
+      "region": "Africa",
+      "title": "What would an auditor uncover about pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR05-ST108",
+      "category": "Pay transparency",
+      "region": "Latin America",
+      "title": "Could a redesign prevent pay transparency?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
