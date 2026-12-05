@@ -1,0 +1,978 @@
+{
+  "stream": "HR04",
+  "name": "Growth and Leadership",
+  "stories": [
+    {
+      "id": "HR04-ST001",
+      "category": "Missing successor",
+      "region": "US",
+      "title": "What would you do when missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST002",
+      "category": "Missing successor",
+      "region": "Canada",
+      "title": "Who notices when missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST003",
+      "category": "Missing successor",
+      "region": "UK",
+      "title": "Can the architect prevent missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST004",
+      "category": "Missing successor",
+      "region": "EU",
+      "title": "What breaks first during missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST005",
+      "category": "Missing successor",
+      "region": "India",
+      "title": "Why did nobody catch missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST006",
+      "category": "Missing successor",
+      "region": "GCC",
+      "title": "How could controls miss missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST007",
+      "category": "Missing successor",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST008",
+      "category": "Missing successor",
+      "region": "China",
+      "title": "What happens after missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST009",
+      "category": "Missing successor",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST010",
+      "category": "Missing successor",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST011",
+      "category": "Missing successor",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST012",
+      "category": "Missing successor",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing successor?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST013",
+      "category": "Hidden talent",
+      "region": "US",
+      "title": "What would you do when hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST014",
+      "category": "Hidden talent",
+      "region": "Canada",
+      "title": "Who notices when hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST015",
+      "category": "Hidden talent",
+      "region": "UK",
+      "title": "Can the architect prevent hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST016",
+      "category": "Hidden talent",
+      "region": "EU",
+      "title": "What breaks first during hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST017",
+      "category": "Hidden talent",
+      "region": "India",
+      "title": "Why did nobody catch hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST018",
+      "category": "Hidden talent",
+      "region": "GCC",
+      "title": "How could controls miss hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST019",
+      "category": "Hidden talent",
+      "region": "ANZ",
+      "title": "Who owns the truth about hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST020",
+      "category": "Hidden talent",
+      "region": "China",
+      "title": "What happens after hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST021",
+      "category": "Hidden talent",
+      "region": "Japan and Korea",
+      "title": "Can technology solve hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST022",
+      "category": "Hidden talent",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST023",
+      "category": "Hidden talent",
+      "region": "Africa",
+      "title": "What would an auditor uncover about hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST024",
+      "category": "Hidden talent",
+      "region": "Latin America",
+      "title": "Could a redesign prevent hidden talent?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST025",
+      "category": "Promotion bias",
+      "region": "US",
+      "title": "What would you do when promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST026",
+      "category": "Promotion bias",
+      "region": "Canada",
+      "title": "Who notices when promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST027",
+      "category": "Promotion bias",
+      "region": "UK",
+      "title": "Can the architect prevent promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST028",
+      "category": "Promotion bias",
+      "region": "EU",
+      "title": "What breaks first during promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST029",
+      "category": "Promotion bias",
+      "region": "India",
+      "title": "Why did nobody catch promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST030",
+      "category": "Promotion bias",
+      "region": "GCC",
+      "title": "How could controls miss promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST031",
+      "category": "Promotion bias",
+      "region": "ANZ",
+      "title": "Who owns the truth about promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST032",
+      "category": "Promotion bias",
+      "region": "China",
+      "title": "What happens after promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST033",
+      "category": "Promotion bias",
+      "region": "Japan and Korea",
+      "title": "Can technology solve promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST034",
+      "category": "Promotion bias",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST035",
+      "category": "Promotion bias",
+      "region": "Africa",
+      "title": "What would an auditor uncover about promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST036",
+      "category": "Promotion bias",
+      "region": "Latin America",
+      "title": "Could a redesign prevent promotion bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST037",
+      "category": "Critical role vacancy",
+      "region": "US",
+      "title": "What would you do when critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST038",
+      "category": "Critical role vacancy",
+      "region": "Canada",
+      "title": "Who notices when critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST039",
+      "category": "Critical role vacancy",
+      "region": "UK",
+      "title": "Can the architect prevent critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST040",
+      "category": "Critical role vacancy",
+      "region": "EU",
+      "title": "What breaks first during critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST041",
+      "category": "Critical role vacancy",
+      "region": "India",
+      "title": "Why did nobody catch critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST042",
+      "category": "Critical role vacancy",
+      "region": "GCC",
+      "title": "How could controls miss critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST043",
+      "category": "Critical role vacancy",
+      "region": "ANZ",
+      "title": "Who owns the truth about critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST044",
+      "category": "Critical role vacancy",
+      "region": "China",
+      "title": "What happens after critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST045",
+      "category": "Critical role vacancy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST046",
+      "category": "Critical role vacancy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST047",
+      "category": "Critical role vacancy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST048",
+      "category": "Critical role vacancy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent critical role vacancy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST049",
+      "category": "Career stagnation",
+      "region": "US",
+      "title": "What would you do when career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST050",
+      "category": "Career stagnation",
+      "region": "Canada",
+      "title": "Who notices when career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST051",
+      "category": "Career stagnation",
+      "region": "UK",
+      "title": "Can the architect prevent career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST052",
+      "category": "Career stagnation",
+      "region": "EU",
+      "title": "What breaks first during career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST053",
+      "category": "Career stagnation",
+      "region": "India",
+      "title": "Why did nobody catch career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST054",
+      "category": "Career stagnation",
+      "region": "GCC",
+      "title": "How could controls miss career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST055",
+      "category": "Career stagnation",
+      "region": "ANZ",
+      "title": "Who owns the truth about career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST056",
+      "category": "Career stagnation",
+      "region": "China",
+      "title": "What happens after career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST057",
+      "category": "Career stagnation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST058",
+      "category": "Career stagnation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST059",
+      "category": "Career stagnation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST060",
+      "category": "Career stagnation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent career stagnation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST061",
+      "category": "Leadership pipeline",
+      "region": "US",
+      "title": "What would you do when leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST062",
+      "category": "Leadership pipeline",
+      "region": "Canada",
+      "title": "Who notices when leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST063",
+      "category": "Leadership pipeline",
+      "region": "UK",
+      "title": "Can the architect prevent leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST064",
+      "category": "Leadership pipeline",
+      "region": "EU",
+      "title": "What breaks first during leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST065",
+      "category": "Leadership pipeline",
+      "region": "India",
+      "title": "Why did nobody catch leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST066",
+      "category": "Leadership pipeline",
+      "region": "GCC",
+      "title": "How could controls miss leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST067",
+      "category": "Leadership pipeline",
+      "region": "ANZ",
+      "title": "Who owns the truth about leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST068",
+      "category": "Leadership pipeline",
+      "region": "China",
+      "title": "What happens after leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST069",
+      "category": "Leadership pipeline",
+      "region": "Japan and Korea",
+      "title": "Can technology solve leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST070",
+      "category": "Leadership pipeline",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST071",
+      "category": "Leadership pipeline",
+      "region": "Africa",
+      "title": "What would an auditor uncover about leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST072",
+      "category": "Leadership pipeline",
+      "region": "Latin America",
+      "title": "Could a redesign prevent leadership pipeline?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST073",
+      "category": "Internal mobility",
+      "region": "US",
+      "title": "What would you do when internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST074",
+      "category": "Internal mobility",
+      "region": "Canada",
+      "title": "Who notices when internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST075",
+      "category": "Internal mobility",
+      "region": "UK",
+      "title": "Can the architect prevent internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST076",
+      "category": "Internal mobility",
+      "region": "EU",
+      "title": "What breaks first during internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST077",
+      "category": "Internal mobility",
+      "region": "India",
+      "title": "Why did nobody catch internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST078",
+      "category": "Internal mobility",
+      "region": "GCC",
+      "title": "How could controls miss internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST079",
+      "category": "Internal mobility",
+      "region": "ANZ",
+      "title": "Who owns the truth about internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST080",
+      "category": "Internal mobility",
+      "region": "China",
+      "title": "What happens after internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST081",
+      "category": "Internal mobility",
+      "region": "Japan and Korea",
+      "title": "Can technology solve internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST082",
+      "category": "Internal mobility",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST083",
+      "category": "Internal mobility",
+      "region": "Africa",
+      "title": "What would an auditor uncover about internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST084",
+      "category": "Internal mobility",
+      "region": "Latin America",
+      "title": "Could a redesign prevent internal mobility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST085",
+      "category": "Succession privacy",
+      "region": "US",
+      "title": "What would you do when succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST086",
+      "category": "Succession privacy",
+      "region": "Canada",
+      "title": "Who notices when succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST087",
+      "category": "Succession privacy",
+      "region": "UK",
+      "title": "Can the architect prevent succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST088",
+      "category": "Succession privacy",
+      "region": "EU",
+      "title": "What breaks first during succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST089",
+      "category": "Succession privacy",
+      "region": "India",
+      "title": "Why did nobody catch succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST090",
+      "category": "Succession privacy",
+      "region": "GCC",
+      "title": "How could controls miss succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST091",
+      "category": "Succession privacy",
+      "region": "ANZ",
+      "title": "Who owns the truth about succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST092",
+      "category": "Succession privacy",
+      "region": "China",
+      "title": "What happens after succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST093",
+      "category": "Succession privacy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST094",
+      "category": "Succession privacy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST095",
+      "category": "Succession privacy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST096",
+      "category": "Succession privacy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent succession privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST097",
+      "category": "Knowledge loss",
+      "region": "US",
+      "title": "What would you do when knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST098",
+      "category": "Knowledge loss",
+      "region": "Canada",
+      "title": "Who notices when knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST099",
+      "category": "Knowledge loss",
+      "region": "UK",
+      "title": "Can the architect prevent knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST100",
+      "category": "Knowledge loss",
+      "region": "EU",
+      "title": "What breaks first during knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST101",
+      "category": "Knowledge loss",
+      "region": "India",
+      "title": "Why did nobody catch knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST102",
+      "category": "Knowledge loss",
+      "region": "GCC",
+      "title": "How could controls miss knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST103",
+      "category": "Knowledge loss",
+      "region": "ANZ",
+      "title": "Who owns the truth about knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST104",
+      "category": "Knowledge loss",
+      "region": "China",
+      "title": "What happens after knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST105",
+      "category": "Knowledge loss",
+      "region": "Japan and Korea",
+      "title": "Can technology solve knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST106",
+      "category": "Knowledge loss",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST107",
+      "category": "Knowledge loss",
+      "region": "Africa",
+      "title": "What would an auditor uncover about knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR04-ST108",
+      "category": "Knowledge loss",
+      "region": "Latin America",
+      "title": "Could a redesign prevent knowledge loss?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
