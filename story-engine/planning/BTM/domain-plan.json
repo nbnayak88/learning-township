@@ -1,0 +1,18 @@
+{
+  "domain": "BTM",
+  "streamCount": 12,
+  "storiesPerStream": 108,
+  "target": 1296,
+  "status": "pending-canonical-stream-reconciliation",
+  "publishEligible": false,
+  "requirements": [
+    "Verify canonical stream names",
+    "Create 108 distinct evidence research briefs per stream",
+    "Curiosity-driven title",
+    "OMNI fictional adaptation",
+    "Original evidence",
+    "Architecture challenge",
+    "Six capability-specific product alternatives where relevant",
+    "No Lovable publishing credits"
+  ]
+}
