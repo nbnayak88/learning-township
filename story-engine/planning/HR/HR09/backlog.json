@@ -1,0 +1,978 @@
+{
+  "stream": "HR09",
+  "name": "Workforce Intelligence",
+  "stories": [
+    {
+      "id": "HR09-ST001",
+      "category": "Conflicting headcounts",
+      "region": "US",
+      "title": "What would you do when conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST002",
+      "category": "Conflicting headcounts",
+      "region": "Canada",
+      "title": "Who notices when conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST003",
+      "category": "Conflicting headcounts",
+      "region": "UK",
+      "title": "Can the architect prevent conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST004",
+      "category": "Conflicting headcounts",
+      "region": "EU",
+      "title": "What breaks first during conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST005",
+      "category": "Conflicting headcounts",
+      "region": "India",
+      "title": "Why did nobody catch conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST006",
+      "category": "Conflicting headcounts",
+      "region": "GCC",
+      "title": "How could controls miss conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST007",
+      "category": "Conflicting headcounts",
+      "region": "ANZ",
+      "title": "Who owns the truth about conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST008",
+      "category": "Conflicting headcounts",
+      "region": "China",
+      "title": "What happens after conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST009",
+      "category": "Conflicting headcounts",
+      "region": "Japan and Korea",
+      "title": "Can technology solve conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST010",
+      "category": "Conflicting headcounts",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST011",
+      "category": "Conflicting headcounts",
+      "region": "Africa",
+      "title": "What would an auditor uncover about conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST012",
+      "category": "Conflicting headcounts",
+      "region": "Latin America",
+      "title": "Could a redesign prevent conflicting headcounts?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST013",
+      "category": "Misleading attrition",
+      "region": "US",
+      "title": "What would you do when misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST014",
+      "category": "Misleading attrition",
+      "region": "Canada",
+      "title": "Who notices when misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST015",
+      "category": "Misleading attrition",
+      "region": "UK",
+      "title": "Can the architect prevent misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST016",
+      "category": "Misleading attrition",
+      "region": "EU",
+      "title": "What breaks first during misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST017",
+      "category": "Misleading attrition",
+      "region": "India",
+      "title": "Why did nobody catch misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST018",
+      "category": "Misleading attrition",
+      "region": "GCC",
+      "title": "How could controls miss misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST019",
+      "category": "Misleading attrition",
+      "region": "ANZ",
+      "title": "Who owns the truth about misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST020",
+      "category": "Misleading attrition",
+      "region": "China",
+      "title": "What happens after misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST021",
+      "category": "Misleading attrition",
+      "region": "Japan and Korea",
+      "title": "Can technology solve misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST022",
+      "category": "Misleading attrition",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST023",
+      "category": "Misleading attrition",
+      "region": "Africa",
+      "title": "What would an auditor uncover about misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST024",
+      "category": "Misleading attrition",
+      "region": "Latin America",
+      "title": "Could a redesign prevent misleading attrition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST025",
+      "category": "Forecast bias",
+      "region": "US",
+      "title": "What would you do when forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST026",
+      "category": "Forecast bias",
+      "region": "Canada",
+      "title": "Who notices when forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST027",
+      "category": "Forecast bias",
+      "region": "UK",
+      "title": "Can the architect prevent forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST028",
+      "category": "Forecast bias",
+      "region": "EU",
+      "title": "What breaks first during forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST029",
+      "category": "Forecast bias",
+      "region": "India",
+      "title": "Why did nobody catch forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST030",
+      "category": "Forecast bias",
+      "region": "GCC",
+      "title": "How could controls miss forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST031",
+      "category": "Forecast bias",
+      "region": "ANZ",
+      "title": "Who owns the truth about forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST032",
+      "category": "Forecast bias",
+      "region": "China",
+      "title": "What happens after forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST033",
+      "category": "Forecast bias",
+      "region": "Japan and Korea",
+      "title": "Can technology solve forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST034",
+      "category": "Forecast bias",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST035",
+      "category": "Forecast bias",
+      "region": "Africa",
+      "title": "What would an auditor uncover about forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST036",
+      "category": "Forecast bias",
+      "region": "Latin America",
+      "title": "Could a redesign prevent forecast bias?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST037",
+      "category": "Missing data lineage",
+      "region": "US",
+      "title": "What would you do when missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST038",
+      "category": "Missing data lineage",
+      "region": "Canada",
+      "title": "Who notices when missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST039",
+      "category": "Missing data lineage",
+      "region": "UK",
+      "title": "Can the architect prevent missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST040",
+      "category": "Missing data lineage",
+      "region": "EU",
+      "title": "What breaks first during missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST041",
+      "category": "Missing data lineage",
+      "region": "India",
+      "title": "Why did nobody catch missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST042",
+      "category": "Missing data lineage",
+      "region": "GCC",
+      "title": "How could controls miss missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST043",
+      "category": "Missing data lineage",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST044",
+      "category": "Missing data lineage",
+      "region": "China",
+      "title": "What happens after missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST045",
+      "category": "Missing data lineage",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST046",
+      "category": "Missing data lineage",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST047",
+      "category": "Missing data lineage",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST048",
+      "category": "Missing data lineage",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing data lineage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST049",
+      "category": "Privacy leakage",
+      "region": "US",
+      "title": "What would you do when privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST050",
+      "category": "Privacy leakage",
+      "region": "Canada",
+      "title": "Who notices when privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST051",
+      "category": "Privacy leakage",
+      "region": "UK",
+      "title": "Can the architect prevent privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST052",
+      "category": "Privacy leakage",
+      "region": "EU",
+      "title": "What breaks first during privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST053",
+      "category": "Privacy leakage",
+      "region": "India",
+      "title": "Why did nobody catch privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST054",
+      "category": "Privacy leakage",
+      "region": "GCC",
+      "title": "How could controls miss privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST055",
+      "category": "Privacy leakage",
+      "region": "ANZ",
+      "title": "Who owns the truth about privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST056",
+      "category": "Privacy leakage",
+      "region": "China",
+      "title": "What happens after privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST057",
+      "category": "Privacy leakage",
+      "region": "Japan and Korea",
+      "title": "Can technology solve privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST058",
+      "category": "Privacy leakage",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST059",
+      "category": "Privacy leakage",
+      "region": "Africa",
+      "title": "What would an auditor uncover about privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST060",
+      "category": "Privacy leakage",
+      "region": "Latin America",
+      "title": "Could a redesign prevent privacy leakage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST061",
+      "category": "Metric definition",
+      "region": "US",
+      "title": "What would you do when metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST062",
+      "category": "Metric definition",
+      "region": "Canada",
+      "title": "Who notices when metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST063",
+      "category": "Metric definition",
+      "region": "UK",
+      "title": "Can the architect prevent metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST064",
+      "category": "Metric definition",
+      "region": "EU",
+      "title": "What breaks first during metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST065",
+      "category": "Metric definition",
+      "region": "India",
+      "title": "Why did nobody catch metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST066",
+      "category": "Metric definition",
+      "region": "GCC",
+      "title": "How could controls miss metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST067",
+      "category": "Metric definition",
+      "region": "ANZ",
+      "title": "Who owns the truth about metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST068",
+      "category": "Metric definition",
+      "region": "China",
+      "title": "What happens after metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST069",
+      "category": "Metric definition",
+      "region": "Japan and Korea",
+      "title": "Can technology solve metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST070",
+      "category": "Metric definition",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST071",
+      "category": "Metric definition",
+      "region": "Africa",
+      "title": "What would an auditor uncover about metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST072",
+      "category": "Metric definition",
+      "region": "Latin America",
+      "title": "Could a redesign prevent metric definition?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST073",
+      "category": "Skills analytics",
+      "region": "US",
+      "title": "What would you do when skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST074",
+      "category": "Skills analytics",
+      "region": "Canada",
+      "title": "Who notices when skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST075",
+      "category": "Skills analytics",
+      "region": "UK",
+      "title": "Can the architect prevent skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST076",
+      "category": "Skills analytics",
+      "region": "EU",
+      "title": "What breaks first during skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST077",
+      "category": "Skills analytics",
+      "region": "India",
+      "title": "Why did nobody catch skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST078",
+      "category": "Skills analytics",
+      "region": "GCC",
+      "title": "How could controls miss skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST079",
+      "category": "Skills analytics",
+      "region": "ANZ",
+      "title": "Who owns the truth about skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST080",
+      "category": "Skills analytics",
+      "region": "China",
+      "title": "What happens after skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST081",
+      "category": "Skills analytics",
+      "region": "Japan and Korea",
+      "title": "Can technology solve skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST082",
+      "category": "Skills analytics",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST083",
+      "category": "Skills analytics",
+      "region": "Africa",
+      "title": "What would an auditor uncover about skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST084",
+      "category": "Skills analytics",
+      "region": "Latin America",
+      "title": "Could a redesign prevent skills analytics?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST085",
+      "category": "Workforce planning",
+      "region": "US",
+      "title": "What would you do when workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST086",
+      "category": "Workforce planning",
+      "region": "Canada",
+      "title": "Who notices when workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST087",
+      "category": "Workforce planning",
+      "region": "UK",
+      "title": "Can the architect prevent workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST088",
+      "category": "Workforce planning",
+      "region": "EU",
+      "title": "What breaks first during workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST089",
+      "category": "Workforce planning",
+      "region": "India",
+      "title": "Why did nobody catch workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST090",
+      "category": "Workforce planning",
+      "region": "GCC",
+      "title": "How could controls miss workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST091",
+      "category": "Workforce planning",
+      "region": "ANZ",
+      "title": "Who owns the truth about workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST092",
+      "category": "Workforce planning",
+      "region": "China",
+      "title": "What happens after workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST093",
+      "category": "Workforce planning",
+      "region": "Japan and Korea",
+      "title": "Can technology solve workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST094",
+      "category": "Workforce planning",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST095",
+      "category": "Workforce planning",
+      "region": "Africa",
+      "title": "What would an auditor uncover about workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST096",
+      "category": "Workforce planning",
+      "region": "Latin America",
+      "title": "Could a redesign prevent workforce planning?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST097",
+      "category": "Dashboard adoption",
+      "region": "US",
+      "title": "What would you do when dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST098",
+      "category": "Dashboard adoption",
+      "region": "Canada",
+      "title": "Who notices when dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST099",
+      "category": "Dashboard adoption",
+      "region": "UK",
+      "title": "Can the architect prevent dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST100",
+      "category": "Dashboard adoption",
+      "region": "EU",
+      "title": "What breaks first during dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST101",
+      "category": "Dashboard adoption",
+      "region": "India",
+      "title": "Why did nobody catch dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST102",
+      "category": "Dashboard adoption",
+      "region": "GCC",
+      "title": "How could controls miss dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST103",
+      "category": "Dashboard adoption",
+      "region": "ANZ",
+      "title": "Who owns the truth about dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST104",
+      "category": "Dashboard adoption",
+      "region": "China",
+      "title": "What happens after dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST105",
+      "category": "Dashboard adoption",
+      "region": "Japan and Korea",
+      "title": "Can technology solve dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST106",
+      "category": "Dashboard adoption",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST107",
+      "category": "Dashboard adoption",
+      "region": "Africa",
+      "title": "What would an auditor uncover about dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR09-ST108",
+      "category": "Dashboard adoption",
+      "region": "Latin America",
+      "title": "Could a redesign prevent dashboard adoption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
