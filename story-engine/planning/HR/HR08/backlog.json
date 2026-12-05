@@ -1,0 +1,978 @@
+{
+  "stream": "HR08",
+  "name": "Workforce Time and Operations",
+  "stories": [
+    {
+      "id": "HR08-ST001",
+      "category": "Impossible hours",
+      "region": "US",
+      "title": "What would you do when impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST002",
+      "category": "Impossible hours",
+      "region": "Canada",
+      "title": "Who notices when impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST003",
+      "category": "Impossible hours",
+      "region": "UK",
+      "title": "Can the architect prevent impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST004",
+      "category": "Impossible hours",
+      "region": "EU",
+      "title": "What breaks first during impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST005",
+      "category": "Impossible hours",
+      "region": "India",
+      "title": "Why did nobody catch impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST006",
+      "category": "Impossible hours",
+      "region": "GCC",
+      "title": "How could controls miss impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST007",
+      "category": "Impossible hours",
+      "region": "ANZ",
+      "title": "Who owns the truth about impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST008",
+      "category": "Impossible hours",
+      "region": "China",
+      "title": "What happens after impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST009",
+      "category": "Impossible hours",
+      "region": "Japan and Korea",
+      "title": "Can technology solve impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST010",
+      "category": "Impossible hours",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST011",
+      "category": "Impossible hours",
+      "region": "Africa",
+      "title": "What would an auditor uncover about impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST012",
+      "category": "Impossible hours",
+      "region": "Latin America",
+      "title": "Could a redesign prevent impossible hours?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST013",
+      "category": "Unpaid overtime",
+      "region": "US",
+      "title": "What would you do when unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST014",
+      "category": "Unpaid overtime",
+      "region": "Canada",
+      "title": "Who notices when unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST015",
+      "category": "Unpaid overtime",
+      "region": "UK",
+      "title": "Can the architect prevent unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST016",
+      "category": "Unpaid overtime",
+      "region": "EU",
+      "title": "What breaks first during unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST017",
+      "category": "Unpaid overtime",
+      "region": "India",
+      "title": "Why did nobody catch unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST018",
+      "category": "Unpaid overtime",
+      "region": "GCC",
+      "title": "How could controls miss unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST019",
+      "category": "Unpaid overtime",
+      "region": "ANZ",
+      "title": "Who owns the truth about unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST020",
+      "category": "Unpaid overtime",
+      "region": "China",
+      "title": "What happens after unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST021",
+      "category": "Unpaid overtime",
+      "region": "Japan and Korea",
+      "title": "Can technology solve unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST022",
+      "category": "Unpaid overtime",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST023",
+      "category": "Unpaid overtime",
+      "region": "Africa",
+      "title": "What would an auditor uncover about unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST024",
+      "category": "Unpaid overtime",
+      "region": "Latin America",
+      "title": "Could a redesign prevent unpaid overtime?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST025",
+      "category": "Biometric privacy",
+      "region": "US",
+      "title": "What would you do when biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST026",
+      "category": "Biometric privacy",
+      "region": "Canada",
+      "title": "Who notices when biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST027",
+      "category": "Biometric privacy",
+      "region": "UK",
+      "title": "Can the architect prevent biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST028",
+      "category": "Biometric privacy",
+      "region": "EU",
+      "title": "What breaks first during biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST029",
+      "category": "Biometric privacy",
+      "region": "India",
+      "title": "Why did nobody catch biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST030",
+      "category": "Biometric privacy",
+      "region": "GCC",
+      "title": "How could controls miss biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST031",
+      "category": "Biometric privacy",
+      "region": "ANZ",
+      "title": "Who owns the truth about biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST032",
+      "category": "Biometric privacy",
+      "region": "China",
+      "title": "What happens after biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST033",
+      "category": "Biometric privacy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST034",
+      "category": "Biometric privacy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST035",
+      "category": "Biometric privacy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST036",
+      "category": "Biometric privacy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent biometric privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST037",
+      "category": "Time fraud",
+      "region": "US",
+      "title": "What would you do when time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST038",
+      "category": "Time fraud",
+      "region": "Canada",
+      "title": "Who notices when time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST039",
+      "category": "Time fraud",
+      "region": "UK",
+      "title": "Can the architect prevent time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST040",
+      "category": "Time fraud",
+      "region": "EU",
+      "title": "What breaks first during time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST041",
+      "category": "Time fraud",
+      "region": "India",
+      "title": "Why did nobody catch time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST042",
+      "category": "Time fraud",
+      "region": "GCC",
+      "title": "How could controls miss time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST043",
+      "category": "Time fraud",
+      "region": "ANZ",
+      "title": "Who owns the truth about time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST044",
+      "category": "Time fraud",
+      "region": "China",
+      "title": "What happens after time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST045",
+      "category": "Time fraud",
+      "region": "Japan and Korea",
+      "title": "Can technology solve time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST046",
+      "category": "Time fraud",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST047",
+      "category": "Time fraud",
+      "region": "Africa",
+      "title": "What would an auditor uncover about time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST048",
+      "category": "Time fraud",
+      "region": "Latin America",
+      "title": "Could a redesign prevent time fraud?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST049",
+      "category": "Shift fatigue",
+      "region": "US",
+      "title": "What would you do when shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST050",
+      "category": "Shift fatigue",
+      "region": "Canada",
+      "title": "Who notices when shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST051",
+      "category": "Shift fatigue",
+      "region": "UK",
+      "title": "Can the architect prevent shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST052",
+      "category": "Shift fatigue",
+      "region": "EU",
+      "title": "What breaks first during shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST053",
+      "category": "Shift fatigue",
+      "region": "India",
+      "title": "Why did nobody catch shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST054",
+      "category": "Shift fatigue",
+      "region": "GCC",
+      "title": "How could controls miss shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST055",
+      "category": "Shift fatigue",
+      "region": "ANZ",
+      "title": "Who owns the truth about shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST056",
+      "category": "Shift fatigue",
+      "region": "China",
+      "title": "What happens after shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST057",
+      "category": "Shift fatigue",
+      "region": "Japan and Korea",
+      "title": "Can technology solve shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST058",
+      "category": "Shift fatigue",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST059",
+      "category": "Shift fatigue",
+      "region": "Africa",
+      "title": "What would an auditor uncover about shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST060",
+      "category": "Shift fatigue",
+      "region": "Latin America",
+      "title": "Could a redesign prevent shift fatigue?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST061",
+      "category": "Missing leave",
+      "region": "US",
+      "title": "What would you do when missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST062",
+      "category": "Missing leave",
+      "region": "Canada",
+      "title": "Who notices when missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST063",
+      "category": "Missing leave",
+      "region": "UK",
+      "title": "Can the architect prevent missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST064",
+      "category": "Missing leave",
+      "region": "EU",
+      "title": "What breaks first during missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST065",
+      "category": "Missing leave",
+      "region": "India",
+      "title": "Why did nobody catch missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST066",
+      "category": "Missing leave",
+      "region": "GCC",
+      "title": "How could controls miss missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST067",
+      "category": "Missing leave",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST068",
+      "category": "Missing leave",
+      "region": "China",
+      "title": "What happens after missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST069",
+      "category": "Missing leave",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST070",
+      "category": "Missing leave",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST071",
+      "category": "Missing leave",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST072",
+      "category": "Missing leave",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing leave?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST073",
+      "category": "Staff shortage",
+      "region": "US",
+      "title": "What would you do when staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST074",
+      "category": "Staff shortage",
+      "region": "Canada",
+      "title": "Who notices when staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST075",
+      "category": "Staff shortage",
+      "region": "UK",
+      "title": "Can the architect prevent staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST076",
+      "category": "Staff shortage",
+      "region": "EU",
+      "title": "What breaks first during staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST077",
+      "category": "Staff shortage",
+      "region": "India",
+      "title": "Why did nobody catch staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST078",
+      "category": "Staff shortage",
+      "region": "GCC",
+      "title": "How could controls miss staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST079",
+      "category": "Staff shortage",
+      "region": "ANZ",
+      "title": "Who owns the truth about staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST080",
+      "category": "Staff shortage",
+      "region": "China",
+      "title": "What happens after staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST081",
+      "category": "Staff shortage",
+      "region": "Japan and Korea",
+      "title": "Can technology solve staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST082",
+      "category": "Staff shortage",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST083",
+      "category": "Staff shortage",
+      "region": "Africa",
+      "title": "What would an auditor uncover about staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST084",
+      "category": "Staff shortage",
+      "region": "Latin America",
+      "title": "Could a redesign prevent staff shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST085",
+      "category": "Unpredictable roster",
+      "region": "US",
+      "title": "What would you do when unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST086",
+      "category": "Unpredictable roster",
+      "region": "Canada",
+      "title": "Who notices when unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST087",
+      "category": "Unpredictable roster",
+      "region": "UK",
+      "title": "Can the architect prevent unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST088",
+      "category": "Unpredictable roster",
+      "region": "EU",
+      "title": "What breaks first during unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST089",
+      "category": "Unpredictable roster",
+      "region": "India",
+      "title": "Why did nobody catch unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST090",
+      "category": "Unpredictable roster",
+      "region": "GCC",
+      "title": "How could controls miss unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST091",
+      "category": "Unpredictable roster",
+      "region": "ANZ",
+      "title": "Who owns the truth about unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST092",
+      "category": "Unpredictable roster",
+      "region": "China",
+      "title": "What happens after unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST093",
+      "category": "Unpredictable roster",
+      "region": "Japan and Korea",
+      "title": "Can technology solve unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST094",
+      "category": "Unpredictable roster",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST095",
+      "category": "Unpredictable roster",
+      "region": "Africa",
+      "title": "What would an auditor uncover about unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST096",
+      "category": "Unpredictable roster",
+      "region": "Latin America",
+      "title": "Could a redesign prevent unpredictable roster?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST097",
+      "category": "Forecast failure",
+      "region": "US",
+      "title": "What would you do when forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST098",
+      "category": "Forecast failure",
+      "region": "Canada",
+      "title": "Who notices when forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST099",
+      "category": "Forecast failure",
+      "region": "UK",
+      "title": "Can the architect prevent forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST100",
+      "category": "Forecast failure",
+      "region": "EU",
+      "title": "What breaks first during forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST101",
+      "category": "Forecast failure",
+      "region": "India",
+      "title": "Why did nobody catch forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST102",
+      "category": "Forecast failure",
+      "region": "GCC",
+      "title": "How could controls miss forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST103",
+      "category": "Forecast failure",
+      "region": "ANZ",
+      "title": "Who owns the truth about forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST104",
+      "category": "Forecast failure",
+      "region": "China",
+      "title": "What happens after forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST105",
+      "category": "Forecast failure",
+      "region": "Japan and Korea",
+      "title": "Can technology solve forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST106",
+      "category": "Forecast failure",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST107",
+      "category": "Forecast failure",
+      "region": "Africa",
+      "title": "What would an auditor uncover about forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR08-ST108",
+      "category": "Forecast failure",
+      "region": "Latin America",
+      "title": "Could a redesign prevent forecast failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
