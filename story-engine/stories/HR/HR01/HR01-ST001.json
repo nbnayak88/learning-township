@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "HR01-ST001",
+  "contentVersion": "0.1.0",
+  "identity": {
+    "domain": "HR",
+    "stream": "HR01",
+    "sector": {
+      "gicsCode": "20",
+      "name": "Industrials"
+    },
+    "enterpriseId": "OMNIWORKS",
+    "researchRegion": "US",
+    "learningLevel": "Foundation",
+    "language": "en",
+    "estimatedMinutes": 12
+  },
+  "curiosity": {
+    "title": "The Employee Who Left — but Never Stopped Getting Paid",
+    "technicalTitle": "Workforce identity and employment lifecycle controls",
+    "trigger": "Mystery",
+    "openingHook": "At OmniWorks, a routine reconciliation reveals payments associated with a departed worker.",
+    "centralQuestion": "How can a workforce architecture prove that every paid worker has a legitimate employment relationship?",
+    "cta": "Investigate the invisible employee"
+  },
+  "evidence": {
+    "status": "source-checked",
+    "sources": [
+      {
+        "publisher": "US Department of Justice",
+        "date": "2017-04-21",
+        "url": "https://www.justice.gov/usao-dc/pr/former-payroll-specialist-sentenced-21-months-prison-embezzling-global-consulting-firm"
+      }
+    ],
+    "verifiedFindings": [
+      "A former payroll specialist was sentenced to 21 months in prison. The employer lost $275,188 in a ghost employee scheme in 2015 involving a terminated employee profile."
+    ],
+    "limitations": [
+      "The release does not establish which HR software was used or which controls were configured."
+    ],
+    "fictionalizationNotice": "OmniWorks, dialogue, controls and test data below are fictional educational adaptations."
+  },
+  "immersion": {
+    "enterpriseContext": "OmniWorks Industrial Systems Ltd",
+    "personas": [
+      {
+        "id": "P1",
+        "role": "HR Operations Lead",
+        "name": "Maya"
+      },
+      {
+        "id": "P2",
+        "role": "Finance Controller",
+        "name": "Dev"
+      },
+      {
+        "id": "P3",
+        "role": "Internal Auditor",
+        "name": "Leena"
+      },
+      {
+        "id": "P4",
+        "role": "Learner enterprise architect"
+      }
+    ],
+    "dialogue": [
+      {
+        "speakerId": "P2",
+        "message": "Why does the payment register include a worker who left last quarter?"
+      },
+      {
+        "speakerId": "P1",
+        "message": "Our HR register shows the employment ended. We need to reconcile the effective dates and downstream records."
+      },
+      {
+        "speakerId": "P3",
+        "message": "Preserve the records. An exception is not proof of fraud; legitimate final settlements are possible."
+      },
+      {
+        "speakerId": "P4",
+        "message": "I will establish the authoritative employment record, trace approved payment eligibility and design independent review."
+      }
+    ]
+  },
+  "understanding": {
+    "elim5": "A school should not keep paying for a service after it ends unless a legitimate final bill remains.",
+    "what": "Mismatch between employment lifecycle and payment eligibility.",
+    "why": "Disconnected records or insufficient independent controls can allow invalid payments.",
+    "how": "Reconcile authoritative employment status, approved exceptions and payroll results before release.",
+    "businessImpact": [
+      "Financial loss",
+      "Unreliable headcount",
+      "Audit exposure",
+      "Employee privacy risk"
+    ]
+  },
+  "architecture": {
+    "asIs": {
+      "systems": [
+        "HR master",
+        "Payroll",
+        "Finance"
+      ],
+      "controlGaps": [
+        "No independent employment-to-payroll reconciliation in fictional scenario"
+      ]
+    },
+    "toBe": {
+      "systems": [
+        "Authoritative HR master",
+        "Payroll",
+        "Finance",
+        "Exception review queue"
+      ],
+      "preventiveControls": [
+        "Separate master-data maintenance and payment approval",
+        "Require independent approval for sensitive changes"
+      ],
+      "detectiveControls": [
+        "Effective-dated employment-to-payroll reconciliation",
+        "Review legitimate final-pay exceptions",
+        "Preserve audit history"
+      ]
+    },
+    "viewpoints": {
+      "business": "HR owns employment lifecycle; Finance owns payment release.",
+      "process": "Hire, change, terminate, reconcile, approve.",
+      "data": "Stable person and employment IDs, effective dates, payment eligibility.",
+      "application": "HR master and payroll have distinct responsibilities.",
+      "integration": "Monitor termination events and reconcile delivery failures.",
+      "technology": "Authenticated interfaces and monitored batch processing.",
+      "security": "Least privilege and segregation of duties.",
+      "governance": "Independent exception approval and retention policy."
+    },
+    "decisions": [
+      "Do not delete suspicious records; preserve evidence and investigate.",
+      "Do not automatically block lawful final payments."
+    ],
+    "successMetrics": [
+      "Unresolved payment eligibility exceptions",
+      "Termination synchronization latency",
+      "Sensitive changes independently reviewed"
+    ]
+  },
+  "technology": {
+    "featuredSolution": {
+      "vendor": "SAP",
+      "product": "SuccessFactors Employee Central",
+      "capabilities": [
+        "Effective-dated employment records",
+        "Role-based permissions",
+        "Workflow and audit review"
+      ],
+      "configurationReferences": [
+        "https://help.sap.com/"
+      ]
+    },
+    "alternatives": [
+      {
+        "product": "Workday HCM",
+        "assessment": "Evaluate employment lifecycle, permissions, audit history and payroll integration; capabilities and licensing require verification."
+      },
+      {
+        "product": "Oracle Fusion Cloud HCM",
+        "assessment": "Evaluate employment lifecycle, permissions, audit history and payroll integration; capabilities and licensing require verification."
+      },
+      {
+        "product": "Dayforce",
+        "assessment": "Evaluate employment lifecycle, permissions, audit history and payroll integration; capabilities and licensing require verification."
+      },
+      {
+        "product": "UKG Pro",
+        "assessment": "Evaluate employment lifecycle, permissions, audit history and payroll integration; capabilities and licensing require verification."
+      },
+      {
+        "product": "Darwinbox",
+        "assessment": "Evaluate employment lifecycle, permissions, audit history and payroll integration; capabilities and licensing require verification."
+      }
+    ],
+    "tradeOffs": [
+      "Integrated suites may reduce interfaces but still require independent controls.",
+      "Separate payroll systems require stronger reconciliation."
+    ]
+  },
+  "experimentation": {
+    "discoveryTour": {
+      "steps": [
+        "Inspect synthetic active and terminated employment records",
+        "Compare payroll eligibility",
+        "Identify legitimate exceptions"
+      ]
+    },
+    "buildTour": {
+      "steps": [
+        "In sandbox define roles and approval responsibilities",
+        "Design effective-date reconciliation",
+        "Configure or prototype exception workflow; verify tenant-specific steps"
+      ]
+    },
+    "runTour": {
+      "steps": [
+        "Run synthetic reconciliation",
+        "Review exceptions independently",
+        "Record decision and evidence"
+      ]
+    },
+    "simulation": {
+      "type": "decision-tree",
+      "initialNode": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "question": "A terminated worker appears in payroll. What next?",
+          "options": [
+            {
+              "label": "Preserve records and verify eligibility",
+              "next": "n2"
+            },
+            {
+              "label": "Delete the record",
+              "next": "n3"
+            },
+            {
+              "label": "Ignore the exception",
+              "next": "n3"
+            }
+          ]
+        },
+        {
+          "id": "n2",
+          "feedback": "Correct: distinguish legitimate final pay from unauthorized payment.",
+          "terminal": true
+        },
+        {
+          "id": "n3",
+          "feedback": "Incorrect: preserve evidence and investigate before deciding.",
+          "terminal": true
+        }
+      ]
+    }
+  },
+  "mastery": {
+    "challenge": {
+      "question": "Design a control that catches invalid payments without blocking lawful final settlements.",
+      "expectedAnswer": "Effective-dated reconciliation with independent documented exception approval."
+    },
+    "reflectionQuestions": [
+      "Who owns employment truth?",
+      "How do you handle rehires and concurrent employment?"
+    ],
+    "transferToOtherIndustries": [
+      "Healthcare agency workers",
+      "Retail seasonal workers"
+    ],
+    "credentialEvidence": {
+      "competencies": [
+        "Workforce data governance",
+        "Control architecture"
+      ],
+      "deliverables": [
+        "Swimlane",
+        "Control matrix",
+        "Synthetic test results"
+      ],
+      "assessmentRubric": [
+        "Correct ownership",
+        "Effective dates",
+        "Exception handling",
+        "Auditability"
+      ]
+    }
+  },
+  "governance": {
+    "editorialStatus": "draft",
+    "evidenceStatus": "source-checked",
+    "curiosityQualityIndex": null,
+    "architectureReviewStatus": "pending",
+    "approvedBy": null,
+    "publishEligible": false
+  },
+  "distribution": {
+    "publishDate": null,
+    "timezone": "Asia/Kolkata",
+    "channels": [
+      "StoryEngine",
+      "Learning Township"
+    ]
+  }
+}
