@@ -1,0 +1,1086 @@
+{
+  "stream": "HR02",
+  "name": "Autonomous Talent Acquisition",
+  "stories": [
+    {
+      "id": "HR02-ST001",
+      "category": "Biased screening",
+      "region": "US",
+      "title": "What would you do when biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST002",
+      "category": "Biased screening",
+      "region": "Canada",
+      "title": "Who notices when biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST003",
+      "category": "Biased screening",
+      "region": "UK",
+      "title": "Can the architect prevent biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST004",
+      "category": "Biased screening",
+      "region": "EU",
+      "title": "What breaks first during biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST005",
+      "category": "Biased screening",
+      "region": "India",
+      "title": "Why did nobody catch biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST006",
+      "category": "Biased screening",
+      "region": "GCC",
+      "title": "How could controls miss biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST007",
+      "category": "Biased screening",
+      "region": "ANZ",
+      "title": "Who owns the truth about biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST008",
+      "category": "Biased screening",
+      "region": "China",
+      "title": "What happens after biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST009",
+      "category": "Biased screening",
+      "region": "Japan and Korea",
+      "title": "Can technology solve biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST010",
+      "category": "Biased screening",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST011",
+      "category": "Biased screening",
+      "region": "Africa",
+      "title": "What would an auditor uncover about biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST012",
+      "category": "Biased screening",
+      "region": "Latin America",
+      "title": "Could a redesign prevent biased screening?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST013",
+      "category": "Fake candidate",
+      "region": "US",
+      "title": "What would you do when fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST014",
+      "category": "Fake candidate",
+      "region": "Canada",
+      "title": "Who notices when fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST015",
+      "category": "Fake candidate",
+      "region": "UK",
+      "title": "Can the architect prevent fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST016",
+      "category": "Fake candidate",
+      "region": "EU",
+      "title": "What breaks first during fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST017",
+      "category": "Fake candidate",
+      "region": "India",
+      "title": "Why did nobody catch fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST018",
+      "category": "Fake candidate",
+      "region": "GCC",
+      "title": "How could controls miss fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST019",
+      "category": "Fake candidate",
+      "region": "ANZ",
+      "title": "Who owns the truth about fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST020",
+      "category": "Fake candidate",
+      "region": "China",
+      "title": "What happens after fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST021",
+      "category": "Fake candidate",
+      "region": "Japan and Korea",
+      "title": "Can technology solve fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST022",
+      "category": "Fake candidate",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST023",
+      "category": "Fake candidate",
+      "region": "Africa",
+      "title": "What would an auditor uncover about fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST024",
+      "category": "Fake candidate",
+      "region": "Latin America",
+      "title": "Could a redesign prevent fake candidate?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST025",
+      "category": "Missing interview",
+      "region": "US",
+      "title": "What would you do when missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST026",
+      "category": "Missing interview",
+      "region": "Canada",
+      "title": "Who notices when missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST027",
+      "category": "Missing interview",
+      "region": "UK",
+      "title": "Can the architect prevent missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST028",
+      "category": "Missing interview",
+      "region": "EU",
+      "title": "What breaks first during missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST029",
+      "category": "Missing interview",
+      "region": "India",
+      "title": "Why did nobody catch missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST030",
+      "category": "Missing interview",
+      "region": "GCC",
+      "title": "How could controls miss missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST031",
+      "category": "Missing interview",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST032",
+      "category": "Missing interview",
+      "region": "China",
+      "title": "What happens after missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST033",
+      "category": "Missing interview",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST034",
+      "category": "Missing interview",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST035",
+      "category": "Missing interview",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST036",
+      "category": "Missing interview",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing interview?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST037",
+      "category": "Offer error",
+      "region": "US",
+      "title": "What would you do when offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST038",
+      "category": "Offer error",
+      "region": "Canada",
+      "title": "Who notices when offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST039",
+      "category": "Offer error",
+      "region": "UK",
+      "title": "Can the architect prevent offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST040",
+      "category": "Offer error",
+      "region": "EU",
+      "title": "What breaks first during offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST041",
+      "category": "Offer error",
+      "region": "India",
+      "title": "Why did nobody catch offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST042",
+      "category": "Offer error",
+      "region": "GCC",
+      "title": "How could controls miss offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST043",
+      "category": "Offer error",
+      "region": "ANZ",
+      "title": "Who owns the truth about offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST044",
+      "category": "Offer error",
+      "region": "China",
+      "title": "What happens after offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST045",
+      "category": "Offer error",
+      "region": "Japan and Korea",
+      "title": "Can technology solve offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST046",
+      "category": "Offer error",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST047",
+      "category": "Offer error",
+      "region": "Africa",
+      "title": "What would an auditor uncover about offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST048",
+      "category": "Offer error",
+      "region": "Latin America",
+      "title": "Could a redesign prevent offer error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST049",
+      "category": "Recruitment privacy",
+      "region": "US",
+      "title": "What would you do when recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST050",
+      "category": "Recruitment privacy",
+      "region": "Canada",
+      "title": "Who notices when recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST051",
+      "category": "Recruitment privacy",
+      "region": "UK",
+      "title": "Can the architect prevent recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST052",
+      "category": "Recruitment privacy",
+      "region": "EU",
+      "title": "What breaks first during recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST053",
+      "category": "Recruitment privacy",
+      "region": "India",
+      "title": "Why did nobody catch recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST054",
+      "category": "Recruitment privacy",
+      "region": "GCC",
+      "title": "How could controls miss recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02a"
+    },
+    {
+      "id": "HR02-ST055",
+      "category": "Recruitment privacy",
+      "region": "ANZ",
+      "title": "Who owns the truth about recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST056",
+      "category": "Recruitment privacy",
+      "region": "China",
+      "title": "What happens after recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST057",
+      "category": "Recruitment privacy",
+      "region": "Japan and Korea",
+      "title": "Can technology solve recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST058",
+      "category": "Recruitment privacy",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST059",
+      "category": "Recruitment privacy",
+      "region": "Africa",
+      "title": "What would an auditor uncover about recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST060",
+      "category": "Recruitment privacy",
+      "region": "Latin America",
+      "title": "Could a redesign prevent recruitment privacy?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST061",
+      "category": "Missing onboarding task",
+      "region": "US",
+      "title": "What would you do when missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST062",
+      "category": "Missing onboarding task",
+      "region": "Canada",
+      "title": "Who notices when missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST063",
+      "category": "Missing onboarding task",
+      "region": "UK",
+      "title": "Can the architect prevent missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST064",
+      "category": "Missing onboarding task",
+      "region": "EU",
+      "title": "What breaks first during missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST065",
+      "category": "Missing onboarding task",
+      "region": "India",
+      "title": "Why did nobody catch missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST066",
+      "category": "Missing onboarding task",
+      "region": "GCC",
+      "title": "How could controls miss missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST067",
+      "category": "Missing onboarding task",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST068",
+      "category": "Missing onboarding task",
+      "region": "China",
+      "title": "What happens after missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST069",
+      "category": "Missing onboarding task",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST070",
+      "category": "Missing onboarding task",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST071",
+      "category": "Missing onboarding task",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST072",
+      "category": "Missing onboarding task",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing onboarding task?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST073",
+      "category": "Day-one access failure",
+      "region": "US",
+      "title": "What would you do when day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST074",
+      "category": "Day-one access failure",
+      "region": "Canada",
+      "title": "Who notices when day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST075",
+      "category": "Day-one access failure",
+      "region": "UK",
+      "title": "Can the architect prevent day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST076",
+      "category": "Day-one access failure",
+      "region": "EU",
+      "title": "What breaks first during day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST077",
+      "category": "Day-one access failure",
+      "region": "India",
+      "title": "Why did nobody catch day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST078",
+      "category": "Day-one access failure",
+      "region": "GCC",
+      "title": "How could controls miss day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST079",
+      "category": "Day-one access failure",
+      "region": "ANZ",
+      "title": "Who owns the truth about day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST080",
+      "category": "Day-one access failure",
+      "region": "China",
+      "title": "What happens after day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST081",
+      "category": "Day-one access failure",
+      "region": "Japan and Korea",
+      "title": "Can technology solve day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST082",
+      "category": "Day-one access failure",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST083",
+      "category": "Day-one access failure",
+      "region": "Africa",
+      "title": "What would an auditor uncover about day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST084",
+      "category": "Day-one access failure",
+      "region": "Latin America",
+      "title": "Could a redesign prevent day-one access failure?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST085",
+      "category": "Unreturned equipment",
+      "region": "US",
+      "title": "What would you do when unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST086",
+      "category": "Unreturned equipment",
+      "region": "Canada",
+      "title": "Who notices when unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST087",
+      "category": "Unreturned equipment",
+      "region": "UK",
+      "title": "Can the architect prevent unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST088",
+      "category": "Unreturned equipment",
+      "region": "EU",
+      "title": "What breaks first during unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST089",
+      "category": "Unreturned equipment",
+      "region": "India",
+      "title": "Why did nobody catch unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST090",
+      "category": "Unreturned equipment",
+      "region": "GCC",
+      "title": "How could controls miss unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST091",
+      "category": "Unreturned equipment",
+      "region": "ANZ",
+      "title": "Who owns the truth about unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST092",
+      "category": "Unreturned equipment",
+      "region": "China",
+      "title": "What happens after unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST093",
+      "category": "Unreturned equipment",
+      "region": "Japan and Korea",
+      "title": "Can technology solve unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST094",
+      "category": "Unreturned equipment",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST095",
+      "category": "Unreturned equipment",
+      "region": "Africa",
+      "title": "What would an auditor uncover about unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST096",
+      "category": "Unreturned equipment",
+      "region": "Latin America",
+      "title": "Could a redesign prevent unreturned equipment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST097",
+      "category": "Offboarding access",
+      "region": "US",
+      "title": "What would you do when offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST098",
+      "category": "Offboarding access",
+      "region": "Canada",
+      "title": "Who notices when offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST099",
+      "category": "Offboarding access",
+      "region": "UK",
+      "title": "Can the architect prevent offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST100",
+      "category": "Offboarding access",
+      "region": "EU",
+      "title": "What breaks first during offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST101",
+      "category": "Offboarding access",
+      "region": "India",
+      "title": "Why did nobody catch offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST102",
+      "category": "Offboarding access",
+      "region": "GCC",
+      "title": "How could controls miss offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST103",
+      "category": "Offboarding access",
+      "region": "ANZ",
+      "title": "Who owns the truth about offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST104",
+      "category": "Offboarding access",
+      "region": "China",
+      "title": "What happens after offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST105",
+      "category": "Offboarding access",
+      "region": "Japan and Korea",
+      "title": "Can technology solve offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST106",
+      "category": "Offboarding access",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST107",
+      "category": "Offboarding access",
+      "region": "Africa",
+      "title": "What would an auditor uncover about offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    },
+    {
+      "id": "HR02-ST108",
+      "category": "Offboarding access",
+      "region": "Latin America",
+      "title": "Could a redesign prevent offboarding access?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false,
+      "substream": "HR02b"
+    }
+  ]
+}
