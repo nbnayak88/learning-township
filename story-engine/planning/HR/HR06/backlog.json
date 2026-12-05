@@ -1,0 +1,978 @@
+{
+  "stream": "HR06",
+  "name": "Continuous Learning",
+  "stories": [
+    {
+      "id": "HR06-ST001",
+      "category": "Expired certification",
+      "region": "US",
+      "title": "What would you do when expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST002",
+      "category": "Expired certification",
+      "region": "Canada",
+      "title": "Who notices when expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST003",
+      "category": "Expired certification",
+      "region": "UK",
+      "title": "Can the architect prevent expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST004",
+      "category": "Expired certification",
+      "region": "EU",
+      "title": "What breaks first during expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST005",
+      "category": "Expired certification",
+      "region": "India",
+      "title": "Why did nobody catch expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST006",
+      "category": "Expired certification",
+      "region": "GCC",
+      "title": "How could controls miss expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST007",
+      "category": "Expired certification",
+      "region": "ANZ",
+      "title": "Who owns the truth about expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST008",
+      "category": "Expired certification",
+      "region": "China",
+      "title": "What happens after expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST009",
+      "category": "Expired certification",
+      "region": "Japan and Korea",
+      "title": "Can technology solve expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST010",
+      "category": "Expired certification",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST011",
+      "category": "Expired certification",
+      "region": "Africa",
+      "title": "What would an auditor uncover about expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST012",
+      "category": "Expired certification",
+      "region": "Latin America",
+      "title": "Could a redesign prevent expired certification?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST013",
+      "category": "Missed safety training",
+      "region": "US",
+      "title": "What would you do when missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST014",
+      "category": "Missed safety training",
+      "region": "Canada",
+      "title": "Who notices when missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST015",
+      "category": "Missed safety training",
+      "region": "UK",
+      "title": "Can the architect prevent missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST016",
+      "category": "Missed safety training",
+      "region": "EU",
+      "title": "What breaks first during missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST017",
+      "category": "Missed safety training",
+      "region": "India",
+      "title": "Why did nobody catch missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST018",
+      "category": "Missed safety training",
+      "region": "GCC",
+      "title": "How could controls miss missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST019",
+      "category": "Missed safety training",
+      "region": "ANZ",
+      "title": "Who owns the truth about missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST020",
+      "category": "Missed safety training",
+      "region": "China",
+      "title": "What happens after missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST021",
+      "category": "Missed safety training",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST022",
+      "category": "Missed safety training",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST023",
+      "category": "Missed safety training",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST024",
+      "category": "Missed safety training",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missed safety training?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST025",
+      "category": "Skills shortage",
+      "region": "US",
+      "title": "What would you do when skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST026",
+      "category": "Skills shortage",
+      "region": "Canada",
+      "title": "Who notices when skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST027",
+      "category": "Skills shortage",
+      "region": "UK",
+      "title": "Can the architect prevent skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST028",
+      "category": "Skills shortage",
+      "region": "EU",
+      "title": "What breaks first during skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST029",
+      "category": "Skills shortage",
+      "region": "India",
+      "title": "Why did nobody catch skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST030",
+      "category": "Skills shortage",
+      "region": "GCC",
+      "title": "How could controls miss skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST031",
+      "category": "Skills shortage",
+      "region": "ANZ",
+      "title": "Who owns the truth about skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST032",
+      "category": "Skills shortage",
+      "region": "China",
+      "title": "What happens after skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST033",
+      "category": "Skills shortage",
+      "region": "Japan and Korea",
+      "title": "Can technology solve skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST034",
+      "category": "Skills shortage",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST035",
+      "category": "Skills shortage",
+      "region": "Africa",
+      "title": "What would an auditor uncover about skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST036",
+      "category": "Skills shortage",
+      "region": "Latin America",
+      "title": "Could a redesign prevent skills shortage?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST037",
+      "category": "Fake credential",
+      "region": "US",
+      "title": "What would you do when fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST038",
+      "category": "Fake credential",
+      "region": "Canada",
+      "title": "Who notices when fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST039",
+      "category": "Fake credential",
+      "region": "UK",
+      "title": "Can the architect prevent fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST040",
+      "category": "Fake credential",
+      "region": "EU",
+      "title": "What breaks first during fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST041",
+      "category": "Fake credential",
+      "region": "India",
+      "title": "Why did nobody catch fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST042",
+      "category": "Fake credential",
+      "region": "GCC",
+      "title": "How could controls miss fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST043",
+      "category": "Fake credential",
+      "region": "ANZ",
+      "title": "Who owns the truth about fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST044",
+      "category": "Fake credential",
+      "region": "China",
+      "title": "What happens after fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST045",
+      "category": "Fake credential",
+      "region": "Japan and Korea",
+      "title": "Can technology solve fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST046",
+      "category": "Fake credential",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST047",
+      "category": "Fake credential",
+      "region": "Africa",
+      "title": "What would an auditor uncover about fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST048",
+      "category": "Fake credential",
+      "region": "Latin America",
+      "title": "Could a redesign prevent fake credential?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST049",
+      "category": "Learning accessibility",
+      "region": "US",
+      "title": "What would you do when learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST050",
+      "category": "Learning accessibility",
+      "region": "Canada",
+      "title": "Who notices when learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST051",
+      "category": "Learning accessibility",
+      "region": "UK",
+      "title": "Can the architect prevent learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST052",
+      "category": "Learning accessibility",
+      "region": "EU",
+      "title": "What breaks first during learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST053",
+      "category": "Learning accessibility",
+      "region": "India",
+      "title": "Why did nobody catch learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST054",
+      "category": "Learning accessibility",
+      "region": "GCC",
+      "title": "How could controls miss learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST055",
+      "category": "Learning accessibility",
+      "region": "ANZ",
+      "title": "Who owns the truth about learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST056",
+      "category": "Learning accessibility",
+      "region": "China",
+      "title": "What happens after learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST057",
+      "category": "Learning accessibility",
+      "region": "Japan and Korea",
+      "title": "Can technology solve learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST058",
+      "category": "Learning accessibility",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST059",
+      "category": "Learning accessibility",
+      "region": "Africa",
+      "title": "What would an auditor uncover about learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST060",
+      "category": "Learning accessibility",
+      "region": "Latin America",
+      "title": "Could a redesign prevent learning accessibility?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST061",
+      "category": "Compliance completion",
+      "region": "US",
+      "title": "What would you do when compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST062",
+      "category": "Compliance completion",
+      "region": "Canada",
+      "title": "Who notices when compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST063",
+      "category": "Compliance completion",
+      "region": "UK",
+      "title": "Can the architect prevent compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST064",
+      "category": "Compliance completion",
+      "region": "EU",
+      "title": "What breaks first during compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST065",
+      "category": "Compliance completion",
+      "region": "India",
+      "title": "Why did nobody catch compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST066",
+      "category": "Compliance completion",
+      "region": "GCC",
+      "title": "How could controls miss compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST067",
+      "category": "Compliance completion",
+      "region": "ANZ",
+      "title": "Who owns the truth about compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST068",
+      "category": "Compliance completion",
+      "region": "China",
+      "title": "What happens after compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST069",
+      "category": "Compliance completion",
+      "region": "Japan and Korea",
+      "title": "Can technology solve compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST070",
+      "category": "Compliance completion",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST071",
+      "category": "Compliance completion",
+      "region": "Africa",
+      "title": "What would an auditor uncover about compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST072",
+      "category": "Compliance completion",
+      "region": "Latin America",
+      "title": "Could a redesign prevent compliance completion?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST073",
+      "category": "Learning ROI",
+      "region": "US",
+      "title": "What would you do when learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST074",
+      "category": "Learning ROI",
+      "region": "Canada",
+      "title": "Who notices when learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST075",
+      "category": "Learning ROI",
+      "region": "UK",
+      "title": "Can the architect prevent learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST076",
+      "category": "Learning ROI",
+      "region": "EU",
+      "title": "What breaks first during learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST077",
+      "category": "Learning ROI",
+      "region": "India",
+      "title": "Why did nobody catch learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST078",
+      "category": "Learning ROI",
+      "region": "GCC",
+      "title": "How could controls miss learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST079",
+      "category": "Learning ROI",
+      "region": "ANZ",
+      "title": "Who owns the truth about learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST080",
+      "category": "Learning ROI",
+      "region": "China",
+      "title": "What happens after learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST081",
+      "category": "Learning ROI",
+      "region": "Japan and Korea",
+      "title": "Can technology solve learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST082",
+      "category": "Learning ROI",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST083",
+      "category": "Learning ROI",
+      "region": "Africa",
+      "title": "What would an auditor uncover about learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST084",
+      "category": "Learning ROI",
+      "region": "Latin America",
+      "title": "Could a redesign prevent learning roi?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST085",
+      "category": "Reskilling",
+      "region": "US",
+      "title": "What would you do when reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST086",
+      "category": "Reskilling",
+      "region": "Canada",
+      "title": "Who notices when reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST087",
+      "category": "Reskilling",
+      "region": "UK",
+      "title": "Can the architect prevent reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST088",
+      "category": "Reskilling",
+      "region": "EU",
+      "title": "What breaks first during reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST089",
+      "category": "Reskilling",
+      "region": "India",
+      "title": "Why did nobody catch reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST090",
+      "category": "Reskilling",
+      "region": "GCC",
+      "title": "How could controls miss reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST091",
+      "category": "Reskilling",
+      "region": "ANZ",
+      "title": "Who owns the truth about reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST092",
+      "category": "Reskilling",
+      "region": "China",
+      "title": "What happens after reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST093",
+      "category": "Reskilling",
+      "region": "Japan and Korea",
+      "title": "Can technology solve reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST094",
+      "category": "Reskilling",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST095",
+      "category": "Reskilling",
+      "region": "Africa",
+      "title": "What would an auditor uncover about reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST096",
+      "category": "Reskilling",
+      "region": "Latin America",
+      "title": "Could a redesign prevent reskilling?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST097",
+      "category": "Learning recommendation",
+      "region": "US",
+      "title": "What would you do when learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST098",
+      "category": "Learning recommendation",
+      "region": "Canada",
+      "title": "Who notices when learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST099",
+      "category": "Learning recommendation",
+      "region": "UK",
+      "title": "Can the architect prevent learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST100",
+      "category": "Learning recommendation",
+      "region": "EU",
+      "title": "What breaks first during learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST101",
+      "category": "Learning recommendation",
+      "region": "India",
+      "title": "Why did nobody catch learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST102",
+      "category": "Learning recommendation",
+      "region": "GCC",
+      "title": "How could controls miss learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST103",
+      "category": "Learning recommendation",
+      "region": "ANZ",
+      "title": "Who owns the truth about learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST104",
+      "category": "Learning recommendation",
+      "region": "China",
+      "title": "What happens after learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST105",
+      "category": "Learning recommendation",
+      "region": "Japan and Korea",
+      "title": "Can technology solve learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST106",
+      "category": "Learning recommendation",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST107",
+      "category": "Learning recommendation",
+      "region": "Africa",
+      "title": "What would an auditor uncover about learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR06-ST108",
+      "category": "Learning recommendation",
+      "region": "Latin America",
+      "title": "Could a redesign prevent learning recommendation?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
