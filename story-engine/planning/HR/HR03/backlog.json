@@ -1,0 +1,978 @@
+{
+  "stream": "HR03",
+  "name": "High-Performance Organization",
+  "stories": [
+    {
+      "id": "HR03-ST001",
+      "category": "Impossible target",
+      "region": "US",
+      "title": "What would you do when impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST002",
+      "category": "Impossible target",
+      "region": "Canada",
+      "title": "Who notices when impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST003",
+      "category": "Impossible target",
+      "region": "UK",
+      "title": "Can the architect prevent impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST004",
+      "category": "Impossible target",
+      "region": "EU",
+      "title": "What breaks first during impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST005",
+      "category": "Impossible target",
+      "region": "India",
+      "title": "Why did nobody catch impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST006",
+      "category": "Impossible target",
+      "region": "GCC",
+      "title": "How could controls miss impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST007",
+      "category": "Impossible target",
+      "region": "ANZ",
+      "title": "Who owns the truth about impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST008",
+      "category": "Impossible target",
+      "region": "China",
+      "title": "What happens after impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST009",
+      "category": "Impossible target",
+      "region": "Japan and Korea",
+      "title": "Can technology solve impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST010",
+      "category": "Impossible target",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST011",
+      "category": "Impossible target",
+      "region": "Africa",
+      "title": "What would an auditor uncover about impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST012",
+      "category": "Impossible target",
+      "region": "Latin America",
+      "title": "Could a redesign prevent impossible target?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST013",
+      "category": "Biased rating",
+      "region": "US",
+      "title": "What would you do when biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST014",
+      "category": "Biased rating",
+      "region": "Canada",
+      "title": "Who notices when biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST015",
+      "category": "Biased rating",
+      "region": "UK",
+      "title": "Can the architect prevent biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST016",
+      "category": "Biased rating",
+      "region": "EU",
+      "title": "What breaks first during biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST017",
+      "category": "Biased rating",
+      "region": "India",
+      "title": "Why did nobody catch biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST018",
+      "category": "Biased rating",
+      "region": "GCC",
+      "title": "How could controls miss biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST019",
+      "category": "Biased rating",
+      "region": "ANZ",
+      "title": "Who owns the truth about biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST020",
+      "category": "Biased rating",
+      "region": "China",
+      "title": "What happens after biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST021",
+      "category": "Biased rating",
+      "region": "Japan and Korea",
+      "title": "Can technology solve biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST022",
+      "category": "Biased rating",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST023",
+      "category": "Biased rating",
+      "region": "Africa",
+      "title": "What would an auditor uncover about biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST024",
+      "category": "Biased rating",
+      "region": "Latin America",
+      "title": "Could a redesign prevent biased rating?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST025",
+      "category": "Missing feedback",
+      "region": "US",
+      "title": "What would you do when missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST026",
+      "category": "Missing feedback",
+      "region": "Canada",
+      "title": "Who notices when missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST027",
+      "category": "Missing feedback",
+      "region": "UK",
+      "title": "Can the architect prevent missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST028",
+      "category": "Missing feedback",
+      "region": "EU",
+      "title": "What breaks first during missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST029",
+      "category": "Missing feedback",
+      "region": "India",
+      "title": "Why did nobody catch missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST030",
+      "category": "Missing feedback",
+      "region": "GCC",
+      "title": "How could controls miss missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST031",
+      "category": "Missing feedback",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST032",
+      "category": "Missing feedback",
+      "region": "China",
+      "title": "What happens after missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST033",
+      "category": "Missing feedback",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST034",
+      "category": "Missing feedback",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST035",
+      "category": "Missing feedback",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST036",
+      "category": "Missing feedback",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing feedback?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST037",
+      "category": "Forced ranking",
+      "region": "US",
+      "title": "What would you do when forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST038",
+      "category": "Forced ranking",
+      "region": "Canada",
+      "title": "Who notices when forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST039",
+      "category": "Forced ranking",
+      "region": "UK",
+      "title": "Can the architect prevent forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST040",
+      "category": "Forced ranking",
+      "region": "EU",
+      "title": "What breaks first during forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST041",
+      "category": "Forced ranking",
+      "region": "India",
+      "title": "Why did nobody catch forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST042",
+      "category": "Forced ranking",
+      "region": "GCC",
+      "title": "How could controls miss forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST043",
+      "category": "Forced ranking",
+      "region": "ANZ",
+      "title": "Who owns the truth about forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST044",
+      "category": "Forced ranking",
+      "region": "China",
+      "title": "What happens after forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST045",
+      "category": "Forced ranking",
+      "region": "Japan and Korea",
+      "title": "Can technology solve forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST046",
+      "category": "Forced ranking",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST047",
+      "category": "Forced ranking",
+      "region": "Africa",
+      "title": "What would an auditor uncover about forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST048",
+      "category": "Forced ranking",
+      "region": "Latin America",
+      "title": "Could a redesign prevent forced ranking?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST049",
+      "category": "Misaligned goals",
+      "region": "US",
+      "title": "What would you do when misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST050",
+      "category": "Misaligned goals",
+      "region": "Canada",
+      "title": "Who notices when misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST051",
+      "category": "Misaligned goals",
+      "region": "UK",
+      "title": "Can the architect prevent misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST052",
+      "category": "Misaligned goals",
+      "region": "EU",
+      "title": "What breaks first during misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST053",
+      "category": "Misaligned goals",
+      "region": "India",
+      "title": "Why did nobody catch misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST054",
+      "category": "Misaligned goals",
+      "region": "GCC",
+      "title": "How could controls miss misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST055",
+      "category": "Misaligned goals",
+      "region": "ANZ",
+      "title": "Who owns the truth about misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST056",
+      "category": "Misaligned goals",
+      "region": "China",
+      "title": "What happens after misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST057",
+      "category": "Misaligned goals",
+      "region": "Japan and Korea",
+      "title": "Can technology solve misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST058",
+      "category": "Misaligned goals",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST059",
+      "category": "Misaligned goals",
+      "region": "Africa",
+      "title": "What would an auditor uncover about misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST060",
+      "category": "Misaligned goals",
+      "region": "Latin America",
+      "title": "Could a redesign prevent misaligned goals?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST061",
+      "category": "Metric gaming",
+      "region": "US",
+      "title": "What would you do when metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST062",
+      "category": "Metric gaming",
+      "region": "Canada",
+      "title": "Who notices when metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST063",
+      "category": "Metric gaming",
+      "region": "UK",
+      "title": "Can the architect prevent metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST064",
+      "category": "Metric gaming",
+      "region": "EU",
+      "title": "What breaks first during metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST065",
+      "category": "Metric gaming",
+      "region": "India",
+      "title": "Why did nobody catch metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST066",
+      "category": "Metric gaming",
+      "region": "GCC",
+      "title": "How could controls miss metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST067",
+      "category": "Metric gaming",
+      "region": "ANZ",
+      "title": "Who owns the truth about metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST068",
+      "category": "Metric gaming",
+      "region": "China",
+      "title": "What happens after metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST069",
+      "category": "Metric gaming",
+      "region": "Japan and Korea",
+      "title": "Can technology solve metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST070",
+      "category": "Metric gaming",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST071",
+      "category": "Metric gaming",
+      "region": "Africa",
+      "title": "What would an auditor uncover about metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST072",
+      "category": "Metric gaming",
+      "region": "Latin America",
+      "title": "Could a redesign prevent metric gaming?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST073",
+      "category": "Remote performance",
+      "region": "US",
+      "title": "What would you do when remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST074",
+      "category": "Remote performance",
+      "region": "Canada",
+      "title": "Who notices when remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST075",
+      "category": "Remote performance",
+      "region": "UK",
+      "title": "Can the architect prevent remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST076",
+      "category": "Remote performance",
+      "region": "EU",
+      "title": "What breaks first during remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST077",
+      "category": "Remote performance",
+      "region": "India",
+      "title": "Why did nobody catch remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST078",
+      "category": "Remote performance",
+      "region": "GCC",
+      "title": "How could controls miss remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST079",
+      "category": "Remote performance",
+      "region": "ANZ",
+      "title": "Who owns the truth about remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST080",
+      "category": "Remote performance",
+      "region": "China",
+      "title": "What happens after remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST081",
+      "category": "Remote performance",
+      "region": "Japan and Korea",
+      "title": "Can technology solve remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST082",
+      "category": "Remote performance",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST083",
+      "category": "Remote performance",
+      "region": "Africa",
+      "title": "What would an auditor uncover about remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST084",
+      "category": "Remote performance",
+      "region": "Latin America",
+      "title": "Could a redesign prevent remote performance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST085",
+      "category": "Calibration conflict",
+      "region": "US",
+      "title": "What would you do when calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST086",
+      "category": "Calibration conflict",
+      "region": "Canada",
+      "title": "Who notices when calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST087",
+      "category": "Calibration conflict",
+      "region": "UK",
+      "title": "Can the architect prevent calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST088",
+      "category": "Calibration conflict",
+      "region": "EU",
+      "title": "What breaks first during calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST089",
+      "category": "Calibration conflict",
+      "region": "India",
+      "title": "Why did nobody catch calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST090",
+      "category": "Calibration conflict",
+      "region": "GCC",
+      "title": "How could controls miss calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST091",
+      "category": "Calibration conflict",
+      "region": "ANZ",
+      "title": "Who owns the truth about calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST092",
+      "category": "Calibration conflict",
+      "region": "China",
+      "title": "What happens after calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST093",
+      "category": "Calibration conflict",
+      "region": "Japan and Korea",
+      "title": "Can technology solve calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST094",
+      "category": "Calibration conflict",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST095",
+      "category": "Calibration conflict",
+      "region": "Africa",
+      "title": "What would an auditor uncover about calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST096",
+      "category": "Calibration conflict",
+      "region": "Latin America",
+      "title": "Could a redesign prevent calibration conflict?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST097",
+      "category": "Continuous coaching",
+      "region": "US",
+      "title": "What would you do when continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST098",
+      "category": "Continuous coaching",
+      "region": "Canada",
+      "title": "Who notices when continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST099",
+      "category": "Continuous coaching",
+      "region": "UK",
+      "title": "Can the architect prevent continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST100",
+      "category": "Continuous coaching",
+      "region": "EU",
+      "title": "What breaks first during continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST101",
+      "category": "Continuous coaching",
+      "region": "India",
+      "title": "Why did nobody catch continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST102",
+      "category": "Continuous coaching",
+      "region": "GCC",
+      "title": "How could controls miss continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST103",
+      "category": "Continuous coaching",
+      "region": "ANZ",
+      "title": "Who owns the truth about continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST104",
+      "category": "Continuous coaching",
+      "region": "China",
+      "title": "What happens after continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST105",
+      "category": "Continuous coaching",
+      "region": "Japan and Korea",
+      "title": "Can technology solve continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST106",
+      "category": "Continuous coaching",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST107",
+      "category": "Continuous coaching",
+      "region": "Africa",
+      "title": "What would an auditor uncover about continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR03-ST108",
+      "category": "Continuous coaching",
+      "region": "Latin America",
+      "title": "Could a redesign prevent continuous coaching?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
