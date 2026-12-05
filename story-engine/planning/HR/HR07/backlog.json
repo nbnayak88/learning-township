@@ -1,0 +1,978 @@
+{
+  "stream": "HR07",
+  "name": "Autonomous Payroll",
+  "stories": [
+    {
+      "id": "HR07-ST001",
+      "category": "Duplicate salary",
+      "region": "US",
+      "title": "What would you do when duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST002",
+      "category": "Duplicate salary",
+      "region": "Canada",
+      "title": "Who notices when duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST003",
+      "category": "Duplicate salary",
+      "region": "UK",
+      "title": "Can the architect prevent duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST004",
+      "category": "Duplicate salary",
+      "region": "EU",
+      "title": "What breaks first during duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST005",
+      "category": "Duplicate salary",
+      "region": "India",
+      "title": "Why did nobody catch duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST006",
+      "category": "Duplicate salary",
+      "region": "GCC",
+      "title": "How could controls miss duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST007",
+      "category": "Duplicate salary",
+      "region": "ANZ",
+      "title": "Who owns the truth about duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST008",
+      "category": "Duplicate salary",
+      "region": "China",
+      "title": "What happens after duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST009",
+      "category": "Duplicate salary",
+      "region": "Japan and Korea",
+      "title": "Can technology solve duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST010",
+      "category": "Duplicate salary",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST011",
+      "category": "Duplicate salary",
+      "region": "Africa",
+      "title": "What would an auditor uncover about duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST012",
+      "category": "Duplicate salary",
+      "region": "Latin America",
+      "title": "Could a redesign prevent duplicate salary?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST013",
+      "category": "Missing payment",
+      "region": "US",
+      "title": "What would you do when missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST014",
+      "category": "Missing payment",
+      "region": "Canada",
+      "title": "Who notices when missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST015",
+      "category": "Missing payment",
+      "region": "UK",
+      "title": "Can the architect prevent missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST016",
+      "category": "Missing payment",
+      "region": "EU",
+      "title": "What breaks first during missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST017",
+      "category": "Missing payment",
+      "region": "India",
+      "title": "Why did nobody catch missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST018",
+      "category": "Missing payment",
+      "region": "GCC",
+      "title": "How could controls miss missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST019",
+      "category": "Missing payment",
+      "region": "ANZ",
+      "title": "Who owns the truth about missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST020",
+      "category": "Missing payment",
+      "region": "China",
+      "title": "What happens after missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST021",
+      "category": "Missing payment",
+      "region": "Japan and Korea",
+      "title": "Can technology solve missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST022",
+      "category": "Missing payment",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST023",
+      "category": "Missing payment",
+      "region": "Africa",
+      "title": "What would an auditor uncover about missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST024",
+      "category": "Missing payment",
+      "region": "Latin America",
+      "title": "Could a redesign prevent missing payment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST025",
+      "category": "Underpayment",
+      "region": "US",
+      "title": "What would you do when underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST026",
+      "category": "Underpayment",
+      "region": "Canada",
+      "title": "Who notices when underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST027",
+      "category": "Underpayment",
+      "region": "UK",
+      "title": "Can the architect prevent underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST028",
+      "category": "Underpayment",
+      "region": "EU",
+      "title": "What breaks first during underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST029",
+      "category": "Underpayment",
+      "region": "India",
+      "title": "Why did nobody catch underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST030",
+      "category": "Underpayment",
+      "region": "GCC",
+      "title": "How could controls miss underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST031",
+      "category": "Underpayment",
+      "region": "ANZ",
+      "title": "Who owns the truth about underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST032",
+      "category": "Underpayment",
+      "region": "China",
+      "title": "What happens after underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST033",
+      "category": "Underpayment",
+      "region": "Japan and Korea",
+      "title": "Can technology solve underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST034",
+      "category": "Underpayment",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST035",
+      "category": "Underpayment",
+      "region": "Africa",
+      "title": "What would an auditor uncover about underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST036",
+      "category": "Underpayment",
+      "region": "Latin America",
+      "title": "Could a redesign prevent underpayment?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST037",
+      "category": "Ghost payroll",
+      "region": "US",
+      "title": "What would you do when ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST038",
+      "category": "Ghost payroll",
+      "region": "Canada",
+      "title": "Who notices when ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST039",
+      "category": "Ghost payroll",
+      "region": "UK",
+      "title": "Can the architect prevent ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST040",
+      "category": "Ghost payroll",
+      "region": "EU",
+      "title": "What breaks first during ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST041",
+      "category": "Ghost payroll",
+      "region": "India",
+      "title": "Why did nobody catch ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST042",
+      "category": "Ghost payroll",
+      "region": "GCC",
+      "title": "How could controls miss ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST043",
+      "category": "Ghost payroll",
+      "region": "ANZ",
+      "title": "Who owns the truth about ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST044",
+      "category": "Ghost payroll",
+      "region": "China",
+      "title": "What happens after ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST045",
+      "category": "Ghost payroll",
+      "region": "Japan and Korea",
+      "title": "Can technology solve ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST046",
+      "category": "Ghost payroll",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST047",
+      "category": "Ghost payroll",
+      "region": "Africa",
+      "title": "What would an auditor uncover about ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST048",
+      "category": "Ghost payroll",
+      "region": "Latin America",
+      "title": "Could a redesign prevent ghost payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST049",
+      "category": "Tax error",
+      "region": "US",
+      "title": "What would you do when tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST050",
+      "category": "Tax error",
+      "region": "Canada",
+      "title": "Who notices when tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST051",
+      "category": "Tax error",
+      "region": "UK",
+      "title": "Can the architect prevent tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST052",
+      "category": "Tax error",
+      "region": "EU",
+      "title": "What breaks first during tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST053",
+      "category": "Tax error",
+      "region": "India",
+      "title": "Why did nobody catch tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST054",
+      "category": "Tax error",
+      "region": "GCC",
+      "title": "How could controls miss tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST055",
+      "category": "Tax error",
+      "region": "ANZ",
+      "title": "Who owns the truth about tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST056",
+      "category": "Tax error",
+      "region": "China",
+      "title": "What happens after tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST057",
+      "category": "Tax error",
+      "region": "Japan and Korea",
+      "title": "Can technology solve tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST058",
+      "category": "Tax error",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST059",
+      "category": "Tax error",
+      "region": "Africa",
+      "title": "What would an auditor uncover about tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST060",
+      "category": "Tax error",
+      "region": "Latin America",
+      "title": "Could a redesign prevent tax error?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST061",
+      "category": "Social insurance",
+      "region": "US",
+      "title": "What would you do when social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST062",
+      "category": "Social insurance",
+      "region": "Canada",
+      "title": "Who notices when social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST063",
+      "category": "Social insurance",
+      "region": "UK",
+      "title": "Can the architect prevent social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST064",
+      "category": "Social insurance",
+      "region": "EU",
+      "title": "What breaks first during social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST065",
+      "category": "Social insurance",
+      "region": "India",
+      "title": "Why did nobody catch social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST066",
+      "category": "Social insurance",
+      "region": "GCC",
+      "title": "How could controls miss social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST067",
+      "category": "Social insurance",
+      "region": "ANZ",
+      "title": "Who owns the truth about social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST068",
+      "category": "Social insurance",
+      "region": "China",
+      "title": "What happens after social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST069",
+      "category": "Social insurance",
+      "region": "Japan and Korea",
+      "title": "Can technology solve social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST070",
+      "category": "Social insurance",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST071",
+      "category": "Social insurance",
+      "region": "Africa",
+      "title": "What would an auditor uncover about social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST072",
+      "category": "Social insurance",
+      "region": "Latin America",
+      "title": "Could a redesign prevent social insurance?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST073",
+      "category": "Payroll cyber disruption",
+      "region": "US",
+      "title": "What would you do when payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST074",
+      "category": "Payroll cyber disruption",
+      "region": "Canada",
+      "title": "Who notices when payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST075",
+      "category": "Payroll cyber disruption",
+      "region": "UK",
+      "title": "Can the architect prevent payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST076",
+      "category": "Payroll cyber disruption",
+      "region": "EU",
+      "title": "What breaks first during payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST077",
+      "category": "Payroll cyber disruption",
+      "region": "India",
+      "title": "Why did nobody catch payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST078",
+      "category": "Payroll cyber disruption",
+      "region": "GCC",
+      "title": "How could controls miss payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST079",
+      "category": "Payroll cyber disruption",
+      "region": "ANZ",
+      "title": "Who owns the truth about payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST080",
+      "category": "Payroll cyber disruption",
+      "region": "China",
+      "title": "What happens after payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST081",
+      "category": "Payroll cyber disruption",
+      "region": "Japan and Korea",
+      "title": "Can technology solve payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST082",
+      "category": "Payroll cyber disruption",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST083",
+      "category": "Payroll cyber disruption",
+      "region": "Africa",
+      "title": "What would an auditor uncover about payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST084",
+      "category": "Payroll cyber disruption",
+      "region": "Latin America",
+      "title": "Could a redesign prevent payroll cyber disruption?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST085",
+      "category": "Expatriate payroll",
+      "region": "US",
+      "title": "What would you do when expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST086",
+      "category": "Expatriate payroll",
+      "region": "Canada",
+      "title": "Who notices when expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST087",
+      "category": "Expatriate payroll",
+      "region": "UK",
+      "title": "Can the architect prevent expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST088",
+      "category": "Expatriate payroll",
+      "region": "EU",
+      "title": "What breaks first during expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST089",
+      "category": "Expatriate payroll",
+      "region": "India",
+      "title": "Why did nobody catch expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST090",
+      "category": "Expatriate payroll",
+      "region": "GCC",
+      "title": "How could controls miss expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST091",
+      "category": "Expatriate payroll",
+      "region": "ANZ",
+      "title": "Who owns the truth about expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST092",
+      "category": "Expatriate payroll",
+      "region": "China",
+      "title": "What happens after expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST093",
+      "category": "Expatriate payroll",
+      "region": "Japan and Korea",
+      "title": "Can technology solve expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST094",
+      "category": "Expatriate payroll",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST095",
+      "category": "Expatriate payroll",
+      "region": "Africa",
+      "title": "What would an auditor uncover about expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST096",
+      "category": "Expatriate payroll",
+      "region": "Latin America",
+      "title": "Could a redesign prevent expatriate payroll?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST097",
+      "category": "Payroll migration",
+      "region": "US",
+      "title": "What would you do when payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST098",
+      "category": "Payroll migration",
+      "region": "Canada",
+      "title": "Who notices when payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST099",
+      "category": "Payroll migration",
+      "region": "UK",
+      "title": "Can the architect prevent payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST100",
+      "category": "Payroll migration",
+      "region": "EU",
+      "title": "What breaks first during payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST101",
+      "category": "Payroll migration",
+      "region": "India",
+      "title": "Why did nobody catch payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST102",
+      "category": "Payroll migration",
+      "region": "GCC",
+      "title": "How could controls miss payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST103",
+      "category": "Payroll migration",
+      "region": "ANZ",
+      "title": "Who owns the truth about payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST104",
+      "category": "Payroll migration",
+      "region": "China",
+      "title": "What happens after payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST105",
+      "category": "Payroll migration",
+      "region": "Japan and Korea",
+      "title": "Can technology solve payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST106",
+      "category": "Payroll migration",
+      "region": "Southeast Asia",
+      "title": "Where does accountability lie for payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST107",
+      "category": "Payroll migration",
+      "region": "Africa",
+      "title": "What would an auditor uncover about payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    },
+    {
+      "id": "HR07-ST108",
+      "category": "Payroll migration",
+      "region": "Latin America",
+      "title": "Could a redesign prevent payroll migration?",
+      "status": "draft-research",
+      "evidence": [],
+      "publishEligible": false
+    }
+  ]
+}
