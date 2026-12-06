@@ -291,13 +291,13 @@ const STREAMS=[
 ];
 STREAMS.forEach(s=>{s.kind='stream';s.nm=s.name.replace(' Architect','')});
 const DOMAINS=[
- {id:"hr",ic:"🎓",name:"HR Transformation",nm:"HR",orb:"#a78bfa",tag:"Hire-to-retire capabilities from talent to payroll",th:["HR process taxonomy","workforce data model","payroll and time rule set","talent journey map"]},
- {id:"cx",ic:"🤝",name:"Customer Experience",nm:"Customer Experience",orb:"#f472b6",tag:"Marketing, sales and service around one customer view",th:["customer journey map","customer 360 data model","service-level model","consent and privacy register"]},
- {id:"finance",ic:"💰",name:"Finance",nm:"Finance",orb:"#fbbf24",tag:"Record-to-report, order-to-cash and procure-to-pay",th:["close calendar","chart-of-accounts design","reconciliation rule set","controls matrix"]},
- {id:"procurement",ic:"🚚",name:"Procurement",nm:"Procurement",orb:"#fb923c",tag:"Sourcing, suppliers and contract value",th:["sourcing strategy","supplier segmentation","purchase-to-pay flow","contract catalogue"]},
- {id:"supplychain",ic:"📦",name:"Supply Chain",nm:"Supply Chain",orb:"#22d3ee",tag:"Plan, source, make, deliver and return",th:["demand plan","network design","inventory policy","logistics playbook"]},
- {id:"bizx",ic:"🏗️",name:"Business Transformation",nm:"Business Transformation",orb:"#4ade80",tag:"Process excellence, architecture and change in one programme",th:["transformation roadmap","process model","benefits case","change-impact map"]},
- {id:"leadership",ic:"🚀",name:"Leadership and Inner Transformation",nm:"Leadership",orb:"#e879f9",tag:"Leading others by first leading yourself",th:["leadership capability model","coaching programme","decision-quality framework","inner-work practice set"]}
+ {id:"hr",ic:"🎓",name:"Agentic HCM",nm:"HR",orb:"#a78bfa",tag:"Hire-to-retire capabilities from talent to payroll",th:["HR process taxonomy","workforce data model","payroll and time rule set","talent journey map"]},
+ {id:"cx",ic:"🤝",name:"Agentic CX",nm:"Customer Experience",orb:"#f472b6",tag:"Marketing, sales and service around one customer view",th:["customer journey map","customer 360 data model","service-level model","consent and privacy register"]},
+ {id:"finance",ic:"💰",name:"Agentic Finance",nm:"Finance",orb:"#fbbf24",tag:"Record-to-report, order-to-cash and procure-to-pay",th:["close calendar","chart-of-accounts design","reconciliation rule set","controls matrix"]},
+ {id:"procurement",ic:"🚚",name:"Agentic Procurement",nm:"Procurement",orb:"#fb923c",tag:"Sourcing, suppliers and contract value",th:["sourcing strategy","supplier segmentation","purchase-to-pay flow","contract catalogue"]},
+ {id:"supplychain",ic:"📦",name:"Agentic SCM",nm:"Supply Chain",orb:"#22d3ee",tag:"Plan, source, make, deliver and return",th:["demand plan","network design","inventory policy","logistics playbook"]},
+ {id:"bizx",ic:"🏗️",name:"Agentic BTM",nm:"Business Transformation",orb:"#4ade80",tag:"Process excellence, architecture and change in one programme",th:["transformation roadmap","process model","benefits case","change-impact map"]},
+ {id:"leadership",ic:"🚀",name:"Agentic Leadership",nm:"Leadership",orb:"#e879f9",tag:"Leading others by first leading yourself",th:["leadership capability model","coaching programme","decision-quality framework","inner-work practice set"]}
 ];
 DOMAINS.forEach(s=>s.kind='domain');
 const ALL=[...STREAMS,...DOMAINS];
@@ -542,7 +542,7 @@ function updLi(c,u,i){return `<li data-r="${u[0]}"><button class="rag ${u[0]}" d
 
 function vStream(d,tab,sectorIndex){
   const s=d.s,i=stIdx(s.id),st=sectorIndex==null?ST(i):{live:0,build:0},rp=roadPct(d),rk=risks(d);
-  const head=sectorIndex!=null?sectorHead(sectorIndex,tab)+`<div class="panel" style="margin-bottom:18px"><div class="body">Proposed learning backlog · Initial items start at 0% pending validation. Status entries are an initial review baseline, not a verified delivery report. Admin edits save in this browser; export JSON to share them.</div></div>`:`<div class="eyebrow">${s.kind==='domain'?'Enterprise domain '+pad(i-STREAMS.length+1)+' / 7':'Architecture stream '+pad(i+1)+' / 12'}</div>
+  const head=sectorIndex!=null?sectorHead(sectorIndex,tab)+`<div class="panel" style="margin-bottom:18px"><div class="body">Proposed learning backlog · Initial items start at 0% pending validation. Status entries are an initial review baseline, not a verified delivery report. Admin edits save in this browser; export JSON to share them.</div></div>`:`<div class="eyebrow">${s.kind==='domain'?'Agentic series '+pad(i-STREAMS.length+1)+' / 7':'Architecture stream '+pad(i+1)+' / 12'}</div>
    <h1>${splitName(s.name)}</h1><div class="sub">${s.tag}</div>
    <div class="tabs">${TABS.map(t=>`<button class="tab ${t[0]===tab?'on':''}" data-go="${s.id}-${t[0]}">${t[1]}${t[0]==='labs'?`<span>${st.live} live</span>`:''}</button>`).join('')}</div>`;
   if(tab==='roadmap')return head+`<div class="kan">${COLS.map((k,ci)=>`<div class="col"><h4><i></i>${k}</h4>${d.road[k].map((it,n)=>`<div class="ri"><div class="q" contenteditable="${EDIT}" data-f="road-q" data-col="${k}" data-i="${n}">${esc(it.q)}</div>
@@ -621,7 +621,7 @@ function fillHeat(){
 /* ---------- chrome ---------- */
 $('#bName').textContent=BRAND.name;$('#bTag').textContent=BRAND.tag;
 const sl=(s,n)=>`<button class="sl" data-go="${s.id}"><span class="orb" style="background:radial-gradient(circle at 30% 30%,#fff8,${s.orb} 55%)"></span>${s.name}<small>${pad(n)}</small></button>`;
-$('#side').innerHTML=`<h6 data-g="g1">12 Streams of Architecture <span>⌄</span></h6><div class="g" id="g1">${STREAMS.map((s,i)=>sl(s,i+1)).join('')}</div><h6 data-g="g2">7 Enterprise Domains <span>⌄</span></h6><div class="g" id="g2">${DOMAINS.map((s,i)=>sl(s,i+1)).join('')}</div>`;
+$('#side').innerHTML=`<h6 data-g="g1">12 Streams of Architecture <span>⌄</span></h6><div class="g" id="g1">${STREAMS.map((s,i)=>sl(s,i+1)).join('')}</div><h6 data-g="g2">7 Agentic Series <span>⌄</span></h6><div class="g" id="g2">${DOMAINS.map((s,i)=>sl(s,i+1)).join('')}</div>`;
 $('#rside').innerHTML=`<h6 data-g="g3">World of Work (WoW) <span>⌄</span></h6><div class="g" id="g3">${SECTORS.map((s,i)=>`<button class="sl" data-go="${s.id}"><span class="em">${s.ic}</span>${s.name}<small>${pad(i+1)}</small></button>`).join('')}</div>`;
 $$('aside h6').forEach(h=>h.onclick=()=>$('#'+h.dataset.g).classList.toggle('collapsed'));
 $('#menuBtn').onclick=()=>$('#side').classList.toggle('open');
