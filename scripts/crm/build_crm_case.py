@@ -301,7 +301,7 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
             + rr + '</tbody></table></div></section>')
     if X:
         N = X.NARR
-        fm = dict(tension=S["tension"], seg0=S["segs"][0], seg1=S["segs"][1], offer0=S["offers"][0], event0=S["events"][0], rule=S["rule"], prod=prod, sys=S["sys"], scope=S["scope"])
+        fm = dict(tension=S["tension"], seg0=S["segs"][0], seg1=S["segs"][1], offer0=S["offers"][0], event0=S["events"][0], rule=S["rule"], prod=prod, sys=S["sys"], scope=S["scope"], sysfirst=S["sys"].split(",")[0])
         F = lambda t: t.format(**fm)
         story = (f'<section class="article" id="story"><h2>{e(N["story_title"])}</h2><p class="lead">{e(S["tension"])} The CX scope for this enterprise is: {e(S["scope"].rstrip("."))}.</p>'
                  f'<p><b>Choose first:</b> {e(F(N["story_choose"]))}</p><p><b>Evidence reveal:</b> {e(F(N["story_reveal"]))}</p><p><b>Counterexample:</b> {e(F(N["story_counter"]))}</p>'
@@ -309,7 +309,7 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
                  + '<p class="note">Identifiers are synthetic teaching records, illustrative to this page; none refers to a real person or tenant. The story is Illustrative and written for this pack.</p></section>')
         arch = ('<section class="article" id="architecture"><h2>Architecture</h2>' f'<p class="lead">{e(F(N["arch_lead"]))}</p><ol class="flow">'
                 + "".join(f'<li{" class=held" if i == len(N["flow"]) - 1 else ""}><b>{e(a)}</b>{e(b)}</li>' for i, (a, b) in enumerate(N["flow"])) + '</ol><h3>Who owns each decision</h3>'
-                + table(["Application responsibility", "Accountable owner", "Data and human boundary"], [list(o) for o in N["owners"]]) + f'<p class="note">{e(N["arch_note"])}</p></section>')
+                + table(["Application responsibility", "Accountable owner", "Data and human boundary"], [[F(c) for c in o] for o in N["owners"]]) + f'<p class="note">{e(N["arch_note"])}</p></section>')
         hero = hero.replace("Engagement architecture</a>", "Architecture</a>")
         hero = re.sub(r"<p>From sending messages.*?</p>", lambda m: "<p>" + e(F(N["hero_p"])) + "</p>", hero, 1, re.S)
         hero = hero.replace("Reach customers without losing their trust", e(N["card1"][0])).replace(e(S["tension"]) + '</small><span class="go">', e(F(N["card1"][1])) + '</small><span class="go">', 1)
