@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "HR02-ST001",
+  "contentVersion": "0.1.0",
+  "identity": {
+    "domain": "HR",
+    "stream": "HR02",
+    "sector": {
+      "gicsCode": "20",
+      "name": "Industrials"
+    },
+    "enterpriseId": "OMNIWORKS",
+    "researchRegion": "US",
+    "learningLevel": "Foundation",
+    "language": "en",
+    "estimatedMinutes": 12
+  },
+  "curiosity": {
+    "title": "Would Your Best Candidate Ever Reach the Interview?",
+    "technicalTitle": "Recruitment screening rule governance",
+    "trigger": "Mystery",
+    "openingHook": "Two equally qualified engineering applicants receive different screening outcomes.",
+    "centralQuestion": "Design a screening release gate that detects discriminatory rules without exposing sensitive data to hiring managers.",
+    "cta": "Audit the invisible screening gate"
+  },
+  "evidence": {
+    "status": "source-checked",
+    "sources": [
+      {
+        "publisher": "EEOC",
+        "date": "2023-09-11",
+        "url": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit?trk=public_post_comment-text",
+        "jurisdiction": "US",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "verifiedFindings": [
+      "EEOC announced a $365,000 settlement of a hiring discrimination lawsuit.",
+      "The agency alleged software automatically rejected older applicants using different age thresholds by sex."
+    ],
+    "limitations": [
+      "Settlement is not a trial finding; the source does not identify an SAP implementation."
+    ],
+    "fictionalizationNotice": "OmniWorks, dialogue and proposed controls are fictional educational adaptations."
+  },
+  "immersion": {
+    "enterpriseContext": "OmniWorks Industrial Systems Ltd",
+    "personas": [
+      {
+        "id": "P1",
+        "role": "Recruiting Lead"
+      },
+      {
+        "id": "P2",
+        "role": "Compliance Counsel"
+      },
+      {
+        "id": "P3",
+        "role": "Recruitment Architect"
+      }
+    ],
+    "dialogue": [
+      {
+        "speakerId": "P1",
+        "message": "Why did this qualified engineer never reach my shortlist?"
+      },
+      {
+        "speakerId": "P2",
+        "message": "Preserve the rule version and test for prohibited criteria before drawing conclusions."
+      },
+      {
+        "speakerId": "P3",
+        "message": "I will suspend the suspect rule and arrange a documented review of affected applications."
+      }
+    ]
+  },
+  "understanding": {
+    "elim5": "A gatekeeper should judge whether you can do the job, not your birthday.",
+    "what": "Automated screening rules can exclude qualified candidates.",
+    "why": "Unreviewed criteria and opaque rejection logic undermine fair access.",
+    "how": "Test matched synthetic applications, require rule approval and provide human review.",
+    "businessImpact": [
+      "Unreviewed criteria and opaque rejection logic undermine fair access."
+    ]
+  },
+  "architecture": {
+    "asIs": {
+      "controlGaps": [
+        "Unreviewed criteria and opaque rejection logic undermine fair access."
+      ]
+    },
+    "toBe": {
+      "preventiveControls": [
+        "Test matched synthetic applications, require rule approval and provide human review."
+      ],
+      "detectiveControls": [
+        "Matched applicants differing only in age receive identical decisions under the proposed job-relevant rule.",
+        "A rejected applicant is routed to human review with rule version intact."
+      ]
+    },
+    "viewpoints": {
+      "Business": "Talent acquisition owns criteria; legal reviews lawful use.",
+      "Process": "Approve criteria, test, screen, review, appeal.",
+      "Data": "Job criteria, rule version, decision reason and restricted audit attributes.",
+      "Application": "ATS with review queue and controlled rule configuration.",
+      "Integration": "Versioned decision events and reconciliation of rejected applications.",
+      "Technology": "Authenticated rule deployment and rollback.",
+      "Security": "Separate rule authors from approvers; restrict sensitive attributes.",
+      "Governance": "Document lawful criteria and remediation decisions."
+    },
+    "decisions": [
+      "Restricted compliance testing, approved job criteria, versioned rules and human review."
+    ],
+    "successMetrics": [
+      "Failed synthetic control tests",
+      "Unresolved review cases"
+    ]
+  },
+  "technology": {
+    "featuredSolution": {
+      "vendor": "SAP",
+      "product": "SAP SuccessFactors Recruiting / SmartRecruiters",
+      "assessment": "Candidate solution; tenant-specific capability and configuration verification pending."
+    },
+    "alternatives": [
+      {
+        "product": "Workday Recruiting",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Oracle Recruiting",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "iCIMS",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Greenhouse",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Ashby",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      }
+    ],
+    "tradeOffs": [
+      "Validate integration and human review rather than assuming suite coverage."
+    ]
+  },
+  "experimentation": {
+    "discoveryTour": {
+      "steps": [
+        "Two equally qualified engineering applicants receive different screening outcomes.",
+        "Inspect synthetic evidence"
+      ]
+    },
+    "buildTour": {
+      "steps": [
+        "Test matched synthetic applications, require rule approval and provide human review.",
+        "Prototype approval and exception workflow"
+      ]
+    },
+    "runTour": {
+      "steps": [
+        "Matched applicants differing only in age receive identical decisions under the proposed job-relevant rule.",
+        "A rejected applicant is routed to human review with rule version intact."
+      ]
+    },
+    "simulation": {
+      "type": "proposed-event-replay",
+      "synthetic": true,
+      "scenarios": [
+        "Matched applicants differing only in age receive identical decisions under the proposed job-relevant rule.",
+        "A rejected applicant is routed to human review with rule version intact."
+      ],
+      "implementationStatus": "not built"
+    }
+  },
+  "mastery": {
+    "challenge": {
+      "question": "Design a screening release gate that detects discriminatory rules without exposing sensitive data to hiring managers.",
+      "expectedAnswer": "Restricted compliance testing, approved job criteria, versioned rules and human review."
+    },
+    "reflectionQuestions": [
+      "Design a screening release gate that detects discriminatory rules without exposing sensitive data to hiring managers.",
+      "What evidence would justify an exception?"
+    ],
+    "transferToOtherIndustries": [
+      "Energy",
+      "Materials"
+    ],
+    "credentialEvidence": {
+      "competencies": [
+        "Recruitment screening rule governance"
+      ],
+      "deliverables": [
+        "BPMN model",
+        "Control matrix",
+        "Synthetic test results"
+      ],
+      "assessmentRubric": [
+        "Correct ownership",
+        "Evidence integrity",
+        "Exception handling",
+        "Auditability"
+      ]
+    }
+  },
+  "governance": {
+    "editorialStatus": "draft",
+    "evidenceStatus": "source-checked",
+    "curiosityQualityIndex": 85,
+    "qualityBreakdown": {
+      "curiosity": 22,
+      "businessRelevance": 18,
+      "evidenceIntegrity": 18,
+      "humanConnection": 12,
+      "architecturalPotential": 8,
+      "clarityOriginality": 7
+    },
+    "architectureReviewStatus": "pending",
+    "approvedBy": null,
+    "publishEligible": false
+  },
+  "distribution": {
+    "publishDate": null,
+    "timezone": "Asia/Kolkata",
+    "channels": [
+      "StoryEngine",
+      "Learning Township"
+    ]
+  }
+}
