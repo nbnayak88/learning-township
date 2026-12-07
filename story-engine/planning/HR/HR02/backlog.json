@@ -6,11 +6,20 @@
       "id": "HR02-ST001",
       "category": "Biased screening",
       "region": "US",
-      "title": "What would you do when biased screening?",
-      "status": "draft-research",
-      "evidence": [],
+      "title": "Would Your Best Candidate Ever Reach the Interview?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "EEOC",
+          "date": "2023-09-11",
+          "url": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit?trk=public_post_comment-text",
+          "jurisdiction": "US",
+          "accessed": "2026-12-07"
+        }
+      ],
       "publishEligible": false,
-      "substream": "HR02a"
+      "substream": "HR02a",
+      "curiosityQualityIndex": 85
     },
     {
       "id": "HR02-ST002",
@@ -550,7 +559,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST056",
@@ -560,7 +574,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST057",
@@ -570,7 +589,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST058",
@@ -580,7 +604,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST059",
@@ -590,7 +619,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST060",
@@ -600,7 +634,12 @@
       "status": "draft-research",
       "evidence": [],
       "publishEligible": false,
-      "substream": "HR02b"
+      "substream": "HR02a",
+      "classificationChange": {
+        "previous": "HR02b",
+        "reason": "Recruitment privacy concerns candidate processing, not onboarding",
+        "date": "2026-12-07"
+      }
     },
     {
       "id": "HR02-ST061",
