@@ -6,10 +6,19 @@
       "id": "HR06-ST001",
       "category": "Expired certification",
       "region": "US",
-      "title": "What would you do when expired certification?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "The Training Dashboard Is Green. Why Is the Forklift Key Locked?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "OSHA",
+          "date": "2000-11-30",
+          "url": "https://www.osha.gov/enforcement/directives/cpl-02-01-028",
+          "jurisdiction": "US",
+          "accessed": "2026-12-07"
+        }
+      ],
+      "publishEligible": false,
+      "curiosityQualityIndex": 85
     },
     {
       "id": "HR06-ST002",
