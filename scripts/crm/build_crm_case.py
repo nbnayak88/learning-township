@@ -13,7 +13,20 @@ from crm_content import *
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 HR_ROOT = os.path.join(REPO, "01-HR-Human-Capital-Capability-Academy-Workforce-Monday", "HR02-ATA2-Architecting-Autonomous-Talent-Acquisition")
 CRM_TOP = "02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday"
-CRM_STREAM = "CRM02-AMK2-Architecting-Autonomous-Customer-Engagement"
+CODE = os.environ.get("CRM_STREAM", "CRM02")
+ST = next(x for x in STREAMS if x[0] == CODE)
+CRM_STREAM = ST[1]
+X = None
+CR, SLUG = "CR02", "engagement-cloud"
+RG = "Engagement role"
+if CODE != "CRM02":
+    import importlib
+    X = importlib.import_module(CODE.lower() + "_content")
+    for _k in ("STAGES", "VERIFY", "TEMPLATES", "VIEWS", "STAGE_ACTION", "ROLES", "AI_ROLES", "USECASES", "BENEFIT", "SOURCES"):
+        globals()[_k] = getattr(X, _k)
+    CR, SLUG = X.CR, X.SLUG
+    RG = X.RG
+skey = lambda k: k.replace("CRM02", CODE)
 CRM_ROOT = os.path.join(REPO, CRM_TOP, CRM_STREAM)
 PAGES = "https://nbnayak88.github.io/learning-township/"
 GH = "https://github.com/nbnayak88/learning-township/tree/main/" + CRM_TOP + "/" + CRM_STREAM + "/"
@@ -56,7 +69,7 @@ def build_personas(S, hr):
     P = [dict(p) for p in hr["personas"]]
     assert len(P) == 16
     for i, (role, lime, _) in enumerate(ROLES, 1):
-        P.append(dict(id=f"{S['code']}-R{i:02d}", name=role, des=f"{role}, {S['short']}", lime=lime, group="Engagement role", origin="Synthetic role"))
+        P.append(dict(id=f"{S['code']}-R{i:02d}", name=role, des=f"{role}, {S['short']}", lime=lime, group=RG, origin="Synthetic role"))
     for i, (role, lime, _) in enumerate(AI_ROLES, 1):
         P.append(dict(id=f"{S['code']}-A{i:02d}", name=role, des=f"{role}, {S['short']}", lime=lime, group="AI-driven role", origin="Synthetic role"))
     return P
@@ -87,7 +100,7 @@ def gen_reqs(S, P):
                 items.append((txt, VERIFY[si], pr))
             for txt, ver, pr in items:
                 n += 1
-                rows.append(dict(id=f"{S['code']}-CR02-{n:03d}", persona=p["id"], pname=p["name"], des=p["des"], group=p["group"], lime=p["lime"],
+                rows.append(dict(id=f"{S['code']}-{CR}-{n:03d}", persona=p["id"], pname=p["name"], des=p["des"], group=p["group"], lime=p["lime"],
                                  stage=stage, text=txt, priority=pr, verify=ver, label="Illustrative"))
     return rows
 
@@ -159,10 +172,7 @@ def gen_skills(S, U):
                                    f"## Steps\n1. Confirm the approved inputs are supplied; ask for any that are missing.\n2. Produce the output and label what is scenario, measured or unsure.\n"
                                    f"3. Hand over to the {u['owner_name']} for review. Do not act on the result.\n\n"
                                    f"## Limits\nWorks only on {S['segs'][0]}, {S['segs'][1]} and {S['segs'][2]} data the user supplies. Follows {S['rule']}. Illustrative; not tenant-tested.\n")
-    for nm, desc in [("consent-check-before-send", "Check a planned audience for missing or withdrawn consent before a send is approved."),
-                     ("label-scenario-vs-measured", "Label every figure in a campaign summary as scenario or measured."),
-                     ("register-ai-use", "Add an automated or AI-assisted campaign decision to the AI use register with owner and human check."),
-                     ("explain-exclusion", "Explain in plain words why a contact was excluded from an audience.")]:
+    for nm, desc in (X.NARR["utility"] if X else [("consent-check-before-send", "Check a planned audience for missing or withdrawn consent before a send is approved."), ("label-scenario-vs-measured", "Label every figure in a campaign summary as scenario or measured."), ("register-ai-use", "Add an automated or AI-assisted campaign decision to the AI use register with owner and human check."), ("explain-exclusion", "Explain in plain words why a contact was excluded from an audience.")]):
         files[f"{S['prefix']}-{nm}/SKILL.md"] = (f"---\nname: {S['prefix']}-{nm}\ndescription: {desc} Utility skill for {S['short']} customer engagement.\n---\n\n# {nm.replace('-', ' ').title()}\n\n{desc}\n\n"
                                                   f"## Steps\n1. Ask for the inputs listed by the requester.\n2. Apply {S['rule']}.\n3. Return findings; never change a record or release a send.\n")
     files["INDEX.md"] = "# AI skill library\n\n" + "\n".join(f"- {k.split('/')[0]}" for k in files if k.endswith("SKILL.md")) + "\n\nIllustrative baseline. Not tenant-tested.\n"
@@ -185,6 +195,10 @@ FIT = [
 ]
 
 
+if X:
+    FIT = X.FIT
+
+
 def th(cells):
     return "<tr>" + "".join(f'<th scope="col">{e(c)}</th>' for c in cells) + "</tr>"
 
@@ -196,10 +210,11 @@ def table(head, rows, raw=False):
 
 def level_section(S, sector_key):
     base = GH + sector_key + "/"
-    rows = [("Foundation", "Developer level · ■□□□ 1 of 4", "02-Foundation", "Master the core principles, APQC-aligned baseline processes and data contracts for customer engagement and campaign journeys.", "Core process, data contracts, configuration, simple integrations and tests"),
-            ("Essentials", "Consulting level · ■■□□ 2 of 4", "03-Essentials", "Implement a segmented, consent-aware engagement journey with clear ownership and measures, using automation or AI assistance only where it adds clear value.", "Workshops, requirements, fit-gap, user stories, test scripts, Activate plan"),
-            ("Advanced", "Architect level · ■■■□ 3 of 4", "04-Advanced", "Orchestrate engagement governance, frequency and preference controls across channels, including where agents and automation should and should not act.", "Architecture views, integration decisions, agent boundaries, consent controls"),
-            ("Ultimate", "CXO level · ■■■■ 4 of 4", "05-Ultimate", "Deliver a capstone customer-engagement blueprint with journeys, consent rules and measures, with a simulation or digital-twin view of the design where useful.", "Business case, measures, roadmap, risk appetite, go or no-go decisions")]
+    lo = X.NARR["levels"] if X else None
+    rows = [("Foundation", "Developer level · ■□□□ 1 of 4", "02-Foundation", (lo[0] if lo else "Master the core principles, APQC-aligned baseline processes and data contracts for customer engagement and campaign journeys."), "Core process, data contracts, configuration, simple integrations and tests"),
+            ("Essentials", "Consulting level · ■■□□ 2 of 4", "03-Essentials", (lo[1] if lo else "Implement a segmented, consent-aware engagement journey with clear ownership and measures, using automation or AI assistance only where it adds clear value."), "Workshops, requirements, fit-gap, user stories, test scripts, Activate plan"),
+            ("Advanced", "Architect level · ■■■□ 3 of 4", "04-Advanced", (lo[2] if lo else "Orchestrate engagement governance, frequency and preference controls across channels, including where agents and automation should and should not act."), "Architecture views, integration decisions, agent boundaries, consent controls"),
+            ("Ultimate", "CXO level · ■■■■ 4 of 4", "05-Ultimate", (lo[3] if lo else "Deliver a capstone customer-engagement blueprint with journeys, consent rules and measures, with a simulation or digital-twin view of the design where useful."), "Business case, measures, roadmap, risk appetite, go or no-go decisions")]
     lv = "".join(f'<tr><th scope="row">{n}<br><small>{sm}</small></th><td>{e(obj)}</td><td>{e(prep)}</td><td>{"This case study<br>" if n == "Ultimate" else ""}<a href="{base}{folder}/bootcamp" rel="noopener">Level folder</a></td></tr>' for n, sm, folder, obj, prep in rows)
     marks = [("context", "Enterprise context", "Aware Practise Practise Lead"), ("story", "Story", "Practise Practise Practise Lead"), ("architecture", "Architecture", "Aware Practise Lead Practise"),
              ("fitgap", "Fit-gap and decisions", "Aware Lead Lead Practise"), ("requirements", "Business requirements", "Practise Lead Practise Aware"), ("lime12", "LIME 12 mapping", "Aware Aware Lead Practise"),
@@ -218,17 +233,17 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
     t = hr["html"]
     pre = t[: t.index('<main id="main">')]
     post = t[t.index("<footer>"):]
-    prod = STREAMS[1][4]
-    title = f"BootCamp | CRM02 | {STREAMS[1][3]} | {prod} | {S['short']} Engagement Studio"
+    prod = ST[4]
+    title = f"BootCamp | {CODE} | {ST[3]} | {prod} | {S['short']} {X.NARR['studio'] if X else 'Engagement Studio'}"
     pre = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", pre, 1, re.S)
-    pre = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(hr["company"])} (fictional): customer-engagement architecture on {e(prod)} and {len(R)} business requirements for the CRM02 {S["sector"]} Ultimate Bootcamp.">', pre, 1)
-    pre = pre.replace("SuccessLabs HR02", "SuccessLabs CRM02")
-    pre = re.sub(r'<div class="ev">HR02 · [^<]*</div>', f'<div class="ev">CRM02 · {e(S["sector"])} · Ultimate Bootcamp</div>', pre, 1)
+    pre = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(hr["company"])} (fictional): {X.NARR["meta"] if X else "customer-engagement architecture on"} {e(prod)} and {len(R)} business requirements for the {CODE} {S["sector"]} Ultimate Bootcamp.">', pre, 1)
+    pre = pre.replace("SuccessLabs HR02", "SuccessLabs " + CODE)
+    pre = re.sub(r'<div class="ev">HR02 · [^<]*</div>', f'<div class="ev">{CODE} · {e(S["sector"])} · Ultimate Bootcamp</div>', pre, 1)
     pre = re.sub(r'<p class="sla-hq">.*?</p>', f'<p class="sla-hq">“{e(S["quotes"][0])}”</p>', pre, 1, re.S)
     co = hr["company"]
     n_r, n_p = len(R), len(P)
-    grp = {g: sum(1 for p in P if p["group"] == g) for g in ("Case-study persona", "Engagement role", "AI-driven role")}
-    hero = (f'<section class="hero"><h1>{co}<br><em>BootCamp | CRM02 | {STREAMS[1][3]} | {e(prod)}</em></h1>'
+    grp = {g: sum(1 for p in P if p["group"] == g) for g in ("Case-study persona", RG, "AI-driven role")}
+    hero = (f'<section class="hero"><h1>{co}<br><em>BootCamp | {CODE} | {ST[3]} | {e(prod)}</em></h1>'
             f'<p>From sending messages to earning customer permission: a {e(prod)} engagement architecture that reaches {e(S["segs"][0])} and {e(S["segs"][1])} at the right moment without dropping consent or evidence, for the same fictional enterprise as the HR series.</p>'
             '<div class="ctas"><a class="btn b1 sla-lvbtn" href="#levels">BootCamp levels</a><a class="btn b1" href="#story">The story</a><a class="btn b1" href="#architecture">Engagement architecture</a><a class="btn b2" href="#fitgap">Fit-gap and decisions</a>'
             f'<a class="btn b4" href="#requirements">{n_r} business requirements</a><a class="btn b4" href="#lime12">LIME 12 map</a><a class="btn b4" href="#delivery-pack">Delivery pack</a><a class="btn b4" href="#resources">Online resources</a><a class="btn b3" href="#business-case">Read the business case</a></div>'
@@ -270,20 +285,36 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
     # requirements
     cov = "".join(f'<tr><td>{p["id"]}</td><td>{e(p["name"])}</td><td>{e(p["des"])}</td><td>{p["group"]}</td><td>{p["origin"]}</td><td>{p["lime"]}</td><td>{sum(1 for r in R if r["persona"] == p["id"])}</td></tr>' for p in P)
     opts = ""
-    for g in ("Case-study persona", "Engagement role", "AI-driven role"):
+    for g in ("Case-study persona", RG, "AI-driven role"):
         opts += f'<optgroup label="{g}">' + "".join(f'<option value="{p["id"]}">{p["id"]} · {e(p["name"])}</option>' for p in P if p["group"] == g) + "</optgroup>"
     rr = "".join(f'<tr data-p="{r["persona"]}" data-g="{r["group"]}" data-s="{e(r["stage"])}" data-r="{r["priority"]}"><td>{r["id"]}</td><td>{r["persona"]}<br><span class="note">{e(r["pname"])} · {r["lime"]}</span></td><td>{e(r["stage"])}</td><td>{e(r["text"])}</td><td><span class="prio p-{r["priority"]}">{r["priority"]}</span></td><td>{r["verify"]}</td></tr>' for r in R)
-    reqs = (f'<section class="article" id="requirements"><h2>Business requirements baseline</h2><p class="lead">{n_r} proposed business requirements for customer engagement in {e(S["sector"].lower())}, covering all {n_p} personas ({grp["Case-study persona"]} case-study personas, {grp["Engagement role"]} engagement roles, {grp["AI-driven role"]} AI-driven roles) across the ten stages from data to measurement.</p>'
+    reqs = (f'<section class="article" id="requirements"><h2>Business requirements baseline</h2><p class="lead">{n_r} proposed business requirements for {X.NARR['topic'] if X else 'customer engagement'} in {e(S["sector"].lower())}, covering all {n_p} personas ({grp["Case-study persona"]} case-study personas, {grp[RG]} {RG.lower()}s, {grp["AI-driven role"]} AI-driven roles) across the ten stages from data to measurement.</p>'
             '<p class="note">How this baseline was built: the 16 case-study personas are the same as in the HR series of this case. The engagement and AI-driven roles are synthetic roles added to this case; AI-driven roles always keep a named human accountable. Requirement wording is generated from SAP standard behaviour and sector equivalents and is labelled Illustrative. It is a starting baseline for validation workshops, not an approved scope, and nothing has been tested in a tenant. Priority is MoSCoW; the Verify column names the proposed acceptance method.</p>'
             f'<p><a class="btn b1" href="business-requirements.csv" download>Download all {n_r} requirements (CSV)</a></p>'
             f'<details class="cov"><summary>Persona coverage ({n_p} personas)</summary><div class="scroll"><table><thead>{th(["Persona ID", "Name", "Designation", "Group", "Origin", "LIME 12 stream", "Requirements"])}</thead><tbody>{cov}</tbody></table></div></details>'
-            '<div class="req-tools"><div><label for="f-group">Persona group</label><select id="f-group"><option value="">All groups</option><option>Case-study persona</option><option>Engagement role</option><option>AI-driven role</option></select></div>'
+            '<div class="req-tools"><div><label for="f-group">Persona group</label><select id="f-group"><option value="">All groups</option><option>Case-study persona</option><option>' + RG + '</option><option>AI-driven role</option></select></div>'
             f'<div><label for="f-persona">Persona</label><select id="f-persona"><option value="">All personas</option>{opts}</select></div>'
             '<div><label for="f-stage">Stage</label><select id="f-stage"><option value="">All stages</option>' + "".join(f"<option>{s}</option>" for s in STAGES) + '</select></div>'
             '<div><label for="f-prio">Priority</label><select id="f-prio"><option value="">All</option><option>Must</option><option>Should</option><option>Could</option></select></div>'
             '<div><label for="f-q">Search</label><input id="f-q" type="search" placeholder="e.g. consent, segment, journey, agent"></div></div>'
             '<div class="req-count" id="req-count" aria-live="polite"></div><div class="scroll reqbox" tabindex="0" aria-label="Business requirements table, scrollable"><table id="reqtable" class="reqtable"><thead><tr><th scope="col">ID</th><th scope="col">Persona</th><th scope="col">Stage</th><th scope="col">Requirement</th><th scope="col">Priority</th><th scope="col">Verify</th></tr></thead><tbody>'
             + rr + '</tbody></table></div></section>')
+    if X:
+        N = X.NARR
+        fm = dict(tension=S["tension"], seg0=S["segs"][0], seg1=S["segs"][1], offer0=S["offers"][0], event0=S["events"][0], rule=S["rule"], prod=prod, sys=S["sys"], scope=S["scope"])
+        F = lambda t: t.format(**fm)
+        story = (f'<section class="article" id="story"><h2>{e(N["story_title"])}</h2><p class="lead">{e(S["tension"])} The CX scope for this enterprise is: {e(S["scope"].rstrip("."))}.</p>'
+                 f'<p><b>Choose first:</b> {e(F(N["story_choose"]))}</p><p><b>Evidence reveal:</b> {e(F(N["story_reveal"]))}</p><p><b>Counterexample:</b> {e(F(N["story_counter"]))}</p>'
+                 '<h3>Synthetic identifiers</h3>' + table(["Item", "Object", "Role in the story"], [[f"{pf}-{S['code']}-01", o, F(v).capitalize()] for (o, v), pf in zip(N["ids"], ("SEG", "SEG", "EVT", "OFR"))])
+                 + '<p class="note">Identifiers are synthetic teaching records, illustrative to this page; none refers to a real person or tenant. The story is Illustrative and written for this pack.</p></section>')
+        arch = ('<section class="article" id="architecture"><h2>Architecture</h2>' f'<p class="lead">{e(F(N["arch_lead"]))}</p><ol class="flow">'
+                + "".join(f'<li{" class=held" if i == len(N["flow"]) - 1 else ""}><b>{e(a)}</b>{e(b)}</li>' for i, (a, b) in enumerate(N["flow"])) + '</ol><h3>Who owns each decision</h3>'
+                + table(["Application responsibility", "Accountable owner", "Data and human boundary"], [list(o) for o in N["owners"]]) + f'<p class="note">{e(N["arch_note"])}</p></section>')
+        hero = hero.replace("Engagement architecture</a>", "Architecture</a>")
+        hero = re.sub(r"<p>From sending messages.*?</p>", lambda m: "<p>" + e(F(N["hero_p"])) + "</p>", hero, 1, re.S)
+        hero = hero.replace("Reach customers without losing their trust", e(N["card1"][0])).replace(e(S["tension"]) + '</small><span class="go">', e(F(N["card1"][1])) + '</small><span class="go">', 1)
+        hero = hero.replace("Data to measure, one decision per owner", e(N["card2"][0])).replace("Contact data, consent, audience, journey, content, send and learning kept as separate decisions.", e(N["card2"][1]))
+        hero = hero.replace("personas incl. engagement and AI-driven roles", "personas incl. stream and AI-driven roles")
     # lime
     by = {}
     for p in P:
@@ -302,7 +333,7 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
     # delivery pack
     must = sum(1 for r in R if r["priority"] == "Must")
     counts = [["Personas", n_p], ["Business requirements", n_r], ["User stories", len(US)], ["Test scripts (incl. 6 cross-cutting)", len(T)], ["AI agentic use cases", len(U)], ["AI prompts", len(PR)], ["AI skills (use-case plus utility)", len(skills) - 1]]
-    phases = [("1 Discover", "Scope statement, business case, solution vision", "Discover gate"), ("2 Prepare", "Charter, plan, stakeholder map, data-source inventory", "Prepare gate"),
+    phases = X.NARR['phases'] if X else [("1 Discover", "Scope statement, business case, solution vision", "Discover gate"), ("2 Prepare", "Charter, plan, stakeholder map, data-source inventory", "Prepare gate"),
               ("3 Explore", "Fit-gap, consent and data model, journey designs, test strategy", "Explore gate"), ("4 Realize", "Configuration, integrations, content blocks, test scripts run", "Realize gate"),
               ("5 Deploy", "Cutover, training, hypercare handover, go-live readiness", "Go-live gate"), ("6 Run", "Support plan, list-health review, AI-use review, benefit tracking", "Run review")]
     uc = [[u["id"], u["name"], u["level"], u["owner"], u["does"], u["never"]] for u in U]
@@ -318,8 +349,9 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
            f'<a class="card" href="ai-codex/{S["prefix"]}-ai-prompt-library.md"><span class="k">AI CODEX</span><b>AI prompt library ({len(PR)} prompts)</b><small>Copy-ready prompts by use case, with guardrails and a human check. Also as CSV.</small><span class="go">Open →</span></a>'
            f'<a class="card" href="ai-skills/{S["prefix"]}-ai-skill-library.zip" download><span class="k">AI SKILLS</span><b>AI skill library ({len(skills) - 1} SKILL.md files)</b><small>Skill files per use case plus four utility skills, as one zip.</small><span class="go">Download →</span></a></div>'
            '<p class="note">Case deck, solution blueprint document and talent architecture for this case are planned and not yet published. AI prompts and skills never decide on consent, eligibility or sending, and every output is reviewed by a named human. Nothing here is tenant-tested.</p></section>')
+    nxt_rows = [list(r) for r in X.NARR['next']] if X else None
     nxt = ('<section class="article" id="next"><h2>Where this continues</h2><p class="lead">The Origin Story sprint is Level 0. This bootcamp page is the Ultimate level, where learners conclude at architect level.</p>'
-           + table(["Level", "Continuation"], [["Pre-Foundation", "Map contact, consent, segment, journey and message identifiers; define the minimum data a program needs."],
+           + table(["Level", "Continuation"], nxt_rows or [["Pre-Foundation", "Map contact, consent, segment, journey and message identifiers; define the minimum data a program needs."],
                                                 ["Foundation", "Model the engagement workflow and data contract with owners and acceptance criteria."],
                                                 ["Essentials", "Build a bounded prototype journey and collect actual test evidence."],
                                                 ["Advanced", "Investigate exceptions, privacy, frequency and competing design choices."],
@@ -333,7 +365,7 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
             + f'<li><a href="https://github.com/nbnayak88/successlabs-case-studies/blob/main/{hr["case_readme"]}" rel="noopener">SuccessLabs case study — {e(S["short"])} (fictional enterprise)</a></li></ul></section></main>')
     s = S["soft"]
     footer = re.sub(r"<footer>.*?<div class=\"sla-soft\">.*?</div></footer>", lambda m: (f'<footer>{e(S["short"])} is fictional. Illustrative learning architecture, not a live SAP product. © SuccessLabs Academy.<div class="sla-soft"><div><b>Affirmation</b>{e(s[0])}</div><div><b>Visualization</b>{e(s[1])}</div><div><b>Gratitude</b>{e(s[2])}</div><div><b>Intention</b>{e(s[3])}</div></div></footer>'), post, 1, re.S)
-    D = json.dumps({"l": S["quote_l"], "s": S["quotes"], "t": ["Ask before you send.", "Fewer, better messages.", "Measure trust as well as clicks.", "Consent travels with the contact.", "A good journey helps the customer first."]}, ensure_ascii=False)
+    D = json.dumps({"l": S["quote_l"], "s": S["quotes"], "t": X.NARR["quote_t"] if X else ["Ask before you send.", "Fewer, better messages.", "Measure trust as well as clicks.", "Consent travels with the contact.", "A good journey helps the customer first."]}, ensure_ascii=False)
     footer = re.sub(r"var D=\{.*?\},el=document", lambda m: "var D=" + D + ",el=document", footer, 1, re.S)
     page = pre + '<main id="main">' + hero + level_section(S, key) + ctx + story + arch + fit + reqs + lime + delivery + res + nxt + biz + srcs + footer
     # leak scan
@@ -344,7 +376,7 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
 
 
 def write_all(S, key, hr, P, R, US, T, U, PR, skills):
-    d = os.path.join(CRM_ROOT, key, "05-Ultimate", "bootcamp", f"{S['prefix']}-engagement-cloud")
+    d = os.path.join(CRM_ROOT, key, "05-Ultimate", "bootcamp", f"{S['prefix']}-{SLUG}")
     os.makedirs(os.path.join(d, "ai-codex"), exist_ok=True)
     os.makedirs(os.path.join(d, "ai-skills"), exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(build_page(S, key, hr, P, R, US, T, U, PR, skills, d))
@@ -358,7 +390,7 @@ def write_all(S, key, hr, P, R, US, T, U, PR, skills):
         w.writerow(["Prompt ID", "Use case ID", "Kind", "Stage", "Owner persona", "Prompt", "Guardrail", "Human check"])
         for p in PR:
             w.writerow([p["id"], p["usecase"], p["kind"], p["stage"], p["persona"], p["prompt"], p["guard"], p["human"]])
-    md = [f"# {S['short']} AI prompt library (CRM02)\n", "Illustrative baseline. Every output is reviewed by a named human. Not tenant-tested.\n"]
+    md = [f"# {S['short']} AI prompt library ({CODE})\n", "Illustrative baseline. Every output is reviewed by a named human. Not tenant-tested.\n"]
     for u in U:
         md.append(f"\n## {u['id']} {u['name']} ({u['level']})\n\nOwner: {u['owner_name']} ({u['owner']}). {u['does']}\n")
         for p in [x for x in PR if x["usecase"] == u["id"]]:
@@ -368,8 +400,8 @@ def write_all(S, key, hr, P, R, US, T, U, PR, skills):
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
         for k, v in sorted(skills.items()):
             z.writestr(k, v)
-    spec = dict(meta=dict(slug=f"{S['prefix']}-engagement-cloud", stream="CRM02", product=STREAMS[1][4], sector=S["sector"], company=re.sub("<[^>]+>", "", hr["company"]).replace("&amp;", "&"),
-                          case_code=S["code"], synthetic=True, lime12=dict(sector=S["lime"], domain="cx", stream="application"), id_patterns=dict(req=f"{S['code']}-CR02-NNN", story=f"US-{S['code']}-NNN", test=f"TC-{S['code']}-NNN", usecase=f"AIU-{S['code']}-NN", prompt=f"PR-{S['code']}-NNN")),
+    spec = dict(meta=dict(slug=f"{S['prefix']}-{SLUG}", stream=CODE, product=ST[4], sector=S["sector"], company=re.sub("<[^>]+>", "", hr["company"]).replace("&amp;", "&"),
+                          case_code=S["code"], synthetic=True, lime12=dict(sector=S["lime"], domain="cx", stream="application"), id_patterns=dict(req=f"{S['code']}-{CR}-NNN", story=f"US-{S['code']}-NNN", test=f"TC-{S['code']}-NNN", usecase=f"AIU-{S['code']}-NN", prompt=f"PR-{S['code']}-NNN")),
                 personas=P, requirements=R, usecases=U, prompts=PR, counts=dict(personas=len(P), requirements=len(R), stories=len(US), tests=len(T), usecases=len(U), prompts=len(PR), skills=len(skills) - 1))
     json.dump(spec, open(os.path.join(d, "case.spec.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     write_workbook(os.path.join(d, f"{S['prefix']}-delivery-workbook.xlsx"), S, P, R, US, T, U, PR)
@@ -401,7 +433,7 @@ def write_workbook(path, S, P, R, US, T, U, PR):
         return ws
     ws = wb.active
     ws.title = "Read Me"
-    for line in [f"{S['short']} — CRM02 delivery workbook ({STREAMS[1][4]})", "Fictional enterprise; synthetic data; Illustrative baseline for validation workshops.",
+    for line in [f"{S['short']} — {CODE} delivery workbook ({ST[4]})", "Fictional enterprise; synthetic data; Illustrative baseline for validation workshops.",
                  "Nothing is tenant-tested. Test status is Not run; deliverables are Not started.", f"Counts: {len(P)} personas, {len(R)} requirements, {len(US)} stories, {len(T)} tests, {len(U)} AI use cases, {len(PR)} prompts."]:
         ws.append([line])
     ws.column_dimensions["A"].width = 110
@@ -413,12 +445,12 @@ def write_workbook(path, S, P, R, US, T, U, PR):
     sheet("AI Use Cases", ["ID", "Use case", "Autonomy", "Stage", "Owner", "Does", "Never does", "Guardrail", "Requirements"], [(u["id"], u["name"], u["level"], u["stage"], f"{u['owner']} {u['owner_name']}", u["does"], u["never"], u["guard"], ", ".join(u["reqs"])) for u in U], [14, 32, 16, 28, 40, 60, 50, 60, 30])
     sheet("AI Prompts", ["ID", "Use case", "Kind", "Stage", "Owner", "Prompt", "Guardrail", "Human check"], [(p["id"], p["usecase"], p["kind"], p["stage"], p["persona"], p["prompt"], p["guard"], p["human"]) for p in PR], [16, 14, 16, 28, 14, 100, 70, 50])
     sheet("Fit-Gap", ["Area", "Position taken", "Fit", "Decision / action", "Acceptance signal"], [(a, b, d, f, g) for a, b, c, d, f, g in FIT], [28, 70, 18, 70, 50])
-    ph = [("1 Discover", "Scope statement and phasing roadmap", "Discover gate"), ("1 Discover", "Business case and benefit register v0", "Discover gate"), ("2 Prepare", "Project charter and governance", "Prepare gate"),
+    ph = X.NARR['plan'] if X else [("1 Discover", "Scope statement and phasing roadmap", "Discover gate"), ("1 Discover", "Business case and benefit register v0", "Discover gate"), ("2 Prepare", "Project charter and governance", "Prepare gate"),
           ("2 Prepare", "Data-source inventory and consent audit", "Prepare gate"), ("3 Explore", "Fit-gap and decisions log", "Explore gate"), ("3 Explore", "Consent and contact data model", "Explore gate"),
           ("3 Explore", "Journey designs and frequency policy", "Explore gate"), ("4 Realize", "Configuration of segments, programs and channels", "Realize gate"), ("4 Realize", "Integration build and test", "Realize gate"),
           ("5 Deploy", "Cutover plan and go-live readiness", "Go-live gate"), ("5 Deploy", "Training and hypercare handover", "Go-live gate"), ("6 Run", "List-health and AI-use review cadence", "Run review")]
     sheet("Activate Plan", ["Phase", "Deliverable", "Gate", "Status"], [(a, b, c, "Not started") for a, b, c in ph], [14, 60, 16, 14])
-    raid = [("Risk", f"Marketing sends reach contacts without a recorded permission under {S['rule']}", "High", "Consent check before every send"),
+    raid = [(t, i.format(rule=S['rule'], sys=S['sys'], event0=S['events'][0]), r, q) for t, i, r, q in X.NARR['raid']] if X else [("Risk", f"Marketing sends reach contacts without a recorded permission under {S['rule']}", "High", "Consent check before every send"),
             ("Risk", "Overlapping journeys stack messages on the same contact", "Medium", "Shared frequency policy and cap"),
             ("Risk", "AI-drafted content carries an unapproved claim", "High", "Human review and locked wording"),
             ("Assumption", f"Source data from {S['sys']} can be mapped to contact fields", "Medium", "Confirm in Explore"),
@@ -441,9 +473,10 @@ def main():
     a = ap.parse_args()
     summary = []
     for key, S in SECTORS.items():
-        if a.only and key != a.only:
+        if a.only and skey(key) != a.only:
             continue
         hr = load_hr(key)
+        key = skey(key)
         P = build_personas(S, hr)
         R = gen_reqs(S, P)
         assert len(R) == 500, len(R)
