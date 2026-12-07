@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "HR06-ST001",
+  "contentVersion": "0.1.0",
+  "identity": {
+    "domain": "HR",
+    "stream": "HR06",
+    "sector": {
+      "gicsCode": "20",
+      "name": "Industrials"
+    },
+    "enterpriseId": "OMNIWORKS",
+    "researchRegion": "US",
+    "learningLevel": "Foundation",
+    "language": "en",
+    "estimatedMinutes": 12
+  },
+  "curiosity": {
+    "title": "The Training Dashboard Is Green. Why Is the Forklift Key Locked?",
+    "technicalTitle": "Competency validity and operational authorization",
+    "trigger": "Mystery",
+    "openingHook": "A warehouse operator has completed an online course, but the workplace evaluation is overdue.",
+    "centralQuestion": "Design a competency gate that distinguishes training, evaluation and equipment-specific authorization.",
+    "cta": "Investigate the green dashboard"
+  },
+  "evidence": {
+    "status": "source-checked",
+    "sources": [
+      {
+        "publisher": "OSHA",
+        "date": "2000-11-30",
+        "url": "https://www.osha.gov/enforcement/directives/cpl-02-01-028",
+        "jurisdiction": "US",
+        "accessed": "2026-12-07"
+      }
+    ],
+    "verifiedFindings": [
+      "OSHA guidance requires workplace performance evaluation at least every three years for powered industrial truck operators.",
+      "Refresher training is triggered by specified circumstances including unsafe operation and changed conditions."
+    ],
+    "limitations": [
+      "The directive concerns powered industrial trucks; it does not prescribe an LMS or a universal certificate expiry rule."
+    ],
+    "fictionalizationNotice": "OmniWorks, dialogue and proposed controls are fictional educational adaptations."
+  },
+  "immersion": {
+    "enterpriseContext": "OmniWorks Industrial Systems Ltd",
+    "personas": [
+      {
+        "id": "P1",
+        "role": "Warehouse Supervisor"
+      },
+      {
+        "id": "P2",
+        "role": "Safety Lead"
+      },
+      {
+        "id": "P3",
+        "role": "Learning Architect"
+      }
+    ],
+    "dialogue": [
+      {
+        "speakerId": "P1",
+        "message": "The dashboard says trained. Can I assign the operator?"
+      },
+      {
+        "speakerId": "P2",
+        "message": "Course completion is not proof of current workplace competence."
+      },
+      {
+        "speakerId": "P3",
+        "message": "I will distinguish learning completion from operational authorization and arrange evaluation."
+      }
+    ]
+  },
+  "understanding": {
+    "elim5": "Watching a driving lesson is not the same as showing you can drive safely.",
+    "what": "Training completion and demonstrated competency are different records.",
+    "why": "A green LMS status can conceal an overdue evaluation or changed equipment.",
+    "how": "Link evaluated competence and contextual authorization to assignment controls.",
+    "businessImpact": [
+      "A green LMS status can conceal an overdue evaluation or changed equipment."
+    ]
+  },
+  "architecture": {
+    "asIs": {
+      "controlGaps": [
+        "A green LMS status can conceal an overdue evaluation or changed equipment."
+      ]
+    },
+    "toBe": {
+      "preventiveControls": [
+        "Link evaluated competence and contextual authorization to assignment controls."
+      ],
+      "detectiveControls": [
+        "Course complete but evaluation overdue: route to evaluation and prevent unsupervised assignment in the proposed design.",
+        "Current evaluation but new equipment type: review refresher requirement before assignment."
+      ]
+    },
+    "viewpoints": {
+      "Business": "Safety owns authorization; learning owns training records.",
+      "Process": "Train, evaluate, certify, monitor triggers, reevaluate.",
+      "Data": "Operator ID, equipment type, evaluator, evaluation date, context and evidence.",
+      "Application": "LMS plus operational authorization registry.",
+      "Integration": "Send evaluation changes to scheduling; reconcile delivery failures.",
+      "Technology": "Versioned competency rules and monitored event delivery.",
+      "Security": "Only qualified evaluators attest competence; limit personal data.",
+      "Governance": "Safety review and documented reassignment until authorized."
+    },
+    "decisions": [
+      "Separate evidence records and contextual authorization with qualified evaluator review."
+    ],
+    "successMetrics": [
+      "Failed synthetic control tests",
+      "Unresolved review cases"
+    ]
+  },
+  "technology": {
+    "featuredSolution": {
+      "vendor": "SAP",
+      "product": "SAP SuccessFactors Learning",
+      "assessment": "Candidate solution; tenant-specific capability and configuration verification pending."
+    },
+    "alternatives": [
+      {
+        "product": "Cornerstone Learning",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Docebo",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Workday Learning",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Oracle Learning",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      },
+      {
+        "product": "Totara",
+        "assessment": "Evaluate against the proposed controls; no ranking or verified feature claim."
+      }
+    ],
+    "tradeOffs": [
+      "Validate integration and human review rather than assuming suite coverage."
+    ]
+  },
+  "experimentation": {
+    "discoveryTour": {
+      "steps": [
+        "A warehouse operator has completed an online course, but the workplace evaluation is overdue.",
+        "Inspect synthetic evidence"
+      ]
+    },
+    "buildTour": {
+      "steps": [
+        "Link evaluated competence and contextual authorization to assignment controls.",
+        "Prototype approval and exception workflow"
+      ]
+    },
+    "runTour": {
+      "steps": [
+        "Course complete but evaluation overdue: route to evaluation and prevent unsupervised assignment in the proposed design.",
+        "Current evaluation but new equipment type: review refresher requirement before assignment."
+      ]
+    },
+    "simulation": {
+      "type": "proposed-event-replay",
+      "synthetic": true,
+      "scenarios": [
+        "Course complete but evaluation overdue: route to evaluation and prevent unsupervised assignment in the proposed design.",
+        "Current evaluation but new equipment type: review refresher requirement before assignment."
+      ],
+      "implementationStatus": "not built"
+    }
+  },
+  "mastery": {
+    "challenge": {
+      "question": "Design a competency gate that distinguishes training, evaluation and equipment-specific authorization.",
+      "expectedAnswer": "Separate evidence records and contextual authorization with qualified evaluator review."
+    },
+    "reflectionQuestions": [
+      "Design a competency gate that distinguishes training, evaluation and equipment-specific authorization.",
+      "What evidence would justify an exception?"
+    ],
+    "transferToOtherIndustries": [
+      "Energy",
+      "Materials"
+    ],
+    "credentialEvidence": {
+      "competencies": [
+        "Competency validity and operational authorization"
+      ],
+      "deliverables": [
+        "BPMN model",
+        "Control matrix",
+        "Synthetic test results"
+      ],
+      "assessmentRubric": [
+        "Correct ownership",
+        "Evidence integrity",
+        "Exception handling",
+        "Auditability"
+      ]
+    }
+  },
+  "governance": {
+    "editorialStatus": "draft",
+    "evidenceStatus": "source-checked",
+    "curiosityQualityIndex": 85,
+    "qualityBreakdown": {
+      "curiosity": 22,
+      "businessRelevance": 18,
+      "evidenceIntegrity": 18,
+      "humanConnection": 12,
+      "architecturalPotential": 8,
+      "clarityOriginality": 7
+    },
+    "architectureReviewStatus": "pending",
+    "approvedBy": null,
+    "publishEligible": false
+  },
+  "distribution": {
+    "publishDate": null,
+    "timezone": "Asia/Kolkata",
+    "channels": [
+      "StoryEngine",
+      "Learning Township"
+    ]
+  }
+}
