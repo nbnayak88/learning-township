@@ -347,7 +347,7 @@ if __name__ == "__main__":
         root = os.path.join(REPO, A["dir"])
         if not os.path.isdir(root):
             continue
-        all_s = [load_series(d, A) for d in sorted(glob.glob(root + "/" + A["prefix"] + "[0-9][0-9]-*")) if os.path.isdir(d)]
+        all_s = [load_series(d, A) for d in sorted(glob.glob(root + "/" + A["prefix"] + "[0-9][0-9]-*")) if os.path.isdir(d) and re.match(r"[A-Z]+\d\d-[A-Z0-9]+-", os.path.basename(d))]
         peers = [S["code"] for S in all_s]
         for S in all_s:
             n = build_series(S, A, peers)
