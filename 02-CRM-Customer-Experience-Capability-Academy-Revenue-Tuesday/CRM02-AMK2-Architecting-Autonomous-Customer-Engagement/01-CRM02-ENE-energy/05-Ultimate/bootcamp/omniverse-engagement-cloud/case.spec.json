@@ -7575,6 +7575,7 @@
   "tests": 506,
   "usecases": 12,
   "prompts": 60,
-  "skills": 16
+  "skills": 16,
+  "library_prompts": 349
  }
 }
