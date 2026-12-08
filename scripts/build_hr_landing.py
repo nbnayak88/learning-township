@@ -1,53 +1,56 @@
-"""Builds the HR root landing page (index.html) with a table of HR01-HR12.
+"""Builds the HR root landing page (index.html) as a single no-scroll screen.
 Run from repo root: python3 scripts/build_hr_landing.py"""
 import glob, html, os, re
 ROOT = glob.glob("01-HR-*")[0]
 LOGO = re.search(r'<img src="(data:[^"]+)"', open(glob.glob("02-CRM-*/CRM04-*/sectoral-case-studies/index.html")[0]).read()).group(1)
-# code, hub folder, stream name, SAP SuccessFactors focused name
+# stream code (folder only, never shown), hub folder, plain-language title, what it means, SAP product
 S = [
-("HR01","employee-central-sectors","Architecting Autonomous Workforce Foundations","SAP SuccessFactors Employee Central: Core HR Foundations"),
-("HR02","sectoral-case-studies","Architecting Autonomous Talent Acquisition","SAP SuccessFactors Recruiting with SmartRecruiters: Talent Acquisition"),
-("HR03","performance-goals-sectors","Architecting High-Performance Organizations","SAP SuccessFactors Performance and Goals: High Performance"),
-("HR04","succession-development-sectors","Architecting Growth Leadership","SAP SuccessFactors Succession and Development: Growth Leadership"),
-("HR05","compensation-rewards-sectors","Architecting Rewards and Performance Excellence","SAP SuccessFactors Compensation and Variable Pay: Rewards"),
-("HR06","learning-mobility-sectors","Architecting Continuous Learning and Mobility","SAP SuccessFactors Learning and Opportunity Marketplace: Mobility"),
-("HR07","payroll-sectors","Architecting Autonomous Payroll Enterprises","SAP SuccessFactors Employee Central Payroll: Autonomous Payroll"),
-("HR08","time-sectors","Architecting Workforce Time Operations","SAP SuccessFactors Time Management: Workforce Time Operations"),
-("HR09","intelligence-sectors","Architecting Workforce Intelligence","SAP SuccessFactors People Analytics: Workforce Intelligence"),
-("HR10","experience-sectors","Architecting Digital Employee Experience","SAP SuccessFactors with Qualtrics EX: Digital Employee Experience"),
-("HR11","ai-sectors","Architecting AI-Powered HR Enterprises","SAP SuccessFactors Business AI and Joule: AI-Powered HR"),
-("HR12","integration-suite-sectors","Architecting Connected HR Enterprises","SAP Integration Suite for SuccessFactors: Connected HR"),
+("HR01","employee-central-sectors","Employee Records","One trusted profile","Employee Central"),
+("HR02","sectoral-case-studies","Hiring","Find and win talent","Recruiting"),
+("HR03","performance-goals-sectors","Goals & Reviews","Help teams perform","Performance & Goals"),
+("HR04","succession-development-sectors","Future Leaders","Know who is next","Succession"),
+("HR05","compensation-rewards-sectors","Pay & Bonuses","Reward people fairly","Compensation"),
+("HR06","learning-mobility-sectors","Learning & Careers","Grow and move up","Learning"),
+("HR07","payroll-sectors","Payroll","Pay right, on time","EC Payroll"),
+("HR08","time-sectors","Time & Leave","Shifts and holidays","Time Management"),
+("HR09","intelligence-sectors","People Insights","Decide with data","People Analytics"),
+("HR10","experience-sectors","Employee Experience","Make work feel better","Qualtrics EX"),
+("HR11","ai-sectors","AI for HR","Put Joule to work","Business AI & Joule"),
+("HR12","integration-suite-sectors","Connected Systems","Make HR data flow","Integration Suite"),
 ]
+PHOTO = "https://images.unsplash.com/photo-1758691737543-09a1b2b715fa?auto=format&fit=crop&w=1200&q=70"
 e = html.escape
-rows, cards = [], []
-for code, hub, name, custom in S:
+tiles = []
+for code, hub, title, benefit, product in S:
     folder = [d for d in os.listdir(ROOT) if d.startswith(code + "-") and os.path.exists(f"{ROOT}/{d}/{hub}/index.html")][0]
-    assert os.path.exists(f"{ROOT}/{folder}/{hub}/index.html"), code
-    href = f"{folder}/{hub}/"
-    rows.append(f'<tr><th scope="row">{code}</th><td>{e(name)}</td><td><b>{e(custom)}</b></td><td><a href="{e(href)}">Open</a></td></tr>')
-    cards.append(f'<a class="card" href="{e(href)}"><span class="k">{code}</span><b>{e(custom)}</b><small>{e(name)}</small><span class="go">Open sector case packs →</span></a>')
-page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Human Capital Capability Academy | SuccessLabs Academy</title><meta name="description" content="HR streams HR01 to HR12 on SAP SuccessFactors, with sector case packs."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet"><style>
-:root{{--blk:#0B0B0B;--grn:#78B62E;--lime:#92D337;--deep:#2E5A12}}
-*{{box-sizing:border-box}}html{{min-height:100%;background:#4c8f1e;scroll-behavior:smooth}}
-body{{margin:0;font:16px/1.6 'Comfortaa',system-ui,Segoe UI,Arial,sans-serif;color:var(--blk);min-height:100vh;background:linear-gradient(160deg,#0B0B0B 0%,#17300a 22%,#3f7d1a 55%,#78B62E 80%,#C6EE74 100%);background-color:#7FBF2E}}
-.wrap{{max-width:1040px;margin:0 auto;padding:0 24px 56px}}
-header{{display:flex;align-items:center;gap:16px;padding:22px 0}}
-header img{{height:54px;width:54px;border-radius:12px;background:#000;object-fit:contain;flex:none}}
-header span{{color:#d9f5a8;font-size:14px;letter-spacing:.04em;text-transform:uppercase}}
-header .ev{{display:inline-block;margin-top:6px;background:linear-gradient(135deg,#C6EE74,#92D337);color:#0B0B0B;font-weight:700;font-size:13.5px;border-radius:14px;padding:3px 12px;text-transform:none;letter-spacing:0}}
-.hero{{padding:30px 0;color:#fff}}.hero h1{{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:0 0 14px;text-shadow:0 2px 12px rgba(0,0,0,.35)}}.hero h1 em{{font-style:normal;color:var(--lime)}}
-.hero p{{font-size:17px;max-width:760px;color:#f1fbdc;margin:0}}
-.article{{background:#fff;border-radius:16px;padding:22px;margin:20px 0;box-shadow:0 10px 30px rgba(0,0,0,.2)}}
-.article h2{{margin:0 0 10px;color:var(--deep);font-size:22px}}
-.scroll{{overflow-x:auto}}table{{width:100%;border-collapse:collapse;font-size:14.5px}}
-td,th{{padding:10px;text-align:left;border-bottom:1px solid #ddd;vertical-align:top}}thead th{{background:#2E5A12;color:#fff;white-space:nowrap}}tbody th{{color:var(--deep)}}
-a{{color:var(--deep);font-weight:700}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}}
-.card{{display:block;background:rgba(255,255,255,.96);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--blk);box-shadow:0 10px 30px rgba(0,0,0,.28);border-top:6px solid var(--grn);transition:transform .15s}}
-.card:hover{{transform:translateY(-4px)}}
-.card .k{{display:inline-block;background:var(--blk);color:var(--lime);border-radius:12px;font-size:11.5px;padding:2px 10px;margin-bottom:8px}}
-.card b{{display:block;font-size:17px;margin-bottom:6px;line-height:1.3}}.card small{{display:block;color:#4a5560;font-size:13.5px}}.card .go{{display:inline-block;margin-top:12px;color:var(--deep);font-weight:700}}
-footer{{margin-top:26px;color:#e3f6bf;font-size:13px}}:focus-visible{{outline:3px solid #0B0B0B;outline-offset:2px}}
-@media(max-width:640px){{.wrap{{padding:0 14px 40px}}}}
-</style></head><body><div class="wrap"><header><img src="{LOGO}" alt="SuccessLabs Academy logo" width="54" height="54"><div><span>SuccessLabs Academy · Architecting Experiences for a Better World</span><div class="ev">Human Capital Capability Academy · Workforce Monday</div></div></header><main><section class="hero"><h1>Human Capital<br><em>Streams HR01 to HR12 on SAP SuccessFactors</em></h1><p>Open a stream to reach its sector case packs. Stream names follow the academy catalogue; the SuccessFactors names show the module each stream centres on.</p></section><section class="article"><h2>All 12 Streams</h2><div class="scroll"><table><thead><tr><th>Code</th><th>Stream Name</th><th>SAP SuccessFactors Focus</th><th>Link</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div></section><div class="grid">{"".join(cards)}</div></main><footer>All enterprises are fictional. Illustrative learning architecture. © SuccessLabs Academy.</footer></div></body></html>'''
+    tiles.append(f'<a href="{e(folder)}/{hub}/"><b>{e(title)}</b><span>{e(benefit)}</span><small>{e(product)}</small></a>')
+CSS = """
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#0B0B0B}
+body{font-family:'Comfortaa',system-ui,Segoe UI,Arial,sans-serif;color:#fff}
+.screen{height:calc(100vh - var(--sla-top,0px) - var(--sla-bottom,0px));height:calc(100dvh - var(--sla-top,0px) - var(--sla-bottom,0px));min-height:440px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:clamp(14px,3vw,36px);background:linear-gradient(180deg,rgba(11,11,11,.55),rgba(11,11,11,.35) 40%,rgba(18,38,8,.94)),url('PHOTO') center/cover,linear-gradient(160deg,#17300a,#3f7d1a)}
+.brand{display:flex;align-items:center;gap:10px;font-size:12px;color:#d9f5a8}
+.brand img{width:40px;height:40px;border-radius:10px;background:#000;object-fit:contain;flex:none}
+h1{font-size:clamp(24px,min(4vw,7vh),54px);line-height:1.12;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+h1 em{font-style:normal;color:#C6EE74;display:block}
+.hero p{margin-top:10px;font-size:clamp(12px,1.3vw,17px);line-height:1.5;color:#f1fbdc;max-width:34em}
+.credit{font-size:10px;color:#cfe6ad}.credit a{color:inherit}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:clamp(6px,1vw,12px);padding:clamp(8px,1.5vw,20px);background:linear-gradient(150deg,#17300a,#3f7d1a 55%,#78B62E);min-height:0}
+main a{display:flex;flex-direction:column;justify-content:center;min-height:0;overflow:hidden;padding:4px clamp(8px,1.2vw,16px);border-radius:12px;background:#fff;color:#0B0B0B;text-decoration:none;border-left:5px solid #92D337;transition:transform .15s}
+main a:hover{transform:translateY(-2px);background:#f4ffe6}
+main b{font-size:clamp(13px,1.35vw,19px);line-height:1.2}
+main span{font-size:clamp(11px,1vw,14px);line-height:1.35;color:#3d4a35}
+main small{font-size:clamp(10px,.8vw,11px);line-height:1.4;color:#2E5A12}
+:focus-visible{outline:3px solid #C6EE74;outline-offset:2px}
+@media(max-width:760px){
+.screen{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,34fr) minmax(0,66fr);min-height:520px}
+.hero{padding:10px 14px;gap:4px}.brand img{width:30px;height:30px}.brand{font-size:10px}
+h1{font-size:clamp(19px,min(6.4vw,3.6vh),34px)}.hero p{display:none}
+main{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));gap:5px;padding:6px}
+main a{padding:2px 8px;border-radius:9px}main small{display:none}main b{font-size:clamp(12px,3.4vw,16px)}main span{font-size:clamp(10px,2.7vw,13px)}
+}
+@media(max-height:520px) and (min-width:761px){main small,.hero p{display:none}}
+""".replace("PHOTO", PHOTO)
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build a workplace people love | SuccessLabs Academy</title><meta name="description" content="Learn HR transformation on SAP SuccessFactors: hiring, payroll, learning, AI and more, with real-world style sector cases."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet"><style>{CSS}</style></head><body><div class="screen"><header class="hero"><div class="brand"><img src="{LOGO}" alt="SuccessLabs Academy logo"><span>SuccessLabs Academy<br>Human Capital · Workforce Monday</span></div><div><h1>Build a workplace<em>people love.</em></h1><p>From the first hire to the next leader: pick a challenge and practise solving it on SAP SuccessFactors.</p></div><div class="credit">Photo: <a href="https://unsplash.com/@silverkblack" target="_blank" rel="noopener">Vitaly Gariev</a> / <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> · All enterprises are fictional. © SuccessLabs Academy</div></header><main aria-label="Choose a challenge">{"".join(tiles)}</main></div></body></html>"""
 open(f"{ROOT}/index.html","w").write(page); print(len(page))
