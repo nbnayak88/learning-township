@@ -1,53 +1,44 @@
-"""Builds the CRM root landing page (index.html) so the base Pages URL does not 404.
-Run: python3 scripts/crm/build_crm_landing.py"""
-import glob, html, os, re, sys
-sys.path.insert(0, os.path.dirname(__file__))
-from crm_content import STREAMS
+"""Builds the CRM/CX root landing page (index.html) as a single no-scroll screen,
+matching the HR hub. Styling and shlokas are read from scripts/build_hr_landing.py.
+Run from repo root: python3 scripts/crm/build_crm_landing.py"""
+import ast, glob, html, json, os, re
 
 ROOT = glob.glob("02-CRM-*")[0]
-BASE = "https://nbnayak88.github.io/learning-township/" + ROOT + "/"
-ref = glob.glob(ROOT + "/CRM04-*/sectoral-case-studies/index.html")[0]
-LOGO = re.search(r'<img src="(data:[^"]+)"', open(ref).read()).group(1)
-
-cards = []
-for code, folder, pfx, title, product, _ in STREAMS:
-    hub = os.path.join(ROOT, folder, "sectoral-case-studies", "index.html")
-    ok = os.path.exists(hub)
-    e = html.escape
-    if ok:
-        cards.append(f'<a class="card" href="{e(folder)}/sectoral-case-studies/"><span class="k">{code} · {pfx}</span><b>{e(title)}</b><small>{e(product)}. Eleven sector case studies with personas, requirements, tests and AI use cases.</small><span class="go">Open the 11 case studies →</span></a>')
-    else:
-        cards.append(f'<div class="card soon"><span class="k">{code} · {pfx}</span><b>{e(title)}</b><small>{e(product)}. Planned, not yet published.</small><span class="go">Coming soon</span></div>')
-live = sum('class="card"' in c for c in cards)
-
-page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Experience Capability Academy | SuccessLabs Academy</title><meta name="description" content="CRM and Customer Experience capability streams CRM01 to CRM12, with eleven sector case studies each."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet"><style>
-:root{{--blk:#0B0B0B;--grn:#78B62E;--lime:#92D337;--deep:#2E5A12}}
-*{{box-sizing:border-box}}
-html{{min-height:100%;background:#4c8f1e;scroll-behavior:smooth}}
-body{{margin:0;font:16px/1.6 'Comfortaa',system-ui,Segoe UI,Arial,sans-serif;color:var(--blk);min-height:100vh;background:linear-gradient(160deg,#0B0B0B 0%,#17300a 22%,#3f7d1a 55%,#78B62E 80%,#C6EE74 100%);background-color:#7FBF2E}}
-.wrap{{max-width:1040px;margin:0 auto;padding:0 24px 56px}}
-header{{display:flex;align-items:center;gap:16px;padding:22px 0}}
-header img{{height:54px;width:54px;border-radius:12px;background:#000;object-fit:contain;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.45)}}
-header span{{color:#d9f5a8;font-size:14px;letter-spacing:.04em;text-transform:uppercase}}
-header .ev{{display:inline-block;margin-top:6px;background:linear-gradient(135deg,#C6EE74,#92D337);color:#0B0B0B;font-weight:700;font-size:13.5px;border-radius:14px;padding:3px 12px;text-transform:none;letter-spacing:0}}
-.hero{{padding:30px 0;color:#fff}}
-.hero h1{{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:0 0 14px;text-shadow:0 2px 12px rgba(0,0,0,.35)}}
-.hero h1 em{{font-style:normal;color:var(--lime)}}
-.hero p{{font-size:17px;max-width:760px;color:#f1fbdc;margin:0 0 6px}}
-.tags{{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}}
-.tags span{{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:3px 12px;font-size:13px}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:10px}}
-.card{{display:block;background:rgba(255,255,255,.96);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--blk);box-shadow:0 10px 30px rgba(0,0,0,.28);border-top:6px solid var(--grn);transition:transform .15s,box-shadow .15s}}
-a.card:hover{{transform:translateY(-4px);box-shadow:0 16px 38px rgba(0,0,0,.36)}}
-.card .k{{display:inline-block;background:var(--blk);color:var(--lime);border-radius:12px;font-size:11.5px;padding:2px 10px;margin-bottom:8px;letter-spacing:.04em}}
-.card b{{display:block;font-size:18px;margin-bottom:6px;line-height:1.3}}
-.card small{{display:block;color:#4a5560;font-size:13.5px;line-height:1.55}}
-.card .go{{display:inline-block;margin-top:12px;color:var(--deep);font-weight:700}}
-.card.soon{{opacity:.78;border-top-color:#b9c4a6}}
-footer{{margin-top:26px;color:#e3f6bf;font-size:13px}}
-:focus-visible{{outline:3px solid #0B0B0B;outline-offset:2px}}
-@media(max-width:640px){{.wrap{{padding:0 14px 40px}}}}
-</style></head><body><div class="wrap"><header><img src="{LOGO}" alt="SuccessLabs Academy logo" width="54" height="54"><div><span>SuccessLabs Academy · Architecting Experiences for a Better World</span><div class="ev">Customer Experience Capability Academy · Revenue Tuesday</div></div></header><main><section class="hero"><h1>Customer Experience<br><em>Capability Streams CRM01 to CRM12</em></h1><p>Pick a stream to open its eleven sector case studies. Each case carries personas, 500 requirements, user stories, test scripts, AI use cases, prompts and a delivery workbook.</p><div class="tags"><span>{live} streams live</span><span>12 streams planned</span><span>11 sectors each</span><span>Illustrative, not tenant-tested</span></div></section><div class="grid">{"".join(cards)}</div></main><footer>All enterprises are fictional. Illustrative learning architecture, not a live SAP product. © SuccessLabs Academy.</footer></div></body></html>'''
-out = os.path.join(ROOT, "index.html")
-open(out, "w").write(page)
-print(out, len(page), "live", live)
+LOGO = re.search(r'<img src="(data:[^"]+)"', open(glob.glob(ROOT + "/CRM04-*/sectoral-case-studies/index.html")[0]).read()).group(1)
+HR = {n.targets[0].id: n.value for n in ast.parse(open("scripts/build_hr_landing.py", encoding="utf-8").read()).body
+      if isinstance(n, ast.Assign) and isinstance(n.targets[0], ast.Name)}
+CSS, SHLOKAS, WEBINAR = (ast.literal_eval(HR[k]) for k in ("CSS", "SHLOKAS", "WEBINAR"))
+# stream code (folder only, never shown), plain-language title, what it means, SAP product
+S = [
+("CRM01","Customer Profiles","One trusted identity","Customer Data Cloud"),
+("CRM02","Marketing","Reach people in time","Engagement Cloud"),
+("CRM03","Sales","Win more deals","Sales Cloud"),
+("CRM04","Online Shopping","Make buying easy","Commerce Cloud"),
+("CRM05","Customer Service","Solve problems fast","Service Cloud"),
+("CRM06","Customer Feedback","Listen, then act","Qualtrics CX"),
+("CRM07","Subscriptions","Bill right, on time","BRIM"),
+("CRM08","Orders & Delivery","Keep every promise","SD & Order Management"),
+("CRM09","Customer Insights","Decide with data","Analytics Cloud & Databricks"),
+("CRM10","Portals & Apps","Easy self-service","SAP Build & Work Zone"),
+("CRM11","AI for CX","Put Joule to work","Business AI & Joule"),
+("CRM12","Connected Systems","Make CX data flow","Integration Suite"),
+]
+# free Unsplash photos: id, alt text
+PHOTOS = [
+("photo-1626863905121-3b0c0ed7b94c","Two women wearing headsets in a bright office"),
+("photo-1763272594094-946e5be3ccbe","Two baristas smiling behind a counter"),
+("photo-1521790797524-b2497295b8a0","Two people shaking hands"),
+]
+e = html.escape
+tiles = []
+for code, title, benefit, product in S:
+    found = glob.glob(f"{ROOT}/{code}-*/sectoral-case-studies/index.html")
+    assert len(found) == 1, f"{code}: expected one case hub, found {found}"
+    folder = os.path.basename(os.path.dirname(os.path.dirname(found[0])))
+    tiles.append(f'<a href="{e(folder)}/sectoral-case-studies/"><b>{e(title)}</b><span>{e(benefit)}</span><small>{e(product)}</small></a>')
+img = "".join(f'<img src="https://images.unsplash.com/{i}?auto=format&amp;fit=crop&amp;crop=faces&amp;w=800&amp;q=75" alt="{e(alt)}">' for i, alt in PHOTOS)
+JS = "(()=>{const s=" + json.dumps(SHLOKAS, ensure_ascii=False) + ";const x=s[Math.floor((Date.now()+19800000)/864e5)%s.length];document.getElementById('sk').textContent=x[0];document.getElementById('en').textContent=x[2]+' ('+x[1]+')'})();"
+first = SHLOKAS[0]
+page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Experience Capability Academy · Skilled In India. Skilled For The World. | SuccessLabs Academy</title><meta name="description" content="Build Experiences Customers Love: practise CRM and customer experience transformation with SAP across 12 challenges and 11 industry sectors."><meta property="og:title" content="Build Experiences Customers Love."><meta property="og:description" content="Bringing Nalanda To The Heart Of Your Enterprise."><meta property="og:image" content="https://images.unsplash.com/{PHOTOS[0][0]}?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=75"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com"><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Noto+Sans+Devanagari:wght@600&display=swap" rel="stylesheet"><style>{CSS}</style></head><body><div class="screen"><header class="hero"><div class="brand"><img src="{LOGO}" alt="SuccessLabs Academy logo"><span>SuccessLabs Academy<br>Customer Experience Capability Academy · Revenue Tuesday</span></div><p class="motto">Skilled In India. Skilled For The World.</p><h1>Build Experiences <em>Customers Love.</em></h1><p class="lead"><strong>Bringing Nalanda To The Heart Of Your Enterprise.</strong> <span>Pick a challenge and practise solving it with SAP.</span></p><div class="act"><a class="cta" href="{e(WEBINAR)}" target="_blank" rel="noopener">Join the Global Talent Pool →</a><span class="proof">12 challenges · 11 industry sectors</span></div><div class="photos">{img}</div></header><main aria-label="Choose a challenge">{"".join(tiles)}</main><footer><p class="shloka" aria-label="Shloka of the day"><b id="sk" lang="sa">{first[0]}</b><span id="en">{first[2]} ({first[1]})</span></p><p class="credit">Photos: Charanjeet Dhiman, Vincent Leyva, Cytonn Photography / <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a><br>All enterprises are fictional. © SuccessLabs Academy</p></footer></div><script>{JS}</script></body></html>"""
+open(f"{ROOT}/index.html", "w", encoding="utf-8").write(page)
+print(len(page), "tiles", len(tiles))
