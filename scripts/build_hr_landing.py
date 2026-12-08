@@ -2,7 +2,7 @@
 Run from repo root: python3 scripts/build_hr_landing.py"""
 import glob, html, json, os, re
 ROOT = glob.glob("01-HR-*")[0]
-LOGO = re.search(r'<img src="(data:[^"]+)"', open(glob.glob("02-CRM-*/CRM04-*/sectoral-case-studies/index.html")[0]).read()).group(1)
+LOGO = open("scripts/sla-hub-logo.datauri", encoding="utf-8").read().strip()
 # stream code (folder only, never shown), hub folder, plain-language title, what it means, SAP product
 S = [
 ("HR01","employee-central-sectors","Employee Records","One trusted profile","Employee Central"),
