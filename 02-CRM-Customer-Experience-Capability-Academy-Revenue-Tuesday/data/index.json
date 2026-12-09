@@ -1,0 +1,798 @@
+{
+ "base": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/",
+ "dataBase": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/data/",
+ "streams": [
+  {
+   "code": "CRM01",
+   "prefix": "ACM1",
+   "folder": "CRM01-ACM1-Architecting-Connected-Customer-Enterprises",
+   "title": "Architecting Connected Customer Enterprises",
+   "product": "SAP Customer Data Cloud",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM01-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/01-CRM01-ENE-energy/05-Ultimate/bootcamp/omniverse-customer-data-cloud/",
+     "data": "CRM01/01-CRM01-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM01-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/02-CRM01-MAT-materials/05-Ultimate/bootcamp/omniforge-customer-data-cloud/",
+     "data": "CRM01/02-CRM01-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM01-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/03-CRM01-IND-industrials/05-Ultimate/bootcamp/omniworks-customer-data-cloud/",
+     "data": "CRM01/03-CRM01-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM01-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/04-CRM01-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-customer-data-cloud/",
+     "data": "CRM01/04-CRM01-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM01-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/05-CRM01-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-customer-data-cloud/",
+     "data": "CRM01/05-CRM01-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM01-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/06-CRM01-HC-health-care/05-Ultimate/bootcamp/omnihealth-customer-data-cloud/",
+     "data": "CRM01/06-CRM01-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM01-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/07-CRM01-FIN-financials/05-Ultimate/bootcamp/omnicapital-customer-data-cloud/",
+     "data": "CRM01/07-CRM01-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM01-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/08-CRM01-IT-information-technology/05-Ultimate/bootcamp/omnitech-customer-data-cloud/",
+     "data": "CRM01/08-CRM01-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM01-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/09-CRM01-COM-communication-services/05-Ultimate/bootcamp/omniconnect-customer-data-cloud/",
+     "data": "CRM01/09-CRM01-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM01-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/10-CRM01-UT-utilities/05-Ultimate/bootcamp/omnigrid-customer-data-cloud/",
+     "data": "CRM01/10-CRM01-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM01-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/11-CRM01-RE-real-estate/05-Ultimate/bootcamp/omnispace-customer-data-cloud/",
+     "data": "CRM01/11-CRM01-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM01-ACM1-Architecting-Connected-Customer-Enterprises/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM02",
+   "prefix": "AMK2",
+   "folder": "CRM02-AMK2-Architecting-Autonomous-Customer-Engagement",
+   "title": "Architecting Autonomous Customer Engagement",
+   "product": "SAP Engagement Cloud (formerly SAP Emarsys)",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM02-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/01-CRM02-ENE-energy/05-Ultimate/bootcamp/omniverse-engagement-cloud/",
+     "data": "CRM02/01-CRM02-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM02-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/02-CRM02-MAT-materials/05-Ultimate/bootcamp/omniforge-engagement-cloud/",
+     "data": "CRM02/02-CRM02-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM02-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/03-CRM02-IND-industrials/05-Ultimate/bootcamp/omniworks-engagement-cloud/",
+     "data": "CRM02/03-CRM02-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM02-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/04-CRM02-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-engagement-cloud/",
+     "data": "CRM02/04-CRM02-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM02-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/05-CRM02-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-engagement-cloud/",
+     "data": "CRM02/05-CRM02-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM02-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/06-CRM02-HC-health-care/05-Ultimate/bootcamp/omnihealth-engagement-cloud/",
+     "data": "CRM02/06-CRM02-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM02-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/07-CRM02-FIN-financials/05-Ultimate/bootcamp/omnicapital-engagement-cloud/",
+     "data": "CRM02/07-CRM02-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM02-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/08-CRM02-IT-information-technology/05-Ultimate/bootcamp/omnitech-engagement-cloud/",
+     "data": "CRM02/08-CRM02-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM02-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/09-CRM02-COM-communication-services/05-Ultimate/bootcamp/omniconnect-engagement-cloud/",
+     "data": "CRM02/09-CRM02-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM02-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/10-CRM02-UT-utilities/05-Ultimate/bootcamp/omnigrid-engagement-cloud/",
+     "data": "CRM02/10-CRM02-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM02-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/11-CRM02-RE-real-estate/05-Ultimate/bootcamp/omnispace-engagement-cloud/",
+     "data": "CRM02/11-CRM02-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM02-AMK2-Architecting-Autonomous-Customer-Engagement/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM03",
+   "prefix": "ASL3",
+   "folder": "CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations",
+   "title": "Architecting Intelligent Revenue Organizations",
+   "product": "SAP Sales Cloud",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM03-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/01-CRM03-ENE-energy/05-Ultimate/bootcamp/omniverse-sales-cloud/",
+     "data": "CRM03/01-CRM03-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM03-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/02-CRM03-MAT-materials/05-Ultimate/bootcamp/omniforge-sales-cloud/",
+     "data": "CRM03/02-CRM03-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM03-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/03-CRM03-IND-industrials/05-Ultimate/bootcamp/omniworks-sales-cloud/",
+     "data": "CRM03/03-CRM03-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM03-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/04-CRM03-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-sales-cloud/",
+     "data": "CRM03/04-CRM03-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM03-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/05-CRM03-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-sales-cloud/",
+     "data": "CRM03/05-CRM03-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM03-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/06-CRM03-HC-health-care/05-Ultimate/bootcamp/omnihealth-sales-cloud/",
+     "data": "CRM03/06-CRM03-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM03-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/07-CRM03-FIN-financials/05-Ultimate/bootcamp/omnicapital-sales-cloud/",
+     "data": "CRM03/07-CRM03-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM03-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/08-CRM03-IT-information-technology/05-Ultimate/bootcamp/omnitech-sales-cloud/",
+     "data": "CRM03/08-CRM03-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM03-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/09-CRM03-COM-communication-services/05-Ultimate/bootcamp/omniconnect-sales-cloud/",
+     "data": "CRM03/09-CRM03-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM03-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/10-CRM03-UT-utilities/05-Ultimate/bootcamp/omnigrid-sales-cloud/",
+     "data": "CRM03/10-CRM03-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM03-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/11-CRM03-RE-real-estate/05-Ultimate/bootcamp/omnispace-sales-cloud/",
+     "data": "CRM03/11-CRM03-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM03-ASL3-Architecting-Intelligent-Revenue-Organizations/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM04",
+   "prefix": "ACO4",
+   "folder": "CRM04-ACO4-Architecting-Digital-Commerce-Enterprises",
+   "title": "Architecting Digital Commerce Enterprises",
+   "product": "SAP Commerce Cloud",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM04-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/01-CRM04-ENE-energy/05-Ultimate/bootcamp/omniverse-commerce-cloud/",
+     "data": "CRM04/01-CRM04-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM04-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/02-CRM04-MAT-materials/05-Ultimate/bootcamp/omniforge-commerce-cloud/",
+     "data": "CRM04/02-CRM04-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM04-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/03-CRM04-IND-industrials/05-Ultimate/bootcamp/omniworks-commerce-cloud/",
+     "data": "CRM04/03-CRM04-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM04-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/04-CRM04-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-commerce-cloud/",
+     "data": "CRM04/04-CRM04-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM04-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/05-CRM04-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-commerce-cloud/",
+     "data": "CRM04/05-CRM04-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM04-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/06-CRM04-HC-health-care/05-Ultimate/bootcamp/omnihealth-commerce-cloud/",
+     "data": "CRM04/06-CRM04-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM04-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/07-CRM04-FIN-financials/05-Ultimate/bootcamp/omnicapital-commerce-cloud/",
+     "data": "CRM04/07-CRM04-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM04-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/08-CRM04-IT-information-technology/05-Ultimate/bootcamp/omnitech-commerce-cloud/",
+     "data": "CRM04/08-CRM04-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM04-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/09-CRM04-COM-communication-services/05-Ultimate/bootcamp/omniconnect-commerce-cloud/",
+     "data": "CRM04/09-CRM04-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM04-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/10-CRM04-UT-utilities/05-Ultimate/bootcamp/omnigrid-commerce-cloud/",
+     "data": "CRM04/10-CRM04-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM04-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/11-CRM04-RE-real-estate/05-Ultimate/bootcamp/omnispace-commerce-cloud/",
+     "data": "CRM04/11-CRM04-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM04-ACO4-Architecting-Digital-Commerce-Enterprises/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM05",
+   "prefix": "ACS5",
+   "folder": "CRM05-ACS5-Architecting-Autonomous-Customer-Service",
+   "title": "Architecting Autonomous Customer Service",
+   "product": "SAP Service Cloud",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM05-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/01-CRM05-ENE-energy/05-Ultimate/bootcamp/omniverse-service-cloud/",
+     "data": "CRM05/01-CRM05-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM05-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/02-CRM05-MAT-materials/05-Ultimate/bootcamp/omniforge-service-cloud/",
+     "data": "CRM05/02-CRM05-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM05-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/03-CRM05-IND-industrials/05-Ultimate/bootcamp/omniworks-service-cloud/",
+     "data": "CRM05/03-CRM05-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM05-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/04-CRM05-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-service-cloud/",
+     "data": "CRM05/04-CRM05-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM05-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/05-CRM05-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-service-cloud/",
+     "data": "CRM05/05-CRM05-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM05-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/06-CRM05-HC-health-care/05-Ultimate/bootcamp/omnihealth-service-cloud/",
+     "data": "CRM05/06-CRM05-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM05-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/07-CRM05-FIN-financials/05-Ultimate/bootcamp/omnicapital-service-cloud/",
+     "data": "CRM05/07-CRM05-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM05-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/08-CRM05-IT-information-technology/05-Ultimate/bootcamp/omnitech-service-cloud/",
+     "data": "CRM05/08-CRM05-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM05-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/09-CRM05-COM-communication-services/05-Ultimate/bootcamp/omniconnect-service-cloud/",
+     "data": "CRM05/09-CRM05-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM05-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/10-CRM05-UT-utilities/05-Ultimate/bootcamp/omnigrid-service-cloud/",
+     "data": "CRM05/10-CRM05-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM05-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/11-CRM05-RE-real-estate/05-Ultimate/bootcamp/omnispace-service-cloud/",
+     "data": "CRM05/11-CRM05-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM05-ACS5-Architecting-Autonomous-Customer-Service/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM06",
+   "prefix": "ACX6",
+   "folder": "CRM06-ACX6-Architecting-Exceptional-Customer-Experiences",
+   "title": "Architecting Exceptional Customer Experiences",
+   "product": "SAP CX with Qualtrics",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM06-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/01-CRM06-ENE-energy/05-Ultimate/bootcamp/omniverse-cx-qualtrics/",
+     "data": "CRM06/01-CRM06-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM06-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/02-CRM06-MAT-materials/05-Ultimate/bootcamp/omniforge-cx-qualtrics/",
+     "data": "CRM06/02-CRM06-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM06-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/03-CRM06-IND-industrials/05-Ultimate/bootcamp/omniworks-cx-qualtrics/",
+     "data": "CRM06/03-CRM06-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM06-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/04-CRM06-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-cx-qualtrics/",
+     "data": "CRM06/04-CRM06-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM06-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/05-CRM06-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-cx-qualtrics/",
+     "data": "CRM06/05-CRM06-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM06-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/06-CRM06-HC-health-care/05-Ultimate/bootcamp/omnihealth-cx-qualtrics/",
+     "data": "CRM06/06-CRM06-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM06-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/07-CRM06-FIN-financials/05-Ultimate/bootcamp/omnicapital-cx-qualtrics/",
+     "data": "CRM06/07-CRM06-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM06-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/08-CRM06-IT-information-technology/05-Ultimate/bootcamp/omnitech-cx-qualtrics/",
+     "data": "CRM06/08-CRM06-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM06-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/09-CRM06-COM-communication-services/05-Ultimate/bootcamp/omniconnect-cx-qualtrics/",
+     "data": "CRM06/09-CRM06-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM06-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/10-CRM06-UT-utilities/05-Ultimate/bootcamp/omnigrid-cx-qualtrics/",
+     "data": "CRM06/10-CRM06-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM06-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/11-CRM06-RE-real-estate/05-Ultimate/bootcamp/omnispace-cx-qualtrics/",
+     "data": "CRM06/11-CRM06-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM06-ACX6-Architecting-Exceptional-Customer-Experiences/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM07",
+   "prefix": "APR7",
+   "folder": "CRM07-APR7-Architecting-Recurring-Revenue-Enterprises",
+   "title": "Architecting Recurring Revenue Enterprises",
+   "product": "SAP Billing and Revenue Innovation Management (BRIM)",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM07-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/01-CRM07-ENE-energy/05-Ultimate/bootcamp/omniverse-brim/",
+     "data": "CRM07/01-CRM07-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM07-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/02-CRM07-MAT-materials/05-Ultimate/bootcamp/omniforge-brim/",
+     "data": "CRM07/02-CRM07-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM07-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/03-CRM07-IND-industrials/05-Ultimate/bootcamp/omniworks-brim/",
+     "data": "CRM07/03-CRM07-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM07-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/04-CRM07-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-brim/",
+     "data": "CRM07/04-CRM07-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM07-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/05-CRM07-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-brim/",
+     "data": "CRM07/05-CRM07-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM07-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/06-CRM07-HC-health-care/05-Ultimate/bootcamp/omnihealth-brim/",
+     "data": "CRM07/06-CRM07-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM07-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/07-CRM07-FIN-financials/05-Ultimate/bootcamp/omnicapital-brim/",
+     "data": "CRM07/07-CRM07-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM07-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/08-CRM07-IT-information-technology/05-Ultimate/bootcamp/omnitech-brim/",
+     "data": "CRM07/08-CRM07-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM07-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/09-CRM07-COM-communication-services/05-Ultimate/bootcamp/omniconnect-brim/",
+     "data": "CRM07/09-CRM07-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM07-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/10-CRM07-UT-utilities/05-Ultimate/bootcamp/omnigrid-brim/",
+     "data": "CRM07/10-CRM07-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM07-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/11-CRM07-RE-real-estate/05-Ultimate/bootcamp/omnispace-brim/",
+     "data": "CRM07/11-CRM07-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM07-APR7-Architecting-Recurring-Revenue-Enterprises/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM08",
+   "prefix": "AOF8",
+   "folder": "CRM08-AOF8-Architecting-Autonomous-Customer-Operations",
+   "title": "Architecting Autonomous Customer Operations",
+   "product": "SAP SD, OMS and CX Integration",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM08-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/01-CRM08-ENE-energy/05-Ultimate/bootcamp/omniverse-sd-oms-cx/",
+     "data": "CRM08/01-CRM08-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM08-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/02-CRM08-MAT-materials/05-Ultimate/bootcamp/omniforge-sd-oms-cx/",
+     "data": "CRM08/02-CRM08-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM08-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/03-CRM08-IND-industrials/05-Ultimate/bootcamp/omniworks-sd-oms-cx/",
+     "data": "CRM08/03-CRM08-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM08-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/04-CRM08-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-sd-oms-cx/",
+     "data": "CRM08/04-CRM08-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM08-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/05-CRM08-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-sd-oms-cx/",
+     "data": "CRM08/05-CRM08-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM08-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/06-CRM08-HC-health-care/05-Ultimate/bootcamp/omnihealth-sd-oms-cx/",
+     "data": "CRM08/06-CRM08-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM08-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/07-CRM08-FIN-financials/05-Ultimate/bootcamp/omnicapital-sd-oms-cx/",
+     "data": "CRM08/07-CRM08-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM08-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/08-CRM08-IT-information-technology/05-Ultimate/bootcamp/omnitech-sd-oms-cx/",
+     "data": "CRM08/08-CRM08-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM08-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/09-CRM08-COM-communication-services/05-Ultimate/bootcamp/omniconnect-sd-oms-cx/",
+     "data": "CRM08/09-CRM08-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM08-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/10-CRM08-UT-utilities/05-Ultimate/bootcamp/omnigrid-sd-oms-cx/",
+     "data": "CRM08/10-CRM08-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM08-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/11-CRM08-RE-real-estate/05-Ultimate/bootcamp/omnispace-sd-oms-cx/",
+     "data": "CRM08/11-CRM08-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM08-AOF8-Architecting-Autonomous-Customer-Operations/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM09",
+   "prefix": "ADI9",
+   "folder": "CRM09-ADI9-Architecting-Customer-Intelligence",
+   "title": "Architecting Customer Intelligence",
+   "product": "SAP Analytics Cloud and Databricks for Customer Experience",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM09-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/01-CRM09-ENE-energy/05-Ultimate/bootcamp/omniverse-customer-intelligence/",
+     "data": "CRM09/01-CRM09-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM09-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/02-CRM09-MAT-materials/05-Ultimate/bootcamp/omniforge-customer-intelligence/",
+     "data": "CRM09/02-CRM09-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM09-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/03-CRM09-IND-industrials/05-Ultimate/bootcamp/omniworks-customer-intelligence/",
+     "data": "CRM09/03-CRM09-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM09-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/04-CRM09-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-customer-intelligence/",
+     "data": "CRM09/04-CRM09-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM09-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/05-CRM09-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-customer-intelligence/",
+     "data": "CRM09/05-CRM09-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM09-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/06-CRM09-HC-health-care/05-Ultimate/bootcamp/omnihealth-customer-intelligence/",
+     "data": "CRM09/06-CRM09-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM09-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/07-CRM09-FIN-financials/05-Ultimate/bootcamp/omnicapital-customer-intelligence/",
+     "data": "CRM09/07-CRM09-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM09-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/08-CRM09-IT-information-technology/05-Ultimate/bootcamp/omnitech-customer-intelligence/",
+     "data": "CRM09/08-CRM09-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM09-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/09-CRM09-COM-communication-services/05-Ultimate/bootcamp/omniconnect-customer-intelligence/",
+     "data": "CRM09/09-CRM09-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM09-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/10-CRM09-UT-utilities/05-Ultimate/bootcamp/omnigrid-customer-intelligence/",
+     "data": "CRM09/10-CRM09-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM09-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/11-CRM09-RE-real-estate/05-Ultimate/bootcamp/omnispace-customer-intelligence/",
+     "data": "CRM09/11-CRM09-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM09-ADI9-Architecting-Customer-Intelligence/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM10",
+   "prefix": "AEX0",
+   "folder": "CRM10-AEX0-Architecting-Digital-Customer-Experiences",
+   "title": "Architecting Digital Customer Experiences",
+   "product": "SAP Build, Work Zone and Experience Platforms",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM10-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/01-CRM10-ENE-energy/05-Ultimate/bootcamp/omniverse-digital-experience/",
+     "data": "CRM10/01-CRM10-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM10-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/02-CRM10-MAT-materials/05-Ultimate/bootcamp/omniforge-digital-experience/",
+     "data": "CRM10/02-CRM10-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM10-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/03-CRM10-IND-industrials/05-Ultimate/bootcamp/omniworks-digital-experience/",
+     "data": "CRM10/03-CRM10-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM10-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/04-CRM10-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-digital-experience/",
+     "data": "CRM10/04-CRM10-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM10-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/05-CRM10-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-digital-experience/",
+     "data": "CRM10/05-CRM10-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM10-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/06-CRM10-HC-health-care/05-Ultimate/bootcamp/omnihealth-digital-experience/",
+     "data": "CRM10/06-CRM10-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM10-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/07-CRM10-FIN-financials/05-Ultimate/bootcamp/omnicapital-digital-experience/",
+     "data": "CRM10/07-CRM10-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM10-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/08-CRM10-IT-information-technology/05-Ultimate/bootcamp/omnitech-digital-experience/",
+     "data": "CRM10/08-CRM10-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM10-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/09-CRM10-COM-communication-services/05-Ultimate/bootcamp/omniconnect-digital-experience/",
+     "data": "CRM10/09-CRM10-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM10-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/10-CRM10-UT-utilities/05-Ultimate/bootcamp/omnigrid-digital-experience/",
+     "data": "CRM10/10-CRM10-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM10-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/11-CRM10-RE-real-estate/05-Ultimate/bootcamp/omnispace-digital-experience/",
+     "data": "CRM10/11-CRM10-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM10-AEX0-Architecting-Digital-Customer-Experiences/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM11",
+   "prefix": "AAI1",
+   "folder": "CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises",
+   "title": "Architecting AI-Powered Customer Enterprises",
+   "product": "SAP Business AI, Joule and AI Agents for Customer Experience",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM11-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/01-CRM11-ENE-energy/05-Ultimate/bootcamp/omniverse-business-ai-joule/",
+     "data": "CRM11/01-CRM11-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM11-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/02-CRM11-MAT-materials/05-Ultimate/bootcamp/omniforge-business-ai-joule/",
+     "data": "CRM11/02-CRM11-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM11-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/03-CRM11-IND-industrials/05-Ultimate/bootcamp/omniworks-business-ai-joule/",
+     "data": "CRM11/03-CRM11-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM11-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/04-CRM11-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-business-ai-joule/",
+     "data": "CRM11/04-CRM11-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM11-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/05-CRM11-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-business-ai-joule/",
+     "data": "CRM11/05-CRM11-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM11-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/06-CRM11-HC-health-care/05-Ultimate/bootcamp/omnihealth-business-ai-joule/",
+     "data": "CRM11/06-CRM11-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM11-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/07-CRM11-FIN-financials/05-Ultimate/bootcamp/omnicapital-business-ai-joule/",
+     "data": "CRM11/07-CRM11-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM11-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/08-CRM11-IT-information-technology/05-Ultimate/bootcamp/omnitech-business-ai-joule/",
+     "data": "CRM11/08-CRM11-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM11-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/09-CRM11-COM-communication-services/05-Ultimate/bootcamp/omniconnect-business-ai-joule/",
+     "data": "CRM11/09-CRM11-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM11-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/10-CRM11-UT-utilities/05-Ultimate/bootcamp/omnigrid-business-ai-joule/",
+     "data": "CRM11/10-CRM11-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM11-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/11-CRM11-RE-real-estate/05-Ultimate/bootcamp/omnispace-business-ai-joule/",
+     "data": "CRM11/11-CRM11-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM11-AAI1-Architecting-AI-Powered-Customer-Enterprises/sectoral-case-studies/"
+  },
+  {
+   "code": "CRM12",
+   "prefix": "AIG2",
+   "folder": "CRM12-AIG2-Architecting-Connected-Customer-Ecosystems",
+   "title": "Architecting Connected Customer Ecosystems",
+   "product": "SAP Integration Suite for Customer Experience",
+   "status": "live",
+   "sectors": [
+    {
+     "slug": "01-CRM12-ENE-energy",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/01-CRM12-ENE-energy/05-Ultimate/bootcamp/omniverse-integration-suite-cx/",
+     "data": "CRM12/01-CRM12-ENE-energy.json"
+    },
+    {
+     "slug": "02-CRM12-MAT-materials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/02-CRM12-MAT-materials/05-Ultimate/bootcamp/omniforge-integration-suite-cx/",
+     "data": "CRM12/02-CRM12-MAT-materials.json"
+    },
+    {
+     "slug": "03-CRM12-IND-industrials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/03-CRM12-IND-industrials/05-Ultimate/bootcamp/omniworks-integration-suite-cx/",
+     "data": "CRM12/03-CRM12-IND-industrials.json"
+    },
+    {
+     "slug": "04-CRM12-CD-consumer-discretionary",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/04-CRM12-CD-consumer-discretionary/05-Ultimate/bootcamp/omnivibe-integration-suite-cx/",
+     "data": "CRM12/04-CRM12-CD-consumer-discretionary.json"
+    },
+    {
+     "slug": "05-CRM12-CS-consumer-staples",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/05-CRM12-CS-consumer-staples/05-Ultimate/bootcamp/omnidaily-integration-suite-cx/",
+     "data": "CRM12/05-CRM12-CS-consumer-staples.json"
+    },
+    {
+     "slug": "06-CRM12-HC-health-care",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/06-CRM12-HC-health-care/05-Ultimate/bootcamp/omnihealth-integration-suite-cx/",
+     "data": "CRM12/06-CRM12-HC-health-care.json"
+    },
+    {
+     "slug": "07-CRM12-FIN-financials",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/07-CRM12-FIN-financials/05-Ultimate/bootcamp/omnicapital-integration-suite-cx/",
+     "data": "CRM12/07-CRM12-FIN-financials.json"
+    },
+    {
+     "slug": "08-CRM12-IT-information-technology",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/08-CRM12-IT-information-technology/05-Ultimate/bootcamp/omnitech-integration-suite-cx/",
+     "data": "CRM12/08-CRM12-IT-information-technology.json"
+    },
+    {
+     "slug": "09-CRM12-COM-communication-services",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/09-CRM12-COM-communication-services/05-Ultimate/bootcamp/omniconnect-integration-suite-cx/",
+     "data": "CRM12/09-CRM12-COM-communication-services.json"
+    },
+    {
+     "slug": "10-CRM12-UT-utilities",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/10-CRM12-UT-utilities/05-Ultimate/bootcamp/omnigrid-integration-suite-cx/",
+     "data": "CRM12/10-CRM12-UT-utilities.json"
+    },
+    {
+     "slug": "11-CRM12-RE-real-estate",
+     "page": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/11-CRM12-RE-real-estate/05-Ultimate/bootcamp/omnispace-integration-suite-cx/",
+     "data": "CRM12/11-CRM12-RE-real-estate.json"
+    }
+   ],
+   "hub": "https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CRM12-AIG2-Architecting-Connected-Customer-Ecosystems/sectoral-case-studies/"
+  }
+ ]
+}
