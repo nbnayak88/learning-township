@@ -1,0 +1,152 @@
+{
+  "id": "HR08-ST001",
+  "stream": "HR08",
+  "category": "Impossible hours",
+  "region": "US",
+  "title": "How Did One Worker Clock 26 Hours Before Midnight?",
+  "technicalTitle": "Overlapping time-event reconciliation and wage integrity",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+      "date": "2008-07",
+      "jurisdiction": "US federal",
+      "verifiedFacts": [
+        "Covered employers must maintain accurate daily and weekly hours for covered nonexempt workers."
+      ],
+      "limitations": "Agency guidance, not a binding regulation; does not prescribe a 24-hour validation rule."
+    },
+    {
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked/",
+      "date": "2026-11",
+      "jurisdiction": "US federal",
+      "verifiedFacts": [
+        "Work permitted by the employer may be compensable even when not requested."
+      ],
+      "limitations": "Coverage and compensability depend on facts; state rules may differ."
+    }
+  ],
+  "fictionalEnterprise": "OmniWorks Industrial Systems",
+  "sector": "Industrials",
+  "fictional": true,
+  "hook": "A supervisor sees 26 hours on one worker's ordinary 24-hour UTC day after a terminal reconnects. Payroll closes tomorrow.",
+  "dialogue": [
+    {
+      "persona": "Worker",
+      "line": "I worked thirteen hours, not twenty-six. Please don't erase my overtime."
+    },
+    {
+      "persona": "Time administrator",
+      "line": "Two devices sent overlapping intervals; I need the original punches."
+    },
+    {
+      "persona": "Payroll architect",
+      "line": "We will reconcile the overlap without discarding legitimate work."
+    }
+  ],
+  "ELIM5": "Two clocks counted the same stretch of work twice. Keep the original records and count the real stretch once.",
+  "centralDecision": "Correct confirmed duplicate intervals while preserving all compensable time and paying undisputed wages on time.",
+  "whatWhyHow": {
+    "what": "Reconcile overlapping attendance intervals for a single worker.",
+    "why": "Avoid overpayment and underpayment while retaining accurate wage records.",
+    "how": "Normalize timestamps, identify overlapping intervals, compare source evidence, obtain worker confirmation and independent approval."
+  },
+  "architecture": {
+    "Business": "Time operations owns corrections; payroll owns wage calculation.",
+    "Process": "Capture, normalize, flag, investigate, approve, recalculate and reconcile.",
+    "Data": "Immutable punch ID, worker ID, UTC instant, local zone, source device, correction reason and approval.",
+    "Application": "Time system stores raw punches; payroll consumes approved payable time.",
+    "Integration": "Idempotent event ingestion with source IDs and reconciliation totals.",
+    "Technology": "Interval union and overlap detection on UTC instants; local workday attribution separately.",
+    "Security": "Role-based access; no self-approval; protect personal records.",
+    "Governance": "Retain original punches and correction history; review applicable wage deadlines."
+  },
+  "asIs": "Device retries create duplicate intervals; supervisor overwrites totals without evidence.",
+  "toBe": "Duplicate event IDs are rejected; overlapping distinct events trigger review rather than automatic wage deductions.",
+  "sapFeaturedSolution": {
+    "name": "SAP SuccessFactors Time Tracking",
+    "limitation": "Proposed fit; specific configuration and integration capabilities require tenant validation."
+  },
+  "alternatives": [
+    {
+      "name": "UKG Pro Workforce Management",
+      "status": "Candidate for evaluation; not ranked or feature-verified"
+    },
+    {
+      "name": "Workday Time Tracking",
+      "status": "Candidate for evaluation; not ranked or feature-verified"
+    },
+    {
+      "name": "Dayforce",
+      "status": "Candidate for evaluation; not ranked or feature-verified"
+    },
+    {
+      "name": "ADP Workforce Now",
+      "status": "Candidate for evaluation; not ranked or feature-verified"
+    },
+    {
+      "name": "WorkForce Software",
+      "status": "Candidate for evaluation; not ranked or feature-verified"
+    }
+  ],
+  "tours": {
+    "discovery": "Map punch-to-pay flow and inspect overlap.",
+    "build": "Design synthetic event schema and duplicate/overlap rules.",
+    "run": "Replay device retry, legitimate overtime and daylight-saving boundary; reconcile results.",
+    "referenceStatus": "Proposed exercises, not published product tours."
+  },
+  "experiment": {
+    "input": "Synthetic UTC intervals 06:00–19:00 twice for the same worker; independent evidence confirms one 13-hour shift.",
+    "expected": "Raw total 26h; union 13h; retain both records; approved payable hours 13h, subject to break and compensability review.",
+    "negativeTests": [
+      "Distinct nonoverlapping shifts",
+      "Repeated event ID",
+      "Daylight-saving fall-back",
+      "Concurrent assignments requiring human review"
+    ]
+  },
+  "simulation": {
+    "style": "Signavio-inspired animated BPMN, lime/green",
+    "lanes": [
+      "Worker",
+      "Time operations",
+      "Integration",
+      "Payroll"
+    ],
+    "normalPath": [
+      "Capture",
+      "Validate",
+      "Approve",
+      "Calculate"
+    ],
+    "exceptionPath": [
+      "Capture",
+      "Detect overlap",
+      "Investigate",
+      "Approve correction",
+      "Reconcile"
+    ],
+    "status": "Specification only"
+  },
+  "challenge": "Create interval reconciliation and prove legitimate overtime is not lost.",
+  "reflection": "When should an overlap be flagged rather than automatically corrected?",
+  "credentialEvidence": [
+    "Synthetic event log",
+    "Before/after reconciliation",
+    "Approval trace",
+    "Four negative test results"
+  ],
+  "cta": "Build and defend your time-integrity control in the lab.",
+  "cqi": {
+    "curiosity": 22,
+    "businessRelevance": 18,
+    "evidenceIntegrity": 18,
+    "humanConnection": 13,
+    "architecturalPotential": 9,
+    "clarityOriginality": 9,
+    "total": 89,
+    "assessment": "Editorial self-assessment only"
+  }
+}
