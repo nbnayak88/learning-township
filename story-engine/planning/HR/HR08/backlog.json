@@ -6,10 +6,31 @@
       "id": "HR08-ST001",
       "category": "Impossible hours",
       "region": "US",
-      "title": "What would you do when impossible hours?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "How Did One Worker Clock 26 Hours Before Midnight?",
+      "status": "draft",
+      "evidence": [
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+          "date": "2008-07",
+          "jurisdiction": "US federal",
+          "verifiedFacts": [
+            "Covered employers must maintain accurate daily and weekly hours for covered nonexempt workers."
+          ],
+          "limitations": "Agency guidance, not a binding regulation; does not prescribe a 24-hour validation rule."
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked/",
+          "date": "2026-11",
+          "jurisdiction": "US federal",
+          "verifiedFacts": [
+            "Work permitted by the employer may be compensable even when not requested."
+          ],
+          "limitations": "Coverage and compensability depend on facts; state rules may differ."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 89,
+      "storyPath": "story-engine/stories/HR/HR08/HR08-ST001.json"
     },
     {
       "id": "HR08-ST002",
