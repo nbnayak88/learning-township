@@ -18,6 +18,10 @@ def absolutize(tag, page_url):
             if v and not re.match(r"^(https?:|data:|#|mailto:)", v):
                 a[attr] = urljoin(page_url, v)
 
+def page_css(soup):
+    return "\n".join(style.get_text() for style in soup.find_all("style"))
+
+
 def page_blocks(path, page_url, drop_ids=()):
     soup = BeautifulSoup(open(path, encoding="utf-8").read(), "html.parser")
     main = soup.find("main")
@@ -41,7 +45,7 @@ def page_blocks(path, page_url, drop_ids=()):
             "blocks": blocks, "footer": str(foot) if foot else ""}, soup
 
 index = {"base": BASE, "dataBase": BASE + "data/", "streams": []}
-theme, logo = "", ""
+theme, logo = None, ""
 for code, folder, pfx, title, product, _ in STREAMS:
     sdir = os.path.join(ROOT, folder)
     hub_path = os.path.join(sdir, "sectoral-case-studies", "index.html")
@@ -51,9 +55,12 @@ for code, folder, pfx, title, product, _ in STREAMS:
         os.makedirs(os.path.join(OUT, code), exist_ok=True)
         hub_url = BASE + folder + "/sectoral-case-studies/"
         hub, soup = page_blocks(hub_path, hub_url)
-        if not theme:
-            theme = "\n".join(s.get_text() for s in soup.find_all("style"))
+        hub_css = page_css(soup)
+        if theme is None:
+            theme = hub_css
             m = re.search(r'<img src="(data:[^"]+)"', open(hub_path, encoding="utf-8").read()); logo = m.group(1) if m else ""
+        if hub_css != theme:
+            hub["css"] = hub_css
         json.dump(hub, open(os.path.join(OUT, code, "hub.json"), "w"), ensure_ascii=False)
         entry["hub"] = hub_url
         for sec in sorted(d for d in os.listdir(sdir) if re.match(r"\d\d-" + code + "-", d)):
@@ -61,17 +68,24 @@ for code, folder, pfx, title, product, _ in STREAMS:
             if not cases: continue
             cdir = os.path.dirname(cases[0]); rel = os.path.relpath(cdir, ROOT).replace(os.sep, "/")
             curl = BASE + rel + "/"
-            case, _ = page_blocks(cases[0], curl, drop_ids=("requirements",))
+            case, soup = page_blocks(cases[0], curl, drop_ids=("requirements",))
+            css = page_css(soup)
+            if css != theme:
+                case["css"] = css
             case["pageUrl"] = curl
             case["specUrl"] = curl + "case.spec.json"
             case["downloads"] = {f: curl + f for f in os.listdir(cdir) if f.endswith((".xlsx", ".csv", ".zip"))}
-            for sub in ("ai-codex", "ai-skills"):
-                if os.path.isdir(os.path.join(cdir, sub)): case["downloads"][sub] = curl + sub + "/"
+            for sub, pattern in (("ai-codex", "*-ai-prompt-library.md"), ("ai-skills", "*-ai-skill-library.zip")):
+                files = glob.glob(os.path.join(cdir, sub, pattern))
+                if len(files) == 1:
+                    case["downloads"][sub] = urljoin(curl, f"{sub}/{os.path.basename(files[0])}")
+                elif files or os.path.isdir(os.path.join(cdir, sub)):
+                    raise ValueError(f"Expected one {pattern} in {cdir}/{sub}, found {len(files)}")
             json.dump(case, open(os.path.join(OUT, code, sec + ".json"), "w"), ensure_ascii=False)
             entry["sectors"].append({"slug": sec, "page": curl, "data": f"{code}/{sec}.json"})
     index["streams"].append(entry)
 json.dump(index, open(os.path.join(OUT, "index.json"), "w"), indent=1, ensure_ascii=False)
-open(os.path.join(OUT, "theme.css"), "w").write(theme)
+open(os.path.join(OUT, "theme.css"), "w").write(theme or "")
 open(os.path.join(OUT, "logo.txt"), "w").write(logo)
 n = sum(len(s["sectors"]) for s in index["streams"])
 print("streams", len(index["streams"]), "cases", n)

@@ -305,7 +305,8 @@ def build_page(S, key, hr, P, R, US, T, U, PR, skills, prefix_dir):
         F = lambda t: t.format(**fm)
         story = (f'<section class="article" id="story"><h2>{e(N["story_title"])}</h2><p class="lead">{e(S["tension"])} The CX scope for this enterprise is: {e(S["scope"].rstrip("."))}.</p>'
                  f'<p><b>Choose first:</b> {e(F(N["story_choose"]))}</p><p><b>Evidence reveal:</b> {e(F(N["story_reveal"]))}</p><p><b>Counterexample:</b> {e(F(N["story_counter"]))}</p>'
-                 '<h3>Synthetic identifiers</h3>' + table(["Item", "Object", "Role in the story"], [[f"{pf}-{S['code']}-01", o, F(v).capitalize()] for (o, v), pf in zip(N["ids"], ("SEG", "SEG", "EVT", "OFR"))])
+                 '<h3>Synthetic identifiers</h3>' + table(["Item", "Object", "Role in the story"], [[f"{prefix}-{S['code']}-{number}", obj, F(value).capitalize()]
+                     for (obj, value), (prefix, number) in zip(N["ids"], (("SEG", "01"), ("SEG", "02"), ("EVT", "01"), ("OFR", "01")))])
                  + '<p class="note">Identifiers are synthetic teaching records, illustrative to this page; none refers to a real person or tenant. The story is Illustrative and written for this pack.</p></section>')
         arch = ('<section class="article" id="architecture"><h2>Architecture</h2>' f'<p class="lead">{e(F(N["arch_lead"]))}</p><ol class="flow">'
                 + "".join(f'<li{" class=held" if i == len(N["flow"]) - 1 else ""}><b>{e(a)}</b>{e(b)}</li>' for i, (a, b) in enumerate(N["flow"])) + '</ol><h3>Who owns each decision</h3>'
