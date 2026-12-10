@@ -22,4 +22,4 @@ const CHAPTERS=[
 {title:'Your agent design is ready for review',message:'Export the design pack, revisit any chapter or restart. Real deployment requires tenant access, supported APIs and validation.',view:'complete'}]}
 ];
 const SOURCE_URL='https://www.sap.com/products/artificial-intelligence/joule-studio/product-tour.html';
-const BOOTCAMP_URL='https://nbnayak88.github.io/learning-township/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HR02-ATA2-Architecting-Autonomous-Talent-Acquisition/01-HR02-ENE-energy/05-Ultimate/bootcamp/omniverse-smartrecruiters/#delivery-pack';
+const BOOTCAMP_URL='../#delivery-pack';
