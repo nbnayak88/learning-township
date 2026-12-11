@@ -6,10 +6,37 @@
       "id": "HR05-ST001",
       "category": "Pay gap",
       "region": "US",
-      "title": "What would you do when pay gap?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "Same Badge, Same Shift — Why Is Her Paycheck Smaller?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "EEOC",
+          "url": "https://www.eeoc.gov/laws/guidance/equal-pay-act-1963-and-lilly-ledbetter-fair-pay-act-2009",
+          "date": "1963 (statute); guidance publication date not verified",
+          "accessed": "2026-12-11",
+          "jurisdiction": "US federal",
+          "verifiedFacts": [
+            "The Equal Pay Act addresses sex-based wage differences for substantially equal jobs in the same establishment.",
+            "Actual duties, not titles, determine job comparability.",
+            "Employers cannot reduce wages to equalize pay."
+          ],
+          "limitations": "Agency guidance; no finding about the fictional enterprise. Statutory defenses and applicable state law require legal review."
+        },
+        {
+          "publisher": "EEOC",
+          "url": "https://www.eeoc.gov/laws/guidance/q-compliance-manual-section-compensation-discrimination",
+          "date": "2000 (year indicated by source metadata)",
+          "accessed": "2026-12-11",
+          "jurisdiction": "US federal",
+          "verifiedFacts": [
+            "A bona fide merit, seniority or production incentive system, or another factor other than sex, may justify a differential."
+          ],
+          "limitations": "A documented reason is not automatically a valid defense; facts and consistent application matter."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 89,
+      "storyPath": "story-engine/stories/HR/HR05/HR05-ST001.json"
     },
     {
       "id": "HR05-ST002",
