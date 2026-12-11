@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operations Tour · SAP S/4HANA Month-End Close</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#092f21;--leaf:#205834;--lime:#bbeb52;--ink:#173728;--muted:#466454;--line:#cbdacc}*{box-sizing:border-box}body{margin:0;background:#f0f5ea;color:var(--ink);font:15px/1.6 'Comfortaa',system-ui,sans-serif}header{background:linear-gradient(118deg,#092e21,#18522d 65%,#427823);color:white;padding:38px max(20px,calc((100% - 1140px)/2))}header small{color:#d5ff83;font-weight:700}h1{font-size:clamp(28px,4.6vw,48px);line-height:1.15;margin:9px 0}h2,h3,p{margin:0 0 10px}.progress{width:100%;height:6px;border:0;appearance:none;display:block;background:#d9e6d4}.progress::-webkit-progress-bar{background:#d9e6d4}.progress::-webkit-progress-value{background:linear-gradient(90deg,#276931,#a7da33)}.progress::-moz-progress-bar{background:#589521}main{max-width:1180px;padding:20px;margin:auto}.grid{display:grid;gap:16px;grid-template-columns:228px minmax(0,1fr)}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;margin-bottom:15px}aside .card{position:sticky;top:16px}button{font:inherit;font-weight:700;border:1px solid #64856d;background:white;color:var(--deep);border-radius:9px;cursor:pointer;padding:8px 12px}button:disabled{opacity:.45;cursor:default}button[aria-current=step],button.primary{background:linear-gradient(115deg,#c9f46a,#a7d946);border-color:#698c2e}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #288031;outline-offset:3px}nav button{width:100%;display:block;text-align:left;margin:7px 0}nav small{display:block;font-weight:500}.meta{color:var(--muted);font-weight:600;font-size:14px}.workbench{border:1px solid #b7d1be;border-radius:11px;overflow:hidden;margin:15px 0}.workbench h3{background:var(--deep);color:white;padding:11px 14px;font-size:15px;margin:0}.rows{padding:6px 14px;background:#f5faf1}.row{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.row:last-child{border:0}ol{padding-left:24px}li+li{margin-top:6px}.control{background:#eef8de;border-left:4px solid #72a32a;padding:10px 12px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.status{margin:10px 0 0;color:var(--muted)}a{color:#155738}dialog{color-scheme:light;background:#f6fce9;max-width:470px;padding:22px;border:1px solid var(--line);border-radius:15px;color:var(--ink)}dialog::backdrop{background:#092f216b}footer{font-size:14px}@media(max-width:750px){.grid{grid-template-columns:1fr}aside .card{position:static}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}nav button{margin:0}.card{padding:14px}}
+.elim5{margin:16px 0;border:1px solid #9ab955;background:linear-gradient(135deg,#effbd3,#f8fdea);border-radius:12px}
+.elim5 summary{cursor:pointer;padding:12px 15px;font-weight:700;color:#153b25}
+.elim5-body{padding:0 15px 14px}.elim5-body p{margin-bottom:10px}
+#complete h2,#complete p{color:#153b25}
+</style></head>
+<body>
+<header><small>Operations Tour</small><h1>Run The SAP S/4HANA Month-End Close</h1><p>FI01 Autonomous Financial Close · 14 Steps Across 16 Finance Areas · From Operational Postings To Locked Periods</p></header>
+<progress class="progress" id="progress" value="1" max="1" aria-label="Tour reading position"></progress>
+<main class="grid"><aside><section class="card"><h2>Close Phases</h2><nav id="chapters" aria-label="Tour phases"></nav></section></aside>
+<div>
+<section class="card" aria-labelledby="title">
+<p class="meta" id="position"></p><h2 id="title" tabindex="-1"></h2><p id="scope"></p><p class="meta" id="system"></p>
+<div class="workbench"><h3>Illustrative Close Workbench · T-Codes And Fiori Apps</h3><div class="rows" id="fields"></div></div>
+<h3>Close Activities</h3><ol id="actions"></ol>
+<p class="control"><strong>Close evidence</strong><br><span id="evidence"></span></p>
+<details class="elim5" id="elim5">
+<summary>ELIM5 · Explain Like I Am 5</summary>
+<div class="elim5-body"><h3 id="storyTitle"></h3><p id="story"></p><button type="button" id="readStory" hidden>Read Aloud</button></div>
+</details>
+<p id="source"></p>
+<div class="buttons"><button id="back" type="button">Previous</button><button id="next" class="primary" type="button">Next</button><button id="check" type="button" aria-pressed="false">Mark Evidence Reviewed</button><button id="reset" type="button">Restart</button></div>
+<p class="status" id="reviewed" role="status"></p>
+</section>
+<footer class="card"><p><strong>Tour scope.</strong> This tour follows the recommended month-end sequence for SAP S/4HANA Finance and Controlling in a training client. Transaction codes and Fiori apps vary by release, edition and activated features (for example Material Ledger and costing-based COPA are optional). Confirm what is available in your system before running any close activity. Examples are illustrative. The tour runs locally in your browser.</p><p><a href="../">FI01 Autonomous Financial Close</a></p></footer>
+</div></main>
+<dialog id="complete" aria-labelledby="finish-heading"><h2 id="finish-heading">End Of Operations Tour</h2><p id="finishStatus"></p><div class="buttons"><button id="closeFinish">Review Final Step</button><button id="restartFinish" class="primary">Restart Tour</button></div></dialog>
+<script>
+const sourceNote='Source: SAP S/4HANA month-end closing pocket guide, adapted for SuccessLabs Academy. Confirm T-codes and Fiori apps for your release.';
+const steps = [
+['Prepare','Complete All Operational Postings','Post every MM, SD and FI transaction that belongs to the closing period before anything is accrued or reconciled.','General Ledger · Accounts Payable · Inventory & MM Integration',{'Posting periods':'OB52 / Manage Posting Periods','Unposted documents':'FBV0','Blocked invoices':'MRBR','Goods movements':'MIGO · MB03'},
+ ['Confirm the closing period is open for the right users in OB52 or the Manage Posting Periods app.','Review parked and unposted documents in FBV0, then post or delete each one.','Release or clear blocked invoices in MRBR so supplier liabilities are complete.','Check goods receipts and issues in MIGO and MB03 so MM and SD activity has reached FI.'],
+ 'No parked documents or blocked invoices remain, or each leftover item has an owner and an agreed treatment.'],
+['Prepare','Review And Post Accruals And Prepayments','Put expenses and income into the period they belong to.','General Ledger · FBD1 · F.14 · FBS1 · F.81',{'Recurring entries':'FBD1 · F.14','Accrual postings':'FBS1 · F.81 or Accrual Engine','Reclassification entries':'FAGL_FCV · FAGLF101','Journal review':'FB03 · FBL3N / Manage Journal Entries'},
+ ['Run recurring journal entries with FBD1 and F.14.','Post accruals and prepayments with FBS1, F.81 or the Accrual Engine, with a reversal date where it applies.','Post reclassification entries and review the journals with FB03 and FBL3N.'],
+ 'A list of accrual, prepayment and reclassification documents with approver and reversal date.'],
+['Reconcile','Perform Bank Reconciliation','Match bank statements to the ledger so cash is right before other reconciliations lean on it.','Banking & Cash Management · FF_5 · FEBAN · FEBA',{'Import bank statement':'FF_5','Process electronic statement':'FEBAN','Bank reconciliation':'FF67 / Bank Statement Apps','Clear bank open items':'FEBA','Cash position':'Cash Management Apps','House bank balances':'Bank Account Balance Apps'},
+ ['Import the statement with FF_5 and process the electronic statement in FEBAN.','Reconcile in FF67 or the Bank Statement apps and clear bank open items in FEBA.','Review the cash position and the house bank balances.'],
+ 'The bank G/L balance agrees to the statement, and any difference is explained.'],
+['Reconcile','Reconcile AP, AR And GR/IR','Make the subledgers agree to their control accounts and clear what has been received but not invoiced.','Accounts Payable · Accounts Receivable · GR/IR',{'Vendor open items':'FBL1N','GR/IR reconciliation':'F.19 · GR/IR Monitor','Payment run':'F110','Vendor aging':'S_ALR_87012082','Customer open items':'FBL5N','Customer aging':'S_ALR_87012178','Clearing':'F-44 · F-28 · F-32','Dunning and interest':'F150 · FINT','Credit exposure':'UKM* Apps'},
+ ['Review vendor open items and aging, check for duplicate invoices, and run or review the payment proposal in F110.','Clear vendor and customer items manually with F-44, F-28 or F-32 where needed.','Review customer open items and aging, run dunning in F150 and interest in FINT, and check credit exposure.','Reconcile GR/IR in F.19 or the GR/IR Monitor, and confirm vendor and customer balances.'],
+ 'Vendor and customer totals tie to their control accounts, and GR/IR is cleared or explained.'],
+['Reconcile','Complete Asset Accounting And Post Depreciation','Finish asset activity first, then post depreciation for the period.','Asset Accounting · AW01N · AFAB · AR01',{'Capitalization review':'AW01N','Acquisitions · Retirements':'F-90 · F-92','Transfers · Settlement':'ABUMN · AIAB / AIBU','Depreciation simulation':'AFAR','Depreciation posting':'AFAB','Asset reconciliation':'AR01','Asset history sheet':'S_ALR_87011990'},
+ ['Review capitalization in AW01N and check acquisitions (F-90) and retirements (F-92).','Process transfers with ABUMN and settle assets under construction with AIAB / AIBU.','Simulate depreciation with AFAR, then post it with AFAB.','Run asset reconciliation in AR01 and check the asset history sheet.'],
+ 'AR01 shows no difference between Asset Accounting and the G/L, and depreciation is posted.'],
+['Reconcile','Execute Foreign Currency Valuation','Revalue open foreign-currency balances at the closing-date rates.','General Ledger · F.05 · Advanced FC Valuation · F-03',{'Foreign currency valuation':'F.05 / Advanced FC Valuation','Clear open G/L items':'F-03','Balance review':'Financial Statement Apps'},
+ ['Check that exchange rates for the closing date are maintained.','Run valuation in simulation, review, then post.','Clear open G/L items with F-03 and review the balance sheet and P&L effect.'],
+ 'A valuation run log, the posted valuation documents, and a short note on the rate used.'],
+['Allocate','Run Cost Center Allocations','Move shared costs to the cost centers and objects that consume them.','Cost Center Accounting · KSB1 · KB21N · KSV5 · KSU5',{'Actual postings review':'KSB1','Activity allocation':'KB21N','Distribution':'KSV5','Assessment':'KSU5','Statistical key figures':'KB31N','Variance review':'Cost Center Reports'},
+ ['Review actual cost center postings in KSB1.','Enter activity and statistical key figures with KB21N and KB31N.','Run distribution (KSV5) and assessment (KSU5) in the agreed sequence.','Review cost center variances in the cost center reports.'],
+ 'Sender cost centers are cleared to zero, or each balance left behind is explained.'],
+['Allocate','Calculate WIP And Production Variances','Value work in process and capture the difference between planned and actual production cost.','Product Costing · Project Systems · KKAO · KKS1',{'WIP calculation':'KKAO','Variance calculation':'KKS1','Project WIP':'KKA2','Actual cost rollup':'CKMLCP','Cost estimate review':'CK13N'},
+ ['Calculate work in process with KKAO, and for projects with KKA2.','Calculate production variances with KKS1.','Review the cost estimates in CK13N and the actual cost rollup.'],
+ 'WIP and variance documents exist for every open order and project in scope.'],
+['Allocate','Settle Internal Orders And Production Orders','Pass order and project costs to their receivers, then close what is finished.','Internal Orders · Production · Project Systems · K088 · KO88 · CJ88',{'Actual cost review':'KOB1','Settlement rule check':'K002','Internal order settlement':'K088','Production order settlement':'KO88','Project settlement':'CJ88 · CJI3','Order variance reports':'S_ALR Reports'},
+ ['Review actual costs on orders in KOB1 and check that every order has a valid settlement rule.','Settle internal orders with K088 and production orders with KO88.','Settle projects with CJ88 and review WBS actual costs in CJI3.','Close completed orders.'],
+ 'Settled orders show a zero balance, and the settlement documents agree to the receivers.'],
+['Allocate','Execute Material Ledger Closing','If the Material Ledger is active, close the period so actual prices reach inventory and cost of goods sold.','Material Ledger · CKMLCP · MB5L',{'Closing run':'CKMLCP','Determine sequence':'Determine Sequence','Price determination':'Single-Level · Multi-Level','Consumption revaluation':'Revaluation of Consumption','Post-closing entries':'Post Closing Entries','Stock valuation review':'MB5B · MB5L · MI20'},
+ ['Run CKMLCP: determine sequence, price determination, revaluation of consumption, then post closing entries.','Review stock valuation with MB5L and inventory reconciliation with MB5B.','Review physical inventory differences from MI20.'],
+ 'CKMLCP shows every step green, and the stock value agrees to the inventory accounts.'],
+['Analyze','Review Margin Analysis And COPA','Check that revenue, cost of goods sold and contribution margin make sense by segment.','Margin Analysis · Costing-Based COPA (optional)',{'Account-based review':'Margin Analysis Apps · Universal Journal Reports','Profitability reports':'Fiori Analytics · COPA Reports','Costing-based assessment':'KEU5','Top-down distribution':'KE28','Realignment':'KE4SFI / KE4ST','Profitability reports (classic)':'KE30','Value flow validation':'KE24'},
+ ['Compare revenue against cost of goods sold and review contribution margin and characteristics.','If costing-based COPA is in use, run assessment (KEU5), top-down distribution (KE28) and realignment as agreed.','Validate the value flow in KE24 and review reports in KE30.'],
+ 'Margin by segment is reviewed, and unusual movements have a recorded explanation.'],
+['Analyze','Perform Profit Center Reconciliation','Check that profit center results agree to the ledger and to group reporting.','Profit Center Accounting · KE5Z',{'Line items':'KE5Z','Profitability review':'Fiori Analytical Apps','Standard reports':'Standard Reports','Group view':'Group Reporting'},
+ ['Review profit center line items in KE5Z.','Verify profit center balances against the ledger.','Review eliminations in the group view.'],
+ 'Profit center balances agree to the G/L, with every difference listed and owned.'],
+['Close','Validate Trial Balance And Financial Statements','Confirm the numbers are complete and consistent before anyone locks the period.','Financial Closing · Tax & Compliance · FAGLL03 · F.01',{'Trial balance':'Trial Balance App','Document splitting validation':'FAGLL03','Financial statements':'F.01 · Financial Statement Apps','Intercompany reconciliation':'ICR Tools','GST / VAT review':'Country-Specific Reports','Tax reconciliation':'FBL3N','Withholding tax review':'S_P99_41000134','Statutory reports':'Fiori Compliance Apps'},
+ ['Verify the trial balance and review the balance sheet and P&L.','Check document splitting in FAGLL03 and reconcile intercompany balances with the ICR tools.','Review GST or VAT, tax reconciliation and withholding tax, and run the statutory reports.','Generate the financial statements with F.01.'],
+ 'The trial balance balances, and the statements, tax review and intercompany reconciliation are signed off.'],
+['Close','Lock Posting Periods And Complete Month-End Reporting','Close the period so nothing can post into it, and publish the results.','Financial Closing · FCLOCO · OB52 / Manage Posting Periods',{'Closing cockpit':'FCLOCO','Lock previous posting period':'OB52 / Manage Posting Periods','Financial statements':'F.01','Financial reports':'Financial Reports'},
+ ['Execute and check off every task in the closing cockpit (FCLOCO).','Lock the posting period in OB52 or the Manage Posting Periods app.','Issue the month-end financial reports.'],
+ 'The closing cockpit is complete, the period is locked, and the report pack is issued.']
+];
+const stories=[
+ ['Finish Every Sale Before Counting','At Maya’s school fair, every stall hands in its sales slips before the fair ends. Maya checks that no slip is still in a pocket. In SAP, every posting for the month must be made before the close starts.'],
+ ['Count Tomorrow’s Cost Today','Maya paid for next month’s face paint today. She writes down only this month’s share and saves the rest for later. Accruals and prepayments do exactly that.'],
+ ['Match The Piggy Bank','Maya counts the cash box and compares it with the bank slip. If the numbers differ, she finds out why. That is bank reconciliation.'],
+ ['Check Every Notebook Against The Big Book','Maya keeps small notebooks for who owes her and whom she owes. She checks that they add up to the big book. In SAP, AP, AR and GR/IR must agree with the ledger.'],
+ ['Wear And Tear On The Toys','The fair’s toys get a little older every month. Maya writes down how much value each toy lost. That is depreciation for assets.'],
+ ['Change The Foreign Coins','A visitor paid with coins from another country. Maya checks today’s exchange rate and updates what those coins are worth. That is foreign currency valuation.'],
+ ['Share The Fair’s Bills','The tent costs money for everyone. Maya splits it among the stalls that used it. Cost center allocations do the same thing.'],
+ ['Half-Baked Cookies Still Count','Some cookies are still in the oven at closing time. Maya counts them as work in progress and notes any that cost more than planned.'],
+ ['Hand The Receipts To The Right Stall','When a job is done, Maya passes its costs to the stall that wanted it, then puts the job away. That is settlement.'],
+ ['Use The Real Price Of Ingredients','Flour cost more than expected this month. Maya updates the real price before saying how much each cookie cost. The Material Ledger does that.'],
+ ['Which Stall Earned The Most?','Maya compares what each stall sold with what it cost to make. The stalls that earn the most are easy to see. That is margin analysis.'],
+ ['Does Every Team’s Score Add Up?','Each team has its own score sheet, and the school has one total. Maya checks that the teams’ scores add up to the total. That is profit center reconciliation.'],
+ ['Read The Whole Page Before You Sign','Maya reads the final fair report from top to bottom. She checks that the numbers balance and the taxes are right. Then she signs it.'],
+ ['Lock The Money Box','When everything is checked, Maya locks the money box and tells the school how the fair went. SAP locks the posting period and the close is done.']
+];
+const el=id=>document.getElementById(id);
+const progress=el('progress'), complete=el('complete');
+let index=0;
+let narration=null;
+const canSpeak='speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const readButton=el('readStory');
+readButton.hidden=!canSpeak;
+function stopStory(){
+ if(!narration)return;
+ narration=null;
+ window.speechSynthesis.cancel();
+ readButton.textContent='Read Aloud';
+}
+readButton.onclick=()=>{
+ if(!canSpeak)return;
+ if(narration){stopStory();return;}
+ const utterance=new SpeechSynthesisUtterance(el('story').textContent);
+ utterance.lang='en-IN';
+ narration=utterance;
+ utterance.onend=utterance.onerror=()=>{
+  if(narration===utterance){narration=null;readButton.textContent='Read Aloud';}
+ };
+ readButton.textContent='Stop Reading';
+ window.speechSynthesis.speak(utterance);
+};
+el('elim5').addEventListener('toggle',()=>{if(!el('elim5').open)stopStory();});
+window.addEventListener('pagehide',stopStory);
+const seen=new Set();
+const groups=[...new Set(steps.map(s=>s[0]))];
+const jumps=groups.map(name=>{
+ const first=steps.findIndex(s=>s[0]===name);
+ const button=document.createElement('button');
+ button.type='button';button.textContent=name;
+ button.addEventListener('click',()=>{index=first;render(true);});
+ el('chapters').append(button);return button;
+});
+function row(name,value){
+ const item=document.createElement('div');item.className='row';
+ const term=document.createElement('strong');term.textContent=name;
+ const desc=document.createElement('span');desc.textContent=value;
+ item.append(term,desc);return item;
+}
+function render(focus=false){
+ const [chapter,title,scope,system,fields,actions,evidence]=steps[index];
+ if(el('story').textContent!==stories[index][1])stopStory();
+ [el('storyTitle').textContent,el('story').textContent]=stories[index];
+ el('position').textContent=chapter+' · Step '+(index+1)+' of '+steps.length;
+ el('title').textContent=title;
+ el('scope').textContent=scope;
+ el('system').textContent=system;
+ progress.max=steps.length;progress.value=index+1;
+ el('fields').replaceChildren(...Object.entries(fields).map(([k,v])=>row(k,v)));
+ el('actions').replaceChildren(...actions.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
+ el('evidence').textContent=evidence;
+ el('source').textContent=sourceNote;
+ jumps.forEach((button,i)=>{if(groups[i]===chapter)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');});
+ el('back').disabled=index===0;
+ el('next').textContent=index===steps.length-1?'Finish Tour':'Next';
+ el('check').setAttribute('aria-pressed',String(seen.has(index)));
+ el('check').textContent=seen.has(index)?'Evidence Reviewed ✓':'Mark Evidence Reviewed';
+ el('reviewed').textContent=seen.size+' of '+steps.length+' evidence checks marked reviewed';
+ if(focus)el('title').focus();
+}
+function reset(){if(complete.open)complete.close();index=0;seen.clear();render(true);}
+el('back').onclick=()=>{if(index>0){index--;render(true);}};
+el('next').onclick=()=>{if(index<steps.length-1){index++;render(true);}else{stopStory();el('finishStatus').textContent=seen.size+' of '+steps.length+' evidence checks marked reviewed. Repeat the tour on your own close calendar, and keep the evidence for each step.';complete.showModal();}};
+el('check').onclick=()=>{if(seen.has(index))seen.delete(index);else seen.add(index);render();};
+el('reset').onclick=el('restartFinish').onclick=reset;
+el('closeFinish').onclick=()=>complete.close();
+complete.addEventListener('close',()=>el('next').focus());
+render();
+</script>
+</body></html>
