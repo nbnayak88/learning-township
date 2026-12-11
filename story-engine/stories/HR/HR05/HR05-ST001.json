@@ -1,0 +1,135 @@
+{
+  "id": "HR05-ST001",
+  "stream": "HR05",
+  "category": "Pay gap",
+  "region": "US",
+  "title": "Same Badge, Same Shift — Why Is Her Paycheck Smaller?",
+  "technicalTitle": "Job-content comparability and compensation exception governance",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "publisher": "EEOC",
+      "url": "https://www.eeoc.gov/laws/guidance/equal-pay-act-1963-and-lilly-ledbetter-fair-pay-act-2009",
+      "date": "1963 (statute); guidance publication date not verified",
+      "accessed": "2026-12-11",
+      "jurisdiction": "US federal",
+      "verifiedFacts": [
+        "The Equal Pay Act addresses sex-based wage differences for substantially equal jobs in the same establishment.",
+        "Actual duties, not titles, determine job comparability.",
+        "Employers cannot reduce wages to equalize pay."
+      ],
+      "limitations": "Agency guidance; no finding about the fictional enterprise. Statutory defenses and applicable state law require legal review."
+    },
+    {
+      "publisher": "EEOC",
+      "url": "https://www.eeoc.gov/laws/guidance/q-compliance-manual-section-compensation-discrimination",
+      "date": "2000 (year indicated by source metadata)",
+      "accessed": "2026-12-11",
+      "jurisdiction": "US federal",
+      "verifiedFacts": [
+        "A bona fide merit, seniority or production incentive system, or another factor other than sex, may justify a differential."
+      ],
+      "limitations": "A documented reason is not automatically a valid defense; facts and consistent application matter."
+    }
+  ],
+  "fictionalEnterprise": "OmniVerse Energy Ltd.",
+  "sector": "Energy",
+  "fictional": true,
+  "hook": "Two control-room operators at one fictional energy facility discover a $6 hourly difference despite apparently identical duties. The compensation cycle closes Friday.",
+  "dialogue": [
+    {
+      "persona": "Operator",
+      "line": "We cover the same console. What explains the six dollars?"
+    },
+    {
+      "persona": "Rewards lead",
+      "line": "The job codes match, but I need actual duties and the historical pay decisions."
+    },
+    {
+      "persona": "HR architect",
+      "line": "We will preserve the evidence, protect the complaint and route the unexplained difference for independent review."
+    }
+  ],
+  "ELIM5": "Two people doing nearly the same job should not get different pay just because one is a woman. Check the real work and the reasons before deciding.",
+  "centralDecision": "Escalate unexplained differences for legal and rewards review without lowering anyone's pay or assuming a violation from a raw gap.",
+  "whatWhyHow": {
+    "what": "Compare compensation for substantially equal work.",
+    "why": "Identify potentially unjustified differences and protect trust.",
+    "how": "Join effective-dated job duties, establishment, pay components and documented pay decisions; review exceptions with counsel."
+  },
+  "architecture": {
+    "Business": "Rewards owns pay policy; legal assesses defenses; employees have a protected complaint channel.",
+    "Process": "Capture complaint, preserve records, compare duties, assess explanations, approve remedy, monitor retaliation risk.",
+    "Data": "Effective-dated job duties, establishment, pay components, shift, merit and seniority evidence; restricted demographic attributes.",
+    "Application": "Compensation planning and HR master data feed a restricted review workspace.",
+    "Integration": "Reconcile payroll actuals to compensation decisions by employment ID and effective date.",
+    "Technology": "Versioned comparison rules; reproducible snapshots and exception reports.",
+    "Security": "Separate demographic access from manager access; least privilege and audit trails.",
+    "Governance": "Independent legal review, documented reasons, no wage reduction as equalization, retention policy."
+  },
+  "asIs": "Job titles drive comparisons; discretionary pay exceptions lack traceable reasons.",
+  "toBe": "Actual job content and total compensation drive review; approved reasons and remedies are auditable.",
+  "sapFeaturedSolution": {
+    "name": "SAP SuccessFactors Compensation with Employee Central",
+    "limitation": "Proposed fit; tenant configuration and analytics capabilities not verified."
+  },
+  "alternatives": [
+    {
+      "name": "Workday Compensation",
+      "status": "Unranked evaluation candidate; feature validation pending"
+    },
+    {
+      "name": "Oracle Fusion Cloud HCM Compensation",
+      "status": "Unranked evaluation candidate; feature validation pending"
+    },
+    {
+      "name": "UKG Pro",
+      "status": "Unranked evaluation candidate; feature validation pending"
+    },
+    {
+      "name": "Dayforce",
+      "status": "Unranked evaluation candidate; feature validation pending"
+    },
+    {
+      "name": "beqom",
+      "status": "Unranked evaluation candidate; feature validation pending"
+    }
+  ],
+  "tours": {
+    "discovery": "Map pay decision lineage from job evaluation to payroll.",
+    "build": "Design restricted comparator dataset and exception workflow.",
+    "run": "Replay unexplained gap and documented shift premium; verify review outcomes.",
+    "referenceStatus": "Proposed exercises; no published tour verified."
+  },
+  "experiment": {
+    "input": "Synthetic same-establishment operators A and B earn $30 and $36 per hour; C earns $36 with a documented night premium. A and B have comparable duties and shifts.",
+    "expected": "Flag A/B for review; assess C's premium evidence separately; no automatic finding or wage reduction.",
+    "negativeTests": [
+      "Different actual duties despite same title",
+      "Missing pay history",
+      "Unauthorized manager access",
+      "Unverified merit explanation"
+    ]
+  },
+  "challenge": "Build a comparator matrix and defend the evidence required for each exception.",
+  "reflection": "How can a pay-equity control protect employees without turning a statistical signal into a legal verdict?",
+  "credentialEvidence": [
+    "Synthetic comparator matrix",
+    "Pay lineage diagram",
+    "Exception review record",
+    "Four negative test results"
+  ],
+  "cta": "Investigate the six-dollar mystery and defend your rewards architecture.",
+  "cqi": {
+    "curiosity": 22,
+    "businessRelevance": 19,
+    "evidenceIntegrity": 18,
+    "humanConnection": 13,
+    "architecturalPotential": 9,
+    "clarityOriginality": 8,
+    "total": 89,
+    "assessment": "Editorial self-assessment only"
+  }
+}
