@@ -2,7 +2,7 @@
 <title>SuccessLabs Capability Wheel · Seven Days, Seven Domains | SuccessLabs Academy</title>
 <meta name="description" content="One wheel, seven enterprise domains, one for each day of the week. The wheel turns to today's academy: Workforce Monday, Revenue Tuesday, Finance Wednesday, Procurement Thursday, Supply Chain Friday, Transformation Saturday and Source Sunday.">
 <meta property="og:title" content="SuccessLabs Capability Wheel · Seven Days, Seven Domains">
-<meta property="og:description" content="Every day the wheel turns to a new enterprise domain. 84 streams, 11 industry sectors.">
+<meta property="og:description" content="Today's enterprise domain is highlighted; all seven are open any day. 84 streams, 11 industry sectors.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Noto+Sans+Devanagari:wght@600&display=swap" rel="stylesheet">
 <style>
@@ -57,19 +57,19 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 <div class="stage">
  <section class="intro">
   <h1>Seven Days. <em>Seven Domains.</em> One Enterprise.</h1>
-  <p class="lead">The SuccessLabs Capability Wheel turns every day to a new enterprise domain: 7 academies, 84 capability streams and 11 industry sectors, each built as real case studies you can practise on. Come back tomorrow and the wheel will have moved on. Spin it any time to visit another day.</p>
+  <p class="lead">The SuccessLabs Capability Wheel turns every day to a new enterprise domain: 7 academies, 84 capability streams and 11 industry sectors, each built as real case studies you can practise on. Today's theme is highlighted for where you are, and every domain is open to you any day: spin the wheel or pick a card.</p>
   <article class="today" id="today" aria-live="polite">
    <div class="day" id="t-day">Today</div>
    <h2 id="t-name">Loading…</h2>
    <span class="rhythm" id="t-rhythm"></span>
    <p id="t-desc"></p>
-   <div class="act"><a class="cta" id="t-go" href="#">Enter today's academy →</a><button class="ghost" id="t-stay" type="button">Stay on the wheel</button><span class="count" id="t-count"></span></div>
+   <div class="act"><a class="cta" id="t-go" href="#">Enter today's academy →</a><span class="count" id="t-tz"></span></div>
   </article>
  </section>
  <div class="wheelbox"><div class="pointer" aria-hidden="true"></div><div class="hubdot" aria-hidden="true"><img src="{{LOGO}}" alt=""></div><svg class="wheel" id="wheel" viewBox="-210 -210 420 420" role="group" aria-label="Capability wheel: one academy for each day of the week"></svg></div>
  <ul class="week" id="week" aria-label="The week at a glance"></ul>
 </div>
-<footer><p class="sla-verse"><b></b><span></span></p><p class="credit">SuccessLabs Academy · Architecting for a Better World. Case companies are fictional and built for learning. The wheel follows the day on your own device.</p></footer>
+<footer><p class="sla-verse"><b></b><span></span></p><p class="credit">SuccessLabs Academy · Architecting for a Better World. Case companies are learning enterprises built for practice. Today's theme follows the date and time zone of your device.</p></footer>
 <script>
 (function(){
 var D=[
@@ -101,7 +101,8 @@ var wk=document.getElementById('week');
 D.forEach(function(o,i){var li=document.createElement('li');li.innerHTML='<a href="'+o.u+'" style="--c:'+o.c+'"><small>'+o.r+'</small><b>'+o.n+'</b><span>'+o.t+'</span></a>';wk.appendChild(li)});
 // JS getDay: 0=Sunday. Our list starts Monday.
 var today=(new Date().getDay()+6)%7, cur=today, rot=0, timer=null, left=0;
-var qs=new URLSearchParams(location.search),stay=qs.has('stay')||sessionStorage.getItem('slaWheelStay')==='1';
+var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+document.getElementById('t-tz').textContent='Your day: '+new Date().toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'})+(tz?' · '+tz.replace(/_/g,' '):'');
 function setRot(deg,anim){svg.classList.toggle('drag',!anim);svg.style.transform='rotate('+deg+'deg)'}
 function pick(i,user){
  cur=i;var target=-(i*A+A/2);var diff=((target-rot)%360+540)%360-180;rot+=diff+(user?0:0);setRot(rot,true);
@@ -115,8 +116,7 @@ function pick(i,user){
  wk.querySelectorAll('a').forEach(function(a,k){a.classList.toggle('on',k===i)});
  if(user)cancel();
 }
-function cancel(){if(timer){clearInterval(timer);timer=null}document.getElementById('t-count').textContent='';document.getElementById('t-stay').hidden=true}
-document.getElementById('t-stay').addEventListener('click',function(){try{sessionStorage.setItem('slaWheelStay','1')}catch(e){}cancel()});
+function cancel(){}
 // free spin by dragging
 var moved=false,drag=null;
 function ang(e){var b=svg.getBoundingClientRect(),x=e.clientX-(b.left+b.width/2),y=e.clientY-(b.top+b.height/2);return Math.atan2(y,x)*180/Math.PI}
@@ -126,9 +126,6 @@ window.addEventListener('pointerup',function(){if(!drag)return;drag=null;if(move
 // start: spin in to today, then offer auto-open
 rot=0;setRot(rot,false);
 requestAnimationFrame(function(){requestAnimationFrame(function(){var t=-(today*A+A/2)-720;rot=t;setRot(rot,true);pick(today,false);rot=t;setRot(rot,true);
- if(stay){cancel();return}
- left=8;var c=document.getElementById('t-count');c.textContent='Opening in '+left+' s';
- timer=setInterval(function(){left--;if(left<=0){clearInterval(timer);location.href=D[today].u}else c.textContent='Opening in '+left+' s'},1000);
 })});
 })();
 </script>
