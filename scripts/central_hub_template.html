@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SuccessLabs Capability Wheel · Seven Days, Seven Domains | SuccessLabs Academy</title>
+<meta name="description" content="One wheel, seven enterprise domains, one for each day of the week. The wheel turns to today's academy: Workforce Monday, Revenue Tuesday, Finance Wednesday, Procurement Thursday, Supply Chain Friday, Transformation Saturday and Source Sunday.">
+<meta property="og:title" content="SuccessLabs Capability Wheel · Seven Days, Seven Domains">
+<meta property="og:description" content="Every day the wheel turns to a new enterprise domain. 84 streams, 11 industry sectors.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Noto+Sans+Devanagari:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#0B0B0B;overflow-x:clip}
+body{overflow-x:hidden;font-family:'Comfortaa',system-ui,Segoe UI,Arial,sans-serif;color:#10240a;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#3f7d1a linear-gradient(160deg,#0B0B0B 0%,#17300a 22%,#3f7d1a 55%,#78B62E 80%,#C6EE74 100%)}
+a{color:inherit}
+:focus-visible{outline:3px solid #C6EE74;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(14px,3vw,40px)}
+.brand{display:flex;align-items:center;gap:10px;font-size:12px;color:#d9f5a8;text-decoration:none}.brand b{font-size:1.3em;color:#fff}
+.brand img{width:40px;height:40px;border-radius:10px;background:#000;object-fit:contain}
+.motto{background:#C6EE74;color:#0B0B0B;font-weight:700;border-radius:99px;padding:6px 16px;font-size:clamp(11px,1.2vw,15px)}
+.stage>*{min-width:0}.stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,40px);align-items:center;padding:8px clamp(14px,3vw,40px) 18px}
+.intro h1{color:#fff;font-size:clamp(26px,3.6vw,52px);line-height:1.12}
+.intro h1 em{font-style:normal;color:#C6EE74}
+.intro .lead{color:#f1fbdc;font-size:clamp(13px,1.15vw,16px);line-height:1.6;margin:12px 0 18px;max-width:36em}
+.today{background:#fff;border-radius:18px;padding:clamp(14px,1.8vw,22px);border-left:8px solid var(--c,#78B62E);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.today .day{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#2E5A12}
+.today h2{font-size:clamp(20px,2.2vw,30px);line-height:1.2;margin:6px 0 4px}
+.today .rhythm{display:inline-block;background:#e4f4c6;color:#2E5A12;border-radius:99px;padding:3px 12px;font-size:12px;font-weight:700}
+.today p{font-size:14px;line-height:1.55;color:#33452a;margin:10px 0 14px}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.cta{background:#92D337;color:#0B0B0B;font-weight:700;text-decoration:none;border-radius:12px;padding:11px 22px;font-size:15px;box-shadow:0 6px 16px rgba(63,125,26,.3);border:0;cursor:pointer;font-family:inherit}
+.cta:hover{background:#a6e54d}
+.ghost{background:none;border:1px solid #96cb7d;color:#2E5A12;border-radius:12px;padding:9px 14px;font:700 13px 'Comfortaa',sans-serif;cursor:pointer}
+.count{font-size:12px;color:#4f7a35}
+.wheelbox{position:relative;width:min(100%,560px,72vh);aspect-ratio:1;justify-self:center}
+.pointer{position:absolute;left:50%;top:-6px;transform:translateX(-50%);width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:28px solid #fff;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4));z-index:2}
+svg.wheel{width:100%;height:100%;transition:transform 1.6s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 14px 28px rgba(0,0,0,.35));cursor:grab;touch-action:none}
+svg.wheel.drag{transition:none;cursor:grabbing}
+.seg path{stroke:#0B0B0B;stroke-width:2;cursor:pointer;transition:filter .2s}
+.seg{outline:none}.seg:hover path{filter:brightness(1.1)}.seg:focus-visible path{stroke:#fff;stroke-width:5}
+.seg text{font-family:'Comfortaa',sans-serif;pointer-events:none;font-weight:700}
+.seg.on path{stroke:#fff;stroke-width:5}
+.hubdot{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#0B0B0B;border:4px solid #C6EE74;display:grid;place-items:center;z-index:2;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.4)}.hubdot img{width:78%;height:78%;object-fit:contain;border-radius:50%}
+.hubt{fill:#C6EE74;font-family:'Comfortaa',sans-serif;font-weight:700}
+.week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;list-style:none}
+.week a{display:flex;flex-direction:column;gap:3px;height:100%;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.92);text-decoration:none;color:#10240a;border-top:5px solid var(--c);transition:transform .15s}
+.week a:hover{transform:translateY(-2px);background:#fff}
+.week a.on{background:#fff;box-shadow:0 0 0 3px #C6EE74,0 8px 18px rgba(0,0,0,.25)}
+.week small{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#2E5A12;font-weight:700}
+.week b{font-size:13.5px;line-height:1.25}
+.week span{font-size:11.5px;color:#3d4a35;line-height:1.35}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:10px clamp(14px,3vw,40px);background:linear-gradient(90deg,#0B0B0B,#17300a 55%,#2E5A12);color:#f1fbdc;border-top:1px solid rgba(198,238,116,.25)}
+.sla-verse{font-size:13px;line-height:1.45;flex:1 1 320px}.sla-verse b{display:block;font-family:'Noto Sans Devanagari',Comfortaa,sans-serif;font-size:16px;color:#d9f5a8}
+.credit{font-size:10.5px;color:#d3e8b8;text-align:right;max-width:34em;line-height:1.5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:860px){.stage{grid-template-columns:1fr}.wheelbox{width:min(92vw,420px)}.week{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{order:0}.credit{text-align:left}}
+@media(prefers-reduced-motion:reduce){svg.wheel{transition:none}}
+</style></head><body>
+<header class="top"><a class="brand" href="./"><img src="{{LOGO}}" alt="SuccessLabs Academy logo"><span><b>SuccessLabs Academy</b><br>Capability Wheel</span></a><span class="motto">Skilled In India. Skilled For The World.</span></header>
+<div class="stage">
+ <section class="intro">
+  <h1>Seven Days. <em>Seven Domains.</em> One Enterprise.</h1>
+  <p class="lead">The SuccessLabs Capability Wheel turns every day to a new enterprise domain: 7 academies, 84 capability streams and 11 industry sectors, each built as real case studies you can practise on. Come back tomorrow and the wheel will have moved on. Spin it any time to visit another day.</p>
+  <article class="today" id="today" aria-live="polite">
+   <div class="day" id="t-day">Today</div>
+   <h2 id="t-name">Loading…</h2>
+   <span class="rhythm" id="t-rhythm"></span>
+   <p id="t-desc"></p>
+   <div class="act"><a class="cta" id="t-go" href="#">Enter today's academy →</a><button class="ghost" id="t-stay" type="button">Stay on the wheel</button><span class="count" id="t-count"></span></div>
+  </article>
+ </section>
+ <div class="wheelbox"><div class="pointer" aria-hidden="true"></div><div class="hubdot" aria-hidden="true"><img src="{{LOGO}}" alt=""></div><svg class="wheel" id="wheel" viewBox="-210 -210 420 420" role="group" aria-label="Capability wheel: one academy for each day of the week"></svg></div>
+ <ul class="week" id="week" aria-label="The week at a glance"></ul>
+</div>
+<footer><p class="sla-verse"><b></b><span></span></p><p class="credit">SuccessLabs Academy · Architecting for a Better World. Case companies are fictional and built for learning. The wheel follows the day on your own device.</p></footer>
+<script>
+(function(){
+var D=[
+ {d:"Monday",r:"Workforce Monday",n:"Human Capital Capability Academy",s:"HCM",c:"#C6EE74",t:"Build a workplace people love.",x:"Twelve HR streams, from workforce foundations and talent acquisition to payroll, time, learning and AI-powered HR, practised across 11 industry sectors.",u:"https://nbnayak88.github.io/learning-township/01-HR-Human-Capital-Capability-Academy-Workforce-Monday/"},
+ {d:"Tuesday",r:"Revenue Tuesday",n:"Customer Experience Capability Academy",s:"CX",c:"#A8E05A",t:"Build experiences customers love.",x:"Twelve customer streams across customer data, engagement, sales, commerce, service, experience management and recurring revenue.",u:"https://nbnayak88.github.io/learning-township/02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/"},
+ {d:"Wednesday",r:"Finance Wednesday",n:"Finance Capability Academy",s:"FIN",c:"#92D337",t:"Run finance people trust.",x:"Twelve finance streams, from financial close and payables to treasury, planning, tax and finance intelligence.",u:"https://nbnayak88.github.io/finance-capability-academy/"},
+ {d:"Thursday",r:"Procurement Thursday",n:"Procurement Capability Academy",s:"PROC",c:"#78B62E",t:"Buy better, together.",x:"Twelve procurement streams across sourcing, contracts, supplier management, spend and buying.",u:"https://nbnayak88.github.io/procurement-capability-academy/"},
+ {d:"Friday",r:"Supply Chain Friday",n:"Supply Chain Capability Academy",s:"SCM",c:"#5E9A26",t:"Deliver better, together.",x:"Twelve supply chain streams across planning, manufacturing, warehousing, transport, assets and supply chain intelligence.",u:"https://nbnayak88.github.io/scm-capability-academy/"},
+ {d:"Saturday",r:"Transformation Saturday",n:"Business Transformation Capability Academy",s:"BTM",c:"#3f7d1a",t:"Transform with purpose.",x:"Twelve transformation streams across process, enterprise architecture, clean core, integration, governance, data, AI and sustainability.",u:"https://nbnayak88.github.io/btm-capability-academy/"},
+ {d:"Sunday",r:"Source Sunday",n:"Leadership and Identity Transformation Capability Academy",s:"LIT",c:"#2E5A12",t:"Lead from within.",x:"Twelve leadership programmes on purpose, growth, composure, authenticity, relationships, integrity and a better world.",u:"https://nbnayak88.github.io/leadership-capability-academy/"}
+];
+var N=7,A=360/N,R=200,r0=58,svg=document.getElementById('wheel'),ns='http://www.w3.org/2000/svg';
+function pt(a,rr){a=(a-90)*Math.PI/180;return [rr*Math.cos(a),rr*Math.sin(a)]}
+function dark(i){return i>=5}
+D.forEach(function(o,i){
+ var a0=i*A,a1=a0+A,p0=pt(a0,R),p1=pt(a1,R),q0=pt(a0,r0),q1=pt(a1,r0);
+ var g=document.createElementNS(ns,'g');g.setAttribute('class','seg');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',o.r+': '+o.n);g.dataset.i=i;
+ var p=document.createElementNS(ns,'path');
+ p.setAttribute('d','M'+q0+' L'+p0+' A'+R+' '+R+' 0 0 1 '+p1+' L'+q1+' A'+r0+' '+r0+' 0 0 0 '+q0);p.setAttribute('fill',o.c);g.appendChild(p);
+ var mid=a0+A/2,c=pt(mid,(R+r0)/2+6),fg=dark(i)?'#f1fbdc':'#0B0B0B';
+ var t=document.createElementNS(ns,'text');t.setAttribute('text-anchor','middle');t.setAttribute('transform','translate('+c+') rotate('+mid+')');t.setAttribute('fill',fg);
+ var t1=document.createElementNS(ns,'tspan');t1.setAttribute('x',0);t1.setAttribute('y',-6);t1.setAttribute('font-size','20');t1.textContent=o.s;
+ var t2=document.createElementNS(ns,'tspan');t2.setAttribute('x',0);t2.setAttribute('y',14);t2.setAttribute('font-size','11.5');t2.textContent=o.d;
+ t.appendChild(t1);t.appendChild(t2);g.appendChild(t);svg.appendChild(g);
+ g.addEventListener('click',function(){if(!moved)pick(i,true)});
+ g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i,true)}});
+});
+var wk=document.getElementById('week');
+D.forEach(function(o,i){var li=document.createElement('li');li.innerHTML='<a href="'+o.u+'" style="--c:'+o.c+'"><small>'+o.r+'</small><b>'+o.n+'</b><span>'+o.t+'</span></a>';wk.appendChild(li)});
+// JS getDay: 0=Sunday. Our list starts Monday.
+var today=(new Date().getDay()+6)%7, cur=today, rot=0, timer=null, left=0;
+var qs=new URLSearchParams(location.search),stay=qs.has('stay')||sessionStorage.getItem('slaWheelStay')==='1';
+function setRot(deg,anim){svg.classList.toggle('drag',!anim);svg.style.transform='rotate('+deg+'deg)'}
+function pick(i,user){
+ cur=i;var target=-(i*A+A/2);var diff=((target-rot)%360+540)%360-180;rot+=diff+(user?0:0);setRot(rot,true);
+ var o=D[i];document.getElementById('today').style.setProperty('--c',o.c);
+ document.getElementById('t-day').textContent=(i===today?'Today · ':'')+o.d;
+ document.getElementById('t-name').textContent=o.n;
+ document.getElementById('t-rhythm').textContent=o.r;
+ document.getElementById('t-desc').textContent=o.t+' '+o.x;
+ var go=document.getElementById('t-go');go.href=o.u;go.textContent=(i===today?"Enter today's academy →":'Enter '+o.r+' →');
+ svg.querySelectorAll('.seg').forEach(function(s){s.classList.toggle('on',+s.dataset.i===i)});
+ wk.querySelectorAll('a').forEach(function(a,k){a.classList.toggle('on',k===i)});
+ if(user)cancel();
+}
+function cancel(){if(timer){clearInterval(timer);timer=null}document.getElementById('t-count').textContent='';document.getElementById('t-stay').hidden=true}
+document.getElementById('t-stay').addEventListener('click',function(){try{sessionStorage.setItem('slaWheelStay','1')}catch(e){}cancel()});
+// free spin by dragging
+var moved=false,drag=null;
+function ang(e){var b=svg.getBoundingClientRect(),x=e.clientX-(b.left+b.width/2),y=e.clientY-(b.top+b.height/2);return Math.atan2(y,x)*180/Math.PI}
+svg.addEventListener('pointerdown',function(e){drag={a:ang(e),r:rot};moved=false});
+window.addEventListener('pointermove',function(e){if(!drag)return;var d=ang(e)-drag.a;if(Math.abs(d)>3){moved=true;cancel()}if(moved){rot=drag.r+d;setRot(rot,false)}});
+window.addEventListener('pointerup',function(){if(!drag)return;drag=null;if(moved){var k=Math.round((-rot-A/2)/A);k=((k%N)+N)%N;pick(k,true);setTimeout(function(){moved=false},0)}});
+// start: spin in to today, then offer auto-open
+rot=0;setRot(rot,false);
+requestAnimationFrame(function(){requestAnimationFrame(function(){var t=-(today*A+A/2)-720;rot=t;setRot(rot,true);pick(today,false);rot=t;setRot(rot,true);
+ if(stay){cancel();return}
+ left=8;var c=document.getElementById('t-count');c.textContent='Opening in '+left+' s';
+ timer=setInterval(function(){left--;if(left<=0){clearInterval(timer);location.href=D[today].u}else c.textContent='Opening in '+left+' s'},1000);
+})});
+})();
+</script>
+<script id="sla-verse-js">(function(){var S=[["योगः कर्मसु कौशलम्।","Excellence is skill in action.","Bhagavad Gita 2.50"],["वसुधैव कुटुम्बकम्।","The whole world is one family.","Maha Upanishad 6.71"],["संगच्छध्वं संवदध्वं सं वो मनांसि जानताम्।","Move together, speak together, let your minds be in harmony.","Rigveda 10.191.2"],["आ नो भद्राः क्रतवो यन्तु विश्वतः।","Let good ideas come to us from every side.","Rigveda 1.89.1"],["सत्यमेव जयते।","Truth alone wins.","Mundaka Upanishad 3.1.6"],["न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।","Nothing in this world purifies like knowledge.","Bhagavad Gita 4.38"],["शनैः कन्था शनैः पन्थाः शनैः पर्वतमस्तकम्।","Step by step the road is walked and the summit is reached.","Subhashita"]];var d=Math.floor((Date.now()+19800000)/864e5);var x=S[d%S.length];var p=document.querySelector('.sla-verse');p.querySelector('b').textContent=x[0];p.querySelector('span').textContent=x[1]+' ('+x[2]+')'})();</script>
+</body></html>
