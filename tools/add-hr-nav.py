@@ -33,7 +33,8 @@ def landing_pages():
 
 def block(path, landing):
     rel = lambda t: os.path.relpath(t, os.path.dirname(path)).replace(os.sep, "/")
-    links = f'<a href="{rel(os.path.join(HR, "index.html"))}">← HR Hub</a>'
+    links = '<a href="https://nbnayak88.github.io/learning-township/" class="sla-wheel">◎ Capability Wheel</a>'
+    links += f'<a href="{rel(os.path.join(HR, "index.html"))}">← HR Hub</a>'
     if path != landing:
         links += f'<a href="{rel(landing)}">All sectors</a>'
     return f'{BEGIN}{STYLE}<nav class="sla-hrnav" aria-label="HR navigation">{links}</nav>{END}'
