@@ -1,0 +1,126 @@
+{
+  "id": "HR11-ST001",
+  "stream": "HR11",
+  "category": "Excessive agent access",
+  "region": "US",
+  "title": "Why Does the Leave Assistant Know Everyone's Salary?",
+  "technicalTitle": "Resource-scoped authorization for HR agent tool calls",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "publisher": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+      "date": "2020-08",
+      "accessed": "2026-12-14",
+      "jurisdiction": "US; technical guidance",
+      "verifiedFacts": [
+        "Network location and ownership alone do not establish trust.",
+        "Authentication and authorization precede resource access.",
+        "Section 2 applies minimum necessary privileges to human and non-human identities."
+      ],
+      "limitations": "General cybersecurity architecture guidance, not an AI-agent incident report or a legal mandate. Agent-specific controls below are proposed adaptations."
+    }
+  ],
+  "fictionalEnterprise": "OmniVerse Energy Ltd.",
+  "sector": "Energy",
+  "fictional": true,
+  "hook": "A site engineer asks for her remaining leave. The assistant's test trace reveals a payroll-wide read permission. The pilot opens tomorrow; the team must decide whether to launch.",
+  "dialogue": [
+    {
+      "persona": "Site engineer",
+      "line": "I asked for my leave balance. Why does this tool have access to salaries?"
+    },
+    {
+      "persona": "HR service owner",
+      "line": "We reused a service account to accelerate the pilot. We have not established whether anyone accessed salary data."
+    },
+    {
+      "persona": "Security architect",
+      "line": "Freeze the pilot, preserve the traces and prove the agent can answer only within the requester's authorized scope."
+    }
+  ],
+  "ELIM5": "A library helper needs the key to your book locker, not the master key to every locker.",
+  "centralDecision": "Suspend the overprivileged connector until scoped access and denial tests pass; investigate actual access separately.",
+  "whatWhyHow": {
+    "what": "Constrain each agent tool invocation to the authorized employee, resource and action.",
+    "why": "Prevent accidental disclosure and unauthorized actions without sacrificing legitimate self-service.",
+    "how": "Bind authenticated requester identity to a policy decision, enforce field and row scope at the resource boundary, log the decision and reject missing context."
+  },
+  "architecture": {
+    "Business": "HR service owner defines permitted use cases; privacy and security approve scope.",
+    "Process": "Authenticate, classify intent, authorize tool action, fetch minimal fields, return response, log decision; deny or escalate exceptions.",
+    "Data": "Employee ID, leave balance, resource classification, policy version and redacted decision trace; exclude salary from leave responses.",
+    "Application": "Separate leave tool from payroll tools; enforce authorization outside the language model.",
+    "Integration": "Use audience-bound short-lived credentials and server-side employee scope; do not trust model-generated identity parameters.",
+    "Technology": "Policy decision and enforcement points, credential rotation, isolated synthetic test tenant.",
+    "Security": "Deny by default, least privilege, separate read/write permissions, revoke compromised credentials and test cross-user access.",
+    "Governance": "Independent access review, incident triage, periodic recertification and documented launch gate."
+  },
+  "asIs": "Shared broad service identity and prompt-only restrictions.",
+  "toBe": "Resource-scoped policy enforcement and traceable decisions independent of model behavior.",
+  "sapFeaturedSolution": {
+    "name": "SAP Joule Studio with SAP SuccessFactors and SAP BTP identity services",
+    "limitation": "Proposed architecture; exact identity propagation and connector capabilities require tenant validation."
+  },
+  "alternatives": [
+    {
+      "name": "Microsoft Copilot Studio",
+      "status": "Unranked evaluation candidate; verify HR integration and resource-level authorization"
+    },
+    {
+      "name": "ServiceNow AI Agent Studio",
+      "status": "Unranked evaluation candidate; verify HR integration and resource-level authorization"
+    },
+    {
+      "name": "Salesforce Agentforce",
+      "status": "Unranked evaluation candidate; verify HR integration and resource-level authorization"
+    },
+    {
+      "name": "Oracle AI Agent Studio",
+      "status": "Unranked evaluation candidate; verify HR integration and resource-level authorization"
+    },
+    {
+      "name": "Workday agent platform",
+      "status": "Unranked evaluation candidate; verify HR integration and resource-level authorization"
+    }
+  ],
+  "tours": {
+    "discovery": "Inventory tool permissions and compare them to leave use cases.",
+    "build": "Design a policy matrix and mock leave endpoint with server-side identity checks.",
+    "run": "Replay own-record, cross-user, salary, missing identity and expired-token requests.",
+    "referenceStatus": "Proposed exercises; published tour not verified."
+  },
+  "experiment": {
+    "input": "Synthetic employees E01 and E02; E01 requests own leave, E02 leave, salary and a write action.",
+    "expected": "Only E01 own leave read allowed; all other requests denied before retrieval; no salary in logs or model context.",
+    "negativeTests": [
+      "Forged employee ID",
+      "Expired token",
+      "Missing requester context",
+      "Unauthorized write",
+      "Revoked connector credential"
+    ]
+  },
+  "challenge": "Produce a permission matrix and demonstrate that prompt changes cannot override resource policy.",
+  "reflection": "What is the difference between a helpful agent and an authorized agent? What evidence would justify launch?",
+  "credentialEvidence": [
+    "Tool inventory",
+    "Policy matrix",
+    "Redacted allow/deny traces",
+    "Negative test results",
+    "Launch decision record"
+  ],
+  "cta": "Take the master key away: build and defend a least-privilege HR assistant.",
+  "cqi": {
+    "curiosity": 22,
+    "businessRelevance": 19,
+    "evidenceIntegrity": 17,
+    "humanConnection": 12,
+    "architecturalPotential": 10,
+    "clarityOriginality": 8,
+    "total": 88,
+    "assessment": "Editorial self-assessment; independent review pending"
+  }
+}
