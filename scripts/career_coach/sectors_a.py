@@ -28,7 +28,7 @@ dict(slug="01-energy", gics="10", name="Energy", employer="OmniVerse Energy",
 5|M|T|3|Give answers and lesson timestamps in a text-first form I can use on a low-bandwidth site with a screen reader.
 6|M|T|1|Rehearse radio-clear, short answers in English for safety questions and show where meaning was unclear.
 6|M|T|1|Run a safety-panel mock interview using only incidents and actions I describe as my own.
-4|S|D|2|Turn my first 90 days at an energy site into a learning checklist that my manager can see only if I share it.
+4|S|D|2|Turn my first 90 days at an energy site into a learning checklist that I can discuss with my manager.
 9|C|D|1|Show how long field experience can be packaged as advisory, mentoring or board-support work.
 8|S|T|2|Suggest one low-pressure way to speak up in a toolbox talk and let me rehearse it first."""),
 dict(slug="02-materials", gics="15", name="Materials", employer="OmniForge Materials",
@@ -88,7 +88,7 @@ dict(slug="03-industrials", gics="20", name="Industrials", employer="OmniWorks I
 5|M|T|3|Offer captions, transcript search and keyboard access for every answer that cites a lesson.
 6|M|T|1|Practise a daily stand-up update in English and show one clearer way to say each point.
 6|M|T|1|Give me an operations case with a bottleneck and ask me to justify my first action.
-4|S|D|2|Create a 90-day plan covering safety induction, key processes and first improvement, shared only if I choose.
+4|S|D|2|Create a 90-day plan covering safety induction, key processes and first improvement, with a check-in date for each.
 9|C|D|1|Show how to present field experience as consulting cases without naming former clients.
 8|C|D|1|Suggest a small peer exercise where I explain one fix, with the option to type instead of speak."""),
 dict(slug="04-consumer-discretionary", gics="25", name="Consumer Discretionary", employer="OmniVibe Consumer",
@@ -148,7 +148,7 @@ dict(slug="05-consumer-staples", gics="30", name="Consumer Staples", employer="O
 5|M|T|3|Give large-text, screen-reader-friendly answers with tables read out row by row.
 5|S|T|2|Offer answers in simple English plus my preferred language after I turn it on, flagging translation limits.
 6|M|T|1|Run a sales simulation and score it against criteria shown to me beforehand.
-4|S|D|2|Plan my first 90 days across plant, market and systems, shared only when I choose.
+4|S|D|2|Plan my first 90 days across plant, market and systems, with a check-in date for each.
 9|C|D|1|Turn my career lessons into mentoring topics I can offer.
 8|S|D|1|Suggest a short, scripted-by-me opener for a shopkeeper visit and let me rehearse it."""),
 dict(slug="06-health-care", gics="35", name="Health Care", employer="OmniHealth Systems",
@@ -171,7 +171,7 @@ dict(slug="06-health-care", gics="35", name="Health Care", employer="OmniHealth 
 6|M|T|1|Simulate a staffing conversation where safety and budget conflict, with no patient data.
 9|C|D|2|Draft a leadership profile from service outcomes I confirm and may disclose.
 9|M|T|1|Show roles in health insurance, devices and education that use field experience.
-2|M|D|1|Check my understanding of health data privacy basics before suggesting health technology roles.
+2|M|D|1|Show which health technology roles fit my field experience and the first skill each needs.
 4|S|D|1|Help me define a training offer and keep clinical guidance outside its scope unless I am qualified.
 8|S|T|3|Never send a nudge during the sleep hours I set after night duty.
 9|M|T|1|List the exam, language and registration steps to verify for my target country, without stating I qualify.

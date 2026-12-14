@@ -56,7 +56,7 @@ dict(slug="08-information-technology", gics="45", name="Information Technology",
 5|M|T|3|Give code and diagrams from lessons as accessible text with the matching timestamp.
 6|M|T|1|Practise a design review in English and point out where my reasoning was hard to follow.
 6|M|T|1|Run a system design round, ask follow-ups and score against criteria shown first.
-4|S|D|2|Create a 90-day plan for codebase, access, people and first delivery, shared only if I choose.
+4|S|D|2|Create a 90-day plan for codebase, access, people and first delivery, with a check-in date for each.
 9|C|D|1|Show how deep legacy knowledge can anchor an AI modernisation role and what to add.
 8|S|D|1|Offer written code review and design forums before suggesting live speaking."""),
 dict(slug="09-communication-services", gics="50", name="Communication Services", employer="OmniConnect Media Networks",
