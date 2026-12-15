@@ -1,0 +1,601 @@
+<!doctype html><html lang="en"><head><meta name="sla-cta" content="off"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Skill Library | CAP-EDU01 | Pathshala Reborn</title><meta name="claude:search" content="A SuccessLabs Academy learning BootCamp page about turning around a fictional government school cluster in Odisha, India. Learners read the case, filter more than a thousand requirements by stakeholder group, and open workbooks, AI prompts and skills. Green and white course pages with numbered sections."><meta name="description" content="AI skills for Pathshala Reborn."><style>
+:root{color-scheme:light;--blk:#0B0B0B;--grn:#78B62E;--lime:#92D337;--deep:#2E5A12}
+*{box-sizing:border-box}
+html{min-height:100%;background:#4c8f1e linear-gradient(160deg,#0B0B0B 0%,#17300a 20%,#3f7d1a 50%,#78B62E 78%,#C6EE74 100%);scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;color:var(--blk);min-height:100vh;background:linear-gradient(160deg,#0B0B0B 0%,#17300a 22%,#3f7d1a 55%,#78B62E 80%,#C6EE74 100%);background-color:#7FBF2E}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px 56px}
+header{display:flex;align-items:center;gap:16px;padding:22px 0}
+header .ev{display:inline-block;margin-top:6px;background:linear-gradient(135deg,#C6EE74,#92D337);color:#0B0B0B;font-weight:700;font-size:13.5px;border-radius:14px;padding:3px 12px}
+header span{color:#d9f5a8;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.hero{padding:36px 0 30px;color:#fff}
+.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.12;margin:0 0 14px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{font-size:18px;max-width:760px;color:#f1fbdc;margin:0 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:20px;padding:3px 12px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:10px}
+a.card{display:block;background:rgba(255,255,255,.96);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--blk);box-shadow:0 10px 30px rgba(0,0,0,.28);border-top:6px solid var(--grn);transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(0,0,0,.36)}
+a.card .k{display:inline-block;background:var(--blk);color:var(--lime);border-radius:12px;font-size:11.5px;padding:2px 10px;margin-bottom:8px;letter-spacing:.04em}
+a.card b{display:block;font-size:20px;margin-bottom:6px}
+a.card small{display:block;color:#4a5560;font-size:14px;line-height:1.5}
+a.card .go{display:inline-block;margin-top:12px;color:var(--deep);font-weight:700}
+.strip{margin-top:26px;background:rgba(11,11,11,.55);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px 20px;color:#eaf8cf;font-size:14.5px}
+.strip b{color:var(--lime)}
+.strip ul{margin:8px 0 0;padding-left:20px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 4px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:16px;border-radius:30px;padding:13px 26px;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:linear-gradient(135deg,#C6EE74,#92D337);color:#0B0B0B}
+.b2{background:#0B0B0B;color:#92D337;border:1px solid #92D337}
+.b3{background:rgba(255,255,255,.95);color:#2E5A12}
+.b4{background:linear-gradient(135deg,#78B62E,#2E5A12);color:#fff;border:1px solid #C6EE74}
+.lab{margin-top:26px;background:linear-gradient(135deg,rgba(198,238,116,.95),rgba(146,211,55,.92));color:#0B0B0B;border-radius:16px;padding:20px 24px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.lab h2{margin:0 0 6px;font-size:21px}.lab p{margin:0 0 12px}
+footer{margin-top:26px;color:#e3f6bf;font-size:13px}
+.article{background:white;border-radius:16px;padding:24px;margin:20px 0;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.article h2{margin:0 0 6px;color:var(--deep);font-size:24px}
+.article h3{margin:20px 0 6px;font-size:17px}
+.article a{color:#2e5a12}
+.article .lead{color:#4a5560;margin:0 0 14px}
+.article .pill{display:inline-block;background:#0B0B0B;color:#92D337;border-radius:12px;font-size:11.5px;padding:2px 10px;letter-spacing:.04em}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td,th{padding:10px;text-align:left;border-bottom:1px solid #ddd;vertical-align:top}
+th{background:#f3f9e6;color:var(--deep);white-space:nowrap}
+.fit{display:inline-block;border-radius:10px;padding:1px 9px;font-size:12px;font-weight:700;white-space:nowrap}
+.f-doc{background:#d8f2b0;color:#1d3d0a}.f-cond{background:#fff0b8;color:#5b4300}.f-gate{background:#ffd9d2;color:#6a1a0c}.f-limit{background:#dbe8ff;color:#14325f}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.filters button{font:inherit;font-size:14px;cursor:pointer;border:1px solid var(--deep);background:#fff;color:var(--deep);border-radius:20px;padding:5px 14px;min-height:36px}
+.filters button[aria-pressed=true]{background:var(--deep);color:#fff}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0;padding:0;list-style:none;counter-reset:s}
+.flow li{counter-increment:s;background:#f3f9e6;border:1px solid #cfe7a6;border-radius:12px;padding:12px 12px 12px 12px;font-size:14px;position:relative}
+.flow li::before{content:counter(s);display:block;width:24px;height:24px;border-radius:50%;background:var(--deep);color:#fff;text-align:center;font-size:13px;line-height:24px;margin-bottom:6px}
+.flow li b{display:block}
+.flow li.held{background:#fff0ee;border-color:#f0b8ae}
+.note{font-size:13.5px;color:#4a5560}
+.rev{display:flex;gap:8px;align-items:center;font-size:13px}
+.rev input{width:18px;height:18px;accent-color:var(--deep)}
+:focus-visible{outline:3px solid #0B0B0B;outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px 12px;z-index:9}
+@media(max-width:640px){.wrap{padding:0 14px 40px}.article{padding:16px}}
+@media print{html,body{background:#fff}.hero,.strip,footer{color:#000}.ctas,.filters{display:none}}
+
+header img{height:54px;width:54px;border-radius:12px;background:#000;object-fit:contain;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.req-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:12px 0}
+.req-tools label{display:block;font-size:13px;color:#4a5560}
+.req-tools select,.req-tools input{width:100%;font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--deep);border-radius:8px;background:#fff;min-height:38px}
+.req-count{font-size:14px;font-weight:700;color:var(--deep);margin:4px 0 8px}
+.prio{display:inline-block;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:700}
+.p-Must{background:#d8f2b0;color:#1d3d0a}.p-Should{background:#fff0b8;color:#5b4300}.p-Could{background:#dbe8ff;color:#14325f}
+.reqtable td:nth-child(1){white-space:nowrap;font-variant-numeric:tabular-nums}
+.reqtable td:nth-child(4){min-width:360px}
+.reqbox{max-height:72vh;overflow:auto}.reqbox thead th{position:sticky;top:0;z-index:1;background:#2E5A12;color:#fff}
+details.cov{margin:10px 0}
+details.cov summary{cursor:pointer;font-weight:700;color:var(--deep)}
+
+
+/* SuccessLabs HR02 Energy — compact quoted-inspired hero and site-specific CTA adjustments */
+header{padding:8px 0;gap:10px;min-height:48px}
+header img{height:36px;width:36px;border-radius:9px}
+header>div{display:flex;align-items:center;flex-wrap:wrap;gap:3px 9px;min-width:0}
+header span{font-size:11px;line-height:1.35;letter-spacing:.015em}
+header .ev{margin:0;font-size:11px;line-height:1.3;padding:3px 9px;border-radius:999px}
+.hero{padding:15px 0 24px}
+.sla-quote-card{position:relative;isolation:isolate;max-width:660px;width:calc(100% - 32px);min-height:112px;margin:10px auto 8px;padding:14px 56px 13px;border-radius:16px;background:linear-gradient(135deg,#fffef9,#f3faeb);border:1px solid #d4e8bc;color:#1d3825;box-shadow:0 12px 28px rgba(0,0,0,.17);text-align:center}
+.sla-quote-mark{position:absolute;top:13px;left:19px;font-family:Georgia,serif;font-size:56px;line-height:1;color:#86b838;opacity:.58;pointer-events:none}
+.sla-quote-body{min-width:0}
+.sla-quote-body small:first-child{display:block;font-size:10px;line-height:1.5;font-weight:800;letter-spacing:.105em;text-transform:uppercase;color:#527b40}
+.sla-quote-body blockquote{margin:6px auto 5px!important;font-family:Georgia,'Times New Roman',serif;font-size:clamp(17px,1.7vw,20px);font-style:italic;line-height:1.36;font-weight:500;letter-spacing:-.015em;color:#173b27;text-wrap:balance}
+.sla-quote-body small:last-child{display:block;color:#627969;font-size:11px;line-height:1.4}
+.sla-quote-copy{margin-top:6px;padding:3px 10px;border:1px solid #c3d6b6;border-radius:999px;background:transparent;color:#376039;font:600 10px/1.4 system-ui,sans-serif;cursor:pointer}
+.sla-quote-copy:hover{background:#e4f3d7}
+.sla-quote-copy:focus-visible{outline:2px solid #1d713e;outline-offset:3px}
+.sla-quote-feedback{display:inline-block;margin-left:8px;color:#3b713b;font-size:10px}
+body .sla-cta-top{padding:3px 10px!important;min-height:38px;gap:8px}
+body .sla-cta-top .sla-cta-brand{font-size:11px;line-height:1.2}
+body .sla-cta-top .sla-membership-options{gap:7px;max-width:1120px;min-width:0}
+body .sla-cta-top .sla-membership-options a{min-width:0;min-height:30px;padding:4px 9px;font-size:11px;line-height:1.15;gap:4px;overflow-wrap:anywhere}
+body .sla-cta-top .sla-membership-options a span:last-child{font-size:13px}
+@media(max-width:1100px){body .sla-cta-top .sla-cta-brand{display:none}}
+@media(max-width:700px){header{align-items:flex-start;padding:7px 0}header img{height:32px;width:32px}header>div{display:block}header span{display:block;font-size:10px}header .ev{display:inline-block;margin-top:3px}.sla-quote-card{max-width:520px;width:100%;padding:14px 34px 12px;margin:7px auto}.sla-quote-mark{left:10px;top:13px;font-size:40px}.hero{padding-top:11px}body .sla-cta-top{padding:3px 5px!important}body .sla-cta-top .sla-membership-options{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}body .sla-cta-top .sla-membership-options a{font-size:10px;padding:4px 5px;min-height:34px}}
+@media(max-width:380px){.sla-quote-card{padding:14px 25px 12px}.sla-quote-body blockquote{font-size:16px}body .sla-cta-top .sla-membership-options a{font-size:9px}}
+@media print{.sla-quote-card{background:#fff;box-shadow:none}.sla-quote-copy,.sla-quote-feedback{display:none}}
+</style><style id="sla-qf-css">header{flex-wrap:wrap}.sla-hq{flex-basis:100%;margin:0;color:#f1fbdc;font-style:italic;font-size:14.5px;line-height:1.4;border-left:3px solid #92D337;padding-left:10px}
+.sla-soft{background:rgba(11,11,11,.62);border-radius:10px;padding-inline:10px!important;display:grid;grid-template-columns:repeat(4,1fr);gap:4px 14px;margin:14px 0 0;padding:8px 0;border-top:1px solid rgba(255,255,255,.28);font-size:11.5px;line-height:1.4;color:#eaf8cf}.sla-soft b{display:block;font-weight:600;color:#C6EE74}
+@media(max-width:700px){.sla-soft{grid-template-columns:1fr 1fr;font-size:9.5px;line-height:1.25;gap:3px 8px;padding:5px 0;margin-top:8px}.sla-hq{font-size:13px}}@media print{.sla-hq,.sla-soft,.sla-soft b{color:#000}}</style><style id="sla-case-compact">header{padding:10px 0 6px;gap:6px 12px}.hero{padding:10px 0 14px}.hero h1{font-size:clamp(22px,3vw,32px);line-height:1.2;margin:0 0 8px}.hero p{font-size:15px;max-width:none;line-height:1.5}.hero .ctas{margin:10px 0 0;gap:8px}.hero .btn{font-size:13.5px;padding:7px 14px;box-shadow:none}</style><style id="sla-day-css">.sla-hq{box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;margin:0;padding:8px 14px;background:#F9FCF2;color:#14361f;border:1px solid #C6EE74;border-left:5px solid #78B62E;border-radius:10px;font-style:italic}
+.sla-hq small{grid-column:1;font:700 10.5px/1.4 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#4f7a35}.sla-hq .q{grid-column:1;text-transform:none;letter-spacing:0;font:italic 17px/1.35 Georgia,"Times New Roman",serif;color:#14361f}.sla-hq .a{grid-column:2;grid-row:1/span 2;display:flex;gap:6px}
+.sla-hq button{font:600 12px system-ui,sans-serif;color:#2E5A12;background:#fff;border:1px solid #9cc47a;border-radius:99px;padding:5px 12px;cursor:pointer}.sla-hq button:hover{background:#EEF6E3}
+@media(max-width:600px){.sla-hq{grid-template-columns:1fr}.sla-hq .a{grid-column:1;grid-row:auto;margin-top:4px}.sla-hq .q{font-size:15px}}@media print{.sla-hq .a{display:none}}</style><style id="sla-levels-css">
+.sla-lv{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.35;background:#fff;color:#0B0B0B}
+.sla-lv th,.sla-lv td{border:1px solid #D5E3C4;padding:6px 8px;vertical-align:top;text-align:left}
+.sla-lv thead th{background:#2E5A12;color:#fff}.sla-lv thead small{display:block;color:#D9F2B8;font-weight:600}
+.sla-lv tbody th{background:#F3F8EC;color:#0B0B0B;position:sticky;left:0}
+.sla-lv .na{background:#F4F4F2;color:#5b5b55}
+.sla-lv .m{text-align:center;white-space:nowrap}.sla-lv .m3{background:#CDEB9F;font-weight:700}.sla-lv .m2{background:#E9F6D6}
+.sla-lv a{color:#2E5A12;font-weight:600}
+.sla-lvwrap{overflow-x:auto;margin:8px 0}.sla-lvnote{font-size:13px;margin:6px 0}
+.sla-hublv{margin:10px 0}.sla-hublv[open]{background:#fff;color:#0B0B0B;border-radius:12px;padding:0 12px 6px}.sla-hublv[open]>summary{margin:0 -12px}.sla-hublv h3,.sla-hublv p{color:#0B0B0B}.sla-hublv>summary{cursor:pointer;font-weight:700;padding:10px 12px;border:2px solid #78B62E;border-radius:10px;background:#F9FCF2;color:#0B0B0B}
+.sla-hublv h3{margin:12px 0 4px;font-size:16px}
+@media(max-width:600px){.sla-lv{font-size:12.5px}.sla-lv th,.sla-lv td{padding:5px}}
+</style><link id="sla-dev-font" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600&display=swap"><style id="sla-inspire">.sla-verse{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:rgba(11,11,11,.62);color:#f1fbdc;line-height:1.45;text-align:center}.sla-verse b{display:block;font-family:'Noto Sans Devanagari',Comfortaa,sans-serif;font-size:17px;font-weight:600;color:#d9f5a8;margin-bottom:2px}.sla-verse span{font-size:13px}.sla-soft4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px 14px;margin:10px 0 0;padding:8px 10px;border-radius:10px;background:rgba(11,11,11,.62);font-size:12px;line-height:1.4;color:#eaf8cf;text-align:left}.sla-soft4 b{display:block;font-weight:700;color:#C6EE74;letter-spacing:.03em}.sla-fine{margin:8px 0 0}body p.sla-lq{margin:10px 0!important;padding:8px 12px!important;border-left:4px solid #78B62E!important;background:#F9FCF2!important;border-radius:8px;color:#14361f!important;font-style:italic;font-size:15px!important;line-height:1.4;max-width:60em}body p.sla-lq b{display:block!important;font-style:normal;font-size:.78em;font-weight:700;color:#4f7a35!important;margin-top:2px}@media(max-width:760px){.sla-soft4{grid-template-columns:1fr 1fr;font-size:10.5px}.sla-verse b{font-size:14px}.sla-verse span{font-size:11px}}@media print{.sla-verse,.sla-verse b,.sla-soft4,.sla-soft4 b{color:#000;background:none}}</style><style id="sla-order-iframe-css">html,body{max-width:100%;overflow-x:hidden}img,svg,video,iframe{max-width:100%}section[id],details[id]{scroll-margin-top:12px}.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.sla-num{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:34px;height:30px;padding:0 4px;box-sizing:border-box;margin-right:10px;border-radius:999px;background:#2E5A12;color:#fff;font:700 15px/1 Comfortaa,system-ui,sans-serif;vertical-align:middle}.sla-cn{font-weight:700;margin-right:2px}summary .sla-num{margin-right:8px;vertical-align:middle}@media(max-width:600px){.grid{grid-template-columns:1fr!important;gap:12px!important}.card{padding:14px 16px!important}.sla-num{min-width:30px;height:26px;font-size:13px}}@media print{html,body{overflow:visible}}.sla-story{border-left:5px solid #8BC34A;background:#F6FBEF;padding:16px 20px;border-radius:12px;margin:14px 0}.sla-story p{font-size:17px;line-height:1.7;margin:0 0 12px}.sla-story p:last-child{margin:0}.sla-e5k{display:inline-block;font:700 12px/1 Comfortaa,system-ui,sans-serif;letter-spacing:.04em;color:#2E5A12;background:#E6F4D5;border-radius:999px;padding:6px 10px;margin:4px 0 6px}.sla-rem{background:#2E5A12;color:#fff;padding:12px 16px;border-radius:12px;font-family:Comfortaa,system-ui,sans-serif;margin:14px 0 4px}.sla-learn{margin-top:22px}.sla-learn h3{font-family:Comfortaa,system-ui,sans-serif;margin:0 0 6px}.sla-lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:10px 0}.sla-lc{display:block;border:1px solid #cfe3b8;border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;background:#fff}.sla-lc:hover{border-color:#2E5A12}.sla-lc b{display:block;font-size:15px;line-height:1.35}.sla-lk{display:inline-block;font:700 11px/1 Comfortaa,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#2E5A12;background:#E6F4D5;border-radius:999px;padding:4px 8px;margin-bottom:6px}.sla-lk.c{background:#FFF1C2;color:#6B4E00}.sla-lk.x{background:#E7EEF9;color:#1F3B73}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap"><style id="sla-comfortaa">body,button,input,select,textarea,table,h1,h2,h3,.btn,.card{font-family:Comfortaa,system-ui,sans-serif!important}.sla-coach{border-left:4px solid #C6EE74;background:#F9FCF2;padding:8px 12px;border-radius:8px}.sla-coach b{color:#2E5A12}.sla-set{display:inline-block;padding:2px 10px;border-radius:99px;background:#C6EE74;color:#0B0B0B;font-size:12px;margin-left:6px}.req-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.req-tools select,.req-tools input{max-width:100%;padding:6px 8px;border-radius:8px;border:1px solid #9bb98a}table td,table th{vertical-align:top}.mini{font-size:12px;color:#2E5A12}@media(max-width:600px){.req-tools select,.req-tools input{width:100%}}</style></head><body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header><img src="../assets/sla-logo-160.png" alt="SuccessLabs Academy logo" width="54" height="54" style="border-radius:50%"><div><span>SuccessLabs Academy · Architecting Experiences for a Better World</span><div class="ev">CAP-EDU01 · AI Skill Library · Coach set</div></div><p class="sla-hq">“A government school is a promise a society makes to every child.” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy</p></header><main id="main"><section class="hero"><h1>AI Skill Library<br><em>16 SKILL.md files for Pathshala Reborn</em></h1><p>One skill for each AI use case plus four utility skills for the citizen architect. Each keeps a named human accountable.</p><div class="ctas"><a class="btn b1" href="../ai-skills.zip" download>Download all skills (.zip)</a><a class="btn b4" href="../">Back to the case</a></div></section><section class="article" id="skills"><h2>Skills</h2><details><summary><b>SK-OVG-01 · Early-Warning Dropout Radar</b> <span class="mini">AIU-OVG-01 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: early-warning-dropout-radar
+description: Flags children whose attendance, marks or migration signals show risk and suggests a home visit. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Early-Warning Dropout Radar (SK-OVG-01)
+
+## Purpose
+Flags children whose attendance, marks or migration signals show risk and suggests a home visit.
+
+## Autonomy
+L2 recommend. Headmaster and class teacher decide every action; no child is labelled publicly.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-022, OVG-ST-084, OVG-ST-098, OVG-ST-102, OVG-ST-137, OVG-ST-225, OVG-ST-269, OVG-ST-279, OVG-ST-319, OVG-ST-347, OVG-ST-375, OVG-ST-399 and 68 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Children re-engaged within 10 school days of a flag
+</pre></details><details><summary><b>SK-OVG-02 · Odia Voice Parent Connect</b> <span class="mini">AIU-OVG-02 · L3 act with approval</span></summary><pre style="white-space:pre-wrap">---
+name: odia-voice-parent-connect
+description: Turns school notices into short voice notes in Odia and Santali and summarises parent replies. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Odia Voice Parent Connect (SK-OVG-02)
+
+## Purpose
+Turns school notices into short voice notes in Odia and Santali and summarises parent replies.
+
+## Autonomy
+L3 act with approval. A teacher approves every outgoing message.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-001, OVG-ST-013, OVG-ST-028, OVG-ST-176, OVG-ST-276, OVG-ST-410, OVG-ST-411, OVG-ST-486, OVG-ST-488, OVG-ST-491, OVG-ST-492, OVG-ST-493 and 4 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Parents reached by voice each month
+</pre></details><details><summary><b>SK-OVG-03 · FLN Reading Coach</b> <span class="mini">AIU-OVG-03 · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: fln-reading-coach
+description: Listens to a child read in Odia offline and suggests the next practice passage. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# FLN Reading Coach (SK-OVG-03)
+
+## Purpose
+Listens to a child read in Odia offline and suggests the next practice passage.
+
+## Autonomy
+L1 assist. Teacher checks the level before it is recorded.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-003, OVG-ST-037, OVG-ST-046, OVG-ST-047, OVG-ST-048, OVG-ST-049, OVG-ST-050, OVG-ST-051, OVG-ST-052, OVG-ST-053, OVG-ST-055, OVG-ST-056 and 62 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Share of Class 3-5 children reading a Class 2 text
+</pre></details><details><summary><b>SK-OVG-04 · Multilingual Bridge</b> <span class="mini">AIU-OVG-04 · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: multilingual-bridge
+description: Drafts bilingual word lists, stories and worksheets in Santali and Odia. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Multilingual Bridge (SK-OVG-04)
+
+## Purpose
+Drafts bilingual word lists, stories and worksheets in Santali and Odia.
+
+## Autonomy
+L1 assist. MLE teacher or community speaker approves every item.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-008, OVG-ST-026, OVG-ST-033, OVG-ST-035, OVG-ST-054, OVG-ST-061, OVG-ST-062, OVG-ST-063, OVG-ST-064, OVG-ST-065, OVG-ST-066, OVG-ST-067 and 68 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Tribal-language children reaching grade-level reading
+</pre></details><details><summary><b>SK-OVG-05 · Socratic AI Tutor</b> <span class="mini">AIU-OVG-05 · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: socratic-ai-tutor
+description: Guides with questions and hints instead of answers; works in Odia and English. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Socratic AI Tutor (SK-OVG-05)
+
+## Purpose
+Guides with questions and hints instead of answers; works in Odia and English.
+
+## Autonomy
+L1 assist. Teachers review usage logs weekly; parents agree to the use policy.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-005, OVG-ST-023, OVG-ST-041, OVG-ST-081, OVG-ST-094, OVG-ST-101, OVG-ST-103, OVG-ST-112, OVG-ST-149, OVG-ST-180, OVG-ST-183, OVG-ST-184 and 30 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Students who can explain their own answer
+</pre></details><details><summary><b>SK-OVG-06 · Lesson And Worksheet Co-Pilot</b> <span class="mini">AIU-OVG-06 · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: lesson-and-worksheet-co-pilot
+description: Drafts lesson plans and three-level worksheets aligned to the state syllabus. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Lesson And Worksheet Co-Pilot (SK-OVG-06)
+
+## Purpose
+Drafts lesson plans and three-level worksheets aligned to the state syllabus.
+
+## Autonomy
+L1 assist. Teacher edits and owns every plan.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-099, OVG-ST-100, OVG-ST-115, OVG-ST-129, OVG-ST-136, OVG-ST-138, OVG-ST-139, OVG-ST-140, OVG-ST-141, OVG-ST-144, OVG-ST-147, OVG-ST-148 and 16 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Teacher preparation hours saved per week
+</pre></details><details><summary><b>SK-OVG-07 · Paperwork Assistant</b> <span class="mini">AIU-OVG-07 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: paperwork-assistant
+description: Pre-fills routine returns from school records and lists what still needs a human. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Paperwork Assistant (SK-OVG-07)
+
+## Purpose
+Pre-fills routine returns from school records and lists what still needs a human.
+
+## Autonomy
+L2 recommend. Office assistant checks and the headmaster signs.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-132, OVG-ST-173, OVG-ST-232, OVG-ST-277, OVG-ST-324, OVG-ST-480, OVG-ST-508, OVG-ST-511, OVG-ST-513, OVG-TE-005, OVG-TE-023, OVG-TE-028 and 19 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Non-teaching hours per teacher per week
+</pre></details><details><summary><b>SK-OVG-08 · Meal And Health Monitor</b> <span class="mini">AIU-OVG-08 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: meal-and-health-monitor
+description: Matches meals served to attendance and tracks RBSK referrals to closure. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Meal And Health Monitor (SK-OVG-08)
+
+## Purpose
+Matches meals served to attendance and tracks RBSK referrals to closure.
+
+## Autonomy
+L2 recommend. MDM in-charge and ASHA confirm each exception.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-014, OVG-ST-019, OVG-ST-036, OVG-ST-045, OVG-ST-077, OVG-ST-209, OVG-ST-210, OVG-ST-212, OVG-ST-213, OVG-ST-214, OVG-ST-215, OVG-ST-216 and 67 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Referrals closed within 30 days
+</pre></details><details><summary><b>SK-OVG-09 · Enrolment Campaign Studio</b> <span class="mini">AIU-OVG-09 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: enrolment-campaign-studio
+description: Turns real school results and events into posters, voice notes and open-day plans. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Enrolment Campaign Studio (SK-OVG-09)
+
+## Purpose
+Turns real school results and events into posters, voice notes and open-day plans.
+
+## Autonomy
+L2 recommend. SMC approves all public material; no child&#x27;s photo without consent.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-004, OVG-ST-007, OVG-ST-009, OVG-ST-011, OVG-ST-012, OVG-ST-015, OVG-ST-016, OVG-ST-017, OVG-ST-018, OVG-ST-020, OVG-ST-021, OVG-ST-024 and 86 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+New admissions in Class 1 and Class 6
+</pre></details><details><summary><b>SK-OVG-10 · Career And Future-Of-Work Guide</b> <span class="mini">AIU-OVG-10 · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: career-and-future-of-work-guide
+description: Explains streams, ITI courses, scholarships and local jobs, including how AI is changing them. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Career And Future-Of-Work Guide (SK-OVG-10)
+
+## Purpose
+Explains streams, ITI courses, scholarships and local jobs, including how AI is changing them.
+
+## Autonomy
+L1 assist. Career teacher reviews advice; families decide.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-002, OVG-ST-270, OVG-ST-284, OVG-ST-337, OVG-ST-373, OVG-ST-374, OVG-ST-376, OVG-ST-378, OVG-ST-380, OVG-ST-381, OVG-ST-382, OVG-ST-383 and 74 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Class 10 students with a written next-step plan
+</pre></details><details><summary><b>SK-OVG-11 · Block Merger Decision Twin</b> <span class="mini">AIU-OVG-11 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: block-merger-decision-twin
+description: Models enrolment forecasts, travel distance and transport cost for each option. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Block Merger Decision Twin (SK-OVG-11)
+
+## Purpose
+Models enrolment forecasts, travel distance and transport cost for each option.
+
+## Autonomy
+L2 recommend. BEO and DEO decide; SMC is heard before any decision.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-089, OVG-ST-104, OVG-ST-295, OVG-ST-326, OVG-ST-401, OVG-ST-454, OVG-PA-081, OVG-TE-006, OVG-TE-021, OVG-AD-079, OVG-OF-001, OVG-OF-002 and 27 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Decisions recorded with evidence and review date
+</pre></details><details><summary><b>SK-OVG-12 · Community Voice Analyser</b> <span class="mini">AIU-OVG-12 · L2 recommend</span></summary><pre style="white-space:pre-wrap">---
+name: community-voice-analyser
+description: Groups grievances and survey replies by theme and routes them to an owner. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Community Voice Analyser (SK-OVG-12)
+
+## Purpose
+Groups grievances and survey replies by theme and routes them to an owner.
+
+## Autonomy
+L2 recommend. A named officer closes each grievance.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: OVG-ST-006, OVG-ST-010, OVG-ST-097, OVG-ST-189, OVG-ST-223, OVG-ST-230, OVG-ST-234, OVG-ST-243, OVG-ST-294, OVG-ST-321, OVG-ST-416, OVG-ST-462 and 36 more
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Grievances closed within the stated time
+</pre></details><details><summary><b>SK-OVG-13 · Citizen Architect School Visit</b> <span class="mini">Utility · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: citizen-architect-school-visit
+description: A structured visit checklist across the six groups and ten stages, ending in a one-page baseline. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Citizen Architect School Visit (SK-OVG-13)
+
+## Purpose
+A structured visit checklist across the six groups and ten stages, ending in a one-page baseline.
+
+## Autonomy
+L1 assist. The citizen architect reviews every output before sharing it.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: Any
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Time saved and quality of output, as judged by the reviewer.
+</pre></details><details><summary><b>SK-OVG-14 · Requirement Triage</b> <span class="mini">Utility · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: requirement-triage
+description: Filters the 1,052 requirements to the 100 that matter most for a given school&#x27;s baseline. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# Requirement Triage (SK-OVG-14)
+
+## Purpose
+Filters the 1,052 requirements to the 100 that matter most for a given school&#x27;s baseline.
+
+## Autonomy
+L1 assist. The citizen architect reviews every output before sharing it.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: Any
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Time saved and quality of output, as judged by the reviewer.
+</pre></details><details><summary><b>SK-OVG-15 · School Turnaround Scorecard</b> <span class="mini">Utility · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: school-turnaround-scorecard
+description: Builds a monthly scorecard: enrolment, attendance, reading, meals, teacher time and grievances. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# School Turnaround Scorecard (SK-OVG-15)
+
+## Purpose
+Builds a monthly scorecard: enrolment, attendance, reading, meals, teacher time and grievances.
+
+## Autonomy
+L1 assist. The citizen architect reviews every output before sharing it.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: Any
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Time saved and quality of output, as judged by the reviewer.
+</pre></details><details><summary><b>SK-OVG-16 · SMC Meeting Facilitator</b> <span class="mini">Utility · L1 assist</span></summary><pre style="white-space:pre-wrap">---
+name: smc-meeting-facilitator
+description: Prepares agenda, Odia minutes template and action log for School Management Committee meetings. Use for the Pathshala Reborn (CAP-EDU01) bootcamp, OmniVidya Government School Cluster. Illustrative.
+---
+
+# SMC Meeting Facilitator (SK-OVG-16)
+
+## Purpose
+Prepares agenda, Odia minutes template and action log for School Management Committee meetings.
+
+## Autonomy
+L1 assist. The citizen architect reviews every output before sharing it.
+
+## Inputs
+- School records or notes provided by the user (no real child names in training).
+- The relevant requirements: Any
+
+## Steps
+1. Restate the task and the persona it serves.
+2. Ask for any missing facts; never invent a child&#x27;s data.
+3. Produce the output in simple English, and in Odia if asked.
+4. List what a human must check before use.
+
+## Guardrails
+- Child data only with parental consent (DPDP Act 2023).
+- No ranking or public labelling of children.
+- A named human decides; the skill only assists or recommends.
+
+## Measure
+Time saved and quality of output, as judged by the reviewer.
+</pre></details></section></main><footer><p class="sla-verse" data-off="9" aria-label="Sanskrit verse of the day"><b lang="sa">आचार्यात् पादमादत्ते पादं शिष्यः स्वमेधया। पादं सब्रह्मचारिभ्यः पादं कालक्रमेण च॥</b><span>A learner takes a quarter from the teacher, a quarter from their own thinking, a quarter from classmates and a quarter from time. (Subhashita)</span></p><div class="sla-soft4"><div><b>Intention</b>Today I will listen to one child, one parent and one teacher before I design anything.</div><div><b>Affirmation</b>I architect schools that children run towards.</div><div><b>Visualization</b>I see full classrooms, confident teachers and parents choosing the government school with pride.</div><div><b>Gratitude</b>I am grateful for the teachers who stayed when the benches were empty.</div></div><p class="sla-fine">OmniVidya Government School Cluster, its people and its figures are fictional. Real-world facts carry their source. Illustrative learning architecture. © SuccessLabs Academy.</p></footer></div><script id="sla-day-quote">(function(){var D={"l": "Education · Citizen architecture", "s": ["A government school is a promise a society makes to every child.", "Every empty bench is a question the system has not answered.", "Children vote with their feet; listen before they leave.", "Fix the roof first; trust comes in through it.", "A teacher freed from paperwork is a school reborn.", "The village school is the cheapest road out of poverty.", "Win back one six-year-old and you win back a family."], "t": ["Treat students as customers and teachers as colleagues.", "Publish every rupee.", "Let humans decide; let AI assist.", "Speak to parents in their own language.", "Evidence beats loyalty to a building."]},el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;function btn(t,f){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){f(b,t)};a.appendChild(b)}function say(b,t,m){b.textContent=m;setTimeout(function(){b.textContent=t},1600)}function copy(b,t){function old(){var x=document.createElement("textarea");x.value=body;document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}x.remove();say(b,t,ok?"Copied":"Select and copy")}navigator.clipboard?navigator.clipboard.writeText(body).then(function(){say(b,t,"Copied")},old):old()}btn("Copy",copy);btn("Share",function(b,t){if(navigator.share)navigator.share({text:body,url:location.href}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(body+" "+location.href),"_blank","noopener")});el.replaceChildren(h,q,a)}show();setInterval(show,60000);document.addEventListener("visibilitychange",show)})();</script><style id="sla-secfold-css">.sla-sec{padding-top:12px!important;padding-bottom:12px!important;margin-top:10px!important;margin-bottom:0!important}.sla-sec>details>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}.sla-sec>details>summary::-webkit-details-marker{display:none}.sla-sec>details>summary::before{content:"\25B6";font-size:12px;color:#2E5A12;transition:transform .15s}.sla-sec>details[open]>summary::before{transform:rotate(90deg)}.sla-sec>details>summary h2{margin:0!important;padding:0!important;font-size:19px!important;line-height:1.4}.sla-sec>details[open]>summary{margin-bottom:10px}.sla-all{display:block;margin:14px 0 0 auto;font:600 12.5px Comfortaa,system-ui,sans-serif;color:#0B0B0B;background:#C6EE74;border:0;border-radius:99px;padding:6px 14px;cursor:pointer}</style><script id="sla-secfold">(function(){var list=[];document.querySelectorAll("section.article,section.lab").forEach(function(s){if(s.id==="resources")return;var h=s.querySelector(":scope>h2");if(!h)return;var d=document.createElement("details"),m=document.createElement("summary");while(s.firstChild)d.appendChild(s.firstChild);m.appendChild(h);d.insertBefore(m,d.firstChild);s.appendChild(d);s.classList.add("sla-sec");list.push(d)});if(!list.length)return;var b=document.createElement("button");b.type="button";b.className="sla-all";b.textContent="Expand all sections";b.onclick=function(){var o=list.some(function(d){return !d.open});list.forEach(function(d){d.open=o});b.textContent=o?"Collapse all sections":"Expand all sections"};var first=list[0].parentNode;first.parentNode.insertBefore(b,first);function reveal(hash){var t;try{t=document.getElementById(decodeURIComponent(hash.slice(1)))}catch(e){return}if(!t)return;list.forEach(function(d){if(d.parentNode===t||d.contains(t))d.open=true});t.scrollIntoView()}document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash)setTimeout(function(){reveal(a.hash)},0)});window.addEventListener("hashchange",function(){reveal(location.hash)});if(location.hash)reveal(location.hash);window.addEventListener("beforeprint",function(){list.forEach(function(d){d.open=true})})})();</script><script id="sla-verse-js">(function(){var S=[["विद्या ददाति विनयं विनयाद् याति पात्रताम्।", "Knowledge gives humility, and humility makes one worthy.", "Hitopadesha"], ["न हि ज्ञानेन सदृशं पवित्रमिह विद्यते।", "Nothing in this world purifies like knowledge.", "Bhagavad Gita 4.38"], ["सा विद्या या विमुक्तये।", "True learning is that which sets one free.", "Vishnu Purana 1.19.41"], ["उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।", "Arise, awake, and learn from the best.", "Katha Upanishad 1.3.14"], ["सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै।", "May teacher and student be protected, nourished and strong together.", "Taittiriya Upanishad, Shanti Mantra"], ["तेजस्वि नावधीतमस्तु मा विद्विषावहै।", "May our learning shine, and may we never turn against each other.", "Taittiriya Upanishad, Shanti Mantra"], ["मातृदेवो भव। पितृदेवो भव। आचार्यदेवो भव।", "Honour your mother, your father and your teacher.", "Taittiriya Upanishad 1.11.2"], ["विद्याधनं सर्वधनप्रधानम्।", "Knowledge is the greatest of all wealth.", "Subhashita"], ["नास्ति विद्यासमं चक्षुः।", "There is no eye like knowledge.", "Mahabharata, Shanti Parva"], ["आचार्यात् पादमादत्ते पादं शिष्यः स्वमेधया। पादं सब्रह्मचारिभ्यः पादं कालक्रमेण च॥", "A learner takes a quarter from the teacher, a quarter from their own thinking, a quarter from classmates and a quarter from time.", "Subhashita"], ["काकचेष्टा बकध्यानं श्वाननिद्रा तथैव च। अल्पाहारी गृहत्यागी विद्यार्थीपञ्चलक्षणम्॥", "A student keeps a crow's effort, a heron's focus, light sleep, simple food and a willingness to leave comfort behind.", "Subhashita"], ["असतो मा सद्गमय। तमसो मा ज्योतिर्गमय।", "Lead us from untruth to truth, from darkness to light.", "Brihadaranyaka Upanishad 1.3.28"], ["श्रद्धावाँल्लभते ज्ञानम्।", "The one with faith and focus gains knowledge.", "Bhagavad Gita 4.39"], ["अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते।", "It is mastered through steady practice.", "Bhagavad Gita 6.35"], ["क्षणशः कणशश्चैव विद्यामर्थं च साधयेत्।", "Gain knowledge moment by moment, and wealth grain by grain.", "Subhashita"], ["सर्वद्रव्येषु विद्यैव द्रव्यमाहुरनुत्तमम्।", "Of all possessions, knowledge is the finest.", "Hitopadesha"], ["गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः।", "The teacher creates, sustains and transforms.", "Guru Stotram"], ["उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।", "Work succeeds through effort, not by wishing.", "Hitopadesha"], ["सं गच्छध्वं सं वदध्वं सं वो मनांसि जानताम्।", "Walk together, speak together, understand one another.", "Rig Veda 10.191.2"], ["वसुधैव कुटुम्बकम्।", "The world is one family.", "Maha Upanishad 6.71"], ["योगः कर्मसु कौशलम्।", "Excellence is skill in action.", "Bhagavad Gita 2.50"]];var d=Math.floor((Date.now()+19800000)/864e5);document.querySelectorAll(".sla-verse").forEach(function(p){var x=S[(d+(+p.dataset.off||0))%S.length];p.querySelector("b").textContent=x[0];p.querySelector("span").textContent=x[1]+" ("+x[2]+")"})})();</script></body></html>
