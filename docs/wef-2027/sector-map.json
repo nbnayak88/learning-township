@@ -1,0 +1,85 @@
+{
+ "ENE": {
+  "sector": "Energy",
+  "industries": [
+   "Oil and gas"
+  ]
+ },
+ "MAT": {
+  "sector": "Materials",
+  "industries": [
+   "Chemicals",
+   "Mining and metals"
+  ]
+ },
+ "IND": {
+  "sector": "Industrials",
+  "industries": [
+   "Aerospace and defense",
+   "Industrial solutions and manufacturing",
+   "Engineering, construction and built environment",
+   "Supply chain, logistics and transportation",
+   "Aviation",
+   "Professional services"
+  ]
+ },
+ "CD": {
+  "sector": "Consumer Discretionary",
+  "industries": [
+   "Automotive",
+   "Travel and tourism",
+   "Consumer goods, retail and wholesale",
+   "Education, training and employment services"
+  ]
+ },
+ "CS": {
+  "sector": "Consumer Staples",
+  "industries": [
+   "Agriculture, food and beverage",
+   "Consumer goods, retail and wholesale"
+  ]
+ },
+ "HC": {
+  "sector": "Health Care",
+  "industries": [
+   "Healthcare",
+   "Care, personal and social services"
+  ]
+ },
+ "FIN": {
+  "sector": "Financials",
+  "industries": [
+   "Banking and capital markets",
+   "Insurance and asset management",
+   "Institutional and private investors"
+  ]
+ },
+ "IT": {
+  "sector": "Information Technology",
+  "industries": [
+   "Information and technology services",
+   "Electronics"
+  ]
+ },
+ "COM": {
+  "sector": "Communication Services",
+  "industries": [
+   "Telecommunications",
+   "Media, entertainment and sport"
+  ]
+ },
+ "UT": {
+  "sector": "Utilities",
+  "industries": [
+   "Electricity",
+   "Water and waste management",
+   "Energy technology"
+  ]
+ },
+ "RE": {
+  "sector": "Real Estate",
+  "industries": [
+   "Real estate"
+  ]
+ }
+}
