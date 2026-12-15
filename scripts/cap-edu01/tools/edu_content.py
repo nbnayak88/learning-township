@@ -46,7 +46,7 @@ STAGE_LENS = {  # stage -> (CX reading, HCM reading)
 PERSONAS = [
     ("ST-P01", "Mitu", "Anganwadi-to-Class-1 child (age 5-6)", "Students"),
     ("ST-P02", "Puja Naik", "First-generation learner, Class 4 girl", "Students"),
-    ("ST-P03", "Sanjay Hansda", "Santali-speaking child, Class 2", "Students"),
+    ("ST-P03", "Sanjay Hansda", "First-generation learner, Class 2", "Students"),
     ("ST-P04", "Rani Behera", "Child with low vision (CWSN), Class 5", "Students"),
     ("ST-P05", "Bapi Patra", "Class 7 boy at risk of dropout (seasonal migration)", "Students"),
     ("ST-P06", "Lipsa Pradhan", "Class 9 girl, 6 km by bicycle", "Students"),
@@ -61,7 +61,7 @@ PERSONAS = [
     ("PA-P03", "Minati Naik", "Mother managing alone; husband on migrant work in Kerala", "Parents"),
     ("PA-P04", "Prakash Sahu", "School Management Committee (SMC) parent member", "Parents"),
     ("PA-P05", "Sarojini Behera", "Parent of a child with disability", "Parents"),
-    ("PA-P06", "Budhuram Hansda", "Santali-speaking tribal parent", "Parents"),
+    ("PA-P06", "Budhuram Hansda", "First-generation school parent", "Parents"),
     ("TE-P01", "Sabita Mishra", "Headmaster", "Teachers"),
     ("TE-P02", "Debasis Rath", "Regular trained graduate teacher", "Teachers"),
     ("TE-P03", "Itishree Swain", "Contractual or junior teacher", "Teachers"),
@@ -69,7 +69,7 @@ PERSONAS = [
     ("TE-P05", "Pradeep Senapati", "Maths and science teacher", "Teachers"),
     ("TE-P06", "Hrushikesh Panda", "Teacher two years from retirement", "Teachers"),
     ("TE-P07", "Mamata Biswal", "Special educator", "Teachers"),
-    ("TE-P08", "Sunita Murmu", "Language and multilingual education (MLE) teacher", "Teachers"),
+    ("TE-P08", "Sunita Murmu", "Odia and English language teacher", "Teachers"),
     ("AD-P01", "Bijay Kar", "School office assistant", "Academic Admin"),
     ("AD-P02", "Tapaswini Dash", "Cluster Resource Centre Coordinator (CRCC)", "Academic Admin"),
     ("AD-P03", "Manoj Barik", "Block Resource Centre Coordinator (BRCC)", "Academic Admin"),
@@ -143,7 +143,7 @@ ARCH_FLOW = [
 
 CAPABILITIES = [
     ("Student experience (CX)", "Choice, admission, belonging, learning, care, voice, retention, transition", "Students, Parents"),
-    ("Family engagement (CX)", "Odia and tribal-language communication, transparency, grievance, SMC", "Parents, Ecosystem"),
+    ("Family engagement (CX)", "Odia and English communication, transparency, grievance, SMC", "Parents, Ecosystem"),
     ("Teacher workforce (HCM)", "Deployment, induction, development, workload, wellbeing, recognition, careers", "Teachers, Education Officers"),
     ("School operations", "Records, timetable, meals, grants, assets, exams, hostels, compliance", "Academic Admin"),
     ("Portfolio governance", "School mapping, mergers, rationalisation, monitoring, budgets, accountability", "Education Officers"),
@@ -165,7 +165,7 @@ STORY = dict(
     counter="Counterexample: if the feeder school is under 1 km from the lead school with a safe road and transport, a merger with a strong lead school can be the better choice. The architect follows evidence, not loyalty to a building.",
     coach=["Ask each table to name the customer, the employee and the governor in the story before they answer.",
            "Make teams defend their option with three requirement ids from at least three groups.",
-           "Debrief: who was not in the room? (Usually the children and the Santali-speaking parents.)"],
+           "Debrief: who was not in the room? (Usually the children and the parents who cannot read the notices.)"],
 )
 
 TABLETOP = [
@@ -178,7 +178,7 @@ FITGAP = [
     # need, existing option, fit, label, decision
     ("Lifelong student identity and records", "APAAR ID and UDISE+", "Fits for identity and returns; school-level analytics are thin", "Documented by source", "Use APAAR and UDISE+ as the record of truth; build no parallel student register."),
     ("Foundational literacy and numeracy tracking", "NIPUN Bharat; Odisha NIPUN app", "Partial: tracks outcomes, not home support", "Documented by source", "Use the state app; add parent read-aloud nudges in Odia."),
-    ("Teaching in tribal home languages", "Odisha multilingual education (MLE); UNICEF-supported mother-tongue materials", "Partial: coverage varies by school and language", "Conditional", "Request MLE support for Santali; recruit community language volunteers."),
+    ("Teaching in Odia and English", "Odisha state curriculum in Odia medium with English taught from Class 1", "Partial: English confidence varies by school and teacher", "Conditional", "Train teachers in spoken English; build Odia-English word walls and bridge periods."),
     ("Digital content in Odia", "DIKSHA (QR-coded textbooks)", "Fits for content; offline use in low bandwidth is limited", "Limit noted", "Pre-load content on one offline device per class."),
     ("Hot cooked meals", "PM POSHAN", "Fits", "Documented by source", "Add a monthly parent tasting day and a meal-to-attendance check."),
     ("Health screening", "RBSK", "Fits", "Documented by source", "Schedule screening in the first term; track referrals to closure."),
@@ -193,9 +193,9 @@ FITGAP = [
 USECASES = [
     # id suffix, name, personas, problem, ai role, autonomy, human check, keywords (to link requirements), kpi
     ("01", "Early-Warning Dropout Radar", "ST-P05, ST-P09, PA-P01, AD-P02", "Children drift away before anyone notices.", "Flags children whose attendance, marks or migration signals show risk and suggests a home visit.", "L2 recommend", "Headmaster and class teacher decide every action; no child is labelled publicly.", ["early warning", "absent", "attendance", "dropout", "migrat"], "Children re-engaged within 10 school days of a flag"),
-    ("02", "Odia Voice Parent Connect", "PA-P01, PA-P03, PA-P06", "Written notices do not reach low-literacy and tribal-language parents.", "Turns school notices into short voice notes in Odia and Santali and summarises parent replies.", "L3 act with approval", "A teacher approves every outgoing message.", ["voice", "parent", "odia", "whatsapp", "message", "sms"], "Parents reached by voice each month"),
+    ("02", "Odia Voice Parent Connect", "PA-P01, PA-P03, PA-P06", "Written notices do not reach low-literacy parents.", "Turns school notices into short Odia voice notes with an English text copy, and summarises parent replies.", "L3 act with approval", "A teacher approves every outgoing message.", ["voice", "parent", "odia", "whatsapp", "message", "sms"], "Parents reached by voice each month"),
     ("03", "FLN Reading Coach", "ST-P01, ST-P02, ST-P03, TE-P08", "Many children cannot read a Class 2 text by Class 5.", "Listens to a child read in Odia offline and suggests the next practice passage.", "L1 assist", "Teacher checks the level before it is recorded.", ["read", "literacy", "fln", "numeracy", "fluency"], "Share of Class 3-5 children reading a Class 2 text"),
-    ("04", "Multilingual Bridge", "ST-P03, PA-P06, TE-P08", "Tribal-language children lose the first years in an Odia-only class.", "Drafts bilingual word lists, stories and worksheets in Santali and Odia.", "L1 assist", "MLE teacher or community speaker approves every item.", ["tribal", "mother tongue", "santali", "multilingual", "home language"], "Tribal-language children reaching grade-level reading"),
+    ("04", "Odia-English Bridge", "ST-P03, PA-P06, TE-P08", "Children lose confidence when they move between Odia lessons and English textbooks, apps and exams.", "Drafts Odia-English word lists, stories and worksheets.", "L1 assist", "The language teacher approves every item.", ["bridge", "bilingual", "spoken english", "odia-english", "word wall", "primer"], "Children reading grade-level text in Odia and English"),
     ("05", "Socratic AI Tutor", "ST-P07, ST-P10, ST-P11", "Students copy chatbot answers without learning.", "Guides with questions and hints instead of answers; works in Odia and English.", "L1 assist", "Teachers review usage logs weekly; parents agree to the use policy.", ["ai tutor", "chatbot", "homework", "tutor", "artificial intelligence"], "Students who can explain their own answer"),
     ("06", "Lesson And Worksheet Co-Pilot", "TE-P02, TE-P05, TE-P04", "Teachers lack time to prepare levelled material.", "Drafts lesson plans and three-level worksheets aligned to the state syllabus.", "L1 assist", "Teacher edits and owns every plan.", ["lesson plan", "worksheet", "teacher", "pedagogy", "remedial"], "Teacher preparation hours saved per week"),
     ("07", "Paperwork Assistant", "AD-P01, AD-P05, TE-P01", "Teachers lose teaching days to forms and returns.", "Pre-fills routine returns from school records and lists what still needs a human.", "L2 recommend", "Office assistant checks and the headmaster signs.", ["udise", "report", "return", "data entry", "paperwork", "record"], "Non-teaching hours per teacher per week"),
@@ -213,7 +213,7 @@ PROMPT_TASKS = {
            ("TE-P02", "Re-entry plan", "Draft a two-week catch-up plan for a Class 7 child returning after a month away."),
            ("OF-P02", "Block summary", "Summarise the block's dropout-risk signals without naming any child, for the monthly review.")],
     "02": [("TE-P01", "Voice notice", "Turn this written school notice into a 30-second Odia voice-note script in simple words."),
-           ("TE-P08", "Santali version", "Draft a Santali version of this voice note for the MLE teacher to check."),
+           ("TE-P08", "English version", "Draft a simple English version of this voice note for the language teacher to check."),
            ("PA-P04", "SMC invite", "Write a warm invitation to the next SMC meeting, with the date, time and three topics."),
            ("TE-P02", "Reply summary", "Summarise these parent voice replies into three themes and list the questions that need an answer."),
            ("AD-P01", "Exam reminder", "Write a reminder for parents about exam dates and what the child should bring.")],
@@ -222,11 +222,11 @@ PROMPT_TASKS = {
            ("PA-P03", "Home reading", "Write a short Odia message telling parents how to read with their child for 10 minutes at home."),
            ("AD-P02", "Cluster progress", "Summarise reading progress across the cluster this term for the CRCC review."),
            ("EC-P07", "Anganwadi readiness", "List five school-readiness activities an Anganwadi worker can do with five-year-olds.")],
-    "04": [("TE-P08", "Word bridge", "Draft a 20-word Santali-Odia picture word list for Class 1 on the theme of the home."),
-           ("TE-P08", "Bilingual story", "Draft a short bilingual story in Santali and Odia about a market day, for a community speaker to check."),
-           ("PA-P06", "Parent welcome", "Draft a welcome message for Santali-speaking parents explaining the school's language support."),
-           ("TE-P02", "Classroom phrases", "List 15 classroom phrases in Santali and Odia a non-Santali teacher can learn."),
-           ("OF-P04", "Teacher module", "Outline a two-hour DIET module on teaching children whose home language is not Odia.")],
+    "04": [("TE-P08", "Word bridge", "Draft a 20-word Odia-English picture word list for Class 1 on the theme of the home."),
+           ("TE-P08", "Bilingual story", "Draft a short bilingual story in Odia and English about a market day, for the language teacher to check."),
+           ("PA-P06", "Parent welcome", "Draft a welcome message for first-generation school parents explaining how the school teaches Odia and English."),
+           ("TE-P02", "Classroom phrases", "List 15 everyday classroom phrases in Odia and English that a teacher can use with Class 1."),
+           ("OF-P04", "Teacher module", "Outline a two-hour DIET module on teaching early spoken English to children who learn in Odia.")],
     "05": [("ST-P10", "Hint, not answer", "Help me understand this science question by asking me questions, without giving the final answer."),
            ("ST-P07", "Board revision", "Quiz me on this BSE Odisha Class 10 maths chapter, one question at a time, and explain my mistakes."),
            ("ST-P11", "Stretch task", "Give me a harder problem on this topic and a hint I can ask for if I am stuck."),
@@ -351,7 +351,6 @@ SOURCES = [
     ("OdishaTV: ASER 2024 findings for Odisha (30 Jan 2025)", "https://odishatv.in/news/odisha/odisha-achieves-near-universal-pre-primary-enrollment-key-findings-of-aser-254742"),
     ("PIB: NEP 2020 key points (29 Jul 2020)", "https://pib.gov.in/PressReleasePage.aspx?PRID=1642049"),
     ("PIB: Computational thinking and AI curriculum for Classes 3-8 (1 Apr 2026)", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247963"),
-    ("UNICEF India: mother-tongue multilingual education in Odisha (27 Feb 2026)", "https://www.unicef.org/india/stories/what-happens-when-classrooms-speak-your-language"),
     ("Central Square Foundation: State of the Sector report on private schools, fact sheet (Jul 2020)", "https://centralsquarefoundation.org/Fact-sheet-State-of-the-Sector-Report-on-Private-Schools-in-India.pdf"),
     ("Muralidharan, Das, Holla, Mohpal: The fiscal cost of weak governance, teacher absence (NBER w20299)", "https://www.nber.org/papers/w20299"),
 ]
@@ -405,7 +404,7 @@ EDU_DOMAIN = dict(
                 "Win back one six-year-old and you win back a family.",
                 "My school, my pride."],
     day_topic=["Treat students as customers and teachers as colleagues.", "Publish every rupee.",
-               "Let humans decide; let AI assist.", "Speak to parents in their own language.", "Evidence beats loyalty to a building."],
+               "Let humans decide; let AI assist.", "Speak to parents in simple Odia.", "Evidence beats loyalty to a building."],
 )
 
 # Odia lines shown beside the English. Written for Odisha readers and checked by
@@ -422,7 +421,7 @@ ODIA = {
     "Treat students as customers and teachers as colleagues.": "ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଗ୍ରାହକ ଭଳି ଆଉ ଶିକ୍ଷକଙ୍କୁ ସହକର୍ମୀ ଭଳି ସମ୍ମାନ ଦିଅନ୍ତୁ।",
     "Publish every rupee.": "ପ୍ରତିଟି ଟଙ୍କାର ହିସାବ ସମସ୍ତଙ୍କ ଆଗରେ ରଖନ୍ତୁ।",
     "Let humans decide; let AI assist.": "ନିଷ୍ପତ୍ତି ମଣିଷ ନେବ; AI କେବଳ ସାହାଯ୍ୟ କରିବ।",
-    "Speak to parents in their own language.": "ଅଭିଭାବକଙ୍କ ସହ ତାଙ୍କ ନିଜ ଭାଷାରେ କଥା ହୁଅନ୍ତୁ।",
+    "Speak to parents in simple Odia.": "ଅଭିଭାବକଙ୍କ ସହ ସରଳ ଓଡ଼ିଆ ଭାଷାରେ କଥା ହୁଅନ୍ତୁ।",
     "Evidence beats loyalty to a building.": "କୋଠା ପ୍ରତି ମୋହ ନୁହେଁ, ପ୍ରମାଣ ଦେଖି ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",
     "Today I will listen to one child, one parent and one teacher before I design anything.": "ଆଜି କିଛି ପରିକଳ୍ପନା କରିବା ଆଗରୁ ମୁଁ ଜଣେ ପିଲା, ଜଣେ ଅଭିଭାବକ ଓ ଜଣେ ଶିକ୍ଷକଙ୍କ କଥା ଶୁଣିବି।",
     "I architect schools that children run towards.": "ମୁଁ ଏମିତି ବିଦ୍ୟାଳୟ ଗଢ଼େ, ଯେଉଁଠିକୁ ପିଲାମାନେ ଖୁସିରେ ଦୌଡ଼ି ଆସନ୍ତି।",
