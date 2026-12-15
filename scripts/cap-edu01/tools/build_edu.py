@@ -139,7 +139,7 @@ EXTRA = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '.sla-coach{border-left:4px solid #C6EE74;background:#F9FCF2;padding:8px 12px;border-radius:8px}.sla-coach b{color:#2E5A12}'
          '.sla-set{display:inline-block;padding:2px 10px;border-radius:99px;background:#C6EE74;color:#0B0B0B;font-size:12px;margin-left:6px}'
          '.req-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.req-tools select,.req-tools input{max-width:100%;padding:6px 8px;border-radius:8px;border:1px solid #9bb98a}'
-         '.od,[lang=or]{font-family:"Noto Sans Oriya","Noto Sans Odia",sans-serif!important;line-height:1.6}.od{display:block;font-size:.95em;color:#2E5A12;margin-top:2px}h1 .od{font-size:.55em;margin-top:6px}'
+         '.od,[lang=or]{font-family:"Noto Sans Oriya","Noto Sans Odia",sans-serif!important;line-height:1.6}.od{display:block;font-size:.95em;color:#2E5A12;margin-top:2px}.sla-soft4 .od{color:#fff;font-weight:600}@media print{.sla-soft4 .od{color:#000}}h1 .od{font-size:.55em;margin-top:6px}'
          'table td,table th{vertical-align:top}.mini{font-size:12px;color:#2E5A12}'
          '@media(max-width:600px){.req-tools select,.req-tools input{width:100%}}</style>')
 def head(title, desc):
