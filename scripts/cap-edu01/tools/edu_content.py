@@ -427,9 +427,7 @@ ODIA = {
     "I architect schools that children run towards.": "ମୁଁ ଏମିତି ବିଦ୍ୟାଳୟ ଗଢ଼େ, ଯେଉଁଠିକୁ ପିଲାମାନେ ଖୁସିରେ ଦୌଡ଼ି ଆସନ୍ତି।",
     "I see full classrooms, confident teachers and parents choosing the government school with pride.": "ମୁଁ ଦେଖୁଛି ପିଲାଙ୍କ ହସରେ ଭରା ଶ୍ରେଣୀ, ଆତ୍ମବିଶ୍ୱାସୀ ଶିକ୍ଷକ, ଆଉ ଗର୍ବର ସହ ସରକାରୀ ସ୍କୁଲକୁ ବାଛୁଥିବା ଅଭିଭାବକ।",
     "I am grateful for the teachers who stayed when the benches were empty.": "ବେଞ୍ଚ ଖାଲି ପଡ଼ିଥିବା ବେଳେ ମଧ୍ୟ ଯେଉଁ ଶିକ୍ଷକମାନେ ରହିଗଲେ, ସେମାନଙ୍କ ପ୍ରତି ମୁଁ କୃତଜ୍ଞ।",
-    "From Empty Benches To Full Classrooms": "ଖାଲି ବେଞ୍ଚ ପୁଣି ପିଲାଙ୍କ ହସରେ ଭରିବ",
     "Listen to everyone, fix the roof first, and tell the whole community what changed.": "ସମସ୍ତଙ୍କ କଥା ଶୁଣନ୍ତୁ, ପ୍ରଥମେ ଛାତ ମରାମତି କରନ୍ତୁ, ଆଉ କ'ଣ ବଦଳିଲା ସମସ୍ତଙ୍କୁ ଜଣାନ୍ତୁ।",
-    "Pathshala Reborn": "ପାଠଶାଳା ପୁଣି ଜାଗିଛି",
 }
 
 

@@ -4,6 +4,7 @@ Run: python3 build_edu.py   (re-runnable; writes ../site and ../data/out)"""
 import csv, glob, html, io, json, os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
 import edu_content as C
+import flywheel as FW
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -158,7 +159,7 @@ def soft4():
     od = lambda t: '%s<span class="od" lang="or">%s</span>' % (E(t), E(C.ODIA[t]))
     return '<div class="sla-soft4"><div><b>Intention</b>%s</div><div><b>Affirmation</b>%s</div><div><b>Visualization</b>%s</div><div><b>Gratitude</b>%s</div></div>' % tuple(map(od, (i, a, v, g)))
 DQ = dict(l="Education · Citizen architecture · ଶିକ୍ଷା", s=D_EDU["day_sector"], t=D_EDU["day_topic"], so=[C.ODIA[x] for x in D_EDU["day_sector"]], to=[C.ODIA[x] for x in D_EDU["day_topic"]])
-SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;var o=document.createElement("span");o.className="od";o.lang="or";o.textContent=D.so[d%D.so.length]+" "+D.to[d%D.to.length];body+="\n"+o.textContent;'
+SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;var o=document.createElement("span");o.className="od";o.lang="or";o.textContent=D.so[d%D.so.length]+" "+D.to[d%D.to.length];body+="\\n"+o.textContent;'
            'function btn(t,f){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){f(b,t)};a.appendChild(b)}function say(b,t,m){b.textContent=m;setTimeout(function(){b.textContent=t},1600)}'
            'function copy(b,t){function old(){var x=document.createElement("textarea");x.value=body;document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}x.remove();say(b,t,ok?"Copied":"Select and copy")}navigator.clipboard?navigator.clipboard.writeText(body).then(function(){say(b,t,"Copied")},old):old()}'
            'btn("Copy",copy);btn("Share",function(b,t){if(navigator.share)navigator.share({text:body,url:location.href}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(body+" "+location.href),"_blank","noopener")});el.replaceChildren(h,q,o,a)}show();setInterval(show,60000);document.addEventListener("visibilitychange",show)})();</script>'
@@ -203,8 +204,8 @@ NAV = [("context", "Enterprise Context", "OmniVidya At A Glance", "The fictional
 
 def case_page(coach):
     S = "Coach set" if coach else "Student set"
-    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em><span class="od" lang="or">%s · %s</span></h1>'
-            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), E(M["full_title"])))
+    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em></h1>'
+            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(M["full_title"])))
     cls = ["b1", "b1", "b1", "b2", "b1", "b2", "b4", "b3", "b4", "b4", "b4", "b1 sla-lvbtn", "b4", "b4"]
     hero += "".join('<a class="btn %s" href="#%s"><span class="sla-cn">%02d.</span> %s</a>' % (cls[i], n[0], i + 1, E(n[1] if n[0] not in ("requirements",) else "%d Requirements" % len(REQS))) for i, n in enumerate(NAV))
     hero += '</div><div class="tags">' + "".join("<span>%s</span>" % E(t) for t in [S, "Education: special cross-domain sector", "Odisha, India (fictional cluster)", "%d requirements" % len(REQS), "54 personas in 6 groups", "10 journey stages", "12 AI use cases", "3 tabletop tests", "Illustrative"]) + "</div></section>"
@@ -237,15 +238,18 @@ def case_page(coach):
     inner = ('<p class="lead">This bootcamp runs on the 9P4V framework from %s\'s %s at %s (%s): <i>%s</i>. The nine pillars say what to architect; the four value drivers say how a school moves from vision to venture.</p>' % (E(t["author"]), E(t["degree"]), E(t["school"]), t["year"], E(t["title"])))
     inner += '<div class="sla-story"><p><b>Research question.</b> %s</p><p><b>Method.</b> %s</p><p><b>In the author\'s words.</b> &ldquo;%s&rdquo;</p></div>' % (E(t["rq"]), E(t["method"]), E(t["quote"]))
     top = lambda pl: ", ".join(sorted({r["theme"] for r in REQS if r["pillar"] == pl}, key=lambda th: (-sum(1 for r in REQS if r["theme"] == th), th))[:3])
-    inner += "<h3>The 9 Ps: Pillars</h3>" + table(["Pillar", "What it means", "In this case", "Requirements", "Biggest themes"], [(p[0], p[1], p[2], PCOUNT[p[0]], top(p[0])) for p in C.NINE_P])
-    inner += '<p class="note">Every requirement carries one pillar. Filter the requirements table by pillar, or use the 9P pillar column in the CSV and workbook.</p>'
-    inner += "<h3>The 4 Vs: Value Drivers</h3>" + table(["Value driver", "What it means", "Moves in this bootcamp", "How you know"], C.FOUR_V)
-    inner += '<p class="note">Vision, then Value, then Victory, then Venture: pilot first, then scale.</p>'
-    inner += "<h3>Four Transformation Plays</h3>" + table(["Play", "Pillars combined", "What it does"], C.PLAYS)
-    inner += "<h3>What Twelve Odisha Case Studies Showed</h3><p>The research studied twelve school transformations across districts including Khurda, Baripada, Kalahandi, Cuttack, Nuapada, Dhenkanal, Bhadrak, Ganjam, Bargarh and Balasore. Five patterns repeated across them.</p>" + table(["Pattern", "What it looked like"], C.CCA)
-    inner += "<h3>Challenges And How To Reduce Them</h3>" + table(["Challenge", "How to reduce it"], C.EA_CHALLENGES)
-    inner += "<h3>From Idea To Epic</h3><p>The research tracks initiatives in an Enterprise Architecture management tool (SAP LeanIX) at four levels. An idea can grow into a project, projects group into a program, and programs roll up into an epic.</p>" + table(["Level", "What it is", "Example from the research"], C.LEANIX)
-    inner += "<h3>Recommendations From The Research</h3><ul>" + "".join("<li>%s</li>" % E(x) for x in C.RECOMMENDATIONS) + "</ul>"
+    game, NCARDS = FW.build(C, REQS, PCOUNT, coach)
+    inner += game
+    inner += "<h3>What Twelve Odisha Case Studies Showed</h3><p>The research studied twelve school transformations across districts including Khurda, Baripada, Kalahandi, Cuttack, Nuapada, Dhenkanal, Bhadrak, Ganjam, Bargarh and Balasore. Five patterns repeated across them; they are the orange cards in the deck.</p>"
+    tabs = "<h4>The 9 Ps: Pillars</h4>" + table(["Pillar", "What it means", "In this case", "Requirements", "Biggest themes"], [(p[0], p[1], p[2], PCOUNT[p[0]], top(p[0])) for p in C.NINE_P])
+    tabs += '<p class="note">Every requirement carries one pillar. Filter the requirements table by pillar, or use the 9P pillar column in the CSV and workbook.</p>'
+    tabs += "<h4>The 4 Vs: Value Drivers</h4>" + table(["Value driver", "What it means", "Moves in this bootcamp", "How you know"], C.FOUR_V)
+    tabs += "<h4>Four Transformation Plays</h4>" + table(["Play", "Pillars combined", "What it does"], C.PLAYS) + '<p class="note">Performance and Principles sit alongside the nine pillars in the research; they are not slices of the flywheel.</p>'
+    tabs += "<h4>Cross-Case Patterns</h4>" + table(["Pattern", "What it looked like"], C.CCA)
+    tabs += "<h4>Challenges And How To Reduce Them</h4>" + table(["Challenge", "How to reduce it"], C.EA_CHALLENGES)
+    tabs += "<h4>From Idea To Epic</h4><p>The research tracks initiatives in an Enterprise Architecture management tool (SAP LeanIX) at four levels.</p>" + table(["Level", "What it is", "Example from the research"], C.LEANIX)
+    tabs += "<h4>Recommendations From The Research</h4><ul>" + "".join("<li>%s</li>" % E(x) for x in C.RECOMMENDATIONS) + "</ul>"
+    inner += '<details class="fw-tables"><summary><b>See the whole framework as tables</b></summary>' + tabs + "</details>"
     inner += ('<div class="sla-story"><p><b>Team activity: 9P4V school scan.</b> Score your school from 1 to 5 on each of the nine pillars. Pick the weakest pillar, choose three requirements tagged to it, and name the first Victory you will publish to parents within 90 days.</p></div>')
     if coach:
         inner += '<div class="sla-coach"><p><b>Coach notes.</b></p><ul><li>Teams usually score Platform high and People or Portfolio low. Ask what a new smart board is worth if no teacher is trained to use it.</li><li>Push every team past a fix to a Venture: what will grow on its own once the project ends?</li><li>Ask which pillar the merger tabletop test (T1) belongs to. It is Portfolio, decided with People.</li></ul></div>'
@@ -418,13 +422,13 @@ def skills_page(coach):
     return page("AI Skill Library | %s | %s" % (M["code"], M["name"]), "AI skills for %s." % M["name"], "%s · AI Skill Library · %s" % (M["code"], "Coach set" if coach else "Student set"), body, "../assets/sla-logo-160.png", 9)
 
 def cover_page():
-    body = ('<section class="hero"><h1>%s<br><em>%s</em><span class="od" lang="or">%s · %s</span></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
+    body = ('<section class="hero"><h1>%s<br><em>%s</em></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
             '<div class="ctas"><a class="btn b1" href="coach/">Open the Coach set</a><a class="btn b2" href="student/">Open the Student set</a></div>'
             '<div class="tags"><span>CAP-EDU01</span><span>Education: special cross-domain sector</span><span>%d requirements</span><span>%d stories</span><span>%d tests</span><span>12 AI use cases</span><span>Illustrative</span></div></section>'
             '<div class="grid"><a class="card" href="coach/"><span class="k">For coaches</span><b>Coach Set</b><small>Everything, including story reveal, coach notes, recommended tabletop directions and expected test results.</small><span class="go">Open →</span></a>'
             '<a class="card" href="student/"><span class="k">For learners</span><b>Student Set</b><small>The same case without answer keys, expected results or coach notes.</small><span class="go">Open →</span></a>'
             '<a class="card" href="downloads/pathshala-reborn-coach.zip" download><span class="k">Download</span><b>Coach Set (.zip)</b><small>All coach pages and files, ready to host or share.</small><span class="go">Download →</span></a>'
-            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), len(REQS), len(REQS), len(STORIES), len(TESTS))
+            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), len(REQS), len(REQS), len(STORIES), len(TESTS))
     return page("%s | %s | Citizen Architecture Program" % (M["name"], M["code"]), M["full_title"], "%s · Education · Citizen Architecture BootCamp" % M["code"], body, "assets/sla-logo-160.png", 1)
 
 # ---------------------------------------------------------------- write
