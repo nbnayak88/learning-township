@@ -33,7 +33,7 @@ assert len(REQS) == len({r["requirement"] for r in REQS})
 
 # AI use-case links (priority order, specific first)
 UCKEY = [("11", ["merger", "merge", "consolidat", "rationalis", "school mapping"]),
-         ("04", ["tribal", "mother tongue", "mother-tongue", "santali", "multilingual", "home language", "mle"]),
+         ("04", ["odia-english", "odia and english", "spoken english", "bilingual", "bridge period", "word wall", "english day"]),
          ("03", ["fln", "foundational", "reading", "read aloud", "literacy", "numeracy", "nipun"]),
          ("08", ["meal", "poshan", "nutrition", "rbsk", "health screening", "anaemia", "hygiene"]),
          ("01", ["early warning", "early-warning", "dropout", "drop out", "absent", "absence", "attendance", "migrat"]),
@@ -76,7 +76,7 @@ for i, r in enumerate(REQS, 1):
         objective="Confirm %s is met for %s." % (r["id"], p["name"]), steps=VERIFY_STEPS[r["verify"]],
         expected="The requirement holds as written, and evidence shows: " + lc(r["outcome"])))
 CROSS = [("Child data privacy", "Collect, store and share children's data only with recorded parental consent, in line with the Digital Personal Data Protection Act 2023 and its rules.", "Every app, form and partner that touches child data has a consent record; no partner holds child data without a signed agreement."),
-         ("Odia and tribal-language availability", "Every notice, form and AI tool used with families works in Odia, and in Santali where Santali-speaking families attend.", "A sample of 10 notices and 3 tools is available in Odia; Santali versions exist where needed."),
+         ("Odia and English availability", "Every notice, form and AI tool used with families works in Odia, with an English copy where it helps.", "A sample of 10 notices and 3 tools is available in Odia, with English copies where needed."),
          ("Accessibility", "Every learning and communication channel is usable by children and parents with disabilities, including low vision and low literacy.", "A child with low vision and a parent with low literacy complete three key tasks without help."),
          ("Crisis continuity", "Learning, meals and contact with families continue during cyclones, floods, heat waves and epidemics.", "In a tabletop exercise, every child gets a take-home pack and a voice contact within 3 days of closure."),
          ("AI safety", "Every AI use with children keeps a named human accountable, blocks harmful content and does not give graded answers.", "Usage logs are reviewed weekly; no unsafe or answer-only output is found in a sample of 50 sessions."),
@@ -139,7 +139,7 @@ EXTRA = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '.sla-coach{border-left:4px solid #C6EE74;background:#F9FCF2;padding:8px 12px;border-radius:8px}.sla-coach b{color:#2E5A12}'
          '.sla-set{display:inline-block;padding:2px 10px;border-radius:99px;background:#C6EE74;color:#0B0B0B;font-size:12px;margin-left:6px}'
          '.req-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.req-tools select,.req-tools input{max-width:100%;padding:6px 8px;border-radius:8px;border:1px solid #9bb98a}'
-         '.od,[lang=or]{font-family:"Noto Sans Oriya","Noto Sans Odia",sans-serif!important;line-height:1.6}.od{display:block;font-size:.95em;color:#2E5A12;margin-top:2px}h1 .od{font-size:.55em;margin-top:6px}'
+         '.od,[lang=or]{font-family:"Noto Sans Oriya","Noto Sans Odia",sans-serif!important;line-height:1.6}.od{display:block;font-size:.95em;color:#2E5A12;margin-top:2px}.sla-soft4 .od{color:#fff;font-weight:600}@media print{.sla-soft4 .od{color:#000}}h1 .od{font-size:.55em;margin-top:6px}'
          'table td,table th{vertical-align:top}.mini{font-size:12px;color:#2E5A12}'
          '@media(max-width:600px){.req-tools select,.req-tools input{width:100%}}</style>')
 def head(title, desc):
@@ -226,7 +226,7 @@ def case_page(coach):
     inner += "<h3>Capability Map</h3>" + table(["Capability", "What it covers", "Main groups"], C.CAPABILITIES)
     inner += ('<h3>Guardrails</h3><ul><li>Children\'s data is used only with recorded parental consent (Digital Personal Data Protection Act 2023).</li>'
               '<li>AI assists or recommends; a named human decides anything that affects a child, a teacher or a school\'s status.</li>'
-              '<li>Odia first, Santali and other tribal languages where families speak them.</li><li>Every rupee raised from the community is published.</li></ul>')
+              '<li>Odia first, with English taught well from the early classes.</li><li>Every rupee raised from the community is published.</li></ul>')
     body += sec(3, "architecture", "Citizen Education Architecture", inner)
     # 04 story
     st = C.STORY

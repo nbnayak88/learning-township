@@ -42,9 +42,9 @@ You are helping Sabita Mishra (Headmaster) at OmniVidya Government School Cluste
 
 _Human check: A teacher approves every outgoing message._
 
-### PR-OVG-007 Santali version (TE-P08)
+### PR-OVG-007 English version (TE-P08)
 
-You are helping Sunita Murmu (Language and multilingual education (MLE) teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a Santali version of this voice note for the MLE teacher to check. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Sunita Murmu (Odia and English language teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a simple English version of this voice note for the language teacher to check. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
 _Human check: A teacher approves every outgoing message._
 
@@ -70,7 +70,7 @@ _Human check: A teacher approves every outgoing message._
 
 ### PR-OVG-011 Next passage (TE-P08)
 
-You are helping Sunita Murmu (Language and multilingual education (MLE) teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Given this child's reading level, suggest the next Odia practice passage and three questions. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Sunita Murmu (Odia and English language teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Given this child's reading level, suggest the next Odia practice passage and three questions. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
 _Human check: Teacher checks the level before it is recorded._
 
@@ -98,37 +98,37 @@ You are helping Jamuna Dei (Anganwadi worker (ICDS)) at OmniVidya Government Sch
 
 _Human check: Teacher checks the level before it is recorded._
 
-## AIU-OVG-04 Multilingual Bridge
+## AIU-OVG-04 Odia-English Bridge
 
 ### PR-OVG-016 Word bridge (TE-P08)
 
-You are helping Sunita Murmu (Language and multilingual education (MLE) teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a 20-word Santali-Odia picture word list for Class 1 on the theme of the home. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Sunita Murmu (Odia and English language teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a 20-word Odia-English picture word list for Class 1 on the theme of the home. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
-_Human check: MLE teacher or community speaker approves every item._
+_Human check: The language teacher approves every item._
 
 ### PR-OVG-017 Bilingual story (TE-P08)
 
-You are helping Sunita Murmu (Language and multilingual education (MLE) teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a short bilingual story in Santali and Odia about a market day, for a community speaker to check. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Sunita Murmu (Odia and English language teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a short bilingual story in Odia and English about a market day, for the language teacher to check. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
-_Human check: MLE teacher or community speaker approves every item._
+_Human check: The language teacher approves every item._
 
 ### PR-OVG-018 Parent welcome (PA-P06)
 
-You are helping Budhuram Hansda (Santali-speaking tribal parent) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a welcome message for Santali-speaking parents explaining the school's language support. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Budhuram Hansda (First-generation school parent) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Draft a welcome message for first-generation school parents explaining how the school teaches Odia and English. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
-_Human check: MLE teacher or community speaker approves every item._
+_Human check: The language teacher approves every item._
 
 ### PR-OVG-019 Classroom phrases (TE-P02)
 
-You are helping Debasis Rath (Regular trained graduate teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. List 15 classroom phrases in Santali and Odia a non-Santali teacher can learn. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Debasis Rath (Regular trained graduate teacher) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. List 15 everyday classroom phrases in Odia and English that a teacher can use with Class 1. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
-_Human check: MLE teacher or community speaker approves every item._
+_Human check: The language teacher approves every item._
 
 ### PR-OVG-020 Teacher module (OF-P04)
 
-You are helping Dr. Meera Das (DIET principal (teacher education)) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Outline a two-hour DIET module on teaching children whose home language is not Odia. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Dr. Meera Das (DIET principal (teacher education)) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Outline a two-hour DIET module on teaching early spoken English to children who learn in Odia. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
-_Human check: MLE teacher or community speaker approves every item._
+_Human check: The language teacher approves every item._
 
 ## AIU-OVG-05 Socratic AI Tutor
 

@@ -18,7 +18,7 @@ recognition, retain, career/retire, governance. "lens" field says which lens, e.
 
 ## Personas (use these ids in "persona_id")
 Students: ST-P01 Anganwadi-to-Class-1 child (age 5-6); ST-P02 first-generation primary girl (Class 4);
-ST-P03 tribal-language child (Santali/Ho/Kui/Saora etc. at home); ST-P04 child with disability (CWSN);
+ST-P03 first-generation learner; ST-P04 child with disability (CWSN);
 ST-P05 upper-primary boy at risk of dropout (seasonal migration, farm/brick-kiln work); ST-P06 Class 9 girl
 (long walk, cycle, safety); ST-P07 Class 10 board candidate (BSE Odisha HSC); ST-P08 Class 11-12 / +2
 aspirant (science/commerce/vocational); ST-P09 out-of-school child returning; ST-P10 AI-curious digital
@@ -28,7 +28,7 @@ school; PA-P03 single mother / father away on migrant work; PA-P04 School Manage
 member; PA-P05 parent of a child with disability; PA-P06 tribal parent.
 Teachers: TE-P01 Headmaster/Head Teacher; TE-P02 regular trained graduate teacher; TE-P03 contractual or
 junior teacher; TE-P04 newly recruited teacher; TE-P05 maths/science subject teacher; TE-P06 teacher near
-retirement; TE-P07 special educator; TE-P08 language teacher (Odia/English/tribal MLE).
+retirement; TE-P07 special educator; TE-P08 language teacher (Odia and English).
 Academic admin: AD-P01 school office assistant/clerk; AD-P02 Cluster Resource Centre Coordinator (CRCC);
 AD-P03 Block Resource Centre Coordinator (BRCC); AD-P04 mid-day meal (PM POSHAN) in-charge; AD-P05 UDISE+/
 data nodal person; AD-P06 hostel warden; AD-P07 exam centre superintendent.
