@@ -134,11 +134,12 @@ HEAD = re.sub(r"<title>.*?</title>", "<title>%s</title>", HEAD, flags=re.S)
 HEAD = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">', HEAD)
 assert HEAD.count("%s") == 2
 HEAD = HEAD.replace("%", "%%").replace("%%s", "%s")
-EXTRA = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap">'
+EXTRA = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Noto+Sans+Oriya:wght@400;600&display=swap">'
          '<style id="sla-comfortaa">body,button,input,select,textarea,table,h1,h2,h3,.btn,.card{font-family:Comfortaa,system-ui,sans-serif!important}'
          '.sla-coach{border-left:4px solid #C6EE74;background:#F9FCF2;padding:8px 12px;border-radius:8px}.sla-coach b{color:#2E5A12}'
          '.sla-set{display:inline-block;padding:2px 10px;border-radius:99px;background:#C6EE74;color:#0B0B0B;font-size:12px;margin-left:6px}'
          '.req-tools{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.req-tools select,.req-tools input{max-width:100%;padding:6px 8px;border-radius:8px;border:1px solid #9bb98a}'
+         '.od,[lang=or]{font-family:"Noto Sans Oriya","Noto Sans Odia",sans-serif!important;line-height:1.6}.od{display:block;font-size:.95em;color:#2E5A12;margin-top:2px}h1 .od{font-size:.55em;margin-top:6px}'
          'table td,table th{vertical-align:top}.mini{font-size:12px;color:#2E5A12}'
          '@media(max-width:600px){.req-tools select,.req-tools input{width:100%}}</style>')
 def head(title, desc):
@@ -151,12 +152,13 @@ def verse_p(off):
     return '<p class="sla-verse" data-off="%d" aria-label="Sanskrit verse of the day"><b lang="sa">%s</b><span>%s (%s)</span></p>' % (off, E(s[0]), E(s[2]), E(s[1]))
 def soft4():
     i, a, v, g = D_EDU["ritual"]
-    return '<div class="sla-soft4"><div><b>Intention</b>%s</div><div><b>Affirmation</b>%s</div><div><b>Visualization</b>%s</div><div><b>Gratitude</b>%s</div></div>' % tuple(map(E, (i, a, v, g)))
-DQ = dict(l="Education · Citizen architecture", s=D_EDU["day_sector"], t=D_EDU["day_topic"])
-SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;'
+    od = lambda t: '%s<span class="od" lang="or">%s</span>' % (E(t), E(C.ODIA[t]))
+    return '<div class="sla-soft4"><div><b>Intention</b>%s</div><div><b>Affirmation</b>%s</div><div><b>Visualization</b>%s</div><div><b>Gratitude</b>%s</div></div>' % tuple(map(od, (i, a, v, g)))
+DQ = dict(l="Education · Citizen architecture · ଶିକ୍ଷା", s=D_EDU["day_sector"], t=D_EDU["day_topic"], so=[C.ODIA[x] for x in D_EDU["day_sector"]], to=[C.ODIA[x] for x in D_EDU["day_topic"]])
+SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;var o=document.createElement("span");o.className="od";o.lang="or";o.textContent=D.so[d%D.so.length]+" "+D.to[d%D.to.length];body+="\n"+o.textContent;'
            'function btn(t,f){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){f(b,t)};a.appendChild(b)}function say(b,t,m){b.textContent=m;setTimeout(function(){b.textContent=t},1600)}'
            'function copy(b,t){function old(){var x=document.createElement("textarea");x.value=body;document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}x.remove();say(b,t,ok?"Copied":"Select and copy")}navigator.clipboard?navigator.clipboard.writeText(body).then(function(){say(b,t,"Copied")},old):old()}'
-           'btn("Copy",copy);btn("Share",function(b,t){if(navigator.share)navigator.share({text:body,url:location.href}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(body+" "+location.href),"_blank","noopener")});el.replaceChildren(h,q,a)}show();setInterval(show,60000);document.addEventListener("visibilitychange",show)})();</script>'
+           'btn("Copy",copy);btn("Share",function(b,t){if(navigator.share)navigator.share({text:body,url:location.href}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(body+" "+location.href),"_blank","noopener")});el.replaceChildren(h,q,o,a)}show();setInterval(show,60000);document.addEventListener("visibilitychange",show)})();</script>'
            '<style id="sla-secfold-css">.sla-sec{padding-top:12px!important;padding-bottom:12px!important;margin-top:10px!important;margin-bottom:0!important}.sla-sec>details>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}.sla-sec>details>summary::-webkit-details-marker{display:none}.sla-sec>details>summary::before{content:"\\25B6";font-size:12px;color:#2E5A12;transition:transform .15s}.sla-sec>details[open]>summary::before{transform:rotate(90deg)}.sla-sec>details>summary h2{margin:0!important;padding:0!important;font-size:19px!important;line-height:1.4}.sla-sec>details[open]>summary{margin-bottom:10px}.sla-all{display:block;margin:14px 0 0 auto;font:600 12.5px Comfortaa,system-ui,sans-serif;color:#0B0B0B;background:#C6EE74;border:0;border-radius:99px;padding:6px 14px;cursor:pointer}</style>'
            '<script id="sla-secfold">(function(){var list=[];document.querySelectorAll("section.article,section.lab").forEach(function(s){if(s.id==="resources")return;var h=s.querySelector(":scope>h2");if(!h)return;var d=document.createElement("details"),m=document.createElement("summary");while(s.firstChild)d.appendChild(s.firstChild);m.appendChild(h);d.insertBefore(m,d.firstChild);s.appendChild(d);s.classList.add("sla-sec");list.push(d)});'
            'if(!list.length)return;var b=document.createElement("button");b.type="button";b.className="sla-all";b.textContent="Expand all sections";b.onclick=function(){var o=list.some(function(d){return !d.open});list.forEach(function(d){d.open=o});b.textContent=o?"Collapse all sections":"Expand all sections"};var first=list[0].parentNode;first.parentNode.insertBefore(b,first);'
@@ -167,7 +169,7 @@ FOOTER_FINE = '<p class="sla-fine">%s</p>' % E(M["footer"])
 
 def page(title, desc, ev, body, logo, off, extra_js=""):
     hdr = ('<a class="skip" href="#main">Skip to content</a><div class="wrap"><header><img src="%s" alt="SuccessLabs Academy logo" width="54" height="54" style="border-radius:50%%">'
-           '<div><span>SuccessLabs Academy · Architecting Experiences for a Better World</span><div class="ev">%s</div></div><p class="sla-hq">“%s” — %s</p></header>') % (logo, E(ev), E(D_EDU["day_sector"][0]), E(C.FN))
+           '<div><span>SuccessLabs Academy · Architecting Experiences for a Better World</span><div class="ev">%s</div></div><p class="sla-hq">“%s” — %s<span class="od" lang="or">%s</span></p></header>') % (logo, E(ev), E(D_EDU["day_sector"][0]), E(C.FN), E(C.ODIA[D_EDU["day_sector"][0]]))
     ftr = "<footer>" + verse_p(off) + soft4() + FOOTER_FINE + "</footer></div>"
     return head(title, desc) + "<body>" + hdr + '<main id="main">' + body + "</main>" + ftr + extra_js + SCRIPTS + "</body></html>"
 
@@ -182,7 +184,7 @@ def ext(url, text):
 
 # ---------------------------------------------------------------- case page
 NAV = [("context", "Enterprise Context", "OmniVidya At A Glance", "The fictional school cluster, the real Odisha signals and the six stakeholder groups."),
-       ("elim5", "ELIM5", "ELIM5 · Explain Like I'm 5: " + C.ELIM5["title"], "The whole case as a short village story."),
+       ("elim5", "ELIM5", "ELIM5 · Explain Like I'm 5: " + C.ELIM5["title"], "The whole case as a short neighbourhood story."),
        ("architecture", "Architecture", "Citizen Education Architecture", "Listen to measure: the flow, the capabilities and the enterprise lenses."),
        ("story", "Story", C.STORY["title"], "A merger letter, an alumni offer and a chatbot on a father's phone."),
        ("fitgap", "Fit-Gap", "Decisions And Tabletop Tests", "Where existing schemes fit, the gaps, and T1 to T3."),
@@ -197,8 +199,8 @@ NAV = [("context", "Enterprise Context", "OmniVidya At A Glance", "The fictional
 
 def case_page(coach):
     S = "Coach set" if coach else "Student set"
-    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em></h1>'
-            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(M["full_title"])))
+    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em><span class="od" lang="or">%s · %s</span></h1>'
+            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), E(M["full_title"])))
     cls = ["b1", "b1", "b1", "b1", "b2", "b4", "b3", "b4", "b4", "b4", "b1 sla-lvbtn", "b4", "b4"]
     hero += "".join('<a class="btn %s" href="#%s"><span class="sla-cn">%02d.</span> %s</a>' % (cls[i], n[0], i + 1, E(n[1] if n[0] not in ("requirements",) else "%d Requirements" % len(REQS))) for i, n in enumerate(NAV))
     hero += '</div><div class="tags">' + "".join("<span>%s</span>" % E(t) for t in [S, "Education: special cross-domain sector", "Odisha, India (fictional cluster)", "%d requirements" % len(REQS), "54 personas in 6 groups", "10 journey stages", "12 AI use cases", "3 tabletop tests", "Illustrative"]) + "</div></section>"
@@ -207,7 +209,7 @@ def case_page(coach):
     # 01 context
     gc = {g: 0 for g in [x[1] for x in C.GROUPS]}
     for r in REQS: gc[r["group"]] += 1
-    inner = ('<p class="lead">%s is a fictional cluster built to mirror what is happening in many Odisha villages: falling enrolment, a new low-fee private school nearby, teacher vacancies and AI arriving on parents\' phones.</p>' % E(M["company"]))
+    inner = ('<p class="lead">%s is a fictional cluster built to mirror what is happening in many Odisha towns and villages: falling enrolment, a new low-fee private school nearby, teacher vacancies and AI arriving on parents\' phones.</p>' % E(M["company"]))
     inner += table(["Attribute", "Baseline"], C.CONTEXT_ROWS)
     inner += '<h3>Six Stakeholder Groups, Read Through Enterprise Lenses</h3>' + table(["Group", "Enterprise lens", "Why this lens", "Personas", "Requirements"], [(g[1], g[2], g[3], g[4], gc[g[1]]) for g in C.GROUPS])
     inner += '<h3>Ten Journey Stages</h3>' + table(["Stage", "Students and parents (CX)", "Teachers (HCM)"], [(s,) + C.STAGE_LENS[s] for s in C.STAGES])
@@ -216,7 +218,7 @@ def case_page(coach):
     # 02 elim5
     e5 = C.ELIM5
     inner = '<p class="lead">The whole case as a story you can read aloud to a School Management Committee.</p><div class="sla-story">' + "".join("<p>%s</p>" % E(p) for p in e5["story"]) + "</div>"
-    inner += table(["In the story", "In the real case"], e5["rows"]) + '<p class="note"><b>Remember:</b> %s</p>' % E(e5["remember"])
+    inner += table(["In the story", "In the real case"], e5["rows"]) + '<p class="note"><b>Remember:</b> %s<span class="od" lang="or">%s</span></p>' % (E(e5["remember"]), E(C.ODIA[e5["remember"]]))
     body += sec(2, "elim5", "ELIM5 · Explain Like I'm 5: " + e5["title"], inner)
     # 03 architecture
     inner = '<p class="lead">A citizen education architect works in seven moves, from listening to measuring, and designs seven capabilities around the child.</p>'
@@ -393,13 +395,13 @@ def skills_page(coach):
     return page("AI Skill Library | %s | %s" % (M["code"], M["name"]), "AI skills for %s." % M["name"], "%s · AI Skill Library · %s" % (M["code"], "Coach set" if coach else "Student set"), body, "../assets/sla-logo-160.png", 9)
 
 def cover_page():
-    body = ('<section class="hero"><h1>%s<br><em>%s</em></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
+    body = ('<section class="hero"><h1>%s<br><em>%s</em><span class="od" lang="or">%s · %s</span></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
             '<div class="ctas"><a class="btn b1" href="coach/">Open the Coach set</a><a class="btn b2" href="student/">Open the Student set</a></div>'
             '<div class="tags"><span>CAP-EDU01</span><span>Education: special cross-domain sector</span><span>%d requirements</span><span>%d stories</span><span>%d tests</span><span>12 AI use cases</span><span>Illustrative</span></div></section>'
             '<div class="grid"><a class="card" href="coach/"><span class="k">For coaches</span><b>Coach Set</b><small>Everything, including story reveal, coach notes, recommended tabletop directions and expected test results.</small><span class="go">Open →</span></a>'
             '<a class="card" href="student/"><span class="k">For learners</span><b>Student Set</b><small>The same case without answer keys, expected results or coach notes.</small><span class="go">Open →</span></a>'
             '<a class="card" href="downloads/pathshala-reborn-coach.zip" download><span class="k">Download</span><b>Coach Set (.zip)</b><small>All coach pages and files, ready to host or share.</small><span class="go">Download →</span></a>'
-            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), len(REQS), len(REQS), len(STORIES), len(TESTS))
+            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), len(REQS), len(REQS), len(STORIES), len(TESTS))
     return page("%s | %s | Citizen Architecture Program" % (M["name"], M["code"]), M["full_title"], "%s · Education · Citizen Architecture BootCamp" % M["code"], body, "assets/sla-logo-160.png", 1)
 
 # ---------------------------------------------------------------- write

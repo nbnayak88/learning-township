@@ -116,19 +116,19 @@ CONTEXT_ROWS = [
 ]
 
 ELIM5 = dict(
-    title="The Village Shop That Lost Its Customers",
+    title="The Old Shop That Lost Its Customers",
     story=[
-        "There was an old shop in the village where everyone used to buy rice. Then a shiny new shop opened down the road with bright lights and English signboards.",
+        "There was an old shop in the neighbourhood where everyone used to buy rice. Then a shiny new shop opened down the road with bright lights and English signboards.",
         "The old shop's rice was still good, but nobody told people that. Its roof leaked, the shopkeeper was often away filling forms, and nobody asked customers what they wanted.",
-        "One day a girl who grew up buying rice there came home. She did not shout or blame. She asked every customer, every worker and every neighbour what would make them come back, wrote it all down, fixed the roof first, and told the whole village what changed.",
-        "The government school is the old shop. Students and parents are its customers, teachers are its workers, the officers own the chain of shops, and the village is the neighbourhood. Pathshala Reborn teaches you to be that girl.",
+        "One day a girl who grew up buying rice there came home. She did not shout or blame. She asked every customer, every worker and every neighbour what would make them come back, wrote it all down, fixed the roof first, and told the whole neighbourhood what changed.",
+        "The government school is the old shop. Students and parents are its customers, teachers are its workers, the officers own the chain of shops, and the town or village around it is the neighbourhood. Pathshala Reborn teaches you to be that girl.",
     ],
     rows=[("The old shop", "The government school"), ("Customers who buy rice", "Students and parents (CX lens)"),
           ("Shop workers", "Teachers (HCM lens)"), ("Stock, accounts and opening hours", "Academic administration (operations)"),
           ("The owner of all the shops", "District and block education officers (governance)"),
-          ("Neighbours, suppliers and the village council", "Panchayat, NGOs, CSR, EdTech, alumni (ecosystem)"),
+          ("Neighbours, suppliers and the local council", "Panchayat or ward, NGOs, CSR, EdTech, alumni (ecosystem)"),
           ("The girl who came home", "You, the citizen education architect")],
-    remember="Listen to everyone, fix the roof first, and tell the village what changed.",
+    remember="Listen to everyone, fix the roof first, and tell the whole community what changed.",
 )
 
 ARCH_FLOW = [
@@ -208,7 +208,7 @@ USECASES = [
 
 PROMPT_TASKS = {
     "01": [("TE-P01", "Weekly risk list", "List the children absent for 5 or more of the last 10 school days, with a likely reason and a suggested first step for a home visit."),
-           ("AD-P02", "Cluster pattern", "Compare absence across the three schools in the cluster and point out any pattern by month, class or village."),
+           ("AD-P02", "Cluster pattern", "Compare absence across the three schools in the cluster and point out any pattern by month, class or habitation."),
            ("PA-P01", "Explaining the visit", "Write a short, kind Odia script the teacher can use when visiting a family whose child has missed school."),
            ("TE-P02", "Re-entry plan", "Draft a two-week catch-up plan for a Class 7 child returning after a month away."),
            ("OF-P02", "Block summary", "Summarise the block's dropout-risk signals without naming any child, for the monthly review.")],
@@ -309,7 +309,7 @@ BUSINESS = dict(
         ("Family savings (illustrative)", "", "About Rs 9.6 lakh a year", "If 100 children return from schools charging Rs 800 a month (CSF: 70% of private pupils pay under Rs 1,000 a month)."),
         ("Community investment", "", "Rs 6 lakh alumni + up to Rs 12 lakh state matching", "Panchasakha Shikhya Setu matches two to one (scheme rules to be checked)."),
     ],
-    why="A government school that loses its children loses its teachers, then its building, and finally the village's cheapest path out of poverty. Turning one cluster around is cheaper than any new school and shows the block a repeatable method.",
+    why="A government school that loses its children loses its teachers, then its building, and finally the fairest start that every family, in a town or a village, can afford. Turning one cluster around is cheaper than any new school and shows the block a repeatable method.",
     note="Fictional baselines and targets. No achieved outcome is claimed. Real-world figures carry their sources below.",
 )
 
@@ -401,8 +401,34 @@ EDU_DOMAIN = dict(
                 "Children vote with their feet; listen before they leave.",
                 "Fix the roof first; trust comes in through it.",
                 "A teacher freed from paperwork is a school reborn.",
-                "The village school is the cheapest road out of poverty.",
-                "Win back one six-year-old and you win back a family."],
+                "A strong government school gives every child, rich or poor, in a town or a village, the same fair start.",
+                "Win back one six-year-old and you win back a family.",
+                "My school, my pride."],
     day_topic=["Treat students as customers and teachers as colleagues.", "Publish every rupee.",
                "Let humans decide; let AI assist.", "Speak to parents in their own language.", "Evidence beats loyalty to a building."],
 )
+
+# Odia lines shown beside the English. Written for Odisha readers and checked by
+# back-translation with Google Translate. Keys are the English text exactly.
+ODIA = {
+    "A government school is a promise a society makes to every child.": "ସରକାରୀ ବିଦ୍ୟାଳୟ ହେଉଛି ପ୍ରତ୍ୟେକ ପିଲା ପାଇଁ ସମାଜର ଏକ ପ୍ରତିଶ୍ରୁତି।",
+    "Every empty bench is a question the system has not answered.": "ପ୍ରତ୍ୟେକ ଖାଲି ବେଞ୍ଚ ଏକ ପ୍ରଶ୍ନ, ଯାହାର ଉତ୍ତର ବ୍ୟବସ୍ଥା ଏଯାଏଁ ଦେଇନାହିଁ।",
+    "Children vote with their feet; listen before they leave.": "ପିଲାମାନେ ସ୍କୁଲ ଛାଡ଼ିବା ଆଗରୁ ସେମାନଙ୍କ କଥା ଶୁଣନ୍ତୁ।",
+    "Fix the roof first; trust comes in through it.": "ପ୍ରଥମେ ଛାତ ମରାମତି କରନ୍ତୁ; ବିଶ୍ୱାସ ସେହି ବାଟେ ଫେରିଆସେ।",
+    "A teacher freed from paperwork is a school reborn.": "ଶିକ୍ଷକଙ୍କୁ କାଗଜପତ୍ରରୁ ମୁକ୍ତି ଦିଅନ୍ତୁ, ବିଦ୍ୟାଳୟ ପୁଣି ଜୀବନ୍ତ ହୋଇଉଠିବ।",
+    "A strong government school gives every child, rich or poor, in a town or a village, the same fair start.": "ଏକ ସୁଦୃଢ଼ ସରକାରୀ ବିଦ୍ୟାଳୟ ସହର ହେଉ ବା ଗାଁ, ଧନୀ ହେଉ ବା ଗରିବ, ପ୍ରତ୍ୟେକ ପିଲାକୁ ସମାନ ସୁଯୋଗ ଦିଏ।",
+    "Win back one six-year-old and you win back a family.": "ଗୋଟିଏ ଛଅ ବର୍ଷର ପିଲାକୁ ଫେରାଇ ଆଣନ୍ତୁ, ଗୋଟିଏ ପରିବାରକୁ ଫେରାଇ ଆଣିବେ।",
+    "My school, my pride.": "ମୋ ସ୍କୁଲ, ମୋ ଗର୍ବ।",
+    "Treat students as customers and teachers as colleagues.": "ଛାତ୍ରଛାତ୍ରୀଙ୍କୁ ଗ୍ରାହକ ଭଳି ଆଉ ଶିକ୍ଷକଙ୍କୁ ସହକର୍ମୀ ଭଳି ସମ୍ମାନ ଦିଅନ୍ତୁ।",
+    "Publish every rupee.": "ପ୍ରତିଟି ଟଙ୍କାର ହିସାବ ସମସ୍ତଙ୍କ ଆଗରେ ରଖନ୍ତୁ।",
+    "Let humans decide; let AI assist.": "ନିଷ୍ପତ୍ତି ମଣିଷ ନେବ; AI କେବଳ ସାହାଯ୍ୟ କରିବ।",
+    "Speak to parents in their own language.": "ଅଭିଭାବକଙ୍କ ସହ ତାଙ୍କ ନିଜ ଭାଷାରେ କଥା ହୁଅନ୍ତୁ।",
+    "Evidence beats loyalty to a building.": "କୋଠା ପ୍ରତି ମୋହ ନୁହେଁ, ପ୍ରମାଣ ଦେଖି ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",
+    "Today I will listen to one child, one parent and one teacher before I design anything.": "ଆଜି କିଛି ପରିକଳ୍ପନା କରିବା ଆଗରୁ ମୁଁ ଜଣେ ପିଲା, ଜଣେ ଅଭିଭାବକ ଓ ଜଣେ ଶିକ୍ଷକଙ୍କ କଥା ଶୁଣିବି।",
+    "I architect schools that children run towards.": "ମୁଁ ଏମିତି ବିଦ୍ୟାଳୟ ଗଢ଼େ, ଯେଉଁଠିକୁ ପିଲାମାନେ ଖୁସିରେ ଦୌଡ଼ି ଆସନ୍ତି।",
+    "I see full classrooms, confident teachers and parents choosing the government school with pride.": "ମୁଁ ଦେଖୁଛି ଭରପୂର ଶ୍ରେଣୀଗୃହ, ଆତ୍ମବିଶ୍ୱାସୀ ଶିକ୍ଷକ, ଆଉ ଗର୍ବର ସହ ସରକାରୀ ବିଦ୍ୟାଳୟ ବାଛୁଥିବା ଅଭିଭାବକ।",
+    "I am grateful for the teachers who stayed when the benches were empty.": "ବେଞ୍ଚ ଖାଲି ପଡ଼ିଥିବା ବେଳେ ମଧ୍ୟ ଯେଉଁ ଶିକ୍ଷକମାନେ ରହିଗଲେ, ସେମାନଙ୍କ ପ୍ରତି ମୁଁ କୃତଜ୍ଞ।",
+    "From Empty Benches To Full Classrooms": "ଖାଲି ବେଞ୍ଚରୁ ଭରପୂର ଶ୍ରେଣୀଗୃହ ପର୍ଯ୍ୟନ୍ତ",
+    "Listen to everyone, fix the roof first, and tell the whole community what changed.": "ସମସ୍ତଙ୍କ କଥା ଶୁଣନ୍ତୁ, ପ୍ରଥମେ ଛାତ ମରାମତି କରନ୍ତୁ, ଆଉ କ'ଣ ବଦଳିଲା ସମସ୍ତଙ୍କୁ ଜଣାନ୍ତୁ।",
+    "Pathshala Reborn": "ପାଠଶାଳାର ପୁନର୍ଜନ୍ମ",
+}

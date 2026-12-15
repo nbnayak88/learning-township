@@ -12,7 +12,7 @@ _Human check: Headmaster and class teacher decide every action; no child is labe
 
 ### PR-OVG-002 Cluster pattern (AD-P02)
 
-You are helping Tapaswini Dash (Cluster Resource Centre Coordinator (CRCC)) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Compare absence across the three schools in the cluster and point out any pattern by month, class or village. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
+You are helping Tapaswini Dash (Cluster Resource Centre Coordinator (CRCC)) at OmniVidya Government School Cluster, a fictional government school cluster in Odisha. Compare absence across the three schools in the cluster and point out any pattern by month, class or habitation. Write in simple words; use Odia if asked. Do not name or describe any real child. Mark anything you are unsure of.
 
 _Human check: Headmaster and class teacher decide every action; no child is labelled publicly._
 
