@@ -323,7 +323,7 @@ LEVELS = [
 ]
 
 SECTION_MARKS = [  # section, F, E, A, U (3 lead, 2 practise, 1 aware)
-    ("Enterprise Context", 3, 2, 2, 3), ("Architecture", 1, 2, 3, 2), ("Story", 3, 2, 2, 3), ("Fit-Gap And Decisions", 1, 3, 3, 2),
+    ("Enterprise Context", 3, 2, 2, 3), ("Architecture", 1, 2, 3, 2), ("9P4V Framework", 2, 3, 3, 3), ("Story", 3, 2, 2, 3), ("Fit-Gap And Decisions", 1, 3, 3, 2),
     ("Business Requirements", 2, 3, 2, 1), ("Business Case", 1, 2, 2, 3), ("Delivery Pack", 2, 3, 2, 1),
     ("Online Resources", 3, 2, 2, 1), ("LIME 12 Map", 1, 1, 3, 2), ("Where This Continues", 1, 1, 2, 2),
 ]
@@ -425,9 +425,103 @@ ODIA = {
     "Evidence beats loyalty to a building.": "କୋଠା ପ୍ରତି ମୋହ ନୁହେଁ, ପ୍ରମାଣ ଦେଖି ନିଷ୍ପତ୍ତି ନିଅନ୍ତୁ।",
     "Today I will listen to one child, one parent and one teacher before I design anything.": "ଆଜି କିଛି ପରିକଳ୍ପନା କରିବା ଆଗରୁ ମୁଁ ଜଣେ ପିଲା, ଜଣେ ଅଭିଭାବକ ଓ ଜଣେ ଶିକ୍ଷକଙ୍କ କଥା ଶୁଣିବି।",
     "I architect schools that children run towards.": "ମୁଁ ଏମିତି ବିଦ୍ୟାଳୟ ଗଢ଼େ, ଯେଉଁଠିକୁ ପିଲାମାନେ ଖୁସିରେ ଦୌଡ଼ି ଆସନ୍ତି।",
-    "I see full classrooms, confident teachers and parents choosing the government school with pride.": "ମୁଁ ଦେଖୁଛି ଭରପୂର ଶ୍ରେଣୀଗୃହ, ଆତ୍ମବିଶ୍ୱାସୀ ଶିକ୍ଷକ, ଆଉ ଗର୍ବର ସହ ସରକାରୀ ବିଦ୍ୟାଳୟ ବାଛୁଥିବା ଅଭିଭାବକ।",
+    "I see full classrooms, confident teachers and parents choosing the government school with pride.": "ମୁଁ ଦେଖୁଛି ପିଲାଙ୍କ ହସରେ ଭରା ଶ୍ରେଣୀ, ଆତ୍ମବିଶ୍ୱାସୀ ଶିକ୍ଷକ, ଆଉ ଗର୍ବର ସହ ସରକାରୀ ସ୍କୁଲକୁ ବାଛୁଥିବା ଅଭିଭାବକ।",
     "I am grateful for the teachers who stayed when the benches were empty.": "ବେଞ୍ଚ ଖାଲି ପଡ଼ିଥିବା ବେଳେ ମଧ୍ୟ ଯେଉଁ ଶିକ୍ଷକମାନେ ରହିଗଲେ, ସେମାନଙ୍କ ପ୍ରତି ମୁଁ କୃତଜ୍ଞ।",
-    "From Empty Benches To Full Classrooms": "ଖାଲି ବେଞ୍ଚରୁ ଭରପୂର ଶ୍ରେଣୀଗୃହ ପର୍ଯ୍ୟନ୍ତ",
     "Listen to everyone, fix the roof first, and tell the whole community what changed.": "ସମସ୍ତଙ୍କ କଥା ଶୁଣନ୍ତୁ, ପ୍ରଥମେ ଛାତ ମରାମତି କରନ୍ତୁ, ଆଉ କ'ଣ ବଦଳିଲା ସମସ୍ତଙ୍କୁ ଜଣାନ୍ତୁ।",
-    "Pathshala Reborn": "ପାଠଶାଳାର ପୁନର୍ଜନ୍ମ",
 }
+
+
+# ---------------------------------------------------------------- 9P4V (author's SSBM Geneva DBA research)
+THESIS = dict(
+    title="From Vision to Venture: Enterprise Architecture in Odisha's Educational Landscape",
+    author="Dr. Niladri Bihari Nayak", school="Swiss School of Business and Management (SSBM) Geneva", year="2025",
+    degree="Doctor of Business Administration (DBA) thesis",
+    rq="How can Enterprise Architecture (EA) principles be effectively implemented in Odisha's government school education system, what challenges come with adopting it, and how can they be reduced?",
+    method="Mixed methods: twelve district case studies, semi-structured interviews, surveys and document review, with a participatory approach that co-creates solutions with stakeholders.",
+    quote="This research provides a repeatable way to deliver educational outcomes at scale, empowering every learner to thrive.",
+)
+
+NINE_P = [  # pillar, meaning (from the research), what it looks like in this case
+    ("Policy", "The formal rules and strategic guidelines that set the direction.", "NEP 2020, RTE, child-data consent, AI use rules and SMC decisions that every turnaround step must respect."),
+    ("Practice", "The established methods and skills used in daily educational delivery.", "Odia-first teaching with English, foundational reading and maths, remedial periods, assessment and wellbeing in every classroom."),
+    ("Process", "The defined workflows, from student enrolment through to placement.", "Admission, attendance and early warning, meals, exams, migration, re-entry and the move to higher education."),
+    ("Project", "The specific, temporary efforts, like building new facilities or developing new curricula.", "Toilets, roofs, labs, disaster readiness, school mapping and any merger decision, each with an owner and an end date."),
+    ("Product", "The tangible outputs and services, from learning modules to the skilled graduates themselves.", "What families choose: results, skills, career guidance, entrepreneurship and the school's reputation against private schools."),
+    ("Portfolio", "The strategic management of all initiatives to make sure they stay aligned.", "Block-level budgets, grants, dashboards, UDISE+ data, teacher deployment and the decision on which schools to turn around first."),
+    ("People", "The human capital, students, teachers, administrators and partners, whose engagement matters most.", "Teacher recruitment, growth, workload and recognition; parents, alumni, volunteers and community ownership."),
+    ("Platform", "The technological and physical infrastructure that supports learning and operations.", "Smart classrooms, AI tutors with human checks, student records, offline content, transport and hostels."),
+    ("Program", "The coordinated initiatives, like the 5T High School Transformation and Entrepreneurship Development Programmes.", "Mo School alumni giving, scholarships, nutrition and health convergence, girls' education, NGO and CSR partnerships."),
+]
+
+PILLAR_OF_THEME = {
+    "Policy": ["Policy Implementation (NEP 2020, RTE)", "AI Policy & Data Governance", "Child Rights & Advocacy", "Compliance & Audit", "Ethics, Data Sharing & AI Safeguards",
+               "Safety & Child Protection", "Panchayat & Local Governance", "School Management Committee", "Transparency & Progress Reporting",
+               "Grievance Redressal & Accountability", "Monitoring & Inspection", "Entitlements & Cost Of Schooling"],
+    "Practice": ["Pedagogy & Classroom Practice", "Foundational Literacy & Numeracy", "Maths & Science Learning", "English & Communication", "Odia & English Language Bridge",
+                 "Remedial & Personalised Learning", "Assessment & Board Exam Readiness", "Classroom Experience", "Early Years & School Readiness", "Arts, Odia Culture & Heritage",
+                 "Life Skills & Citizenship", "Sports & Physical Education", "AI For Teachers", "Teacher Communities Of Practice", "Children With Special Needs", "Mental Health & Wellbeing"],
+    "Process": ["Enrolment & Admission", "Admissions & Records Administration", "Attendance & Early Warning", "Attendance Operations", "Dropout Prevention & Re-entry",
+                "Migration & Mobility", "Transition To Higher Education", "Examinations & Assessment Operations", "Timetable & Academic Calendar", "Mid-Day Meal Operations",
+                "Hostel & Residential Operations", "Grievance & Feedback", "Communication In Odia & Local Languages", "Crisis Management", "Onboarding & Belonging"],
+    "Project": ["Infrastructure & Sanitation", "Infrastructure & Asset Management", "Disaster & Climate Resilience", "School Consolidation & Mergers",
+                "Enrolment Planning & School Mapping", "Research & Evidence"],
+    "Product": ["Vocational & Skill Education", "Career Guidance & Future of Work", "Entrepreneurship & Innovation", "Skills & Employer Linkages",
+                "Clubs, Competitions & Student Leadership", "AI Literacy & Responsible AI Use", "School Choice & Reputation", "School Choice Versus Private Schools",
+                "Trust & Reputation", "Media & Public Narrative"],
+    "Portfolio": ["Budget, Grants & Convergence", "School Grants & Procurement", "Data-Driven Decisions & Dashboards", "Data, UDISE+ & Reporting",
+                  "Cluster & Block Academic Support", "Teacher Rationalisation", "Workforce Planning & Deployment", "Recognition Of Turnaround Schools",
+                  "Student Voice & Experience Measurement"],
+    "People": ["Recruitment & Onboarding", "Professional Development", "Career Paths & Leadership", "Wellbeing & Working Conditions", "Workload & Non-Teaching Duties",
+               "Recognition & Motivation", "Retention & Transfers", "Performance & Feedback", "Parent Engagement & Learning At Home", "Parent Wellbeing & Livelihood Links",
+               "Digital & AI Literacy For Parents", "Alumni & Lifelong Learning", "Alumni Networks", "Community Ownership", "Volunteering"],
+    "Platform": ["Digital & Smart Classrooms", "AI Tutors & Learning Assistants", "Digital Operations & AI Automation", "Student Records & Digital Identity",
+                 "EdTech Partnerships & Standards", "Hostels, Transport & Access"],
+    "Program": ["Scholarships & Entitlements", "Nutrition & Health", "Health & Nutrition Convergence", "Girls' Education & Hygiene", "NGO & Civil Society Partnerships",
+                "Public-Private & Community Partnerships", "CSR & Philanthropy"],
+}
+
+FOUR_V = [  # value driver, meaning, moves in this bootcamp, how you know
+    ("Vision", "A shared north star, aligned with policy.", "Listen, Map", "Every group can say in one line why this school should be the first choice, and the SMC has signed it."),
+    ("Value", "Value for learners, teachers and society, with discipline on cost against impact.", "Require, Decide, Fund", "Each rupee and each requirement is tied to a child outcome, and the fit-gap shows what existing schemes already pay for."),
+    ("Victory", "Celebrate every small win, because each one moves the venture to the next level.", "Deliver (Wave 0, first 90 days)", "Quick wins are published to parents every month: a fixed toilet, a full timetable, a reading score that rose."),
+    ("Venture", "The entrepreneurial undertakings that grow from the work, the visible result of the vision.", "Measure, then scale", "Enrolment rises, graduates find work or start ventures, and the model moves to lighthouse schools across the block."),
+]
+
+PLAYS = [  # from the research: four transformation plays built from the pillars
+    ("Leadership development", "People + Practice + Performance", "Align leaders to the vision, set a rhythm for decisions, and model the behaviour that delivers value."),
+    ("Strategic alignment", "Policy + Portfolio + Process", "Turn the vision into a capability roadmap, manage change, and tie budgets to outcomes."),
+    ("Cultural transformation", "Principles + People + Practice", "Assess the culture, improve communication, and build transparency and teamwork that fuel small wins."),
+    ("Innovation management", "Platform + Product + Program", "Pick high-impact experiments, use resources well, and scale proven wins into ventures."),
+]
+
+CCA = [  # cross-case patterns from the twelve Odisha case studies
+    ("Community and alumni involvement", "Alumni and community money, often matched by government grants, plus active help from planning to delivery and WhatsApp groups that keep support going."),
+    ("Adaptive infrastructure", "Classrooms, libraries, labs and toilets renovated to each school's need, with boundary walls and CCTV for safety."),
+    ("Technology for learning", "Smart classrooms, computer labs and new tools such as voice assistants for interactive lessons."),
+    ("Sustainable practice", "Solar power, school gardens and eco-clubs."),
+    ("Education beyond marks", "Sports facilities, clubs and life-skills training for all-round development."),
+]
+
+EA_CHALLENGES = [  # challenge, how the research suggests reducing it
+    ("Resistance to Enterprise Architecture", "Explain the why in plain language and show early value."),
+    ("Goals that do not fit schools", "Write goals in terms of learning, retention and safety, not IT."),
+    ("Limited resources and expertise", "Build local capacity and reuse state-supported shared services."),
+    ("Complex implementation", "Think big, start small: work in phases with a pilot first."),
+    ("Integration with existing systems", "Use a service-oriented design and the national IndEA reference models."),
+    ("Weak stakeholder buy-in", "Co-create with teachers, parents, students and officers from day one."),
+    ("Drift from educational outcomes", "Link every initiative to an education KPI and review it each term."),
+]
+
+RECOMMENDATIONS = [
+    "Adopt the 9P4V framework as the shared playbook for school reform.",
+    "Set up an Enterprise Architecture governance cell inside the education department.",
+    "Launch pilots in lighthouse districts to test, refine and then scale the framework.",
+    "Adapt national frameworks such as IndEA to local school needs rather than copying them.",
+]
+
+LEANIX = [  # level, meaning, example from the research
+    ("Idea", "A suggestion that is not approved yet.", "Augmented reality educational tours"),
+    ("Project", "A time-bound effort with clear deliverables.", "AI-assisted learning in classrooms"),
+    ("Program", "A group of related projects with one strategic goal.", "Digital literacy advancement"),
+    ("Epic", "A large initiative that spans programs and projects.", "Technology-enabled education ecosystem"),
+]

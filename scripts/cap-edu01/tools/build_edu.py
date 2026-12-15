@@ -4,6 +4,7 @@ Run: python3 build_edu.py   (re-runnable; writes ../site and ../data/out)"""
 import csv, glob, html, io, json, os, re, shutil, sys, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
 import edu_content as C
+import flywheel as FW
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -30,6 +31,9 @@ for g, files, gc in ORDER:
             r["id"] = "%s-%s-%03d" % (CODE, gc, n)
             REQS.append(r)
 assert len(REQS) == len({r["requirement"] for r in REQS})
+PILLAR = {t: p for p, ts in C.PILLAR_OF_THEME.items() for t in ts}
+for r in REQS: r["pillar"] = PILLAR[r["theme"]]
+PCOUNT = {p[0]: sum(1 for r in REQS if r["pillar"] == p[0]) for p in C.NINE_P}
 
 # AI use-case links (priority order, specific first)
 UCKEY = [("11", ["merger", "merge", "consolidat", "rationalis", "school mapping"]),
@@ -111,7 +115,7 @@ def skill_md(s):
 # ---------------------------------------------------------------- spec + check
 def spec(coach=True):
     d = dict(meta=dict(case_code=CODE, code=M["code"], name=M["name"], company=M["company"], sector=M["sector"], synthetic=True, label="Illustrative", set="coach" if coach else "student"),
-             personas=list(PERS.values()), requirements=[{k: r[k] for k in ("id", "group", "persona_id", "lens", "stage", "theme", "type", "requirement", "outcome", "priority", "verify", "scenario", "uc", "story", "test")} for r in REQS],
+             personas=list(PERS.values()), requirements=[{k: r[k] for k in ("id", "group", "persona_id", "lens", "stage", "theme", "pillar", "type", "requirement", "outcome", "priority", "verify", "scenario", "uc", "story", "test")} for r in REQS],
              stories=STORIES, tests=[{k: v for k, v in t.items() if coach or k != "expected"} for t in TESTS],
              usecases=list(UC.values()), prompts=PROMPTS, skills=[{k: v for k, v in s.items()} for s in SKILLS])
     return d
@@ -155,7 +159,7 @@ def soft4():
     od = lambda t: '%s<span class="od" lang="or">%s</span>' % (E(t), E(C.ODIA[t]))
     return '<div class="sla-soft4"><div><b>Intention</b>%s</div><div><b>Affirmation</b>%s</div><div><b>Visualization</b>%s</div><div><b>Gratitude</b>%s</div></div>' % tuple(map(od, (i, a, v, g)))
 DQ = dict(l="Education · Citizen architecture · ଶିକ୍ଷା", s=D_EDU["day_sector"], t=D_EDU["day_topic"], so=[C.ODIA[x] for x in D_EDU["day_sector"]], to=[C.ODIA[x] for x in D_EDU["day_topic"]])
-SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;var o=document.createElement("span");o.className="od";o.lang="or";o.textContent=D.so[d%D.so.length]+" "+D.to[d%D.to.length];body+="\n"+o.textContent;'
+SCRIPTS = ('<script id="sla-day-quote">(function(){var D=' + json.dumps(DQ, ensure_ascii=False) + ',el=document.querySelector(".sla-hq"),last;if(!el)return;function show(){var n=new Date(),d=Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5);if(d===last)return;last=d;var h=document.createElement("small"),q=document.createElement("span"),a=document.createElement("span");q.className="q";a.className="a";h.textContent=D.l+" · Quote for "+n.toLocaleDateString(undefined,{day:"numeric",month:"short"});var body="“"+D.s[d%D.s.length]+" "+D.t[d%D.t.length]+"” — Dr. Niladri Bihari Nayak, Founder and Enterprise Architect, SuccessLabs Academy";q.textContent=body;var o=document.createElement("span");o.className="od";o.lang="or";o.textContent=D.so[d%D.so.length]+" "+D.to[d%D.to.length];body+="\\n"+o.textContent;'
            'function btn(t,f){var b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=function(){f(b,t)};a.appendChild(b)}function say(b,t,m){b.textContent=m;setTimeout(function(){b.textContent=t},1600)}'
            'function copy(b,t){function old(){var x=document.createElement("textarea");x.value=body;document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand("copy")}catch(e){}x.remove();say(b,t,ok?"Copied":"Select and copy")}navigator.clipboard?navigator.clipboard.writeText(body).then(function(){say(b,t,"Copied")},old):old()}'
            'btn("Copy",copy);btn("Share",function(b,t){if(navigator.share)navigator.share({text:body,url:location.href}).catch(function(){});else window.open("https://wa.me/?text="+encodeURIComponent(body+" "+location.href),"_blank","noopener")});el.replaceChildren(h,q,o,a)}show();setInterval(show,60000);document.addEventListener("visibilitychange",show)})();</script>'
@@ -186,6 +190,7 @@ def ext(url, text):
 NAV = [("context", "Enterprise Context", "OmniVidya At A Glance", "The fictional school cluster, the real Odisha signals and the six stakeholder groups."),
        ("elim5", "ELIM5", "ELIM5 · Explain Like I'm 5: " + C.ELIM5["title"], "The whole case as a short neighbourhood story."),
        ("architecture", "Architecture", "Citizen Education Architecture", "Listen to measure: the flow, the capabilities and the enterprise lenses."),
+       ("9p4v", "9P4V Framework", "From Vision To Venture", "Nine pillars and four value drivers from the founder's SSBM Geneva doctoral research."),
        ("story", "Story", C.STORY["title"], "A merger letter, an alumni offer and a chatbot on a father's phone."),
        ("fitgap", "Fit-Gap", "Decisions And Tabletop Tests", "Where existing schemes fit, the gaps, and T1 to T3."),
        ("requirements", "Requirements", "%d Business Requirements" % len(REQS), "By group, persona, journey stage, priority and scenario, with a CSV download."),
@@ -199,9 +204,9 @@ NAV = [("context", "Enterprise Context", "OmniVidya At A Glance", "The fictional
 
 def case_page(coach):
     S = "Coach set" if coach else "Student set"
-    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em><span class="od" lang="or">%s · %s</span></h1>'
-            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), E(M["full_title"])))
-    cls = ["b1", "b1", "b1", "b1", "b2", "b4", "b3", "b4", "b4", "b4", "b1 sla-lvbtn", "b4", "b4"]
+    hero = ('<section class="hero"><h1>%s<br><em>BootCamp | %s | %s | Citizen Architecture Program</em></h1>'
+            '<p>%s. Government schools in Odisha are losing children to low-fee private schools while AI changes how every child learns. Act as a citizen education architect: treat students and parents as customers (CX), teachers as employees (HCM), and design a turnaround that families choose with pride.</p><div class="ctas">' % (E(M["name"]), M["code"], E(M["tagline"]), E(M["full_title"])))
+    cls = ["b1", "b1", "b1", "b2", "b1", "b2", "b4", "b3", "b4", "b4", "b4", "b1 sla-lvbtn", "b4", "b4"]
     hero += "".join('<a class="btn %s" href="#%s"><span class="sla-cn">%02d.</span> %s</a>' % (cls[i], n[0], i + 1, E(n[1] if n[0] not in ("requirements",) else "%d Requirements" % len(REQS))) for i, n in enumerate(NAV))
     hero += '</div><div class="tags">' + "".join("<span>%s</span>" % E(t) for t in [S, "Education: special cross-domain sector", "Odisha, India (fictional cluster)", "%d requirements" % len(REQS), "54 personas in 6 groups", "10 journey stages", "12 AI use cases", "3 tabletop tests", "Illustrative"]) + "</div></section>"
     grid = '<div class="grid">' + "".join('<a class="card" href="#%s"><span class="k"><span class="sla-cn">%02d.</span> %s</span><b>%s</b><small>%s</small><span class="go">Explore →</span></a>' % (n[0], i + 1, E(n[1]), E(n[2]), E(n[3])) for i, n in enumerate(NAV)) + "</div>"
@@ -228,6 +233,27 @@ def case_page(coach):
               '<li>AI assists or recommends; a named human decides anything that affects a child, a teacher or a school\'s status.</li>'
               '<li>Odia first, with English taught well from the early classes.</li><li>Every rupee raised from the community is published.</li></ul>')
     body += sec(3, "architecture", "Citizen Education Architecture", inner)
+    # 04 9P4V
+    t = C.THESIS
+    inner = ('<p class="lead">This bootcamp runs on the 9P4V framework from %s\'s %s at %s (%s): <i>%s</i>. The nine pillars say what to architect; the four value drivers say how a school moves from vision to venture.</p>' % (E(t["author"]), E(t["degree"]), E(t["school"]), t["year"], E(t["title"])))
+    inner += '<div class="sla-story"><p><b>Research question.</b> %s</p><p><b>Method.</b> %s</p><p><b>In the author\'s words.</b> &ldquo;%s&rdquo;</p></div>' % (E(t["rq"]), E(t["method"]), E(t["quote"]))
+    top = lambda pl: ", ".join(sorted({r["theme"] for r in REQS if r["pillar"] == pl}, key=lambda th: (-sum(1 for r in REQS if r["theme"] == th), th))[:3])
+    game, NCARDS = FW.build(C, REQS, PCOUNT, coach)
+    inner += game
+    inner += "<h3>What Twelve Odisha Case Studies Showed</h3><p>The research studied twelve school transformations across districts including Khurda, Baripada, Kalahandi, Cuttack, Nuapada, Dhenkanal, Bhadrak, Ganjam, Bargarh and Balasore. Five patterns repeated across them; they are the orange cards in the deck.</p>"
+    tabs = "<h4>The 9 Ps: Pillars</h4>" + table(["Pillar", "What it means", "In this case", "Requirements", "Biggest themes"], [(p[0], p[1], p[2], PCOUNT[p[0]], top(p[0])) for p in C.NINE_P])
+    tabs += '<p class="note">Every requirement carries one pillar. Filter the requirements table by pillar, or use the 9P pillar column in the CSV and workbook.</p>'
+    tabs += "<h4>The 4 Vs: Value Drivers</h4>" + table(["Value driver", "What it means", "Moves in this bootcamp", "How you know"], C.FOUR_V)
+    tabs += "<h4>Four Transformation Plays</h4>" + table(["Play", "Pillars combined", "What it does"], C.PLAYS) + '<p class="note">Performance and Principles sit alongside the nine pillars in the research; they are not slices of the flywheel.</p>'
+    tabs += "<h4>Cross-Case Patterns</h4>" + table(["Pattern", "What it looked like"], C.CCA)
+    tabs += "<h4>Challenges And How To Reduce Them</h4>" + table(["Challenge", "How to reduce it"], C.EA_CHALLENGES)
+    tabs += "<h4>From Idea To Epic</h4><p>The research tracks initiatives in an Enterprise Architecture management tool (SAP LeanIX) at four levels.</p>" + table(["Level", "What it is", "Example from the research"], C.LEANIX)
+    tabs += "<h4>Recommendations From The Research</h4><ul>" + "".join("<li>%s</li>" % E(x) for x in C.RECOMMENDATIONS) + "</ul>"
+    inner += '<details class="fw-tables"><summary><b>See the whole framework as tables</b></summary>' + tabs + "</details>"
+    inner += ('<div class="sla-story"><p><b>Team activity: 9P4V school scan.</b> Score your school from 1 to 5 on each of the nine pillars. Pick the weakest pillar, choose three requirements tagged to it, and name the first Victory you will publish to parents within 90 days.</p></div>')
+    if coach:
+        inner += '<div class="sla-coach"><p><b>Coach notes.</b></p><ul><li>Teams usually score Platform high and People or Portfolio low. Ask what a new smart board is worth if no teacher is trained to use it.</li><li>Push every team past a fix to a Venture: what will grow on its own once the project ends?</li><li>Ask which pillar the merger tabletop test (T1) belongs to. It is Portfolio, decided with People.</li></ul></div>'
+    body += sec(4, "9p4v", "9P4V Framework: From Vision To Venture", inner)
     # 04 story
     st = C.STORY
     inner = '<p class="lead">Read the story, then choose before you read the analysis.</p><div class="sla-story">' + "".join("<p>%s</p>" % E(p) for p in st["paras"]) + '</div><p class="note"><b>Your choice.</b> %s</p>' % E(st["choose"])
@@ -235,14 +261,14 @@ def case_page(coach):
         inner += '<div class="sla-coach"><p><b>Coach reveal.</b> %s</p><p><b>Counterexample.</b> %s</p><p><b>Coach notes.</b></p><ul>%s</ul></div>' % (E(st["reveal"]), E(st["counter"]), "".join("<li>%s</li>" % E(c) for c in st["coach"]))
     else:
         inner += '<p class="note">Discuss in your team, write your choice with three requirement ids from at least three groups, and bring it to the session. Your coach will lead the debrief.</p>'
-    body += sec(4, "story", "The Story: " + st["title"], inner)
+    body += sec(5, "story", "The Story: " + st["title"], inner)
     # 05 fitgap
     inner = '<p class="lead">Before building anything new, check what existing schemes already offer. Labels: Documented by source, Conditional, Limit noted, Governance gate, Gap (Illustrative).</p>'
     inner += table(["Need", "Existing option", "Fit", "Label", "Decision"], C.FITGAP)
     inner += "<h3>Tabletop Tests</h3>" + table(["Test", "Decision", "Situation"] + (["Recommended direction", "Requirements"] if coach else ["Requirements"]),
                                                [(t[0], t[1], t[2]) + ((t[3], t[4]) if coach else (t[4],)) for t in C.TABLETOP])
     inner += '<p class="note">Scheme names, rules and coverage change. Check the current rules before relying on any of them.</p>'
-    body += sec(5, "fitgap", "Fit-Gap And Decisions", inner)
+    body += sec(6, "fitgap", "Fit-Gap And Decisions", inner)
     # 06 requirements
     opts = lambda vals: "".join('<option value="%s">%s</option>' % (E(v), E(l)) for v, l in vals)
     inner = ('<p class="lead">%d business requirements: %s. Students and parents are read as customers, teachers as employees.</p>'
@@ -253,18 +279,18 @@ def case_page(coach):
     inner += '<details class="cov"><summary>Persona coverage (54 personas)</summary>' + table(["Persona ID", "Name", "Role", "Group", "LIME 12 stream", "Requirements"], [(p[0], p[1], p[2], p[3], C.STREAM_OF_GROUP[p[3]], pc[p[0]]) for p in C.PERSONAS]) + "</details>"
     inner += ('<div class="req-tools"><select id="f-group" aria-label="Group"><option value="">All groups</option>%s</select><select id="f-persona" aria-label="Persona"><option value="">All personas</option>%s</select>'
               '<select id="f-stage" aria-label="Stage"><option value="">All stages</option>%s</select><select id="f-prio" aria-label="Priority"><option value="">All priorities</option>%s</select>'
-              '<select id="f-scen" aria-label="Scenario"><option value="">All scenarios</option>%s</select><input id="f-q" type="search" placeholder="Search requirements" aria-label="Search requirements"></div><p id="req-count" class="mini"></p>') % (
+              '<select id="f-scen" aria-label="Scenario"><option value="">All scenarios</option>%s</select><select id="f-pill" aria-label="9P pillar"><option value="">All 9P pillars</option>%s</select><input id="f-q" type="search" placeholder="Search requirements" aria-label="Search requirements"></div><p id="req-count" class="mini"></p>') % (
         opts([(g, g) for g in gc]), opts([(p[0], "%s %s" % (p[0], p[1])) for p in C.PERSONAS]), opts([(s, s) for s in C.STAGES]), opts([(x, x) for x in ("Must", "Should", "Could")]),
-        opts([(x, x) for x in sorted({r["scenario"] for r in REQS})]))
-    rows = "".join('<tr data-g="%s" data-p="%s" data-s="%s" data-r="%s" data-c="%s"><td>%s</td><td>%s<br><span class="mini">%s</span></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s<br><span class="mini">%s</span></td></tr>' % (
-        E(r["group"]), r["persona_id"], E(r["stage"]), r["priority"], E(r["scenario"]), r["id"], r["persona_id"], E(PERS[r["persona_id"]]["name"]), E(r["stage"]), E(r["theme"]),
+        opts([(x, x) for x in sorted({r["scenario"] for r in REQS})]), opts([(p[0], p[0]) for p in C.NINE_P]))
+    rows = "".join('<tr data-g="%s" data-p="%s" data-s="%s" data-r="%s" data-c="%s" data-l="%s"><td>%s</td><td>%s<br><span class="mini">%s</span></td><td>%s</td><td>%s<br><span class="mini">9P: %s</span></td><td>%s</td><td>%s</td><td>%s<br><span class="mini">%s</span></td></tr>' % (
+        E(r["group"]), r["persona_id"], E(r["stage"]), r["priority"], E(r["scenario"]), r["pillar"], r["id"], r["persona_id"], E(PERS[r["persona_id"]]["name"]), E(r["stage"]), E(r["theme"]), r["pillar"],
         E(r["requirement"]), E(r["outcome"]), r["priority"], E(r["verify"])) for r in REQS)
-    inner += '<div class="scroll"><table id="reqtable"><thead><tr><th scope="col">ID</th><th scope="col">Persona</th><th scope="col">Stage</th><th scope="col">Theme</th><th scope="col">Requirement</th><th scope="col">Outcome</th><th scope="col">Priority and verify</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
-    body += sec(6, "requirements", "%d Business Requirements" % len(REQS), inner)
+    inner += '<div class="scroll"><table id="reqtable"><thead><tr><th scope="col">ID</th><th scope="col">Persona</th><th scope="col">Stage</th><th scope="col">Theme and 9P pillar</th><th scope="col">Requirement</th><th scope="col">Outcome</th><th scope="col">Priority and verify</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
+    body += sec(7, "requirements", "%d Business Requirements" % len(REQS), inner)
     # 07 business case
     b = C.BUSINESS
     inner = '<p class="lead">%s</p>' % E(b["why"]) + table(["Measure", "Baseline", "Target", "How"], b["rows"]) + '<p class="note">%s</p>' % E(b["note"])
-    body += sec(7, "business-case", "Business Case", inner)
+    body += sec(8, "business-case", "Business Case", inner)
     # 08 delivery pack
     inner = ('<p class="lead">%d user stories, %d test scripts (%d linked to requirements plus 6 cross-cutting), 12 AI use cases, %d prompts, %d skills, a turnaround plan and RAID. Every item traces back to a requirement id.</p>' % (len(STORIES), len(TESTS), len(REQS), len(PROMPTS), len(SKILLS)))
     inner += '<p class="note">Trace chain: requirement → user story → test script → AI use case → prompt → skill. Example: %s → %s → %s → %s.</p>' % (REQS[0]["id"], REQS[0]["story"], REQS[0]["test"], REQS[0]["uc"] or "no AI link")
@@ -273,7 +299,7 @@ def case_page(coach):
     inner += "<h3>Turnaround Plan (Wave 0: First 90 Days)</h3>" + table(["Phase", "When", "What happens", "Quality gate"], C.PLAN)
     inner += "<h3>RAID Log</h3>" + table(["Type", "Item", "Rating", "Response", "Owner"], C.RAID)
     inner += '<p><a class="btn b1" href="workbook/">Open the delivery workbook</a> <a class="btn b4" href="%s" download>Download the workbook (.xlsx)</a></p>' % ("pathshala-reborn-coach.xlsx" if coach else "pathshala-reborn-student.xlsx")
-    body += sec(8, "delivery-pack", "Delivery Pack", inner)
+    body += sec(9, "delivery-pack", "Delivery Pack", inner)
     # 09 resources
     xl = "pathshala-reborn-coach.xlsx" if coach else "pathshala-reborn-student.xlsx"
     inner = ('<p class="lead">Open the resources in your browser or download them.</p><div class="grid">'
@@ -283,13 +309,13 @@ def case_page(coach):
              '<a class="card" href="%s" download><span class="k">Download</span><b>Workbook (.xlsx)</b><small>Personas, requirements, stories, tests, use cases, prompts, fit-gap, plan, RAID, traceability.</small><span class="go">Download →</span></a>'
              '<a class="card" href="case.spec.json" download><span class="k">Case Spec</span><b>case.spec.json</b><small>The single source of truth for this case, with every id and link.</small><span class="go">Download →</span></a>'
              '</div><p class="note">Case deck (slides), solution document and talent architecture are not built yet. They will be built when asked.</p>') % (len(PROMPTS), len(SKILLS), xl)
-    body += sec(9, "resources", "Online Resources And Libraries", inner)
+    body += sec(10, "resources", "Online Resources And Libraries", inner)
     # 10 lime12
     inner = ('<p class="lead">LIME 12 maps cases to 11 GICS-based World of Work sectors and 7 enterprise domains. Education is in neither list, so this case is a special cross-domain sector that borrows from two domains: Customer Experience (students and parents) and HR Transformation (teachers).</p>'
              + table(["LIME 12 axis", "This case"], [("World of Work sector", "Special cross-domain sector: Education (outside the 11 sectors)"), ("Enterprise domains", "Customer Experience for students and parents; HR Transformation for teachers; Operations for school administration"), ("Primary architecture stream", "Enterprise Architect (portfolio decisions across a block)"), ("Program", M["program"])])
              + "<h3>Persona Groups To Architecture Streams</h3>" + table(["Group", "Architecture stream", "Also"], [("Students", "UI-UX Architect", "AI Architect for learning tools"), ("Parents", "Business Architect", "UI-UX Architect for voice and Odia channels"), ("Teachers", "Domain Architect", "Business Architect"), ("Academic Admin", "Data Architect", "Application Architect"), ("Education Officers", "Enterprise Architect", "Data Architect"), ("Ecosystem", "Integration Architect", "Business Architect")])
              + '<p class="note">Design Check: this mapping is proposed for this special sector and needs your confirmation before it is added to the LIME 12 dashboard.</p>')
-    body += sec(10, "lime12", "Where This Sits In LIME 12", inner)
+    body += sec(11, "lime12", "Where This Sits In LIME 12", inner)
     # 11 levels
     rows = []
     for name, sub, who, obj, prep, cx in C.LEVELS:
@@ -300,15 +326,15 @@ def case_page(coach):
              + "".join("<tr><th scope=\"row\">%s</th><td>%s</td><td>%s</td><td>%s</td></tr>" % r for r in rows) + "</tbody></table></div>"
              + "<h3>Suggested Study Guide</h3>" + table(["Section", "Foundation", "Essentials", "Advanced", "Ultimate"], [(s,) + tuple({3: "Lead", 2: "Practise", 1: "Aware"}[x] for x in m) for s, *m in C.SECTION_MARKS])
              + '<p class="note">Lead = study deeply; Practise = work through the exercises; Aware = read once. You can change these marks.</p>')
-    body += sec(11, "levels", "BootCamp Levels: Foundation To Ultimate", inner)
+    body += sec(12, "levels", "BootCamp Levels: Foundation To Ultimate", inner)
     # 12 next
-    body += sec(12, "next", "Where This Continues", '<p class="lead">What to do after this case, by level.</p>' + table(["Level", "Next step"], C.NEXT))
+    body += sec(13, "next", "Where This Continues", '<p class="lead">What to do after this case, by level.</p>' + table(["Level", "Next step"], C.NEXT))
     # 13 sources
-    inner = '<p class="note">Sources were read on 2026-12-15. Figures differ between sources and years; the page names the year each figure belongs to. Unconfirmed: Odisha 2025-26 government and private split, the number of Godabarish Mishra model schools, and whether the national AI curriculum applies to BSE Odisha schools.</p><ul>' + "".join("<li>%s</li>" % ext(u, t) for t, u in C.SOURCES) + "</ul>"
-    body += sec(13, "sources", "Sources And Currency", inner)
-    js = ('<script>(function(){var rows=[].slice.call(document.querySelectorAll("#reqtable tbody tr"));var g=document.getElementById("f-group"),p=document.getElementById("f-persona"),s=document.getElementById("f-stage"),r=document.getElementById("f-prio"),c=document.getElementById("f-scen"),q=document.getElementById("f-q"),cnt=document.getElementById("req-count");if(!p)return;'
-          'function run(){var t=q.value.toLowerCase(),n=0;rows.forEach(function(x){var ok=(!g.value||x.dataset.g===g.value)&&(!p.value||x.dataset.p===p.value)&&(!s.value||x.dataset.s===s.value)&&(!r.value||x.dataset.r===r.value)&&(!c.value||x.dataset.c===c.value)&&(!t||x.textContent.toLowerCase().indexOf(t)>-1);x.hidden=!ok;if(ok)n++});cnt.textContent="Showing "+n+" of "+rows.length+" requirements"}'
-          '[g,p,s,r,c].forEach(function(x){x.addEventListener("change",run)});q.addEventListener("input",run);run()})();</script>')
+    inner = '<p class="note">Sources were read on 2026-12-15. Figures differ between sources and years; the page names the year each figure belongs to. Unconfirmed: Odisha 2025-26 government and private split, the number of Godabarish Mishra model schools, and whether the national AI curriculum applies to BSE Odisha schools.</p><ul>' + "".join("<li>%s</li>" % ext(u, t) for t, u in C.SOURCES) + "</ul>" + '<p class="note">The 9P4V framework comes from %s, <i>%s</i>, %s, %s (%s). The thesis is not published online, so it has no link here.</p>' % (E(C.THESIS["author"]), E(C.THESIS["title"]), E(C.THESIS["degree"]), E(C.THESIS["school"]), C.THESIS["year"])
+    body += sec(14, "sources", "Sources And Currency", inner)
+    js = ('<script>(function(){var rows=[].slice.call(document.querySelectorAll("#reqtable tbody tr"));var g=document.getElementById("f-group"),p=document.getElementById("f-persona"),s=document.getElementById("f-stage"),r=document.getElementById("f-prio"),c=document.getElementById("f-scen"),l=document.getElementById("f-pill"),q=document.getElementById("f-q"),cnt=document.getElementById("req-count");if(!p)return;'
+          'function run(){var t=q.value.toLowerCase(),n=0;rows.forEach(function(x){var ok=(!g.value||x.dataset.g===g.value)&&(!p.value||x.dataset.p===p.value)&&(!s.value||x.dataset.s===s.value)&&(!r.value||x.dataset.r===r.value)&&(!c.value||x.dataset.c===c.value)&&(!l.value||x.dataset.l===l.value)&&(!t||x.textContent.toLowerCase().indexOf(t)>-1);x.hidden=!ok;if(ok)n++});cnt.textContent="Showing "+n+" of "+rows.length+" requirements"}'
+          '[g,p,s,r,c,l].forEach(function(x){x.addEventListener("change",run)});q.addEventListener("input",run);run()})();</script>')
     return page("BootCamp | %s | %s | %s | %s" % (M["code"], M["name"], M["tagline"], S), "%s: %d requirements for a citizen-led turnaround of a fictional Odisha government school cluster. %s." % (M["full_title"], len(REQS), S),
                 "%s · Education · Citizen Architecture BootCamp · %s" % (M["code"], S), body, "assets/sla-logo-160.png", 3, js)
 
@@ -319,8 +345,9 @@ def sheets(coach):
                ("Case enterprise", M["company"] + " (fictional)"), ("Requirements", len(REQS)), ("User stories", len(STORIES)), ("Test scripts", len(TESTS)), ("AI use cases", len(UC)), ("Prompts", len(PROMPTS)), ("Skills", len(SKILLS)),
                ("Label", "Illustrative. Real-world facts carry sources in the Sources sheet."), ("Built", "2026-12-15")]))
     sh.append(("Personas", ["Persona ID", "Name", "Role", "Group", "LIME 12 stream"], [(p[0], p[1], p[2], p[3], C.STREAM_OF_GROUP[p[3]]) for p in C.PERSONAS]))
-    sh.append(("Requirements", ["ID", "Group", "Persona", "Lens", "Stage", "Theme", "Type", "Requirement", "Outcome", "Priority", "Verify", "Scenario", "AI use case"],
-               [(r["id"], r["group"], r["persona_id"], r["lens"], r["stage"], r["theme"], r["type"], r["requirement"], r["outcome"], r["priority"], r["verify"], r["scenario"], r["uc"]) for r in REQS]))
+    sh.append(("Requirements", ["ID", "Group", "Persona", "Lens", "Stage", "Theme", "9P pillar", "Type", "Requirement", "Outcome", "Priority", "Verify", "Scenario", "AI use case"],
+               [(r["id"], r["group"], r["persona_id"], r["lens"], r["stage"], r["theme"], r["pillar"], r["type"], r["requirement"], r["outcome"], r["priority"], r["verify"], r["scenario"], r["uc"]) for r in REQS]))
+    sh.append(("9P4V", ["Type", "Name", "What it means", "In this case", "Requirements"], [("Pillar",) + p + (PCOUNT[p[0]],) for p in C.NINE_P] + [("Value driver", v[0], v[1], v[2] + ": " + v[3], "") for v in C.FOUR_V]))
     sh.append(("User Stories", ["ID", "Requirement", "Persona", "Title", "Story", "Given", "When", "Then", "Priority"], [(s["id"], s["req"], s["persona"], s["title"], s["story"], s["given"], s["when"], s["then"], s["priority"]) for s in STORIES]))
     cols = ["ID", "Story", "Requirement", "Method", "Scenario", "Objective", "Steps"] + (["Expected result"] if coach else ["Your expected result"])
     sh.append(("Test Scripts", cols, [(t["id"], t["story"], t["req"], t["method"], t["scenario"], t["objective"], " ".join("%d. %s" % (i + 1, s) for i, s in enumerate(t["steps"])), t["expected"] if coach else "") for t in TESTS]))
@@ -395,13 +422,13 @@ def skills_page(coach):
     return page("AI Skill Library | %s | %s" % (M["code"], M["name"]), "AI skills for %s." % M["name"], "%s · AI Skill Library · %s" % (M["code"], "Coach set" if coach else "Student set"), body, "../assets/sla-logo-160.png", 9)
 
 def cover_page():
-    body = ('<section class="hero"><h1>%s<br><em>%s</em><span class="od" lang="or">%s · %s</span></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
+    body = ('<section class="hero"><h1>%s<br><em>%s</em></h1><p>A Citizen Architecture Program BootCamp for anyone who wants to bring children back to a government school. Built around a fictional Odisha school cluster, %d requirements across six stakeholder groups, and AI used with care.</p>'
             '<div class="ctas"><a class="btn b1" href="coach/">Open the Coach set</a><a class="btn b2" href="student/">Open the Student set</a></div>'
             '<div class="tags"><span>CAP-EDU01</span><span>Education: special cross-domain sector</span><span>%d requirements</span><span>%d stories</span><span>%d tests</span><span>12 AI use cases</span><span>Illustrative</span></div></section>'
             '<div class="grid"><a class="card" href="coach/"><span class="k">For coaches</span><b>Coach Set</b><small>Everything, including story reveal, coach notes, recommended tabletop directions and expected test results.</small><span class="go">Open →</span></a>'
             '<a class="card" href="student/"><span class="k">For learners</span><b>Student Set</b><small>The same case without answer keys, expected results or coach notes.</small><span class="go">Open →</span></a>'
             '<a class="card" href="downloads/pathshala-reborn-coach.zip" download><span class="k">Download</span><b>Coach Set (.zip)</b><small>All coach pages and files, ready to host or share.</small><span class="go">Download →</span></a>'
-            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), E(C.ODIA[M["name"]]), E(C.ODIA[M["tagline"]]), len(REQS), len(REQS), len(STORIES), len(TESTS))
+            '<a class="card" href="downloads/pathshala-reborn-student.zip" download><span class="k">Download</span><b>Student Set (.zip)</b><small>All student pages and files.</small><span class="go">Download →</span></a></div>') % (E(M["name"]), E(M["tagline"]), len(REQS), len(REQS), len(STORIES), len(TESTS))
     return page("%s | %s | Citizen Architecture Program" % (M["name"], M["code"]), M["full_title"], "%s · Education · Citizen Architecture BootCamp" % M["code"], body, "assets/sla-logo-160.png", 1)
 
 # ---------------------------------------------------------------- write
@@ -418,8 +445,8 @@ def build_set(coach):
     if errs: raise SystemExit("SPEC CHECK FAILED: %s" % errs[:10])
     write(os.path.join(d, "case.spec.json"), json.dumps(sp, ensure_ascii=False, indent=1))
     buf = io.StringIO(); w = csv.writer(buf)
-    w.writerow(["ID", "Group", "Persona ID", "Persona", "Lens", "Stage", "Theme", "Type", "Requirement", "Outcome", "Priority", "Verify", "Scenario", "AI use case", "User story", "Test"])
-    for r in REQS: w.writerow([r["id"], r["group"], r["persona_id"], PERS[r["persona_id"]]["name"], r["lens"], r["stage"], r["theme"], r["type"], r["requirement"], r["outcome"], r["priority"], r["verify"], r["scenario"], r["uc"], r["story"], r["test"]])
+    w.writerow(["ID", "Group", "Persona ID", "Persona", "Lens", "Stage", "Theme", "9P pillar", "Type", "Requirement", "Outcome", "Priority", "Verify", "Scenario", "AI use case", "User story", "Test"])
+    for r in REQS: w.writerow([r["id"], r["group"], r["persona_id"], PERS[r["persona_id"]]["name"], r["lens"], r["stage"], r["theme"], r["pillar"], r["type"], r["requirement"], r["outcome"], r["priority"], r["verify"], r["scenario"], r["uc"], r["story"], r["test"]])
     write(os.path.join(d, "business-requirements.csv"), "﻿" + buf.getvalue())
     sh = sheets(coach)
     write_xlsx(os.path.join(d, "pathshala-reborn-%s.xlsx" % ("coach" if coach else "student")), sh)
