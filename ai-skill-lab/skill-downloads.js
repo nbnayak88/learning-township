@@ -12,7 +12,12 @@ function makePackage(i){
   if(kind==="original"){
     const files=data.originals[sourceName(i)];
     const supplements=Object.entries(files).filter(([p])=>p!=="SKILL.md").map(([p,body])=>"\n\n---\n\n## Bundled reference: "+p+"\n\n"+body).join("");
-    return {kind,name,files,markdown:files["SKILL.md"]+supplements};
+    const original=files["SKILL.md"],match=original.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+    const portableDescription=String(i.desc||i.title).replace(/\s+/g," ").slice(0,180);
+    // Keep the original instructions and all references. Only normalize native metadata;
+    // retain the original source metadata in the body for traceability.
+    const normalized=match?["---","name: "+name,"description: "+JSON.stringify(portableDescription),"---","",original.slice(match[0].length),"","## Original source metadata","","\x60\x60\x60yaml",match[1],"\x60\x60\x60",""].join("\n"):["---","name: "+name,"description: "+JSON.stringify(portableDescription),"---","",original].join("\n");
+    return {kind,name,files:{...files,"SKILL.md":normalized},originalFiles:files,markdown:original+supplements};
   }
   if(kind==="practice"){
     const steps=data.practice[sourceName(i)];
@@ -108,7 +113,7 @@ function open(i){
   const p=makePackage(i);
   heading.textContent=i.title;
   distinction.textContent=p.kind==="original"?"Original public skill package":p.kind==="practice"?"Standalone practice edition":"Launch prompt only";
-  note.textContent=p.kind==="original"?"Includes the original public SKILL.md and all included reference files. The Markdown combines any references for use in ordinary chats. Native upload acceptance depends on your tool.":p.kind==="practice"?"A portable, independently adapted version of the catalog workflow for hands-on use. It does not include the original private skill, scripts, or integrations.":"This catalog entry is a shortcut, not a redistributable skill package. Download its launch prompt; provider-specific capabilities may require separate installation.";
+  note.textContent=p.kind==="original"?"The install-ready ZIP normalizes skill metadata for portability while preserving the complete instructions and references. You can also download the untouched source ZIP or Markdown for chat. Related skills and authorized integrations may need separate setup.":p.kind==="practice"?"A portable, independently adapted version of the catalog workflow for hands-on use. It does not include the original private skill, scripts, or integrations.":"This catalog entry is a shortcut, not a redistributable skill package. Download its launch prompt; provider-specific capabilities may require separate installation.";
   sources.replaceChildren();
   if(p.kind==="original")sources.append("Source: ",link("SuccessLabs skill repository",data.source+"/tree/main/"+encodeURIComponent(sourceName(i)))," · snapshot "+data.snapshot);
   choices.replaceChildren();
@@ -116,6 +121,9 @@ function open(i){
     const zip=el("button","solid","↓ Download Skill (.zip)");zip.type="button";zip.onclick=()=>download(makeZip(p.name,p.files),p.name+".zip");choices.append(zip);
   }
   const md=el("button","outline","↓ Download "+(p.kind==="prompt"?"Prompt":"Markdown")+" (.md)");md.type="button";md.onclick=()=>download(new Blob([p.markdown],{type:"text/markdown;charset=utf-8"}),p.name+(p.kind==="practice"?"-practice":p.kind==="prompt"?"-prompt":"")+".md");choices.append(md);
+  if(p.originalFiles){
+    const original=el("button","outline","↓ Original Source ZIP");original.type="button";original.onclick=()=>download(makeZip(p.name,p.originalFiles),p.name+"-original.zip");choices.append(original);
+  }
   setupSteps(p);dialog.showModal();
 }
 function button(i){
