@@ -502,6 +502,7 @@ function vHome(){
     <div class="foot"><span>Roadmap ${rp}%</span><span>${st.live}/20 labs live</span><span class="rag ${rk>1?'R':rk?'A':'G'}">${rk} risk${rk===1?'':'s'}</span></div></div>`};
   return `<div class="eyebrow">${BRAND.tag}</div><h1>${splitName(BRAND.name)}</h1>
   <div class="sub">12 streams of architecture and 7 Agentic Series. Open any one for its dashboard, product roadmap, status updates and 20 labs.</div>
+  ${simLibraryCard(null)}
   <div class="row r4">
     <div class="card"><h4>Streams and domains</h4><div class="big g">${num(N)}</div><div class="cap">12 architecture · 7 business</div></div>
     <div class="card"><h4>Labs in total</h4><div class="big">${num(TL)}</div><div class="cap">20 labs × ${N}</div></div>
@@ -592,6 +593,12 @@ function labCard(si,l,k){const nf=info(si,k),on=onCol(l[5],l[6]);
   return `<div class="lab" data-go="${ALL[si].id}-${l[0]}" data-st="${nf.status}" style="--lon:${on}"><div class="hd" style="background:${grad(l)}"><span class="num">${String(k+1).padStart(2,'0')}</span><span class="e">${l[2]}</span><b>${l[1]}</b><small>${l[4]}</small></div>
    <div class="bd"><span class="nm">${l[3]}</span><div class="bar"><i data-w="${nf.pct}" style="background:${grad(l)}"></i></div><div class="st"><span style="color:${l[5]}">${nf.status}</span><span>${nf.pct}%</span></div></div></div>`}
 
+function simLibraryCard(s){
+  const root='https://nbnayak88.github.io/SuperLabs/02-Flow/simulations/';
+  const route=s?(s.kind==='domain'?'domain':'architecture')+'='+encodeURIComponent(s.id)+'&from='+encodeURIComponent(s.id+'-flow'):'';
+  const href=root+(route?'?'+route:'');
+  return `<div class="panel" style="background:linear-gradient(110deg,#0c2618,#234a27);border:1px solid #60914a;margin:16px 0"><div class="body" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap"><div style="flex:1 1 280px"><div style="color:#a4dca5;font-size:12px;font-weight:700">SL02 · Process Excellence Lab</div><h3 style="color:#d1f580;margin:8px 0;font-size:23px">Simulation Library</h3><p style="color:#e4f0dd;margin:0;line-height:1.6">Discover interactive BPMN and process experiments in one shared catalog. ${s?'Filtered for '+esc(s.name)+'.':'Search by domain, capability, sector and architecture.'}</p></div><a href="${href}" style="background:#c9ef70;color:#163014;font-weight:700;border-radius:10px;padding:13px 18px;text-decoration:none;display:inline-block">Explore simulations ↗</a></div></div>`;
+}
 function vLab(d,k){
   const si=stIdx(d.s.id),s=d.s,l=LABS[k],x=d.labs[k],nf=info(si,k);
   const r=rnd(k*53+si*7),pr=nf.pct/100;
@@ -611,6 +618,7 @@ function vLab(d,k){
    <div class="nav2"><button class="pill" data-act2="web">🌐 Website</button><button class="pill" data-go="${s.id}-${prev[0]}">‹ ${prev[1]}</button><button class="pill" data-go="${s.id}-${next[0]}">${next[1]} ›</button></div></div>
   <div class="strip">${LABS.map((q,i)=>`<button class="${i===k?'on':''}" style="background:${grad(q)}" data-go="${s.id}-${q[0]}" data-t="${q[1]}">${i===k?q[2]:''}</button>`).join('')}</div>
   ${si<12?`<div class="chips" style="margin:-8px 0 18px"><span class="cap" style="align-self:center">Sector lens</span>${SECTORS.map(q=>`<button class="chip" data-go="${q.id}">${q.ic} ${q.name}</button>`).join('')}</div>`:''}
+  ${l[0]==='flow'?simLibraryCard(s):''}
   <div class="row r4">
    <div class="card"><h4>Lab progress</h4><div class="big g">${num(nf.pct,{suf:'%'})}</div><div class="bar"><i data-w="${nf.pct}"></i></div><div class="cap">${nf.dn} of ${nf.n} tasks done</div></div>
    <div class="card"><h4>Learners</h4><div class="big">${num(x.learners)}</div><div class="cap">Enrolled this cycle</div></div>
