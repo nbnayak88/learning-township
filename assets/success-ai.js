@@ -16,7 +16,6 @@
   var SCRIPT = document.currentScript && document.currentScript.src;
   var BASE = SCRIPT ? SCRIPT.replace(/[^\/]*$/, '') : 'https://nbnayak88.github.io/learning-township/assets/';
   var LOGO = BASE + 'success-ai-logo.png';
-  var INDEX = 'https://nbnayak88.github.io/learning-township/pages-index/';
   var SITE = 'https://www.successlabsacademy.com/';
   var JOIN = {
     free: 'https://hub.successlabsacademy.com/web/checkout/694af8798dd872a219700dd3',
@@ -68,14 +67,14 @@
     }],
     ['Where does this fit?', function (c) {
       return c.stream
-        ? 'This page sits in <b>' + esc(c.stream.name) + '</b>: ' + esc(c.stream.desc) + '. Pages in a stream share the same case, so you can move between them in any order. ' + a(INDEX, 'Browse the full directory') + '.'
-        : 'This page is part of the SuccessLabs Academy learning network. ' + a(INDEX, 'Browse the full directory') + ' to see every page, grouped by stream.';
+        ? 'This page sits in <b>' + esc(c.stream.name) + '</b>: ' + esc(c.stream.desc) + '. Pages in a stream share the same case, so you can move between them in any order. ' + a(SITE, 'Explore more on successlabsacademy.com') + '.'
+        : 'This page is part of the SuccessLabs Academy learning network. ' + a(SITE, 'Explore successlabsacademy.com') + ' for programmes, events and more.';
     }],
     ['What next?', function () {
       return 'A good order: join the <b>free community</b> first, then pick the level that matches where you are. <b>Silver</b> is to design your career, <b>Gold</b> to advance it, <b>Diamond</b> to lead. The join buttons are at the top of this chat.';
     }],
     ['Find more pages', function (c) {
-      return 'The ' + a(INDEX, 'master directory') + ' lists every published page by stream' + (c.stream ? ', including more from <b>' + esc(c.stream.name) + '</b>' : '') + '. Visit ' + a(SITE, 'successlabsacademy.com') + ' for programmes and events.';
+      return 'You can find more' + (c.stream ? ' from <b>' + esc(c.stream.name) + '</b>' : '') + ' and every programme and event at ' + a(SITE, 'successlabsacademy.com') + '.';
     }]
   ];
 
