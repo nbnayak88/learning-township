@@ -38,6 +38,13 @@ svg.wheel.drag{transition:none;cursor:grabbing}
 .seg text{font-family:'Comfortaa',sans-serif;pointer-events:none;font-weight:700}
 .seg.on path{stroke:#fff;stroke-width:5}
 .hubdot{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#0B0B0B;border:4px solid #C6EE74;display:grid;place-items:center;z-index:2;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.4)}.hubdot img{width:78%;height:78%;object-fit:contain;border-radius:50%}
+.wheelcol{display:flex;flex-direction:column;align-items:center;gap:12px;justify-self:center;width:100%}
+.spinrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;text-align:center}
+.spinbtn{background:#C6EE74;color:#0B0B0B;font:700 16px 'Comfortaa',sans-serif;border:0;border-radius:99px;padding:12px 28px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.spinbtn:hover{background:#d9f5a8}.spinbtn[disabled]{opacity:.6;cursor:wait}
+.resetbtn{background:none;color:#f1fbdc;border:1px solid #C6EE74;border-radius:99px;padding:9px 16px;font:700 13px 'Comfortaa',sans-serif;cursor:pointer}
+.resetbtn:hover{background:rgba(198,238,116,.18)}
+.spinnote{flex-basis:100%;color:#f1fbdc;font-size:12px;line-height:1.5;min-height:1.5em}
 .hubt{fill:#C6EE74;font-family:'Comfortaa',sans-serif;font-weight:700}
 .week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;list-style:none}
 .week a{display:flex;flex-direction:column;gap:3px;height:100%;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.92);text-decoration:none;color:#10240a;border-top:5px solid var(--c);transition:transform .15s}
@@ -48,8 +55,13 @@ svg.wheel.drag{transition:none;cursor:grabbing}
 .week span{font-size:11.5px;color:#3d4a35;line-height:1.35}
 footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:10px clamp(14px,3vw,40px);background:linear-gradient(90deg,#0B0B0B,#17300a 55%,#2E5A12);color:#f1fbdc;border-top:1px solid rgba(198,238,116,.25)}
 .sla-verse{font-size:13px;line-height:1.45;flex:1 1 320px}.sla-verse b{display:block;font-family:'Noto Sans Devanagari',Comfortaa,sans-serif;font-size:16px;color:#d9f5a8}
+.sla-soft4{display:grid;grid-template-columns:repeat(4,1fr);gap:2px 12px;margin:0;flex:2 1 520px;padding:5px 8px;border-radius:10px;background:rgba(11,11,11,.62);font-size:10.5px;line-height:1.3;color:#eaf8cf;text-align:left}.sla-soft4 b{display:block;font-weight:700;color:#C6EE74;letter-spacing:.03em}@media(max-width:760px){.sla-soft4{flex:none;grid-template-columns:1fr 1fr;font-size:9.5px}}@media print{.sla-soft4,.sla-soft4 b{color:#000;background:none}}
 .credit{font-size:10.5px;color:#d3e8b8;text-align:right;max-width:34em;line-height:1.5}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.week li{display:flex;flex-direction:column;gap:6px}
+.week a.xlink{height:auto;flex:0 0 auto;border-top:0;border-left:5px solid var(--c);background:rgba(255,255,255,.82);padding:7px 10px}
+.xcase{color:#2E5A12;font-weight:700;font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+.xcase:hover{color:#3f7d1a}
 @media(max-width:860px){.stage{grid-template-columns:1fr}.wheelbox{width:min(92vw,420px)}.week{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{order:0}.credit{text-align:left}}
 @media(prefers-reduced-motion:reduce){svg.wheel{transition:none}}
 </style></head><body>
@@ -63,18 +75,21 @@ footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
    <h2 id="t-name">Loading…</h2>
    <span class="rhythm" id="t-rhythm"></span>
    <p id="t-desc"></p>
-   <div class="act"><a class="cta" id="t-go" href="#">Enter today's academy →</a><span class="count" id="t-tz"></span></div>
+   <div class="act"><a class="cta" id="t-go" href="#">Enter today's academy →</a><a class="xcase" id="t-x" href="#" hidden></a><span class="count" id="t-tz"></span></div>
   </article>
  </section>
+ <div class="wheelcol">
  <div class="wheelbox"><div class="pointer" aria-hidden="true"></div><div class="hubdot" aria-hidden="true"><img src="{{LOGO}}" alt=""></div><svg class="wheel" id="wheel" viewBox="-210 -210 420 420" role="group" aria-label="Capability wheel: one academy for each day of the week"></svg></div>
+  <div class="spinrow"><button class="spinbtn" id="spin" type="button">Spin the Wheel</button><button class="resetbtn" id="reset" type="button" hidden>Back to today's pick</button><p class="spinnote" id="spinnote" aria-live="polite">Today's academy is picked for you. Prefer another? Spin the wheel to choose a different domain.</p></div>
+ </div>
  <ul class="week" id="week" aria-label="The week at a glance"></ul>
 </div>
-<footer><p class="sla-verse"><b></b><span></span></p><p class="credit">SuccessLabs Academy · Architecting for a Better World. Case companies are learning enterprises built for practice. Today's theme follows the date and time zone of your device.</p></footer>
+<footer><p class="sla-verse"><b></b><span></span></p><div class="sla-soft4"><div><b>Intention</b>Today I will choose one challenge and practise it end to end.</div><div><b>Affirmation</b>I am a skilled architect of the enterprise I want to work in.</div><div><b>Visualization</b>I see my skills at work in a real enterprise, serving real people.</div><div><b>Gratitude</b>I am grateful for the teachers, teams and customers who help me learn.</div></div><p class="credit">SuccessLabs Academy · Architecting for a Better World. Case companies are learning enterprises built for practice. Today's theme follows the date and time zone of your device.</p></footer>
 <script>
 (function(){
 var D=[
- {d:"Monday",r:"Workforce Monday",n:"Human Capital Capability Academy",s:"HCM",c:"#C6EE74",t:"Build a workplace people love.",x:"Twelve HR streams, from workforce foundations and talent acquisition to payroll, time, learning and AI-powered HR, practised across 11 industry sectors.",u:"https://nbnayak88.github.io/hcm-capability-academy/"},
- {d:"Tuesday",r:"Revenue Tuesday",n:"Customer Experience Capability Academy",s:"CX",c:"#A8E05A",t:"Build experiences customers love.",x:"Twelve customer streams across customer data, engagement, sales, commerce, service, experience management and recurring revenue.",u:"https://nbnayak88.github.io/cx-capability-academy/"},
+ {d:"Monday",r:"Workforce Monday",n:"Human Capital Capability Academy",s:"HCM",c:"#C6EE74",t:"Build a workplace people love.",x:"Twelve HR streams, from workforce foundations and talent acquisition to payroll, time, learning and AI-powered HR, practised across 11 industry sectors.",u:"https://nbnayak88.github.io/hcm-capability-academy/",z:{t:"Pathshala Reborn",k:"Cross-domain BootCamp · CX + HCM",u:"citizen-architecture-program/cap-edu01-pathshala-reborn/"}},
+ {d:"Tuesday",r:"Revenue Tuesday",n:"Customer Experience Capability Academy",s:"CX",c:"#A8E05A",t:"Build experiences customers love.",x:"Twelve customer streams across customer data, engagement, sales, commerce, service, experience management and recurring revenue.",u:"https://nbnayak88.github.io/cx-capability-academy/",z:{t:"Pathshala Reborn",k:"Cross-domain BootCamp · CX + HCM",u:"citizen-architecture-program/cap-edu01-pathshala-reborn/"}},
  {d:"Wednesday",r:"Finance Wednesday",n:"Finance Capability Academy",s:"FIN",c:"#92D337",t:"Run finance people trust.",x:"Twelve finance streams, from financial close and payables to treasury, planning, tax and finance intelligence.",u:"https://nbnayak88.github.io/finance-capability-academy/"},
  {d:"Thursday",r:"Procurement Thursday",n:"Procurement Capability Academy",s:"PROC",c:"#78B62E",t:"Buy better, together.",x:"Twelve procurement streams across sourcing, contracts, supplier management, spend and buying.",u:"https://nbnayak88.github.io/procurement-capability-academy/"},
  {d:"Friday",r:"Supply Chain Friday",n:"Supply Chain Capability Academy",s:"SCM",c:"#5E9A26",t:"Deliver better, together.",x:"Twelve supply chain streams across planning, manufacturing, warehousing, transport, assets and supply chain intelligence.",u:"https://nbnayak88.github.io/scm-capability-academy/"},
@@ -98,7 +113,7 @@ D.forEach(function(o,i){
  g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i,true)}});
 });
 var wk=document.getElementById('week');
-D.forEach(function(o,i){var li=document.createElement('li');li.innerHTML='<a href="'+o.u+'" style="--c:'+o.c+'"><small>'+o.r+'</small><b>'+o.n+'</b><span>'+o.t+'</span></a>';wk.appendChild(li)});
+D.forEach(function(o,i){var li=document.createElement('li');li.innerHTML='<a class="dom" href="'+o.u+'" style="--c:'+o.c+'"><small>'+o.r+'</small><b>'+o.n+'</b><span>'+o.t+'</span></a>'+(o.z?'<a class="xlink" href="'+o.z.u+'" style="--c:'+o.c+'"><small>'+o.z.k+'</small><b>'+o.z.t+' →</b></a>':'');wk.appendChild(li)});
 // JS getDay: 0=Sunday. Our list starts Monday.
 var today=(new Date().getDay()+6)%7, cur=today, rot=0, timer=null, left=0;
 var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
@@ -113,10 +128,29 @@ function pick(i,user){
  document.getElementById('t-desc').textContent=o.t+' '+o.x;
  var go=document.getElementById('t-go');go.href=o.u;go.textContent=(i===today?"Enter today's academy →":'Enter '+o.r+' →');
  svg.querySelectorAll('.seg').forEach(function(s){s.classList.toggle('on',+s.dataset.i===i)});
- wk.querySelectorAll('a').forEach(function(a,k){a.classList.toggle('on',k===i)});
+ wk.querySelectorAll('a.dom').forEach(function(a,k){a.classList.toggle('on',k===i)});
+ var xc=document.getElementById('t-x');if(o.z){xc.hidden=false;xc.href=o.z.u;xc.textContent='Also here: '+o.z.t+' ('+o.z.k+') →'}else{xc.hidden=true}
  if(user)cancel();
 }
 function cancel(){}
+var spinning=false,spinBtn=document.getElementById('spin'),resetBtn=document.getElementById('reset'),note=document.getElementById('spinnote');
+function syncReset(){resetBtn.hidden=(cur===today);}
+var _pick=pick;pick=function(i,u){_pick(i,u);syncReset()};
+function spin(){
+ if(spinning)return;spinning=true;spinBtn.disabled=true;
+ var i=Math.floor(Math.random()*N),calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var target=-(i*A+A/2),diff=((target-rot)%360+360)%360;
+ var turns=calm?0:360*(4+Math.floor(Math.random()*3));
+ svg.style.transitionDuration=calm?'0s':'3.6s';
+ note.textContent='Spinning…';
+ rot=rot+diff-turns;setRot(rot,true);
+ setTimeout(function(){
+  svg.style.transitionDuration='';pick(i,true);spinning=false;spinBtn.disabled=false;
+  note.textContent=(i===today?"It landed on today's academy. ":'You chose '+D[i].r+'. ')+'Use the button above to enter it, or spin again.';
+ },calm?50:3700);
+}
+spinBtn.addEventListener('click',spin);
+resetBtn.addEventListener('click',function(){if(spinning)return;pick(today,true);note.textContent="Back to today's recommendation.";});
 // free spin by dragging
 var moved=false,drag=null;
 function ang(e){var b=svg.getBoundingClientRect(),x=e.clientX-(b.left+b.width/2),y=e.clientY-(b.top+b.height/2);return Math.atan2(y,x)*180/Math.PI}
