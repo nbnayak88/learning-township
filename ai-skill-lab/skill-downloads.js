@@ -112,7 +112,7 @@ function setupSteps(pkg){
 function open(i){
   const p=makePackage(i);
   heading.textContent=i.title;
-  distinction.textContent=sourceName(i)==="tagmango-vlcp"?"Maintained public skill package (2027 Week 1)":p.kind==="original"?"Original public skill package":p.kind==="practice"?"Standalone practice edition":"Launch prompt only";
+  distinction.textContent=sourceName(i)==="tagmango-vlcp"?"Portable skill for intake and learning packs; keep the installed ChatGPT skill for full ContentOps":p.kind==="original"?"Original public skill package":p.kind==="practice"?"Standalone practice edition":"Launch prompt only";
   note.textContent=p.kind==="original"?"The install-ready ZIP normalizes skill metadata for portability while preserving the complete instructions and references. You can also download the untouched source ZIP or Markdown for chat. Related skills and authorized integrations may need separate setup.":p.kind==="practice"?"A portable, independently adapted version of the catalog workflow for hands-on use. It does not include the original private skill, scripts, or integrations.":"This catalog entry is a shortcut, not a redistributable skill package. Download its launch prompt; provider-specific capabilities may require separate installation.";
   sources.replaceChildren();
   if(p.kind==="original")sources.append("Source: ",link("SuccessLabs skill repository",(sourceName(i)==="tagmango-vlcp"?"https://github.com/nbnayak88/learning-township/tree/main/ai-skill-lab/skills/tagmango-vlcp":data.source+"/tree/main/"+encodeURIComponent(sourceName(i)))),sourceName(i)==="tagmango-vlcp"?" · 2027 Week 1 edition":" · snapshot "+data.snapshot);
