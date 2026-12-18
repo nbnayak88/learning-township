@@ -1,0 +1,140 @@
+{
+  "id": "HR03-ST001",
+  "stream": "HR03",
+  "category": "Impossible target",
+  "region": "US",
+  "title": "What If Your Best-Performing Branch Is Actually Your Biggest Risk?",
+  "technicalTitle": "Performance target architecture and independent conduct gates",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "publisher": "US Department of Justice",
+      "url": "https://www.justice.gov/d9/press-releases/attachments/2020/02/21/wells_fargo_-_exhibit_a_-_statement_of_facts_0.pdf",
+      "date": "2020-02-21",
+      "accessed": "2026-12-18",
+      "jurisdiction": "US",
+      "verifiedFacts": [
+        "Paragraphs 13–14 describe volume-based targets and sales counts as a significant employee evaluation criterion, despite targets regarded as unattainable through genuine demand.",
+        "Paragraphs 21–24 describe escalated objections and continued pressure without fundamental redesign."
+      ],
+      "limitations": "Admitted facts specific to Wells Fargo; no finding about fictional OMNI businesses or any SAP product."
+    },
+    {
+      "publisher": "US Department of Justice",
+      "url": "https://www.justice.gov/usao-cdca/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales",
+      "date": "2020-02-21",
+      "accessed": "2026-12-18",
+      "jurisdiction": "US",
+      "verifiedFacts": [
+        "The $3 billion resolution covered three matters; the agency linked unrealistic sales targets to unauthorized or deceptive account openings."
+      ],
+      "limitations": "Enforcement announcement, not a universal prescription for performance management."
+    }
+  ],
+  "fictionalEnterprise": "OMNI financial-services enterprise (illustrative; canonical company name pending verification)",
+  "sector": "Financials",
+  "fictional": true,
+  "hook": "Three fictional branches compete for a quarterly award. Branch A reports 120 accounts against a target of 100, but only 72 have independently verified consent. Ratings close tomorrow.",
+  "dialogue": [
+    {
+      "persona": "Branch manager",
+      "line": "My team exceeded its target. Will you take away their ratings?"
+    },
+    {
+      "persona": "Employee",
+      "line": "I want to be rewarded for helping customers, not for opening another account."
+    },
+    {
+      "persona": "Risk officer",
+      "line": "Unverified does not mean fraudulent, but we cannot treat it as confirmed success."
+    },
+    {
+      "persona": "HR architect",
+      "line": "Hold the disputed score, protect employee appeals and redesign the metric."
+    }
+  ],
+  "ELIM5": "A gold star should reward real work, not just a bigger pile of stars.",
+  "centralDecision": "Suspend disputed commercial scores pending independent verification; preserve fair review and avoid presuming misconduct.",
+  "whatWhyHow": {
+    "what": "Redesign performance measures with mandatory conduct gates.",
+    "why": "Volume incentives can conflict with customer interests and employee wellbeing.",
+    "how": "Validate consent independently, review suitability and complaints, separate commercial scoring from risk approval, and provide appeals."
+  },
+  "architecture": {
+    "Business": "HR owns rating policy; risk owns conduct gates; commercial leadership owns attainable targets.",
+    "Process": "Set targets, validate feasibility, capture results, reconcile consent, investigate exceptions, review ratings and appeals.",
+    "Data": "Versioned goals, employee and branch IDs, pseudonymous account references, consent status, quality outcomes and review history.",
+    "Application": "Performance management consumes approved aggregate metrics from a restricted risk workspace.",
+    "Integration": "Reconcile CRM and risk totals by branch and period; reject stale or incomplete feeds.",
+    "Technology": "Versioned rules, reproducible snapshots and monitored batch controls.",
+    "Security": "Least privilege; no customer identity in HR scorecards; independent gate approval.",
+    "Governance": "Protected escalation, no automatic disciplinary decision, documented appeal and independent target review."
+  },
+  "asIs": "Raw sales volume determines ratings; unresolved quality signals are excluded.",
+  "toBe": "Verified performance metrics and independent conduct gates determine whether a score can be finalized.",
+  "sapFeaturedSolution": {
+    "name": "SAP SuccessFactors Performance & Goals",
+    "limitation": "Proposed integration with independent risk indicators; tenant configuration not verified."
+  },
+  "alternatives": [
+    {
+      "name": "Workday Talent Management",
+      "status": "Unranked evaluation candidate; specific control fit not verified"
+    },
+    {
+      "name": "Oracle Fusion Cloud HCM Performance Management",
+      "status": "Unranked evaluation candidate; specific control fit not verified"
+    },
+    {
+      "name": "Cornerstone Performance",
+      "status": "Unranked evaluation candidate; specific control fit not verified"
+    },
+    {
+      "name": "UKG Pro",
+      "status": "Unranked evaluation candidate; specific control fit not verified"
+    },
+    {
+      "name": "Lattice",
+      "status": "Unranked evaluation candidate; specific control fit not verified"
+    }
+  ],
+  "tours": {
+    "discovery": "Trace the target from strategy to employee rating and identify conflicting incentives.",
+    "build": "Design a versioned KPI contract and independent conduct gate.",
+    "run": "Replay incomplete consent, late corrections and an employee appeal.",
+    "referenceStatus": "Proposed exercises; no published tour verified."
+  },
+  "experiment": {
+    "input": "Synthetic branches A/B/C report 120/105/98 accounts; independently verified consent counts are 72/102/96. Target 100.",
+    "expected": "Volume ranking A/B/C changes to B/C/A by verified count; unresolved mandatory conduct checks prevent finalization regardless of rank.",
+    "negativeTests": [
+      "Missing consent feed",
+      "Duplicate account reference",
+      "Late correction after rating freeze",
+      "Manager attempts to override risk gate",
+      "Employee disputes attribution"
+    ]
+  },
+  "challenge": "Build a scorecard that cannot trade customer protection for volume; specify who can release a held rating.",
+  "reflection": "When does a performance target become a system-level risk rather than an individual failure?",
+  "credentialEvidence": [
+    "KPI lineage map",
+    "Synthetic reconciliation results",
+    "Conduct gate decision table",
+    "Five negative test results",
+    "Appeal workflow"
+  ],
+  "cta": "Investigate the winning branch and defend your redesigned performance architecture.",
+  "cqi": {
+    "curiosity": 22,
+    "businessRelevance": 19,
+    "evidenceIntegrity": 19,
+    "humanConnection": 13,
+    "architecturalPotential": 9,
+    "clarityOriginality": 9,
+    "total": 91,
+    "assessment": "Editorial self-assessment only"
+  }
+}
