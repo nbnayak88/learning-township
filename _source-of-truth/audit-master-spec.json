@@ -1,0 +1,124 @@
+{
+ "series": "AUDIT",
+ "title": "Audit BootCamp: AI audit of each enterprise domain",
+ "source": "Owner-supplied one-page audit map (sections 4 to 13), 2026-12-18; everything else Illustrative",
+ "streams": [
+  {
+   "code": "HRAU01",
+   "domain": "HR",
+   "folder": "01-HR-Human-Capital-Capability-Academy-Workforce-Monday/HRAU01-AAH1-Auditing-AI-In-Human-Resources",
+   "short": "AAH1",
+   "title": "Auditing AI In Human Resources",
+   "system_under_audit": "SAP SuccessFactors with SAP Business AI and Joule (HR AI estate)"
+  },
+  {
+   "code": "CXAU01",
+   "domain": "CX",
+   "folder": "02-CRM-Customer-Experience-Capability-Academy-Revenue-Tuesday/CXAU01-AAC1-Auditing-AI-In-Customer-Experience",
+   "short": "AAC1",
+   "title": "Auditing AI In Customer Experience",
+   "system_under_audit": "SAP customer experience suite with SAP Business AI and Joule (CX AI estate)"
+  },
+  {
+   "code": "FIAU01",
+   "domain": "FI",
+   "folder": "03-FI-Finance-Capability-Academy-Finance-Wednesday/FIAU01-AAF1-Auditing-AI-In-Finance",
+   "short": "AAF1",
+   "title": "Auditing AI In Finance",
+   "system_under_audit": "SAP S/4HANA Finance with SAP Business AI and Joule (finance AI estate)"
+  },
+  {
+   "code": "PRAU01",
+   "domain": "PROC",
+   "folder": "04-PROC-Procurement-Capability-Academy-Procurement-Thursday/PRAU01-AAP1-Auditing-AI-In-Procurement",
+   "short": "AAP1",
+   "title": "Auditing AI In Procurement",
+   "system_under_audit": "SAP Ariba and S/4HANA procurement with SAP Business AI (procurement AI estate)"
+  },
+  {
+   "code": "SCAU01",
+   "domain": "SCM",
+   "folder": "05-SCM-Supply-Chain-Management-Capability-Academy-Supply-Chain-Friday/SCAU01-AAS1-Auditing-AI-In-Supply-Chain",
+   "short": "AAS1",
+   "title": "Auditing AI In Supply Chain",
+   "system_under_audit": "SAP supply chain solutions with SAP Business AI (supply chain AI estate)"
+  },
+  {
+   "code": "BTAU01",
+   "domain": "BTM",
+   "folder": "06-BTM-Business-Transformation-Capability-Academy-Transformation-Saturday/BTAU01-AAB1-Auditing-AI-In-Business-Transformation",
+   "short": "AAB1",
+   "title": "Auditing AI In Business Transformation",
+   "system_under_audit": "SAP Signavio, LeanIX and SAP Cloud ALM with SAP Business AI (transformation AI estate)"
+  },
+  {
+   "code": "LIAU01",
+   "domain": "LIT",
+   "folder": "07-LIT-Leadership-and-Identity-Transformation-Capability-Academy-Source-Sunday/LIAU01-AAL1-Auditing-AI-In-Leadership-And-Identity",
+   "short": "AAL1",
+   "title": "Auditing AI In Leadership And Identity",
+   "system_under_audit": "SAP identity and access, learning and leadership tools with SAP Business AI"
+  }
+ ],
+ "stages": [
+  "Governance, policy and RACI",
+  "AI inventory and classification",
+  "Risk tiering",
+  "Impact assessment before deployment",
+  "Audit initiation and independence",
+  "Risk and scoping",
+  "Audit planning and evidence requests",
+  "Fieldwork and technical AI tests",
+  "Analysis, findings and root cause",
+  "Reporting, CAP closure and maturity"
+ ],
+ "map_sections": [
+  "Section 4 and 8.1",
+  "Section 8.1",
+  "Section 5",
+  "Section 5 and AIIA",
+  "Section 7.1",
+  "Section 7.2",
+  "Section 7.3",
+  "Section 7.4, 9, 10 and 11",
+  "Section 7.5 and 12.1",
+  "Section 7.6, 12 and 13"
+ ],
+ "sectors": [
+  "01-ENE-energy",
+  "(10 more to build: 02 to 11)"
+ ],
+ "counts": {
+  "personas": 34,
+  "requirements": 500,
+  "stories": 500,
+  "tests": 506,
+  "usecases": 12,
+  "prompts": 60,
+  "skills": 16
+ },
+ "id_patterns": {
+  "req": "<CASECODE>-AU01-NNN",
+  "story": "US-<CODE>-NNN",
+  "test": "TC-<CODE>-NNN",
+  "usecase": "AIU-<CODE>-NN",
+  "prompt": "PR-<CODE>-NNN"
+ },
+ "status": {
+  "built": [
+   "HRAU01 x 01-ENE-energy (pilot)",
+   "CXAU01 x 01-ENE-energy (pilot)",
+   "FIAU01 x 01-ENE-energy (pilot)",
+   "PRAU01 x 01-ENE-energy (pilot)",
+   "SCAU01 x 01-ENE-energy (pilot)",
+   "BTAU01 x 01-ENE-energy (pilot)",
+   "LIAU01 x 01-ENE-energy (pilot)"
+  ],
+  "not_built": "the other 10 sectors of every stream",
+  "tenant_tested": false,
+  "notes": [
+   "FI, PROC, SCM, BTM and LIT have no Sanskrit verse set of their own yet; they borrow the HR set (proofread before print)",
+   "The 16 case-study personas are the shared OmniVerse Energy cast, read from the HR02 Energy case"
+  ]
+ }
+}
