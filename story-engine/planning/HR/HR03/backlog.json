@@ -6,10 +6,36 @@
       "id": "HR03-ST001",
       "category": "Impossible target",
       "region": "US",
-      "title": "What would you do when impossible target?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "What If Your Best-Performing Branch Is Actually Your Biggest Risk?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "US Department of Justice",
+          "url": "https://www.justice.gov/d9/press-releases/attachments/2020/02/21/wells_fargo_-_exhibit_a_-_statement_of_facts_0.pdf",
+          "date": "2020-02-21",
+          "accessed": "2026-12-18",
+          "jurisdiction": "US",
+          "verifiedFacts": [
+            "Paragraphs 13–14 describe volume-based targets and sales counts as a significant employee evaluation criterion, despite targets regarded as unattainable through genuine demand.",
+            "Paragraphs 21–24 describe escalated objections and continued pressure without fundamental redesign."
+          ],
+          "limitations": "Admitted facts specific to Wells Fargo; no finding about fictional OMNI businesses or any SAP product."
+        },
+        {
+          "publisher": "US Department of Justice",
+          "url": "https://www.justice.gov/usao-cdca/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales",
+          "date": "2020-02-21",
+          "accessed": "2026-12-18",
+          "jurisdiction": "US",
+          "verifiedFacts": [
+            "The $3 billion resolution covered three matters; the agency linked unrealistic sales targets to unauthorized or deceptive account openings."
+          ],
+          "limitations": "Enforcement announcement, not a universal prescription for performance management."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 91,
+      "storyPath": "story-engine/stories/HR/HR03/HR03-ST001.json"
     },
     {
       "id": "HR03-ST002",
