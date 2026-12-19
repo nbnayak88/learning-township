@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "storyId": "HR01-ST001",
-  "contentVersion": "0.1.0",
+  "contentVersion": "0.1.1",
   "identity": {
     "domain": "HR",
     "stream": "HR01",
@@ -29,7 +29,28 @@
       {
         "publisher": "US Department of Justice",
         "date": "2017-04-21",
-        "url": "https://www.justice.gov/usao-dc/pr/former-payroll-specialist-sentenced-21-months-prison-embezzling-global-consulting-firm"
+        "url": "https://www.justice.gov/usao-dc/pr/former-payroll-specialist-sentenced-21-months-prison-embezzling-global-consulting-firm",
+        "jurisdiction": "US federal, District of Columbia",
+        "accessed": "2026-12-19",
+        "verifiedFacts": [
+          "A former payroll specialist was sentenced to 21 months in prison. The employer lost $275,188 in a ghost employee scheme in 2015 involving a terminated employee profile."
+        ],
+        "limitations": [
+          "The release does not establish which HR software was used or which controls were configured."
+        ]
+      },
+      {
+        "publisher": "US Department of Justice",
+        "date": "2011-10-31",
+        "url": "https://www.justice.gov/archive/usao/waw/press/2011/oct/johnson.html",
+        "jurisdiction": "US federal, Western District of Washington",
+        "accessed": "2026-12-19",
+        "verifiedFacts": [
+          "The former HR head was sentenced for wire fraud involving payments attributed to former employees; the agency reported harm to former workers through inaccurate tax and employment records."
+        ],
+        "limitations": [
+          "Case-specific sentencing announcement; no evidence about SAP or OmniWorks."
+        ]
       }
     ],
     "verifiedFindings": [
@@ -134,7 +155,8 @@
     },
     "decisions": [
       "Do not delete suspicious records; preserve evidence and investigate.",
-      "Do not automatically block lawful final payments."
+      "Do not automatically block lawful final payments.",
+      "Route disputed eligibility to independent review before payment release, preserving statutory payment deadlines and legitimate final pay."
     ],
     "successMetrics": [
       "Unresolved payment eligibility exceptions",
@@ -237,7 +259,8 @@
           "terminal": true
         }
       ]
-    }
+    },
+    "referenceStatus": "Proposed sandbox exercises; no published product tour verified."
   },
   "mastery": {
     "challenge": {
@@ -273,10 +296,20 @@
   "governance": {
     "editorialStatus": "draft",
     "evidenceStatus": "source-checked",
-    "curiosityQualityIndex": null,
+    "curiosityQualityIndex": 89,
     "architectureReviewStatus": "pending",
     "approvedBy": null,
-    "publishEligible": false
+    "publishEligible": false,
+    "cqiBreakdown": {
+      "curiosity": 22,
+      "businessRelevance": 19,
+      "evidenceIntegrity": 18,
+      "humanConnection": 13,
+      "architecturalPotential": 9,
+      "clarityOriginality": 8,
+      "total": 89,
+      "assessment": "Editorial self-assessment only"
+    }
   },
   "distribution": {
     "publishDate": null,
