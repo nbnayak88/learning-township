@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OmniEstate Properties · Low-Code/No-Code learning journey and assessment evidence."><title>Question 7 — Composable Enterprise | SuccessLabs Academy</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/journey.css"></head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/journey.css"></head>
 <body><header class="header"><div class="wrap headgrid"><div><div class="eyebrow">Learning Township · OmniEstate Properties</div><h1 class="title">Question 7 — Composable Enterprise</h1><p class="sub">Low-Code/No-Code Platform · The Origin Story · Real Estate</p></div><blockquote class="quote">“Evidence of understanding grows when ideas survive new situations.”</blockquote><a class="brand" href="../../index.html"><img src="../../feynman-mastery/assets/successlabs-academy-logo.png" width="88" alt="SuccessLabs Academy official logo"><p class="tagline">Architecting experiences for a better world.</p></a></div><div class="reading" aria-hidden="true"><span></span></div></header>
-<nav class="nav" aria-label="Learning journey"><div class="wrap"><a href="../../index.html">Journey</a><a href="../../01-sprint/index.html">01 Two-Hour Sprint</a><a href="../../02-reference-card/index.html">02 Rapid Reference Card</a><a href="../index.html" aria-current="page">03 Ten-Question Assessment</a><a href="../../04-skill-roadmap/index.html">04 Six-Level Skill Roadmap</a><a href="../../05-weekly-plan/index.html">05 Personalized Weekly Plan</a><a href="../../06-resources/index.html">06 Five Learning Resources</a><a href="../../feynman-mastery/index.html">Feynman</a></div></nav><main class="wrap"><div class="qnav" aria-label="All ten questions"><a href="q01.html" >Q1</a><a href="q02.html" >Q2</a><a href="q03.html" >Q3</a><a href="q04.html" >Q4</a><a href="q05.html" >Q5</a><a href="q06.html" >Q6</a><a href="q07.html" aria-current=page>Q7</a><a href="q08.html" >Q8</a><a href="q09.html" >Q9</a><a href="q10.html" >Q10</a></div><div class="note">Historical score recovered. Challenge and feedback are reconstructed unless marked original; longer answers may be normalized or condensed. Case examples are fictional proposed designs, not production results.</div><article><h1 id="q7--composable-real-estate-enterprise-architecture">Q7 — Composable real estate enterprise architecture</h1>
+<nav class="nav" aria-label="Learning journey"><div class="wrap"><a href="../../index.html">Journey</a><a href="../../01-sprint/index.html">01 Two-Hour Sprint</a><a href="../../02-reference-card/index.html">02 Rapid Reference Card</a><a href="../index.html" aria-current="page">03 Ten-Question Assessment</a><a href="../../04-skill-roadmap/index.html">04 Six-Level Skill Roadmap</a><a href="../../05-weekly-plan/index.html">05 Personalized Weekly Plan</a><a href="../../06-resources/index.html">06 Five Learning Resources</a><a href="../../feynman-mastery/index.html">Feynman</a></div></nav><main class="wrap"><div class="qnav" aria-label="All ten questions"><a href="q01.html">Q1</a><a href="q02.html">Q2</a><a href="q03.html">Q3</a><a href="q04.html">Q4</a><a href="q05.html">Q5</a><a href="q06.html">Q6</a><a href="q07.html" aria-current="page">Q7</a><a href="q08.html">Q8</a><a href="q09.html">Q9</a><a href="q10.html">Q10</a></div><div class="note">Historical score recovered. Challenge and feedback are reconstructed unless marked original; longer answers may be normalized or condensed. Case examples are fictional proposed designs, not production results.</div><article><h1 id="q7--composable-real-estate-enterprise-architecture">Q7 — Composable real estate enterprise architecture</h1>
 <p><strong>Synthesis &amp; design · Historical score: 9.5/10</strong></p>
 <h2 id="challenge-reconstructed">Challenge (reconstructed)</h2>
 <p>Design OmniEstate 2030: make experiences rapidly composable across multiple platforms and 12 countries. Explain capability decomposition, composition, data, integrations, local/global variation, governance/value and demonstrate tenant maintenance.</p>
@@ -11,7 +11,7 @@
 <p>The CEO's goal is not fewer applications for their own sake. It is a shorter path from a business idea to a working experience. That requires a stable set of <strong>business capabilities</strong>, exposed as <strong>governed, reusable services and data products</strong>, that any platform can assemble into a <strong>business experience</strong> in weeks rather than months. Applications become disposable assemblies. Capabilities and data are the durable assets.</p>
 <p>The architecture below follows TOGAF® layering (business, data, application, technology) and BIZBOK® capability-based planning.</p>
 <h3 id="conceptual-architecture">Conceptual Architecture</h3>
-<pre class="mermaid"><code>flowchart TB
+<div class="mermaid" role="region" aria-label="Scrollable architecture diagram" tabindex="0"><img src="../../assets/q07-diagram-1.png" alt="Architecture diagram 1 for Q07 (simplified static view)" loading="lazy" style="max-width:100%;height:auto;display:block;margin:auto"></div><details><summary>View Original Mermaid Diagram Source (Includes Full Detail)</summary><pre class="mermaid"><code>flowchart TB
     subgraph EXP ["Experience Layer"]
         E1["Tenant Portal and App"]
         E2["Property Manager Workspace"]
@@ -77,7 +77,7 @@
     GOV -. governs .-&gt; EXP
     GOV -. governs .-&gt; CAP
     GOV -. governs .-&gt; DATA</code></pre>
-<p><strong>How to read it:</strong> Experiences are built by composition tools. Those tools orchestrate processes and call capability services through the API gateway and event backbone. Capabilities own their data through the master data hub and reach the systems of record only through adapters. Governance spans every layer.</p>
+</details><p><strong>How to read it:</strong> Experiences are built by composition tools. Those tools orchestrate processes and call capability services through the API gateway and event backbone. Capabilities own their data through the master data hub and reach the systems of record only through adapters. Governance spans every layer.</p>
 <h3 id="1-business-capability-decomposition">1. Business Capability Decomposition</h3>
 <p>Organize around <strong>what the business does</strong>, not around the applications that happen to support it. Capabilities are stable across technology changes and across countries.</p>
 <div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
@@ -477,7 +477,7 @@
 </div><p><strong>Governance:</strong> ARB approves new capabilities/major versions; capability owners account for roadmap, quality and SLA; catalog steward manages discoverability/deprecation/reuse; value office maintains baselined benefit register. Fund new capability if at least two confirmed consumers or clear regulatory need.</p>
 <p><strong>Anti-patterns:</strong> overlapping capabilities, shadow capabilities, ownerless composition and vanity reuse (copying). Counter through catalog stewardship, intake checks, manifests and counting live consumers rather than copies.</p>
 <h3 id="7-demonstration-tenant-maintenance-assembled-from-capabilities">7. Demonstration: Tenant Maintenance Assembled from Capabilities</h3>
-<pre class="mermaid"><code>flowchart LR
+<div class="mermaid" role="region" aria-label="Scrollable architecture diagram" tabindex="0"><img src="../../assets/q07-diagram-2.png" alt="Architecture diagram 2 for Q07 (simplified static view)" loading="lazy" style="max-width:100%;height:auto;display:block;margin:auto"></div><details><summary>View Original Mermaid Diagram Source (Includes Full Detail)</summary><pre class="mermaid"><code>flowchart LR
     T["Tenant submits request via portal"] --&gt; P["Party Identity: verify tenant"]
     P --&gt; Q["Property Registry: resolve unit"]
     Q --&gt; L["Lease and Contract: check eligibility"]
@@ -490,7 +490,7 @@
     X --&gt; N["Notification: confirm to tenant"]
     R --&gt; A["Compliance and Audit: log every step"]
     R --&gt; Y["Analytics data product: SLA and cost"]</code></pre>
-<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+</details><div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
 <thead>
 <tr class="header">
 <th>Step</th>

@@ -25,7 +25,7 @@
  document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
  const form=document.querySelector('#finance-model');
  if(form){
-  const dollar=x=>'$'+x.toFixed(2)+'M';
+  const dollar=x=>(x<0?'−':'')+'$'+(Math.round((Math.abs(x)+1e-9)*100)/100).toFixed(2)+'M';
   const recalc=()=>{
    const val=name=>Math.max(0,Number(form.elements[name].value)||0);
    const I=val('investment'), m=Math.min(100,val('maint'))/100, d=Math.min(100,val('dev'))/100, c=Math.min(100,val('conversion'))/100, other=val('other'), run=val('run');
