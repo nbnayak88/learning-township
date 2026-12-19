@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OmniEstate Properties · Low-Code/No-Code learning journey and assessment evidence."><title>Question 5 — Citizen Development And Shadow IT | SuccessLabs Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/journey.css"></head>
+<body><header class="header"><div class="wrap headgrid"><div><div class="eyebrow">Learning Township · OmniEstate Properties</div><h1 class="title">Question 5 — Citizen Development And Shadow IT</h1><p class="sub">Low-Code/No-Code Platform · The Origin Story · Real Estate</p></div><blockquote class="quote">“Evidence of understanding grows when ideas survive new situations.”</blockquote><a class="brand" href="../../index.html"><img src="../../feynman-mastery/assets/successlabs-academy-logo.png" width="88" alt="SuccessLabs Academy official logo"><p class="tagline">Architecting experiences for a better world.</p></a></div><div class="reading" aria-hidden="true"><span></span></div></header>
+<nav class="nav" aria-label="Learning journey"><div class="wrap"><a href="../../index.html">Journey</a><a href="../../01-sprint/index.html">01 Two-Hour Sprint</a><a href="../../02-reference-card/index.html">02 Rapid Reference Card</a><a href="../index.html" aria-current="page">03 Ten-Question Assessment</a><a href="../../04-skill-roadmap/index.html">04 Six-Level Skill Roadmap</a><a href="../../05-weekly-plan/index.html">05 Personalized Weekly Plan</a><a href="../../06-resources/index.html">06 Five Learning Resources</a><a href="../../feynman-mastery/index.html">Feynman</a></div></nav><main class="wrap"><div class="qnav" aria-label="All ten questions"><a href="q01.html" >Q1</a><a href="q02.html" >Q2</a><a href="q03.html" >Q3</a><a href="q04.html" >Q4</a><a href="q05.html" aria-current=page>Q5</a><a href="q06.html" >Q6</a><a href="q07.html" >Q7</a><a href="q08.html" >Q8</a><a href="q09.html" >Q9</a><a href="q10.html" >Q10</a></div><div class="note">Historical score recovered. Challenge and feedback are reconstructed unless marked original; longer answers may be normalized or condensed. Case examples are fictional proposed designs, not production results.</div><article><h1 id="q5--citizen-development-versus-shadow-it">Q5 — Citizen development versus shadow IT</h1>
+<p><strong>Application &amp; analysis · Historical score: 9.5/10</strong></p>
+<h2 id="challenge-reconstructed">Challenge (reconstructed)</h2>
+<p>The CIO sees 120 citizen-built apps: 35 duplicates, 27 ownerless, 18 storing PII, 12 directly integrating ERP and no governance framework. Should citizen development be banned? Diagnose causes, design a governance model, classify and remediate the portfolio, and set KPIs.</p>
+<h2 id="learners-answer">Learner's answer</h2>
+<h3 id="short-answer">Short Answer</h3>
+<p>I would not support a blanket ban. The CIO is right that the situation is unacceptable, since 27 apps have no owner, 18 hold tenant PII, and there is no governance framework. But a ban treats the symptom and makes the underlying problem worse. I would <strong>pause new citizen development, contain the highest risks, and then re-establish governance</strong> so that business teams can keep building within clear guardrails.</p>
+<p>A ban would likely:</p>
+<ul>
+<li>Leave the 120 existing apps running with no owners or controls. Shadow IT goes further underground rather than disappearing.</li>
+<li>Return all demand to a central IT backlog that already can't keep up, so business teams lose trust in IT and find workarounds.</li>
+<li>Discard the real value the business has already created, such as faster process improvements and reduced request queues.</li>
+</ul>
+<h3 id="1-underlying-architectural-and-organizational-problems">1. Underlying Architectural and Organizational Problems</h3>
+<p>The 120 apps are symptoms. The root causes sit in the operating model:</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Symptom</th>
+<th>Underlying Problem</th>
+<th>Domain</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>35 duplicate apps</td>
+<td>No application portfolio view or reuse discovery; no intake process that checks for existing capabilities</td>
+<td>Application and business architecture (TOGAF®, BIZBOK®)</td>
+</tr>
+<tr class="even">
+<td>27 apps without owners</td>
+<td>No accountability model; citizen developers left the company or moved on, and nothing triggered handover</td>
+<td>Organizational design, COBIT® EDM</td>
+</tr>
+<tr class="odd">
+<td>18 apps storing PII</td>
+<td>Data classification was never applied at build time; no data owner was assigned</td>
+<td>Data governance (DAMA-DMBOK®), ISO/IEC 27001 A.5, A.8</td>
+</tr>
+<tr class="even">
+<td>12 direct ERP integrations</td>
+<td>No integration standard; builders connected directly to the system of record, bypassing the API layer</td>
+<td>Integration architecture, ISO/IEC 27001 A.8</td>
+</tr>
+<tr class="odd">
+<td>0 governance framework</td>
+<td>Enablement was given without guardrails, so speed was rewarded and control was never designed</td>
+<td>COBIT® APO and BAI processes</td>
+</tr>
+</tbody>
+</table>
+</div><p>The deeper organizational issues are:</p>
+<ul>
+<li><strong>Incentives:</strong> Business units were rewarded for delivering quickly, not for sustainability, so nobody owned maintenance or retirement.</li>
+<li><strong>Role confusion:</strong> Nobody defined who is responsible for an app after go-live: the builder, the business owner, or IT.</li>
+<li><strong>Skills gap:</strong> Citizen developers were given tools but not training in data handling, security, or design.</li>
+<li><strong>Enablement without a platform team:</strong> There was no Center of Excellence (CoE) to provide templates, reviews, and support.</li>
+</ul>
+<h3 id="2-is-the-problem-the-technology-or-the-operating-model">2. Is the Problem the Technology or the Operating Model?</h3>
+<p><strong>The operating model.</strong> The low-code platform did what it was designed to do: it lowered the barrier to building. The failure was that OmniEstate adopted the tool without designing:</p>
+<ul>
+<li>Who may build, and for what kinds of applications</li>
+<li>What must be true before an app handles PII or touches the ERP</li>
+<li>Who owns an app over its lifecycle</li>
+<li>How apps are reviewed, retired, and consolidated</li>
+</ul>
+<p>The same pattern would occur with spreadsheets, Access databases, or any other tool. Low-code amplified the existing gap, but it did not create it. Banning the platform would remove the amplifier while leaving the gap in place.</p>
+<h3 id="3-governance-framework-that-does-not-kill-innovation">3. Governance Framework That Does Not Kill Innovation</h3>
+<p>The guiding principle should be <strong>guardrails, not gates</strong>: make the safe path the easy path, and apply heavy control only where the risk justifies it.</p>
+<h4 id="a-tiered-citizen-development-model">a. Tiered Citizen Development Model</h4>
+<p>Classify every new app by risk before it is built.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>Scope</th>
+<th>Examples</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tier 0: Personal</td>
+<td>Individual productivity, no shared data</td>
+<td>Personal trackers, local reports</td>
+<td>Platform defaults; no registration required</td>
+</tr>
+<tr class="even">
+<td>Tier 1: Departmental</td>
+<td>Team use, non-sensitive data</td>
+<td>Inspection checklist forms, internal request forms</td>
+<td>Registration, named owner, template use, standard connectors only</td>
+</tr>
+<tr class="odd">
+<td>Tier 2: Business-critical</td>
+<td>Customer-facing, PII, or financial data</td>
+<td>Tenant maintenance portal, lease tools</td>
+<td>CoE review, data owner approval, security assessment, environment pipeline, tested integrations</td>
+</tr>
+<tr class="even">
+<td>Tier 3: Enterprise-grade</td>
+<td>ERP integration, regulatory, or high-volume</td>
+<td>Anything writing to ERP financials or statutory data</td>
+<td>Hand to IT or pro-code delivery, with citizen developers in the business-design role</td>
+</tr>
+</tbody>
+</table>
+</div><h4 id="b-roles-and-accountabilities">b. Roles and Accountabilities</h4>
+<ul>
+<li><strong>Executive sponsor (CIO or COO):</strong> Approves the policy and funds the program.</li>
+<li><strong>Business app owner:</strong> Accountable for the value, the data, and the app's lifecycle. Every app needs one.</li>
+<li><strong>Data owner:</strong> Approves the classification and access rules for PII and financial data.</li>
+<li><strong>Platform/CoE team:</strong> Provides templates, training, reviews, reusable components, and the catalog.</li>
+<li><strong>Security and compliance:</strong> Set minimum controls and audit them.</li>
+<li><strong>Citizen developers:</strong> Build within the tiers and accept ownership responsibilities.</li>
+</ul>
+<h4 id="c-core-policies-minimal-clear-enforced-by-the-platform">c. Core Policies (Minimal, Clear, Enforced by the Platform)</h4>
+<ol type="1">
+<li>Every app is registered in a catalog with an owner, a tier, and a review date before production.</li>
+<li>No PII in Tier 1 apps. PII requires Tier 2 approval, encryption, and role-based access.</li>
+<li>No direct ERP connections. All ERP writes go through the approved integration layer.</li>
+<li>Apps without an active owner are flagged and then retired after a defined grace period.</li>
+<li>Tier 2 apps are reviewed every 12 months. Duplicates are checked at intake.</li>
+<li>Development, test, and production are separate environments, with no direct production edits.</li>
+</ol>
+<h4 id="d-making-it-lightweight">d. Making It Lightweight</h4>
+<ul>
+<li>A <strong>fast-track intake</strong> for Tier 1 requests (days, not months).</li>
+<li>A <strong>reusable component library</strong> (approved forms, PII-safe connectors, standard approval workflow) so builders don't start from scratch.</li>
+<li><strong>Automated guardrails</strong> in the platform: data loss prevention, connector allow-lists, and mandatory fields for owner and tier.</li>
+<li><strong>A community of practice</strong>: champions in each business unit, recognition for well-built apps, and an internal showcase.</li>
+</ul>
+<h3 id="4-classifying-and-remediating-the-existing-120-applications">4. Classifying and Remediating the Existing 120 Applications</h3>
+<h4 id="phase-1-discover-and-contain-weeks-04">Phase 1: Discover and Contain (Weeks 0–4)</h4>
+<ul>
+<li><strong>Build the inventory:</strong> Use platform telemetry, user surveys, and access logs to find all apps, including those no one reported.</li>
+<li><strong>Freeze new risky activity:</strong> No new apps with PII or ERP connections until the framework is in place.</li>
+<li><strong>Contain the 12 direct ERP integrations:</strong> Prioritize these. Route them through the integration layer or disable them if they cannot be secured quickly.</li>
+<li><strong>Assign interim owners:</strong> Give the 27 ownerless apps 30 days for a business owner to claim them, or else schedule them for retirement.</li>
+<li><strong>Secure the 18 PII apps:</strong> Review access, check encryption, and restrict to least-privilege roles.</li>
+</ul>
+<h4 id="phase-2-classify-weeks-48">Phase 2: Classify (Weeks 4–8)</h4>
+<p>Score each app on four dimensions: <strong>data sensitivity</strong>, <strong>business criticality</strong>, <strong>integration depth</strong>, and <strong>usage/health</strong> (active users, last change, owner status).</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Criteria</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Certify and retain</td>
+<td>High value, owned, compliant, or fixable with minor changes</td>
+<td>Assign to Tier 1 or 2, document, and register</td>
+</tr>
+<tr class="even">
+<td>Remediate</td>
+<td>Valuable, but missing controls (PII, ERP connection, no owner)</td>
+<td>Re-engineer within a fixed deadline; upgrade to Tier 2</td>
+</tr>
+<tr class="odd">
+<td>Consolidate</td>
+<td>Duplicates with overlapping functions</td>
+<td>Pick the best version as the canonical app; migrate users; retire the rest</td>
+</tr>
+<tr class="even">
+<td>Migrate</td>
+<td>Too complex or critical for citizen development</td>
+<td>Hand over to IT or pro-code delivery, with business requirements kept</td>
+</tr>
+<tr class="odd">
+<td>Retire</td>
+<td>Unused, orphaned, or superseded</td>
+<td>Archive data according to retention policy, then decommission</td>
+</tr>
+</tbody>
+</table>
+</div><h4 id="phase-3-remediate-months-26">Phase 3: Remediate (Months 2–6)</h4>
+<ul>
+<li>Work through the Remediate and Migrate queues by risk, starting with PII and ERP apps.</li>
+<li>Consolidate the 35 duplicates into a smaller set of governed apps.</li>
+<li>Retire what the classification shows has no value, with business sign-off and data archiving.</li>
+<li>Record the decision and outcome for every app, to build the audit trail.</li>
+</ul>
+<p>The aim is not to get all 120 apps to a perfect state. It is to ensure every remaining app has an owner, a tier, and controls appropriate to its risk.</p>
+<h3 id="5-kpis-for-the-revised-citizen-development-strategy">5. KPIs for the Revised Citizen Development Strategy</h3>
+<p>Measure both control and value. A strategy that measures only control will kill innovation, and one that measures only speed will create more shadow IT.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>KPI</th>
+<th>Target (Indicative)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Governance</td>
+<td>% of apps with a named owner and tier</td>
+<td>100%</td>
+</tr>
+<tr class="even">
+<td>Governance</td>
+<td>Number of orphaned apps</td>
+<td>0 (older than 90 days)</td>
+</tr>
+<tr class="odd">
+<td>Risk</td>
+<td>% of PII apps with approved controls and access reviews</td>
+<td>100%</td>
+</tr>
+<tr class="even">
+<td>Risk</td>
+<td>Unapproved direct ERP connections</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Risk</td>
+<td>Shadow apps discovered per quarter (trend)</td>
+<td>Declining trend</td>
+</tr>
+<tr class="even">
+<td>Portfolio</td>
+<td>Duplicate apps identified at intake vs. created</td>
+<td>Rising share caught before build</td>
+</tr>
+<tr class="odd">
+<td>Portfolio</td>
+<td>Reuse rate of approved components</td>
+<td>Increasing quarter on quarter</td>
+</tr>
+<tr class="even">
+<td>Value</td>
+<td>Business value delivered per app (cost avoided, cycle time reduced)</td>
+<td>Reported for each Tier 1 and 2 app</td>
+</tr>
+<tr class="odd">
+<td>Value</td>
+<td>Idea-to-prototype time for Tier 1 apps</td>
+<td>Days, not months</td>
+</tr>
+<tr class="even">
+<td>Adoption</td>
+<td>Trained and certified citizen developers</td>
+<td>Growing, with a set target per business unit</td>
+</tr>
+<tr class="odd">
+<td>Experience</td>
+<td>Satisfaction of citizen developers with governance and support</td>
+<td>Above a baseline score</td>
+</tr>
+<tr class="even">
+<td>Experience</td>
+<td>CoE response time to requests</td>
+<td>Within agreed service levels</td>
+</tr>
+<tr class="odd">
+<td>Sustainability</td>
+<td>% of apps reviewed in the last 12 months</td>
+<td>100% for Tier 2</td>
+</tr>
+<tr class="even">
+<td>Sustainability</td>
+<td>Retirement rate of obsolete apps</td>
+<td>Positive, steady</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="final-recommendation">Final Recommendation</h3>
+<p>Don't ban citizen development. <strong>Redesign it as a business capability with IT as its enabler.</strong> The strongest argument for this is that OmniEstate's business teams have already proven they can solve problems quickly. The risk comes from building without ownership, data rules, or lifecycle management, and those are problems a governance framework can solve.</p>
+<p>The CIO's instinct to act is correct. The right response is to pause, contain, classify, and then govern in a way that protects tenants' data and the ERP while keeping the innovation that the 120 apps represent.</p>
+<h2 id="learning-feedback-editorial-reconstruction">Learning feedback (editorial reconstruction)</h2>
+<p>Strong operating-model diagnosis, proportional tiers, named accountability, risk-first remediation and balanced metrics. Deepen by allowing overlapping risk flags (35 + 27 + 18 + 12 are not necessarily distinct apps), automated inventory even for personal apps, business continuity checks before disabling risky integrations, clear ownership transfer and exception paths. Both platform defaults and operating-model failures may contribute. Set baseline, explicit RACI, and regular monitoring of guardrail effectiveness. The governance model is a proposal to test, not an implemented control system.</p>
+<p><strong>Next experiment:</strong> Classify 12 synthetic apps with overlapping risk attributes, then simulate a builder's request for a high-risk connector.</p>
+</article><p class="muted">Source: <a href="q05.md">Markdown answer and feedback</a></p><div class="pager"><a class="button alt" href="q04.html">Previous Question 4</a><a class="button" href="q06.html">Next Question 6</a></div></main><footer class="footer"><div class="wrap">SuccessLabs Academy · OmniEstate Properties is a fictional learning case. <a href="../../index.html">Back to the full learning journey</a> · <a href="../../README.md">Archive documentation</a></div></footer><script src="../../assets/journey.js" defer></script></body></html>

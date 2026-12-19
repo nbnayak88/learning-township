@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OmniEstate Properties · Low-Code/No-Code learning journey and assessment evidence."><title>Question 6 — Platform Evaluation | SuccessLabs Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/journey.css"></head>
+<body><header class="header"><div class="wrap headgrid"><div><div class="eyebrow">Learning Township · OmniEstate Properties</div><h1 class="title">Question 6 — Platform Evaluation</h1><p class="sub">Low-Code/No-Code Platform · The Origin Story · Real Estate</p></div><blockquote class="quote">“Evidence of understanding grows when ideas survive new situations.”</blockquote><a class="brand" href="../../index.html"><img src="../../feynman-mastery/assets/successlabs-academy-logo.png" width="88" alt="SuccessLabs Academy official logo"><p class="tagline">Architecting experiences for a better world.</p></a></div><div class="reading" aria-hidden="true"><span></span></div></header>
+<nav class="nav" aria-label="Learning journey"><div class="wrap"><a href="../../index.html">Journey</a><a href="../../01-sprint/index.html">01 Two-Hour Sprint</a><a href="../../02-reference-card/index.html">02 Rapid Reference Card</a><a href="../index.html" aria-current="page">03 Ten-Question Assessment</a><a href="../../04-skill-roadmap/index.html">04 Six-Level Skill Roadmap</a><a href="../../05-weekly-plan/index.html">05 Personalized Weekly Plan</a><a href="../../06-resources/index.html">06 Five Learning Resources</a><a href="../../feynman-mastery/index.html">Feynman</a></div></nav><main class="wrap"><div class="qnav" aria-label="All ten questions"><a href="q01.html" >Q1</a><a href="q02.html" >Q2</a><a href="q03.html" >Q3</a><a href="q04.html" >Q4</a><a href="q05.html" >Q5</a><a href="q06.html" aria-current=page>Q6</a><a href="q07.html" >Q7</a><a href="q08.html" >Q8</a><a href="q09.html" >Q9</a><a href="q10.html" >Q10</a></div><div class="note">Historical score recovered. Challenge and feedback are reconstructed unless marked original; longer answers may be normalized or condensed. Case examples are fictional proposed designs, not production results.</div><article><h1 id="q6--low-code-platform-evaluation">Q6 — Low-code platform evaluation</h1>
+<p><strong>Application &amp; analysis · Historical score: 9.5/10</strong></p>
+<h2 id="challenge-reconstructed">Challenge (reconstructed)</h2>
+<p>Design an evidence-based platform selection for OmniEstate with SAP, Salesforce, M365 and a legacy PMS. Decide single vs. multiple platforms, weighted criteria vs. knockouts, POCs, TCO/vendor lock-in, exit readiness and CIO deliverables.</p>
+<h2 id="learners-answer">Learner's answer</h2>
+<h3 id="1-single-platform-vs-multi-platform-strategy">1. Single-Platform vs. Multi-Platform Strategy</h3>
+<h4 id="my-recommendation-a-federated-multi-platform-strategy-with-a-clear-primary-platform">My Recommendation: A Federated Multi-Platform Strategy with a Clear Primary Platform</h4>
+<p>I would not recommend a single platform for all development requirements. Here is why.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Single-Platform Risk</th>
+<th>Federated Multi-Platform Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ERP Extensions</td>
+<td>SAP ERP and Salesforce are deeply different ecosystems. One platform cannot excel at extending both natively without fragile workarounds.</td>
+<td>SAP Build handles SAP extensions cleanly; Power Platform extends M365 and Dataverse; a third platform (Mendix/OutSystems/Appian) handles cross-ecosystem workflows and net-new apps.</td>
+</tr>
+<tr class="even">
+<td>Citizen vs. Professional Developer</td>
+<td>A platform that is easy enough for citizen developers is rarely powerful enough for complex pro-code integrations. A platform powerful enough for pro-code often intimidates citizen developers.</td>
+<td>Tier the platforms: Power Platform for citizen developers and M365-centric apps; Mendix or OutSystems for pro-code enterprise apps; SAP Build strictly for SAP-side extensions by trained developers.</td>
+</tr>
+<tr class="odd">
+<td>Vendor Lock-in</td>
+<td>Betting 120+ apps on one vendor creates an exit problem of enormous proportion — data, workflows, integrations, and skills all locked into one stack.</td>
+<td>A federated model keeps each platform in its natural domain. If one vendor changes pricing or direction, only that domain is affected.</td>
+</tr>
+<tr class="even">
+<td>Innovation Ceiling</td>
+<td>No platform leads in every category. Lovable (AI-native) represents a fundamentally different development paradigm. Rejecting it today forecloses an option that may dominate within 3–5 years.</td>
+<td>Keep Lovable as an experimental track for AI-native prototyping. If it matures, it earns a place; if not, the experiment cost is low.</td>
+</tr>
+</tbody>
+</table>
+</div><pre class="text"><code>┌──────────────────────────────────────────────────────────────────┐
+│                   GOVERNANCE &amp; INTEROPERABILITY LAYER            │
+│          (Shared standards, API gateway, identity, catalog)      │
+├────────────────┬──────────────────┬────────────────┬─────────────┤
+│  Power Platform │   SAP Build      │  Mendix/       │   Lovable   │
+│  (Citizen Dev   │   (SAP-side      │  OutSystems    │   (AI-Native │
+│   + M365 apps)  │    extensions)   │  (Cross-eco    │    R&amp;D)     │
+│                 │                  │   enterprise)  │             │
+└────────────────┴──────────────────┴────────────────┴─────────────┘</code></pre>
+<p>The CIO's instinct to standardize is valid — too many platforms create fragmentation. But the right answer is <strong>standardize by domain</strong>, not by a single tool. The governance framework established earlier (Question 5) becomes the interoperability layer that makes the federation work.</p>
+<blockquote>
+<p>Standards alignment: TOGAF® — Technology Architecture defines standards, not mandates single-vendor stacks. The architecture principle is "fit for purpose, interoperable by design."</p>
+</blockquote>
+<h3 id="2-weighted-platform-evaluation-matrix">2. Weighted Platform Evaluation Matrix</h3>
+<p>Eight criteria, weighted to reflect OmniEstate's priorities — a regulated, multi-system enterprise with both citizen and professional developers.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Criterion</th>
+<th style="text-align: right;">Weight</th>
+<th>What It Measures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>C1</td>
+<td>Ecosystem Integration</td>
+<td style="text-align: right;">20%</td>
+<td>Depth and quality of native connectors for SAP ERP, Salesforce CRM, M365, and legacy PMS. Pre-built vs. custom integration effort. API gateway compatibility.</td>
+</tr>
+<tr class="even">
+<td>C2</td>
+<td>Security, Compliance &amp; Data Governance</td>
+<td style="text-align: right;">18%</td>
+<td>RBAC/ABAC granularity, PII handling, encryption (at-rest/in-transit), audit logging, data residency, compliance certifications (ISO 27001, SOC 2, GDPR), integration with enterprise IdP.</td>
+</tr>
+<tr class="odd">
+<td>C3</td>
+<td>Citizen Developer Experience</td>
+<td style="text-align: right;">15%</td>
+<td>Learning curve for business users, UI builder intuitiveness, template marketplace, guided development, natural language capabilities, training ecosystem.</td>
+</tr>
+<tr class="even">
+<td>C4</td>
+<td>Pro-Code Extensibility</td>
+<td style="text-align: right;">12%</td>
+<td>Ability to inject custom code when the platform hits its ceiling — custom logic, algorithms, third-party libraries, IDE integration, CI/CD pipeline support, source control.</td>
+</tr>
+<tr class="odd">
+<td>C5</td>
+<td>Governance &amp; Lifecycle Management</td>
+<td style="text-align: right;">12%</td>
+<td>Environment pipeline (Dev/Test/Prod), version control, app catalog, owner assignment, usage telemetry, retirement workflows, change approval gates. Must support the governance framework from Question 5.</td>
+</tr>
+<tr class="even">
+<td>C6</td>
+<td>Scalability &amp; Performance</td>
+<td style="text-align: right;">10%</td>
+<td>Ability to serve 20,000 tenants and 50 properties without degradation. Concurrent users, transaction throughput, data volume handling, SLA guarantees.</td>
+</tr>
+<tr class="odd">
+<td>C7</td>
+<td>Total Cost of Ownership</td>
+<td style="text-align: right;">8%</td>
+<td>Licensing model (per-user, per-app, per-transaction), infrastructure costs, training investment, support costs, migration costs from current 120 apps.</td>
+</tr>
+<tr class="even">
+<td>C8</td>
+<td>Vendor Viability &amp; Roadmap</td>
+<td style="text-align: right;">5%</td>
+<td>Vendor financial health, market share trajectory, R&amp;D investment, community size, partner ecosystem, roadmap alignment with OmniEstate's future needs (AI, sustainability reporting, IoT).</td>
+</tr>
+</tbody>
+</table>
+</div><p><strong>Total: 100%</strong></p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Score</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5</td>
+<td>Exceeds requirements with clear differentiation</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Fully meets requirements</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Mostly meets with minor gaps</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Partially meets with significant gaps</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td>Does not meet; fundamental limitation</td>
+</tr>
+</tbody>
+</table>
+</div><p>The matrix produces a score per platform, but the final recommendation is not purely the highest number. Knockout criteria can disqualify a platform regardless of score.</p>
+<h3 id="3-mandatory-knockout-criteria-vs-weighted-evaluation-criteria">3. Mandatory Knockout Criteria vs. Weighted Evaluation Criteria</h3>
+<p>This distinction is critical. Weighted criteria compare platforms on a spectrum. Knockout criteria are binary — pass or fail.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Knockout Criterion</th>
+<th>Why Mandatory</th>
+<th>Validation Method</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>K1</td>
+<td>PII data handling capability — classification, AES-256, TLS 1.3, field masking, residency</td>
+<td>18 apps hold tenant PII; inadequate protection risks compliance and reputation</td>
+<td>Architecture review, synthetic PII demo, security whitepapers</td>
+</tr>
+<tr class="even">
+<td>K2</td>
+<td>SAP ERP integration — RFC/BAPI, OData, idempotent transactions</td>
+<td>Financial system of record; R02, R05 and core operations</td>
+<td>Sandbox cost post with retry and reconciliation</td>
+</tr>
+<tr class="odd">
+<td>K3</td>
+<td>Enterprise IdP integration — SAML 2.0 or OIDC, SSO, MFA</td>
+<td>Identity, RBAC and audit</td>
+<td>Demonstrate SSO and role mapping</td>
+</tr>
+<tr class="even">
+<td>K4</td>
+<td>RBAC with least privilege at app, page, row and action</td>
+<td>No cross-tenant exposure; technician not approving costs</td>
+<td>Multi-tenant role visibility demo</td>
+</tr>
+<tr class="odd">
+<td>K5</td>
+<td>Environment separation (Dev, Test, Prod) and gated promotion</td>
+<td>Prevent uncontrolled production edits</td>
+<td>Demo deployment pipeline</td>
+</tr>
+<tr class="even">
+<td>K6</td>
+<td>Vendor exit — full schema/records export, API extraction, contract terms</td>
+<td>Protect data and logic across future migration</td>
+<td>Contract review and sample data/definition export</td>
+</tr>
+</tbody>
+</table>
+</div><p>A platform that fails any knockout criterion is <strong>eliminated regardless of its weighted score</strong>. This protects the evaluation from being swayed by a high score in a non-critical area while hiding a fatal gap.</p>
+<h3 id="4-proof-of-concept-experiments">4. Proof-of-Concept Experiments</h3>
+<p>Before recommending any platform, I would run POCs, each designed to stress a different dimension of the architecture.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>POC</th>
+<th>Platforms</th>
+<th>Build and validate</th>
+<th>Success criteria</th>
+<th>Duration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Tenant maintenance workflow (R02)</td>
+<td>All surviving candidates</td>
+<td>Complaint → approval → assignment → resolution → ERP post → confirmation; C1, C3, C2, C5, K2–K5</td>
+<td>Complete flow in ≤3 days by 1 citizen + 1 pro developer; idempotent post</td>
+<td>1 week</td>
+</tr>
+<tr class="even">
+<td>2. Data governance stress test</td>
+<td>All surviving candidates</td>
+<td>Synthetic PII with 3 tenant groups, unauthorized access attempt, masking, audit export; C2, K1, K6</td>
+<td>Prevent cross-tenant access; audit identity/time/IP for read/write; complete readable export</td>
+<td>3 days</td>
+</tr>
+<tr class="odd">
+<td>3. Performance benchmark</td>
+<td>Primary candidates</td>
+<td>500 concurrent tenant submissions, workflow backlog, response/errors; C6</td>
+<td>p95 under 3 seconds, no data loss, backlog processed within SLA</td>
+<td>1 week</td>
+</tr>
+<tr class="even">
+<td>4. Pro-code escape hatch</td>
+<td>Mendix, OutSystems, Appian</td>
+<td>Custom maintenance priority algorithm, CI/CD; C4, C5</td>
+<td>Code and visual changes through same pipeline, source control</td>
+<td>1 week</td>
+</tr>
+<tr class="odd">
+<td>5. AI-native prototyping</td>
+<td>Lovable only</td>
+<td>R06 booking prototype using natural language</td>
+<td>Functional in ≤2 days, inspectable, editable, deployable</td>
+<td>2 days</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="5-total-cost-of-ownership-vendor-lock-in-and-exit-readiness">5. Total Cost of Ownership, Vendor Lock-in, and Exit Readiness</h3>
+<h4 id="tco-model-5-year-horizon">TCO Model (5-Year Horizon)</h4>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Cost Category</th>
+<th>Components</th>
+<th>Estimation Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Licensing</td>
+<td>Per-user (named vs. concurrent), per-app, per-environment, per-integration-connector, per-API-call</td>
+<td>Request 3- and 5-year pricing with tiers; model 50 citizen developers, 15 pro developers, 80 apps after consolidation</td>
+</tr>
+<tr class="even">
+<td>Infrastructure</td>
+<td>Cloud hosting, database, storage, network egress</td>
+<td>Distinguish bundled vs. separate provisioning</td>
+</tr>
+<tr class="odd">
+<td>Implementation</td>
+<td>Platform setup, environments, IdP, connectors, training</td>
+<td>Fixed-scope implementation estimate from vendor or SI</td>
+</tr>
+<tr class="even">
+<td>Migration</td>
+<td>Moving surviving apps from current 120, rebuilding as needed</td>
+<td>Sample 10 representative apps and extrapolate</td>
+</tr>
+<tr class="odd">
+<td>Training &amp; Enablement</td>
+<td>Bootcamps, CoE, community, certification</td>
+<td>Vendor catalog plus 2–3 internal CoE FTEs</td>
+</tr>
+<tr class="even">
+<td>Support &amp; Maintenance</td>
+<td>Vendor support, platform upgrades, regression tests</td>
+<td>Support as % license; internal testing 10–15% of dev capacity</td>
+</tr>
+<tr class="odd">
+<td>Opportunity Cost</td>
+<td>Reduced new development during migration</td>
+<td>Estimate 3–6 months of reduced velocity</td>
+</tr>
+</tbody>
+</table>
+</div><h4 id="vendor-lock-in-assessment-framework">Vendor Lock-in Assessment Framework</h4>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Lock-in Dimension</th>
+<th>What to Evaluate</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data Lock-in</td>
+<td>Full entities, records, files, attachments, open formats and documented schema</td>
+<td>Quarterly export rights; test in POC 2</td>
+</tr>
+<tr class="even">
+<td>Logic Lock-in</td>
+<td>Human-readable workflow, business rules, UI definitions; BPMN/DMN vs proprietary</td>
+<td>Prefer BPMN export; test POC 1</td>
+</tr>
+<tr class="odd">
+<td>Skill Lock-in</td>
+<td>Availability/cost of developers; proprietary vs open standards</td>
+<td>Market scan of talent and salary premium</td>
+</tr>
+<tr class="even">
+<td>Ecosystem Lock-in</td>
+<td>Can the platform function if Salesforce/M365 is replaced?</td>
+<td>Neutral sources in POC 1</td>
+</tr>
+<tr class="odd">
+<td>Contractual Lock-in</td>
+<td>Termination, retrieval windows, penalties</td>
+<td>Legal review of agreements</td>
+</tr>
+</tbody>
+</table>
+</div><h4 id="exit-readiness-plan">Exit Readiness Plan</h4>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Data export automation</td>
+<td>Scheduled export of application data to OmniEstate data lake in open formats</td>
+</tr>
+<tr class="even">
+<td>Logic documentation</td>
+<td>Workflows and rules documented independent of platform</td>
+</tr>
+<tr class="odd">
+<td>API abstraction</td>
+<td>Integrations via enterprise gateway, contracts stay stable</td>
+</tr>
+<tr class="even">
+<td>Exit trigger</td>
+<td>Price rise above defined threshold, breach, bankruptcy, EOL</td>
+</tr>
+<tr class="odd">
+<td>Migration budget</td>
+<td>Notional migration fund within TCO</td>
+</tr>
+</tbody>
+</table>
+</div><p>Every platform recommendation must include an exit plan — not because exit is expected, but because the ability to exit is the ultimate governance safeguard.</p>
+<h3 id="6-discovery-deliverables-to-present-to-the-cio">6. Discovery Deliverables to Present to the CIO</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Deliverable</th>
+<th>Contents</th>
+<th>Audience</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D1</td>
+<td>Platform Evaluation Scorecard</td>
+<td>Weighted scores, evidence/confidence, knockout pass/fail</td>
+<td>CIO, ARB</td>
+</tr>
+<tr class="even">
+<td>D2</td>
+<td>POC Findings Report</td>
+<td>All five POC results, screenshots, performance, builder feedback</td>
+<td>CIO, IT</td>
+</tr>
+<tr class="odd">
+<td>D3</td>
+<td>TCO Comparison (5-Year)</td>
+<td>Multi-platform vs single-platform incl. migration, training, reserve</td>
+<td>CIO, CFO</td>
+</tr>
+<tr class="even">
+<td>D4</td>
+<td>Platform Domain Model</td>
+<td>Which platform serves each domain and why</td>
+<td>CIO, EA</td>
+</tr>
+<tr class="odd">
+<td>D5</td>
+<td>Vendor Risk Assessment</td>
+<td>Financial health, market, community, partner ecosystem, exit</td>
+<td>CIO, Procurement, Legal</td>
+</tr>
+<tr class="even">
+<td>D6</td>
+<td>Recommended Architecture Blueprint</td>
+<td>Identity, API gateway, data, integration, governance</td>
+<td>CIO, EA, Security</td>
+</tr>
+<tr class="odd">
+<td>D7</td>
+<td>Implementation Roadmap</td>
+<td>Contain current apps, stand up platform/CoE, migrate Tier 1, net-new, sunset legacy</td>
+<td>CIO, PMO</td>
+</tr>
+<tr class="even">
+<td>D8</td>
+<td>Decision Memo</td>
+<td>Two-page summary, recommendation, alternatives, risks, decision</td>
+<td>CIO</td>
+</tr>
+</tbody>
+</table>
+</div><h3 id="summary-the-conversation-i-would-have-with-the-cio">Summary: The Conversation I Would Have with the CIO</h3>
+<blockquote>
+<p>I understand why you want one platform. It simplifies procurement, training, and support. But our landscape has three gravitational centers — SAP for finance, Microsoft for productivity and citizen development, and Salesforce for customer relationships. One platform would serve two of those well and the third poorly, or serve all three at a mediocre level.</p>
+<p>I recommend we standardize on Power Platform for citizen development and M365-centric apps, keep SAP Build strictly for SAP-side extensions, and select either Mendix or OutSystems for our most complex cross-ecosystem enterprise applications. We run Lovable as an R&amp;D track for AI-native prototyping.</p>
+<p>The governance framework we built in our last conversation is what ties this federation together — shared identity, shared API gateway, shared catalog, shared standards. That framework prevents fragmentation, not a single vendor.</p>
+<p>Here is the evidence from five POCs, the cost comparison, and the risk assessment. The decision is yours, but this is my professional recommendation.</p>
+</blockquote>
+<p>Standards alignment: TOGAF® Phase D and E, BABOK® Strategy Analysis, COBIT® APO02 and BAI03, ISO/IEC 25010 quality-model thinking.</p>
+<h2 id="learning-feedback-editorial-reconstruction">Learning feedback (editorial reconstruction)</h2>
+<p>Excellent separation of weighted criteria and knockouts, POC design, TCO and exit planning. Multi-platform is a hypothesis rather than a foregone conclusion; evaluate marginal CoE, licensing, skills and integration burden for every added platform. Apply knockouts per workload (sandbox prototyping need not connect to SAP); use approved capability APIs rather than mandating vendor-native RFC for all platforms. Do not represent design assertions as demonstrated POC findings. BPMN export does not guarantee full logic portability, and GDPR compliance is not a generic certification. Evidence requirements should be based on actual business demand and risk. All proposed scores and vendor roles need validation.</p>
+<p><strong>Next experiment:</strong> Run the same sandbox workload on two viable platforms, score evidence using the eight weighted criteria, then perform an export-and-rebuild exit drill.</p>
+</article><p class="muted">Source: <a href="q06.md">Markdown answer and feedback</a></p><div class="pager"><a class="button alt" href="q05.html">Previous Question 5</a><a class="button" href="q07.html">Next Question 7</a></div></main><footer class="footer"><div class="wrap">SuccessLabs Academy · OmniEstate Properties is a fictional learning case. <a href="../../index.html">Back to the full learning journey</a> · <a href="../../README.md">Archive documentation</a></div></footer><script src="../../assets/journey.js" defer></script></body></html>

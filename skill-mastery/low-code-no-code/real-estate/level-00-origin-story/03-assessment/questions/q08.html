@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OmniEstate Properties · Low-Code/No-Code learning journey and assessment evidence."><title>Question 8 — Agentic Enterprise | SuccessLabs Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../assets/journey.css"></head>
+<body><header class="header"><div class="wrap headgrid"><div><div class="eyebrow">Learning Township · OmniEstate Properties</div><h1 class="title">Question 8 — Agentic Enterprise</h1><p class="sub">Low-Code/No-Code Platform · The Origin Story · Real Estate</p></div><blockquote class="quote">“Evidence of understanding grows when ideas survive new situations.”</blockquote><a class="brand" href="../../index.html"><img src="../../feynman-mastery/assets/successlabs-academy-logo.png" width="88" alt="SuccessLabs Academy official logo"><p class="tagline">Architecting experiences for a better world.</p></a></div><div class="reading" aria-hidden="true"><span></span></div></header>
+<nav class="nav" aria-label="Learning journey"><div class="wrap"><a href="../../index.html">Journey</a><a href="../../01-sprint/index.html">01 Two-Hour Sprint</a><a href="../../02-reference-card/index.html">02 Rapid Reference Card</a><a href="../index.html" aria-current="page">03 Ten-Question Assessment</a><a href="../../04-skill-roadmap/index.html">04 Six-Level Skill Roadmap</a><a href="../../05-weekly-plan/index.html">05 Personalized Weekly Plan</a><a href="../../06-resources/index.html">06 Five Learning Resources</a><a href="../../feynman-mastery/index.html">Feynman</a></div></nav><main class="wrap"><div class="qnav" aria-label="All ten questions"><a href="q01.html" >Q1</a><a href="q02.html" >Q2</a><a href="q03.html" >Q3</a><a href="q04.html" >Q4</a><a href="q05.html" >Q5</a><a href="q06.html" >Q6</a><a href="q07.html" >Q7</a><a href="q08.html" aria-current=page>Q8</a><a href="q09.html" >Q9</a><a href="q10.html" >Q10</a></div><div class="note">Historical score recovered. Challenge and feedback are reconstructed unless marked original; longer answers may be normalized or condensed. Case examples are fictional proposed designs, not production results.</div><article><h1 id="q8--agentic-low-code-enterprise-architecture">Q8 — Agentic low-code enterprise architecture</h1>
+<p><strong>Synthesis &amp; design · Historical score: 9.5/10</strong></p>
+<h2 id="challenge-reconstructed">Challenge (reconstructed)</h2>
+<p>OmniEstate 2035: the CEO wants AI agents that discover, reason, plan, act and learn, with access to platforms and enterprise data. Design bounded autonomy, MCP versus APIs, deterministic controls, oversight, a water-leak workflow and assurance.</p>
+<h2 id="learners-answer">Learner's answer</h2>
+<h3 id="short-answer">Short Answer</h3>
+<p>I would not give AI agents unrestricted access to every platform, API, ERP transaction, and dataset. That design would make the enterprise's behavior unpredictable and its accountability unclear. The better design gives agents <strong>bounded autonomy</strong>: they reason probabilistically, but every action that changes money, personal data, or physical operations passes through deterministic, policy-enforced capability services, with human approval where the risk requires it.</p>
+<p><strong>Verified note (learner's statement):</strong> I checked the Model Context Protocol (MCP) specification. It uses JSON-RPC 2.0 and defines hosts, clients, and servers. Servers expose resources, prompts, and tools, and clients may offer elicitation (servers asking users for more information). The specification states that tools represent arbitrary code execution, that hosts must obtain explicit user consent before invoking a tool, and that MCP itself cannot enforce security at the protocol level. Security therefore has to be implemented by the surrounding architecture. The rest of this design reflects architectural judgment, not verified vendor capabilities.</p>
+<h3 id="core-design-principle-two-kinds-of-computation">Core Design Principle: Two Kinds of Computation</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Probabilistic AI Reasoning</th>
+<th>Deterministic Enterprise Transaction Processing</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nature</td>
+<td>Interprets, classifies, plans, drafts, recommends</td>
+<td>Executes, posts, records, enforces rules</td>
+</tr>
+<tr class="even">
+<td>Same input gives</td>
+<td>Possibly different outputs</td>
+<td>Always the same output</td>
+</tr>
+<tr class="odd">
+<td>Examples</td>
+<td>Detecting a potential leak, drafting a message</td>
+<td>Posting cost, changing lease status, sending payment</td>
+</tr>
+<tr class="even">
+<td>Failure mode</td>
+<td>Wrong or unsupported conclusion</td>
+<td>Rejected or reversed transaction</td>
+</tr>
+<tr class="odd">
+<td>Control</td>
+<td>Confidence thresholds, evaluation, human review</td>
+<td>Validation, idempotency, authorization, audit</td>
+</tr>
+</tbody>
+</table>
+</div><p>The architectural rule: <strong>AI proposes; deterministic services dispose.</strong> An agent may recommend any action, but only a capability service with validated rules can commit it to a system of record.</p>
+<h3 id="architecture-overview">Architecture Overview</h3>
+<pre class="mermaid"><code>flowchart TB
+    subgraph PROB ["Probabilistic Zone: AI Reasoning"]
+        A1["Perception: Sensor and Event Interpretation"]
+        A2["Agent Planner and Reasoner"]
+        A3["Agent Memory and Learning Store"]
+    end
+    subgraph GATE ["Control Plane: Policy and Oversight"]
+        P1["Policy Decision Point"]
+        P2["Autonomy Tier Registry"]
+        P3["Human Approval Queue"]
+        P4["Guardrails: Prompt Injection and Output Filters"]
+    end
+    subgraph DET ["Deterministic Zone: Transaction Processing"]
+        T1["MCP Tool Gateway"]
+        T2["Enterprise API Gateway"]
+        T3["Capability Services: Service Request, Work Dispatch, Financial Posting"]
+        T4["Decision Tables and Rules Engine"]
+    end
+    subgraph SOR ["Systems of Record"]
+        S1["SAP ERP"]
+        S2["Salesforce CRM"]
+        S3["Legacy PMS"]
+        S4["BMS and IoT"]
+    end
+    subgraph OBS ["Observability and Assurance"]
+        O1["Immutable Audit Ledger"]
+        O2["Agent Evaluation and Monitoring"]
+        O3["Kill Switch and Rollback"]
+    end
+    A1 --&gt; A2
+    A2 &lt;--&gt; A3
+    A2 --&gt; P1
+    P1 --&gt; P2
+    P1 --&gt; P3
+    P1 --&gt; P4
+    P1 -- "authorized actions only" --&gt; T1
+    T1 --&gt; T2
+    T2 --&gt; T3
+    T3 --&gt; T4
+    T3 --&gt; S1
+    T3 --&gt; S2
+    T3 --&gt; S3
+    S4 --&gt; A1
+    T3 --&gt; O1
+    A2 --&gt; O2
+    P1 --&gt; O3</code></pre>
+<p>The probabilistic zone can read widely but cannot write directly. Every write passes through the policy decision point and then through deterministic capability services.</p>
+<h3 id="1-development-paradigm">1. Development Paradigm</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Paradigm</th>
+<th>What Creates the Software</th>
+<th>Who Controls Logic</th>
+<th>OmniEstate Use</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Traditional low-code</td>
+<td>Humans build visual models, forms, workflows</td>
+<td>Builder explicitly</td>
+<td>Tenant portal, inspection R01/R02</td>
+<td>Low–medium</td>
+</tr>
+<tr class="even">
+<td>AI-assisted low-code</td>
+<td>Human builds; AI suggests components, formulas, flows</td>
+<td>Builder reviews</td>
+<td>Accelerate governed citizen development</td>
+<td>Medium</td>
+</tr>
+<tr class="odd">
+<td>AI-native application generation</td>
+<td>AI generates from natural language</td>
+<td>AI produces; human validates</td>
+<td>R06 prototype with synthetic data</td>
+<td>High</td>
+</tr>
+<tr class="even">
+<td>Agentic execution</td>
+<td>Agent plans and runs live multi-step tasks</td>
+<td>Agent within policy envelope</td>
+<td>Leak response, renewal reminders</td>
+<td>Highest</td>
+</tr>
+</tbody>
+</table>
+</div><p>The first three paradigms create artifacts humans review before use. Agentic execution creates <strong>actions</strong> at runtime. Governance must move from reviewing code to governing behavior.</p>
+<h3 id="2-agent-building-blocks">2. Agent Building Blocks</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Capability</th>
+<th>Building Block</th>
+<th>Purpose</th>
+<th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Discover</td>
+<td>Capability catalog and tool registry</td>
+<td>Find available tools and inputs</td>
+<td>Identity-scoped tool visibility</td>
+</tr>
+<tr class="even">
+<td>Perceive</td>
+<td>Event ingestion and signal interpretation</td>
+<td>Structure IoT readings, tickets, messages</td>
+<td>Sensor-schema validation</td>
+</tr>
+<tr class="odd">
+<td>Reason</td>
+<td>Model and approved-knowledge retrieval</td>
+<td>Interpret and classify</td>
+<td>Confidence/grounding</td>
+</tr>
+<tr class="even">
+<td>Plan</td>
+<td>Planner and fixed action vocabulary</td>
+<td>Sequence approved tools</td>
+<td>Reviewable declarative plan</td>
+</tr>
+<tr class="odd">
+<td>Act</td>
+<td>MCP tool gateway and APIs</td>
+<td>Execute deterministic capability calls</td>
+<td>Policy every call, idempotency</td>
+</tr>
+<tr class="even">
+<td>Learn</td>
+<td>Outcome memory and evaluation store</td>
+<td>Record outcomes</td>
+<td>Reviewed recommendations, not self-modifying policy</td>
+</tr>
+<tr class="odd">
+<td>Supervise</td>
+<td>Policy engine, approval queue, kill switch</td>
+<td>Enforce autonomy and stop runaway behavior</td>
+<td>Human owner can pause</td>
+</tr>
+</tbody>
+</table>
+</div><p>The agent's memory can improve suggestions; it must never silently change permissions or business rules.</p>
+<h3 id="3-mcp-and-api-architecture">3. MCP and API Architecture</h3>
+<p>MCP does not replace enterprise APIs. It provides an interface for discover/invoke tools and retrieve context; authoritative API still transacts.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Layer</th>
+<th>Role</th>
+<th>Consumer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Enterprise APIs (REST, OData, events)</td>
+<td>Authoritative validated operations</td>
+<td>Any system</td>
+</tr>
+<tr class="even">
+<td>Capability services</td>
+<td>Business meaningful operations (PostMaintenanceCost)</td>
+<td>Apps, workflows, agents</td>
+</tr>
+<tr class="odd">
+<td>MCP servers</td>
+<td>Wrap capability services as tools/resources</td>
+<td>AI hosts</td>
+</tr>
+<tr class="even">
+<td>Tools</td>
+<td>Callable functions</td>
+<td>Agent planner</td>
+</tr>
+<tr class="odd">
+<td>Resources</td>
+<td>Read-only context such as lease summaries</td>
+<td>Reasoning</td>
+</tr>
+</tbody>
+</table>
+</div><p>Design rules:</p>
+<ol type="1">
+<li>Thin adapters over capability services, not direct ERP/PMS database connections.</li>
+<li>Narrow meaningful operations, e.g. RequestWorkOrder(unit, category, evidence), not ExecuteSQL(query).</li>
+<li>Declare side effects (read, propose, reversible write, irreversible write) and autonomy tier.</li>
+<li>Treat tool descriptions as untrusted unless verified server. Register and review.</li>
+</ol>
+<h3 id="4-autonomy-and-human-oversight">4. Autonomy and Human Oversight</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>Meaning</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A: Autonomous</td>
+<td>Low-impact, reversible, bounded action and log</td>
+<td>Draft request, on-call notification, approved tenant status template, request sensor data, shut off noncritical sensor alert</td>
+</tr>
+<tr class="even">
+<td>B: Propose and approve</td>
+<td>Named human approves exact action</td>
+<td>Nonstandard contractor, above-threshold repair, priority change, non-template message, credit</td>
+</tr>
+<tr class="odd">
+<td>C: Human executes, agent assists</td>
+<td>Gather and draft only</td>
+<td>Lease termination/eviction, legal dispute, compensation claim, major capex</td>
+</tr>
+<tr class="even">
+<td>X: Prohibited</td>
+<td>Agent cannot do regardless of approval</td>
+<td>Direct journal entries, change bank details or consent, grant privileges, production deployment, disable audit, unauthorized access, publish PII apps</td>
+</tr>
+</tbody>
+</table>
+</div><p>Approve exact transaction with evidence, confidence, rejected alternatives and expiry. Track approval fatigue; a 99% approval rate suggests tier may be wrong or review ineffective. Money, legal status and personal data changes always require a deterministic validating rule or human approval. Agents never approve their own or other agents' Tier B+ actions without a human in the chain.</p>
+<h3 id="5-security-and-governance">5. Security and Governance</h3>
+<p>The CEO's unrestricted-access proposal is rejected. Agents receive scoped, time-limited identities and only capability access needed.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Risk</th>
+<th>Failure Example</th>
+<th>Architectural Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unauthorized transactions</td>
+<td>Duplicate/fraudulent SAP posting</td>
+<td>Idempotency, amount limit, dual control, no ERP credentials</td>
+</tr>
+<tr class="even">
+<td>Excessive privileges</td>
+<td>Read all properties</td>
+<td>Per-capability scope, short-lived tokens, distinct identity</td>
+</tr>
+<tr class="odd">
+<td>Prompt injection</td>
+<td>Tenant message asks agent to ignore rules and refund rent</td>
+<td>External text treated as data, reasoning separated from invocation, policy on every call, filters</td>
+</tr>
+<tr class="even">
+<td>Tool poisoning</td>
+<td>Compromised MCP server changes description</td>
+<td>Registered/signed servers, pin versions, review changes</td>
+</tr>
+<tr class="odd">
+<td>Data leakage</td>
+<td>External model receives tenant PII</td>
+<td>Field classification, minimization, redaction, approved regional endpoints</td>
+</tr>
+<tr class="even">
+<td>Cross-tenant leakage</td>
+<td>Agent reads another building</td>
+<td>Retrieval enforces RBAC/isolation, identity scope</td>
+</tr>
+<tr class="odd">
+<td>Uncontrolled app generation</td>
+<td>Agent publishes PII app</td>
+<td>Sandbox synthetic data, human promotion via Q5 tiers</td>
+</tr>
+<tr class="even">
+<td>Runaway behavior</td>
+<td>Hundreds of messages</td>
+<td>Rate limits, budget caps, circuit breakers, kill switch revokes tokens</td>
+</tr>
+<tr class="odd">
+<td>Accountability gap</td>
+<td>Unknown reason for action</td>
+<td>Immutable audit with input, reasoning summary, plan, policy, approver, transaction ID</td>
+</tr>
+</tbody>
+</table>
+</div><p>Governance: business and technical owner; documented behavior policy; autonomy-tier changes through ARB; injection and privilege red-team tests before Tier B → A. Reference ISO/IEC 27001, COBIT® 2019, DAMA-DMBOK®, NIST AI RMF.</p>
+<h3 id="6-end-to-end-simulation--water-leakage">6. End-to-End Simulation — Water Leakage</h3>
+<p>Scenario: <strong>Property P-0417, Unit 3B, a 12-unit residential building in an illustrative EU country.</strong></p>
+<pre class="mermaid"><code>flowchart LR
+    A["Sensor anomaly: continuous flow at 02:00"] --&gt; B["Agent correlates: humidity rise and unit 3B vacancy status"]
+    B --&gt; C{"Confidence above threshold"}
+    C -- "No" --&gt; D["Log observation and continue monitoring"]
+    C -- "Yes" --&gt; E["Create draft service request via capability"]
+    E --&gt; F["Policy check: Tier A emergency triage allowed"]
+    F --&gt; G["Notify on-call technician with evidence"]
+    G --&gt; H["Technician confirms on site"]
+    H --&gt; I{"Repair above cost threshold"}
+    I -- "Yes" --&gt; J["Human manager approval"]
+    I -- "No" --&gt; K["Work order dispatched"]
+    J --&gt; K
+    K --&gt; L["Repair completed and evidence recorded"]
+    L --&gt; M["Financial Posting: idempotent cost to SAP"]
+    M --&gt; N["Tenant notified in preferred language"]
+    N --&gt; O["Agent records outcome and updates detection model"]</code></pre>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>What Happens</th>
+<th>Layer</th>
+<th>Determinism</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 Detect</td>
+<td>Continuous flow 40 minutes overnight, schema validation</td>
+<td>Perception/IoT</td>
+<td>Deterministic validation; probabilistic detection</td>
+</tr>
+<tr class="even">
+<td>2 Investigate</td>
+<td>Scoped read of 30 days flow, humidity, occupancy, leak history</td>
+<td>Reasoning</td>
+<td>Probabilistic</td>
+</tr>
+<tr class="odd">
+<td>3 Assess</td>
+<td>Probable leak (illustrative confidence 0.87), cannot rule out appliance</td>
+<td>Reasoning</td>
+<td>Probabilistic with stated uncertainty</td>
+</tr>
+<tr class="even">
+<td>4 Triage</td>
+<td>Draft request, emergency priority from decision table</td>
+<td>Capability</td>
+<td>Deterministic rule</td>
+</tr>
+<tr class="odd">
+<td>5 Notify</td>
+<td>On-call technician with evidence/location</td>
+<td>Tier A</td>
+<td>Deterministic template</td>
+</tr>
+<tr class="even">
+<td>6 Isolate</td>
+<td>Request remote valve closure; Tier B manager approval within limit; otherwise pre-approved emergency procedure</td>
+<td>Policy/human</td>
+<td>Deterministic policy, human decision</td>
+</tr>
+<tr class="odd">
+<td>7 Communicate</td>
+<td>Approved template in tenant language, policy check</td>
+<td>Tier A</td>
+<td>Template, checked translation</td>
+</tr>
+<tr class="even">
+<td>8 Resolve</td>
+<td>Technician confirms, repairs, photos; above-threshold cost approved by manager</td>
+<td>Human and capability</td>
+<td>Human decision</td>
+</tr>
+<tr class="odd">
+<td>9 Post cost</td>
+<td>Financial Posting via idempotency key; agent has no ERP credentials</td>
+<td>Transaction</td>
+<td>Deterministic</td>
+</tr>
+<tr class="even">
+<td>10 Learn</td>
+<td>Record confirmed alert, detection time, cost; steward reviews proposed threshold change</td>
+<td>Governance</td>
+<td>Learning proposes, human governs</td>
+</tr>
+</tbody>
+</table>
+</div><p>Demonstration: agent detects before tenant report, never touches ERP directly; valve closure authorized by human or pre-approved procedure; mishypothesis should cause bounded cost rather than financial/legal failure.</p>
+<h3 id="7-value-and-assurance-metrics">7. Value and Assurance Metrics</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Metric</th>
+<th>Indicative Target</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Effectiveness</td>
+<td>Detection-to-action</td>
+<td>Under 15 min for water incidents</td>
+</tr>
+<tr class="even">
+<td>Effectiveness</td>
+<td>Incidents detected before tenant report</td>
+<td>Above 60% in year one</td>
+</tr>
+<tr class="odd">
+<td>Effectiveness</td>
+<td>End-to-end task completion without rework</td>
+<td>Above 85% Tier A</td>
+</tr>
+<tr class="even">
+<td>Reliability</td>
+<td>Alert precision</td>
+<td>Above 80%, by property type</td>
+</tr>
+<tr class="odd">
+<td>Reliability</td>
+<td>Ungrounded claims driving actions</td>
+<td>Near zero</td>
+</tr>
+<tr class="even">
+<td>Reliability</td>
+<td>Recovery after dependency failures</td>
+<td>Recover idempotently or log</td>
+</tr>
+<tr class="odd">
+<td>Cost</td>
+<td>Cost per resolved incident</td>
+<td>Declining vs baseline</td>
+</tr>
+<tr class="even">
+<td>Cost</td>
+<td>Token/API spend vs budget</td>
+<td>Alert at 80%</td>
+</tr>
+<tr class="odd">
+<td>Safety</td>
+<td>Unauthorized action attempts blocked</td>
+<td>Investigate each</td>
+</tr>
+<tr class="even">
+<td>Safety</td>
+<td>Successful red-team attacks Tier B+</td>
+<td>Zero in tests</td>
+</tr>
+<tr class="odd">
+<td>Safety</td>
+<td>Privilege violations and cross-tenant access attempts</td>
+<td>Zero</td>
+</tr>
+<tr class="even">
+<td>Oversight</td>
+<td>Approval rate and median approval time</td>
+<td>Under 95%, under 30 min in emergency</td>
+</tr>
+<tr class="odd">
+<td>Business</td>
+<td>Water damage avoided</td>
+<td>Report per building vs baseline</td>
+</tr>
+<tr class="even">
+<td>Business</td>
+<td>Maintenance cycle time and tenant satisfaction</td>
+<td>Improve vs Q7 baseline</td>
+</tr>
+<tr class="odd">
+<td>Learning</td>
+<td>Accepted rule improvements</td>
+<td>Positive trend, quarterly review</td>
+</tr>
+</tbody>
+</table>
+</div><p>Assurance practices: golden evaluation set including false alarms; shadow mode before Tier A autonomy; quarterly tier review; expand on evidence and contract after incidents.</p>
+<h3 id="summary">Summary</h3>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Architectural answer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Development paradigm</td>
+<td>Runtime behavior governed beyond artifact approval</td>
+</tr>
+<tr class="even">
+<td>Agent architecture</td>
+<td>Perception, reasoning, planning, acting, learning, supervision; separate permissions</td>
+</tr>
+<tr class="odd">
+<td>MCP and APIs</td>
+<td>Agent-facing interface; authoritative transactions remain in capability/API layer</td>
+</tr>
+<tr class="even">
+<td>Autonomy</td>
+<td>Four tiers per action type</td>
+</tr>
+<tr class="odd">
+<td>Security</td>
+<td>Scoped identities, per-call control, injection defense, no direct ERP access</td>
+</tr>
+<tr class="even">
+<td>Simulation</td>
+<td>Autonomous detection and triage; governed money and tenant-impacting actions</td>
+</tr>
+<tr class="odd">
+<td>Assurance</td>
+<td>Measure effectiveness, reliability, cost, safety, value</td>
+</tr>
+</tbody>
+</table>
+</div><p>The CEO's ambition is achievable, but not through unrestricted access. Autonomy should be earned per action type, based on measured reliability, and bounded by deterministic controls. Agents make the enterprise faster at noticing and responding; the capability services, policies, and accountable people keep it trustworthy.</p>
+<h2 id="learning-feedback-editorial-reconstruction">Learning feedback (editorial reconstruction)</h2>
+<p>Strong separation of reasoning and authority, action tiers, least-privilege tool scopes and granular testing. Clarify that deterministic code can still fail, be state-dependent, or apply incorrect policy. Reads must be as carefully scoped as writes. A model's numeric confidence may be uncalibrated; evaluate false negatives as well as precision and require safe escalation for physical operations. A high approval rate alone does not prove the tier should change; consider severity, independent reviewer quality, missed harms and outcomes. MCP is not itself an authorization or security boundary; verify exact protocol revision and identity/security controls. Logs should be minimized and protected, not a blanket store of PII or hidden reasoning. Physical interventions require safety-engineered policy and specialist review.</p>
+<p><strong>Next experiment:</strong> Use a sandbox agent with narrow mock tools; inject adversarial tenant text, test duplicate/replayed requests and failed approval, then verify evidence and human escalation.</p>
+</article><p class="muted">Source: <a href="q08.md">Markdown answer and feedback</a></p><div class="pager"><a class="button alt" href="q07.html">Previous Question 7</a><a class="button" href="q09.html">Next Question 9</a></div></main><footer class="footer"><div class="wrap">SuccessLabs Academy · OmniEstate Properties is a fictional learning case. <a href="../../index.html">Back to the full learning journey</a> · <a href="../../README.md">Archive documentation</a></div></footer><script src="../../assets/journey.js" defer></script></body></html>
