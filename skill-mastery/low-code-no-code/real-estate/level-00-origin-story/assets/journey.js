@@ -1,5 +1,7 @@
 (() => {
  const bar = document.querySelector('.reading span');
+ const navEl=document.querySelector('.nav');
+ if(bar && navEl && bar.parentElement.parentElement!==navEl) navEl.appendChild(bar.parentElement);
  let pending = false;
  const draw = () => {
    pending=false;
@@ -9,13 +11,16 @@
    const nav=document.querySelector('.nav');
    if(nav){
      const fixed=[...document.body.children].filter(x=>x!==nav&&x.tagName!=='SCRIPT'&&x.tagName!=='STYLE'&&getComputedStyle(x).position==='fixed'&&Math.abs(x.getBoundingClientRect().top)<3);
-     const offset=fixed.reduce((v,x)=>Math.max(v,x.getBoundingClientRect().bottom),0);
+     const membership=document.querySelector('.sla-cta-top');
+     const membershipHeight=membership&&getComputedStyle(membership).position==='fixed'?membership.getBoundingClientRect().height:0;
+     const offset=fixed.reduce((v,x)=>Math.max(v,x.getBoundingClientRect().bottom),membershipHeight);
      document.documentElement.style.setProperty('--township-header-offset',Math.max(0,offset)+'px');
    }
  };
  const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(draw)}};
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});addEventListener('pageshow',schedule);addEventListener('load',schedule);
- if('ResizeObserver' in window)new ResizeObserver(schedule).observe(document.body);
+ if('ResizeObserver' in window){const observer=new ResizeObserver(schedule);observer.observe(document.body);const membership=document.querySelector('.sla-cta-top');if(membership)observer.observe(membership);}
+ document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',schedule));
  schedule();
  document.querySelectorAll('[data-print]').forEach(b=>b.addEventListener('click',()=>window.print()));
  const form=document.querySelector('#finance-model');
