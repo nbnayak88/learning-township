@@ -1,0 +1,21 @@
+# Leadership Consulting: Bonus 3: Your Coaching Career Kit: Accreditation, Portfolio and the Path to Leadership Architect: mind map
+
+- **Bonus 3** (Leadership Consulting)
+  - **B3V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 2: Team and Group Coaching Sessions)
+    - What is this course all about
+    - Finish in one sitting
+  - **B3V2 In-Depth Concept: Your Coaching Career Kit: Accreditation, Portfolio and the Path to Leadership Architect**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Coach Portfolio Builder)
+    - CTA: share your notes below; next video
+  - **B3V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: the Leadership Architect course, the next step on your path

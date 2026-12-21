@@ -1,0 +1,33 @@
+# Leadership Consulting: the whole course: mind map
+
+- **Leadership Consulting** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Contract: Agree the Ground Rules
+    - D2V3 Concept 2: Assess: See the Leader Clearly
+    - D2V4 Concept 3: Design: Build the Development Plan
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Deliver: Run Sessions That Move Things
+    - D3V2 Concept 5: Measure: Prove the Change Is Real
+    - D3V3 Concept 6: Sustain: Close Well So Change Lasts
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Powerful Questions and Deep Listening**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Powerful Questions and Deep Listening
+    - B1V3 Outro
+  - **Bonus2 Team and Group Coaching Sessions**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Team and Group Coaching Sessions
+    - B2V3 Outro
+  - **Bonus3 Your Coaching Career Kit: Accreditation, Portfolio and the Path to Leadership Architect**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Your Coaching Career Kit: Accreditation, Portfolio and the Path to Leadership Architect
+    - B3V3 Outro

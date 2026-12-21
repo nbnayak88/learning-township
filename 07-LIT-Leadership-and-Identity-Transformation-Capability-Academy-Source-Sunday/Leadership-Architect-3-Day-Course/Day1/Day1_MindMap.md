@@ -1,0 +1,35 @@
+# Leadership Architect: Day 1: Foundation: mind map
+
+- **Day 1** (Leadership Architect)
+  - **D1V1 Orientation**
+    - Warm, happy welcome
+    - Thank you; serve
+    - Shock them: reverse psychology
+    - Orientation journey
+    - Links below: Inner Circle, Survey, GST Form, Telegram Channel
+    - Next video
+    - Intention of joining this community
+  - **D1V2 Model**
+    - Intro: earn the right
+    - Take notes / share notes toward the end: presence, reinforcement
+    - Story / mission
+    - In-depth concept: The Leadership Identity Architecture: 12 streams, 6 design areas, 11 sector lenses
+    - CTA: share your notes below
+  - **D1V3 Self Discovery**
+    - Welcome; did you share your notes in the previous video?
+    - Point them to the resource: Self-Discovery Worksheet
+    - CTA: share your notes below
+    - See you in the next video
+  - **D1V4 Intention & Goal Setting**
+    - Did you share your notes in the previous video?
+    - Introduce the Strangest Secret concept; power of the mind
+    - Introduce the Goal Card template
+    - Visualisation (optional)
+    - Listen to the Strangest Secret
+    - CTA: share your notes below
+  - **D1V5 Community Context**
+    - Did you share your notes in the previous video?
+    - Code of Honour
+    - Community guidelines: do's and don'ts
+    - Accountability system: find a partner
+    - What will be covered in Day 2 (reverse psychology teaser)

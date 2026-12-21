@@ -1,0 +1,33 @@
+# Leadership Architect: the whole course: mind map
+
+- **Leadership Architect** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Purpose and Growth: Know Why, Keep Growing
+    - D2V3 Concept 2: Emotional Freedom and Authentic Leadership: Lead From the Inside Out
+    - D2V4 Concept 3: Intention and Learning: Live on Purpose, Learn for Life
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Digital Balance and Relationships: Attention for What Matters
+    - D3V2 Concept 5: Integrity and Fulfilment: Live What You Say
+    - D3V3 Concept 6: Inner Transformation and a Better World: Change Within, Impact Beyond
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 The Personal Value Case: Why Invest in Your Leadership**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: The Personal Value Case: Why Invest in Your Leadership
+    - B1V3 Outro
+  - **Bonus2 Your 12-Month Life and Leadership Roadmap**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Your 12-Month Life and Leadership Roadmap
+    - B2V3 Outro
+  - **Bonus3 Personal Governance and Your Capstone**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Personal Governance and Your Capstone
+    - B3V3 Outro
