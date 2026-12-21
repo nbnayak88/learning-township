@@ -1,0 +1,21 @@
+# Transformation Consulting: Bonus 2: Workshop Facilitation and Executive Storytelling: mind map
+
+- **Bonus 2** (Transformation Consulting)
+  - **B2V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 1: Client and Stakeholder Mastery: Steering Committees, RAID and Change Requests)
+    - What is this course all about
+    - Finish in one sitting
+  - **B2V2 In-Depth Concept: Workshop Facilitation and Executive Storytelling**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Workshop Design and Storyline Canvas)
+    - CTA: share your notes below; next video
+  - **B2V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 3: Your Transformation Career Kit: Portfolio, Stories and the Path to Architect

@@ -1,0 +1,21 @@
+# Transformation Consulting: Bonus 1: Client and Stakeholder Mastery: Steering Committees, RAID and Change Requests: mind map
+
+- **Bonus 1** (Transformation Consulting)
+  - **B1V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (the core 3-day course)
+    - What is this course all about
+    - Finish in one sitting
+  - **B1V2 In-Depth Concept: Client and Stakeholder Mastery: Steering Committees, RAID and Change Requests**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Steering, RAID and Change Request Log)
+    - CTA: share your notes below; next video
+  - **B1V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 2: Workshop Facilitation and Executive Storytelling

@@ -1,0 +1,33 @@
+# Transformation Architect: the whole course: mind map
+
+- **Transformation Architect** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Strategy and Architecture: From Ambition to Blueprint
+    - D2V3 Concept 2: Process and Change: Design How Work and People Move
+    - D2V4 Concept 3: Value and Data: Prove It With Trusted Numbers
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Cloud and Connection: Clean Core, Connected Enterprise
+    - D3V2 Concept 5: Trust and Intelligence: Resilient by Design, Steered by Evidence
+    - D3V3 Concept 6: AI and Sustainability: Intelligent, Responsible, Future-Ready
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Build the Transformation Business Case**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Build the Transformation Business Case
+    - B1V3 Outro
+  - **Bonus2 Target Architecture and Transition Roadmap**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Target Architecture and Transition Roadmap
+    - B2V3 Outro
+  - **Bonus3 Transformation Governance and Your Capstone Portfolio**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Transformation Governance and Your Capstone Portfolio
+    - B3V3 Outro

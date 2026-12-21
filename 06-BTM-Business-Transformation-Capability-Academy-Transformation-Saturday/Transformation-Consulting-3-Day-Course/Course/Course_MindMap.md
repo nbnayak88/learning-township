@@ -1,0 +1,33 @@
+# Transformation Consulting: the whole course: mind map
+
+- **Transformation Consulting** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Discover: The Case for Change and the Transformation Charter
+    - D2V3 Concept 2: Assess: Current-State Process and Application Insight
+    - D2V4 Concept 3: Design: The Target Operating Model and To-Be Processes
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Plan: The Value Case, the Roadmap and the Delivery Approach
+    - D3V2 Concept 5: Deliver and Change: Run the Programme, Lead the People
+    - D3V3 Concept 6: Realise and Sustain: Measure the Value, Hand Over, Keep Improving
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Client and Stakeholder Mastery: Steering Committees, RAID and Change Requests**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Client and Stakeholder Mastery: Steering Committees, RAID and Change Requests
+    - B1V3 Outro
+  - **Bonus2 Workshop Facilitation and Executive Storytelling**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Workshop Facilitation and Executive Storytelling
+    - B2V3 Outro
+  - **Bonus3 Your Transformation Career Kit: Portfolio, Stories and the Path to Architect**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Your Transformation Career Kit: Portfolio, Stories and the Path to Architect
+    - B3V3 Outro

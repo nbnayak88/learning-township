@@ -1,0 +1,21 @@
+# Transformation Consulting: Bonus 3: Your Transformation Career Kit: Portfolio, Stories and the Path to Architect: mind map
+
+- **Bonus 3** (Transformation Consulting)
+  - **B3V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 2: Workshop Facilitation and Executive Storytelling)
+    - What is this course all about
+    - Finish in one sitting
+  - **B3V2 In-Depth Concept: Your Transformation Career Kit: Portfolio, Stories and the Path to Architect**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Transformation Portfolio Builder)
+    - CTA: share your notes below; next video
+  - **B3V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: the Transformation Architect course, the next step on your path
