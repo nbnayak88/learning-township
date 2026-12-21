@@ -1,0 +1,21 @@
+# CX Consulting: Bonus 2: Change and Enablement: Land Adoption with Reps, Agents and Marketers: mind map
+
+- **Bonus 2** (CX Consulting)
+  - **B2V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 1: Client Mastery: Status, RAID and Change Requests Across Sales, Service and Marketing)
+    - What is this course all about
+    - Finish in one sitting
+  - **B2V2 In-Depth Concept: Change and Enablement: Land Adoption with Reps, Agents and Marketers**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Change Impact and Enablement Plan)
+    - CTA: share your notes below; next video
+  - **B2V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 3: Your CX Consulting Career Kit: Certification, Portfolio and the Path to CX Architect

@@ -1,0 +1,33 @@
+# CX Architect: the whole course: mind map
+
+- **CX Architect** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Customer Core and Engagement: One Customer, Every Conversation
+    - D2V3 Concept 2: Revenue and Commerce: From Lead to Cart to Order
+    - D2V4 Concept 3: Service and Experience: Solve It, Then Ask How It Felt
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Subscriptions and Fulfilment: Promise, Deliver, Bill
+    - D3V2 Concept 5: Insight and Digital Experience: Know the Customer, Shape the Journey
+    - D3V3 Concept 6: Intelligence and Integration: AI That Connects
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Build the CX Transformation Business Case**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Build the CX Transformation Business Case
+    - B1V3 Outro
+  - **Bonus2 CX Target Architecture and Roadmap**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: CX Target Architecture and Roadmap
+    - B2V3 Outro
+  - **Bonus3 CX Architecture Governance and Your Capstone Portfolio**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: CX Architecture Governance and Your Capstone Portfolio
+    - B3V3 Outro
