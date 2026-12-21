@@ -1,0 +1,31 @@
+# Finance Consulting: Day 2: Skills, Concepts 1-3, Acceleration: mind map
+
+- **Day 2** (Finance Consulting)
+  - **D2V1 Skills**
+    - Welcome / congratulate
+    - Take notes / share toward the end
+    - Top 10 skills to achieve the goal
+    - CTA: share your notes (next video)
+  - **D2V2 Concept 1: Discover and Prepare: Start Right**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below (next video)
+  - **D2V3 Concept 2: Explore: Fit-to-Standard and the Fit-Gap Backlog**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below (next video)
+  - **D2V4 Concept 3: Realize: Configure in Sprints, Record Every Decision**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below
+  - **D2V5 Acceleration**
+    - Did you share your notes in the previous video?
+    - In-depth concept: principles to make progress faster
+    - CTA: ask for a 5.0-star review on Trustpilot
+    - What will be covered in Day 3; congratulate learners

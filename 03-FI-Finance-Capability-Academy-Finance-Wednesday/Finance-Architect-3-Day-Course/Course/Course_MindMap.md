@@ -1,0 +1,33 @@
+# Finance Architect: the whole course: mind map
+
+- **Finance Architect** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Close and Payables: Record to Report Meets Procure to Pay
+    - D2V3 Concept 2: Revenue and Tax: Order to Cash, Invoice to Return
+    - D2V4 Concept 3: Treasury and Planning: Cash Today, Plan Tomorrow
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Cost and Assets: Know What Things Cost, Know What You Own
+    - D3V2 Concept 5: Governance and Intelligence: Control the Numbers, Then Read Them
+    - D3V3 Concept 6: AI and Integration: Intelligence That Connects
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Build the Finance Transformation Business Case**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Build the Finance Transformation Business Case
+    - B1V3 Outro
+  - **Bonus2 Target Architecture and Roadmap**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Target Architecture and Roadmap
+    - B2V3 Outro
+  - **Bonus3 Architecture Governance and Your Capstone Portfolio**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Architecture Governance and Your Capstone Portfolio
+    - B3V3 Outro

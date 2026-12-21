@@ -1,0 +1,21 @@
+# Finance Architect: Bonus 2: Target Architecture and Roadmap: mind map
+
+- **Bonus 2** (Finance Architect)
+  - **B2V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 1: Build the Finance Transformation Business Case)
+    - What is this course all about
+    - Finish in one sitting
+  - **B2V2 In-Depth Concept: Target Architecture and Roadmap**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Target Architecture and Roadmap Canvas)
+    - CTA: share your notes below; next video
+  - **B2V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 3: Architecture Governance and Your Capstone Portfolio
