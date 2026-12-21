@@ -1,0 +1,33 @@
+# HR Architect: the whole course: mind map
+
+- **HR Architect** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Workforce Core: Hire to Record
+    - D2V3 Concept 2: Performance and Succession: Grow the Pipeline
+    - D2V4 Concept 3: Rewards and Learning: Pay for Growth, Grow for Pay
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Pay and Time: Get People Paid Right, On Time
+    - D3V2 Concept 5: Insight and Experience: See the Workforce, Serve the Human
+    - D3V3 Concept 6: Intelligence and Integration: AI That Connects
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Build the HR Transformation Business Case**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Build the HR Transformation Business Case
+    - B1V3 Outro
+  - **Bonus2 Target Architecture and Roadmap**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Target Architecture and Roadmap
+    - B2V3 Outro
+  - **Bonus3 Architecture Governance and Your Capstone Portfolio**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Architecture Governance and Your Capstone Portfolio
+    - B3V3 Outro

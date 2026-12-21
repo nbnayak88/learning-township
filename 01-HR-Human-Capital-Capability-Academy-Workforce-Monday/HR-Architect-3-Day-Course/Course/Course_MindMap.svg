@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1050" viewBox="0 0 1700 1050" font-family="Comfortaa, DejaVu Sans, Arial, sans-serif">
+<rect width="1700" height="1050" fill="#F1F3FB"/>
+<text x="850.0" y="54" text-anchor="middle" font-size="28" font-weight="bold" fill="#1F2A44">HR Architect: the whole course</text>
+<path d="M850.0,545.0 Q590.0,545.0 330,280" stroke="#2B3A8C" stroke-width="5" fill="none"/>
+<path d="M850.0,545.0 Q850.0,545.0 850,200" stroke="#0F6E7A" stroke-width="5" fill="none"/>
+<path d="M850.0,545.0 Q1110.0,545.0 1370,280" stroke="#6A3D9A" stroke-width="5" fill="none"/>
+<path d="M850.0,545.0 Q1110.0,545.0 1370,800" stroke="#B8860B" stroke-width="5" fill="none"/>
+<path d="M850.0,545.0 Q850.0,545.0 850,900" stroke="#1F7A4D" stroke-width="5" fill="none"/>
+<path d="M850.0,545.0 Q590.0,545.0 330,800" stroke="#9C2F4E" stroke-width="5" fill="none"/>
+<ellipse cx="850.0" cy="545.0" rx="170" ry="78" fill="#2B3A8C"/>
+<text x="850.0" y="537.0" text-anchor="middle" font-size="25" font-weight="bold" fill="white">HR Architect</text>
+<text x="850.0" y="569.0" text-anchor="middle" font-size="18" fill="white">24 videos</text>
+<rect x="110.0" y="240" width="440" height="193" rx="16" fill="white" stroke="#2B3A8C" stroke-width="3"/>
+<rect x="110.0" y="240" width="440" height="58" rx="16" fill="#2B3A8C"/>
+<text x="330" y="264" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Day1</text>
+<text x="330" y="286" text-anchor="middle" font-size="15" fill="white">Foundation</text>
+<text x="124.0" y="322" font-size="14.5" fill="#1F2A44">• D1V1 Orientation</text>
+<text x="124.0" y="347" font-size="14.5" fill="#1F2A44">• D1V2 Model</text>
+<text x="124.0" y="372" font-size="14.5" fill="#1F2A44">• D1V3 Self Discovery</text>
+<text x="124.0" y="397" font-size="14.5" fill="#1F2A44">• D1V4 Intention &amp; Goal Setting</text>
+<text x="124.0" y="422" font-size="14.5" fill="#1F2A44">• D1V5 Community Context</text>
+<rect x="630.0" y="160" width="440" height="193" rx="16" fill="white" stroke="#0F6E7A" stroke-width="3"/>
+<rect x="630.0" y="160" width="440" height="58" rx="16" fill="#0F6E7A"/>
+<text x="850" y="184" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Day2</text>
+<text x="850" y="206" text-anchor="middle" font-size="15" fill="white">Skills, Concepts 1-3, Acceleration</text>
+<text x="644.0" y="242" font-size="14.5" fill="#1F2A44">• D2V1 Skills</text>
+<text x="644.0" y="267" font-size="14.5" fill="#1F2A44">• D2V2 Concept 1: Workforce Core: Hire to Record</text>
+<text x="644.0" y="292" font-size="14.5" fill="#1F2A44">• D2V3 Concept 2: Performance and Succession: Grow…</text>
+<text x="644.0" y="317" font-size="14.5" fill="#1F2A44">• D2V4 Concept 3: Rewards and Learning: Pay for…</text>
+<text x="644.0" y="342" font-size="14.5" fill="#1F2A44">• D2V5 Acceleration</text>
+<rect x="1150.0" y="240" width="440" height="193" rx="16" fill="white" stroke="#6A3D9A" stroke-width="3"/>
+<rect x="1150.0" y="240" width="440" height="58" rx="16" fill="#6A3D9A"/>
+<text x="1370" y="264" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Day3</text>
+<text x="1370" y="286" text-anchor="middle" font-size="15" fill="white">Concepts 4-6, Journey, Connect the Dots</text>
+<text x="1164.0" y="322" font-size="14.5" fill="#1F2A44">• D3V1 Concept 4: Pay and Time: Get People Paid…</text>
+<text x="1164.0" y="347" font-size="14.5" fill="#1F2A44">• D3V2 Concept 5: Insight and Experience: See the…</text>
+<text x="1164.0" y="372" font-size="14.5" fill="#1F2A44">• D3V3 Concept 6: Intelligence and Integration: AI…</text>
+<text x="1164.0" y="397" font-size="14.5" fill="#1F2A44">• D3V4 Journey</text>
+<text x="1164.0" y="422" font-size="14.5" fill="#1F2A44">• D3V5 Connect Dots</text>
+<rect x="1150.0" y="697" width="440" height="143" rx="16" fill="white" stroke="#B8860B" stroke-width="3"/>
+<rect x="1150.0" y="697" width="440" height="58" rx="16" fill="#B8860B"/>
+<text x="1370" y="721" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Bonus1</text>
+<text x="1370" y="743" text-anchor="middle" font-size="15" fill="white">Build the HR Transformation Business Case</text>
+<text x="1164.0" y="779" font-size="14.5" fill="#1F2A44">• B1V1 Welcome / Intro</text>
+<text x="1164.0" y="804" font-size="14.5" fill="#1F2A44">• B1V2 In-Depth Concept: Build the HR…</text>
+<text x="1164.0" y="829" font-size="14.5" fill="#1F2A44">• B1V3 Outro</text>
+<rect x="630.0" y="797" width="440" height="143" rx="16" fill="white" stroke="#1F7A4D" stroke-width="3"/>
+<rect x="630.0" y="797" width="440" height="58" rx="16" fill="#1F7A4D"/>
+<text x="850" y="821" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Bonus2</text>
+<text x="850" y="843" text-anchor="middle" font-size="15" fill="white">Target Architecture and Roadmap</text>
+<text x="644.0" y="879" font-size="14.5" fill="#1F2A44">• B2V1 Welcome / Intro</text>
+<text x="644.0" y="904" font-size="14.5" fill="#1F2A44">• B2V2 In-Depth Concept: Target Architecture and…</text>
+<text x="644.0" y="929" font-size="14.5" fill="#1F2A44">• B2V3 Outro</text>
+<rect x="110.0" y="697" width="440" height="143" rx="16" fill="white" stroke="#9C2F4E" stroke-width="3"/>
+<rect x="110.0" y="697" width="440" height="58" rx="16" fill="#9C2F4E"/>
+<text x="330" y="721" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Bonus3</text>
+<text x="330" y="743" text-anchor="middle" font-size="15" fill="white">Architecture Governance and Your Capstone…</text>
+<text x="124.0" y="779" font-size="14.5" fill="#1F2A44">• B3V1 Welcome / Intro</text>
+<text x="124.0" y="804" font-size="14.5" fill="#1F2A44">• B3V2 In-Depth Concept: Architecture Governance…</text>
+<text x="124.0" y="829" font-size="14.5" fill="#1F2A44">• B3V3 Outro</text>
+<text x="850.0" y="1028" text-anchor="middle" font-size="15" fill="#1F2A44">SuccessLabs Academy · Architecting Experiences for a Better World</text></svg>
