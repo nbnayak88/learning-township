@@ -1,0 +1,43 @@
+# Applied Bhagavad-gītā: One Gītā, Every Life · Day 2 · Skills, Concepts 1–3, Acceleration mind map
+
+![Mind map](Day2_MindMap.png)
+
+- **Day 2 · Skills, Concepts 1–3, Acceleration**
+    - **D2 V1 · Top 10 skills**
+        - Welcome to Day 2; congratulate
+        - Take notes; share at the end
+        - Top 10 skills to apply the Gītā
+        - Skill 2, daily reading, is the one most skip
+        - Pick your two weakest skills
+        - CTA: share your notes; next video
+    - **D2 V2 · Concept 1: You are not the body**
+        - Did you share your notes in the previous video?
+        - What: the self is eternal; the body changes (BG 2.13, 2.20, 2.22)
+        - Why: most fear comes from bodily identity
+        - Benefits: less fear, more kindness, steadiness
+        - Wrong way: neglecting health or duty
+        - Apply it as your persona: open PIE 108 at the anchor verse, write Discovery, Understanding and Application notes, share the Application line
+        - CTA: share your notes below; next video
+    - **D2 V3 · Concept 2: Do your duty, offer the results**
+        - Did you share your notes in the previous video?
+        - What: right to the duty, not the fruit (BG 2.47); work as offering (BG 3.9)
+        - Why: chasing results brings anxiety; avoiding work brings stagnation
+        - Benefits: calm full effort; work becomes worship
+        - Wrong way: "results don't matter", so stop trying
+        - Apply it as your persona: open PIE 108 at the anchor verse, write Discovery, Understanding and Application notes, share the Application line
+        - CTA: share your notes below; next video
+    - **D2 V4 · Concept 3: The mind as friend or enemy**
+        - Did you share your notes in the previous video?
+        - What: mind is friend or enemy (BG 6.5–6); controlled by practice and detachment (6.35)
+        - Why: every other concept fails if the mind runs away
+        - Benefits: fewer regrets, better focus
+        - Wrong way: fighting thoughts by force
+        - Apply it as your persona: open PIE 108 at the anchor verse, write Discovery, Understanding and Application notes, share the Application line
+        - CTA: share your notes below
+    - **D2 V5 · Acceleration**
+        - Did you share your notes in the previous video?
+        - Principle 1: association
+        - Principle 2: hearing from authority (BG 4.34)
+        - Principle 3: regulated practice, CHRO (BG 9.14)
+        - CTA: 5-star review on Trustpilot
+        - Day 3 teaser; congratulate
