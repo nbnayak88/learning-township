@@ -5,7 +5,9 @@ Fourteen 3-day courses in the ILH Course Creation Challenge format (3 days x 5 v
 - **Consulting:** deliver. Run a client engagement end to end. For the SAP domains the six concepts follow SAP Activate: Discover and Prepare, Explore, Realize (configure), Realize (integrate and migrate), Test, Deploy and Run.
 - **Architect:** design. Map the domain's 12 streams as six design areas, seen through four views (capability, data, integration, decisions), with the 11 GICS sectors as lenses.
 
-Each course has the full ILH pack for every day and bonus: mind map (.svg, .png, .md), .md, Word, PowerPoint, Excel tracker, quiz, social media teaser, artifacts and a coach's script for every video, plus a course trailer and course-level files.
+Each course has the full ILH pack for every day and bonus: mind map (.svg, .png, .md), .md, Word, the coach PowerPoint (planning view with speaker notes), the student PowerPoint (`<Unit>_Student.pptx`, what learners see, with a mm:ss time stamp on every segment) and its timings file (`<Unit>_Student.md`), Excel tracker, quiz, social media teaser, artifacts and a coach's script for every video, plus a course trailer and course-level files.
+
+Student time stamps are suggestions: each video's target length is the middle of its planned range (for example 12-15 min becomes 13:30), shared across segments by how much is on each slide.
 
 ## The 14 courses
 

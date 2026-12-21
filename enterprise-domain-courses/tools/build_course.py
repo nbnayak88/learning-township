@@ -10,6 +10,7 @@ import sys, os, re, html, importlib, random, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "..", "specs"))
 import ilh
+import student
 
 S = importlib.import_module(sys.argv[1]).SPEC
 OUT = sys.argv[2]
@@ -375,6 +376,45 @@ def tracker(path, title, rows_units):
     wb.save(path)
 
 
+# ---------------------------------------------------------------- student deck
+def student_deck(u, path):
+    """Learner-facing deck: a divider per video, then one slide per segment stamped mm:ss-mm:ss."""
+    plan, total = student.unit_plan(S, u)
+    D = Deck(); rec = []
+    D.cover(u['label'], [TITLE, f"Student slides · total running time about {total}"])
+    D.content("What's in this " + ("day" if u['key'].startswith("Day") else "bonus"),
+              [f"Video {p['n']} · {p['title']} · starts at {p['unit_start']} · {p['length']}" for p in plan], None, 18)
+    for p in plan:
+        sl = D.p.slides.add_slide(D.blank)
+        bg = sl.shapes.add_shape(1, 0, 0, D.p.slide_width, D.p.slide_height); bg.fill.solid(); bg.fill.fore_color.rgb = PR.from_string(ACC); bg.line.fill.background()
+        sl.shapes.add_picture(LOGO_S, PI(12.0), PI(0.4), height=PI(1.0))
+        D.tx(sl, 0.8, 1.2, 11, 0.6, f"Video {p['n']} of {len(plan)} · {p['id']}", 20, False, "FFFFFF")
+        D.tx(sl, 0.8, 1.9, 11.5, 1.4, p['title'], 36, True, "FFFFFF")
+        D.tx(sl, 0.8, 3.3, 11.5, 0.6, f"Running time {p['length']}", 22, False, "FFFFFF")
+        D.tx(sl, 0.8, 4.1, 11.8, 3.2, [f"{x['stamp']}  {x['title']}" for x in p['segments']][:12], 14, False, "FFFFFF")
+        D.rec.append(dict(kind="divider", title=p['title'], lines=[f"Video {p['n']} of {len(plan)} · {p['id']}", f"Running time {p['length']}"] + [f"{x['stamp']}  {x['title']}" for x in p['segments']]))
+        for x in p['segments']:
+            chunks = [x['lines'][i:i + 6] for i in range(0, len(x['lines']), 6)] or [[]]
+            for ci, ch in enumerate(chunks):
+                sl = D.p.slides.add_slide(D.blank); D.frame(sl)
+                pill = sl.shapes.add_shape(5, PI(0.6), PI(0.55), PI(2.4), PI(0.5)); pill.fill.solid(); pill.fill.fore_color.rgb = PR.from_string(ACC); pill.line.fill.background()
+                tf = pill.text_frame; tf.text = x['stamp']; r = tf.paragraphs[0].runs[0]; r.font.size = PP(16); r.font.bold = True; r.font.name = FONT; r.font.color.rgb = PR.from_string("FFFFFF")
+                tf.paragraphs[0].alignment = PP_ALIGN.CENTER
+                D.tx(sl, 3.2, 0.58, 8.6, 0.5, f"Video {p['n']} · {p['title']}", 14, False, "5B6478")
+                D.tx(sl, 0.6, 1.25, 11.4, 1.0, x['title'] + (" (cont.)" if ci else ""), 30, True, ACC)
+                D.tx(sl, 0.7, 2.35, 11.9, 4.9, [(plain(l) if re.match(r"^\d+\. ", l) else "• " + plain(l)) for l in ch], 22 if sum(len(l) for l in ch) < 420 else 18)
+                D.rec.append(dict(kind="segment", title=x['title'] + (" (cont.)" if ci else ""), stamp=x['stamp'], video=f"Video {p['n']} · {p['title']}", lines=[plain(l) for l in ch]))
+    D.cover("Share your notes below", ["See you in the next video", "SuccessLabs Academy · Learn · Architect · Transform · Lead"])
+    D.save(path)
+    md = [f"# {u['label']}: student slides and timings", "", f"*{TITLE}*", "", f"Total running time: about {total}. Times are suggested, from each video's planned length.", ""]
+    for p in plan:
+        md += [f"## Video {p['n']} · {p['id']} {p['title']} ({p['length']}, starts at {p['unit_start']} in this {'day' if u['key'].startswith('Day') else 'bonus'})", "",
+               "| Time | Segment | On the slide |", "|---|---|---|"]
+        md += [f"| {x['stamp']} | {x['title']} | {' / '.join(plain(l) for l in x['lines'])} |" for x in p['segments']] + [""]
+    open(path.replace(".pptx", ".md"), "w").write("\n".join(md) + "\n")
+    return D.rec, plan, total
+
+
 # ---------------------------------------------------------------- build units
 course_md = [f"# {TITLE}: full course", f"*{S['tagline']}*", "", S['summary'], ""]
 course_doc = new_doc(TITLE, "Full course: 3 days + 3 bonuses, 24 videos")
@@ -415,10 +455,11 @@ for u in units:
     D.content("Knowledge check", [f"Q{i+1}. {short(q, 100)}" for i, (q, o, a) in enumerate(Q)][:8], None, 16)
     D.cover("Share your notes below", ["See you in the next video", "SuccessLabs Academy · Learn · Architect · Transform · Lead"])
     D.save(f"{d}/{k}.pptx")
+    stu_rec, stu_plan, stu_total = student_deck(u, f"{d}/{k}_Student.pptx")
     if not JSON_ONLY: tracker(f"{d}/{k}_Tracker.xlsx", f"{TITLE}: {u['label']}", [u])
     EXPORT['units'].append(dict(key=k, label=u['label'], videos=u['videos'], artifacts=A,
         quiz=[dict(q=q, o=o, a=a) for q, o, a in Q], teaser=S['teaser'][k], slides=D.rec,
-        mindmap=open(f"{d}/{k}_MindMap.svg").read()))
+        mindmap=open(f"{d}/{k}_MindMap.svg").read(), student=dict(slides=stu_rec, plan=stu_plan, total=stu_total)))
     # course roll-ups
     course_md += [f"# {u['label']}", ""] + sum((video_md(v) for v in u['videos']), [])
     course_doc.add_heading(u['label'], 1)
@@ -444,8 +485,8 @@ open(f"{c}/Course_Trailer_Social_Teaser.md", "w").write(teaser_md(dict(key="Cour
 
 # README with compliance check
 files_ok = all(os.path.exists(os.path.join(OUT, u['key'], f"{u['key']}{ext}")) for u in units
-               for ext in [".md", ".docx", ".pptx", "_Tracker.xlsx", "_MindMap.svg", "_Quiz.md", "_Social_Teaser.md"])
-COMPLIANCE.append(("Each day and bonus has md, docx, pptx, xlsx, mind map, quiz, teaser, scripts and artifacts", files_ok))
+               for ext in [".md", ".docx", ".pptx", "_Student.pptx", "_Student.md", "_Tracker.xlsx", "_MindMap.svg", "_Quiz.md", "_Social_Teaser.md"])
+COMPLIANCE.append(("Each day and bonus has md, docx, coach and student pptx, xlsx, mind map, quiz, teaser, scripts and artifacts", files_ok))
 COMPLIANCE.append(("Course trailer and course-level pack", os.path.exists(f"{c}/Course_Trailer.md") and os.path.exists(f"{c}/Course_Full.pptx")))
 R = [f"# {TITLE}", "", f"*{S['tagline']}*", "", S['summary'], "", f"**Who it's for:** {S['audience']}", "",
      f"**Flavour:** {S['flavour']}. {S['flavour_line']}", "", "## The course", "", "| Unit | Videos | Pack |", "|---|---|---|"]

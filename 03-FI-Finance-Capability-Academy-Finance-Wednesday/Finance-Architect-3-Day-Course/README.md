@@ -49,7 +49,7 @@ Course-level files: [full course](Course/Course_Full.md), [trailer](Course/Cours
 - [x] Each day previews the next
 - [x] Final core video has waitlist and Bonus 1
 - [x] Every bonus outro has waitlist and next-course pointer
-- [x] Each day and bonus has md, docx, pptx, xlsx, mind map, quiz, teaser, scripts and artifacts
+- [x] Each day and bonus has md, docx, coach and student pptx, xlsx, mind map, quiz, teaser, scripts and artifacts
 - [x] Course trailer and course-level pack
 
 ## Placeholders still to fill

@@ -21,7 +21,8 @@ for cj in glob.glob(os.path.join(ROOT, "0*", "*-3-Day-Course", "course.json")):
     c['slug'] = slug
     for u in c['units']:
         k = u['key']; u['md'] = open(os.path.join(folder, k, f"{k}.md")).read()
-        u['files'] = [(f"{k} Word document", f"{rel}/{k}/{k}.docx", "file"), (f"{k} PowerPoint", f"{rel}/{k}/{k}.pptx", "file"),
+        u['files'] = [(f"{k} Word document", f"{rel}/{k}/{k}.docx", "file"), (f"{k} coach PowerPoint", f"{rel}/{k}/{k}.pptx", "file"), (f"{k} student PowerPoint", f"{rel}/{k}/{k}_Student.pptx", "file"),
+                      ("Student timings (.md)", f"{rel}/{k}/{k}_Student.md", "file"),
                       (f"{k} Excel tracker", f"{rel}/{k}/{k}_Tracker.xlsx", "file"), (f"{k} Markdown", f"{rel}/{k}/{k}.md", "file"),
                       ("Mind map (SVG)", f"{rel}/{k}/{k}_MindMap.svg", "file"), ("Mind map (PNG)", f"{rel}/{k}/{k}_MindMap.png", "file"),
                       ("Quiz (.md)", f"{rel}/{k}/{k}_Quiz.md", "file"), ("Social teaser (.md)", f"{rel}/{k}/{k}_Social_Teaser.md", "file"),

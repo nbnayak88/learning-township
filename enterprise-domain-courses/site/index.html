@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SuccessLabs Enterprise Domain Courses</title>
-<meta name="claude:search" content="A course library of fourteen 3-day ILH courses, a Consulting and an Architect version for seven enterprise domains: HR, CX, Finance, Procurement, Supply Chain, Business Transformation and Leadership. Each course opens to its days and bonuses, and every file format is viewable in the page: mind maps, coach scripts, slide decks, Word-style documents, Excel trackers, quizzes, social teasers and artifacts.">
+<meta name="claude:search" content="A course library of fourteen 3-day ILH courses, a Consulting and an Architect version for seven enterprise domains: HR, CX, Finance, Procurement, Supply Chain, Business Transformation and Leadership. Each course opens to its days and bonuses, and every file format is viewable in the page: mind maps, coach scripts, coach and student slide decks with segment time stamps, Word-style documents, Excel trackers, quizzes, social teasers and artifacts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -54,6 +54,10 @@ th{background:var(--acc);color:#fff}
 .face img{position:absolute;right:2.5%;top:7%;width:7%}
 .face h4{margin:2% 9% 2% 0;font-size:clamp(14px,3.6cqi,30px);color:var(--acc);line-height:1.15}
 .face ul{margin:0;padding-left:1.2em;font-size:clamp(11px,2cqi,19px);line-height:1.45}
+.stamp{position:absolute;left:5%;top:7%;background:var(--acc);color:#fff;border-radius:999px;padding:.2em .9em;font-weight:700;font-size:clamp(10px,1.8cqi,16px)}
+.vid{position:absolute;left:24%;top:8%;color:#5b6478;font-size:clamp(9px,1.4cqi,13px)}
+.face.seg h4{margin-top:7%}
+.face.div{background:var(--acc);color:#fff}.face.div:before{display:none}.face.div h4{color:#fff}.face.div ul{list-style:none;padding:0;font-size:clamp(9px,1.5cqi,14px)}
 .face.cover{background:var(--soft);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .face.cover:before{display:none}
 .face.cover img{position:static;width:22%;margin-bottom:2%}
@@ -99,7 +103,7 @@ const app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(pause|pause and share|screen share|show slide[^\]]*|on screen[^\]]*)\]/g, '<span class="cue">[$1]</span>');
 const cache = {}; let index = null; let deckPos = 0;
-const FORMATS = [['mindmap','Mind map'],['scripts','Coach scripts'],['slides','Slides (PPT)'],['word','Word doc'],['excel','Excel tracker'],['quiz','Quiz'],['teaser','Social teaser'],['artifacts','Artifacts'],['markdown','Markdown (.md)'],['files','Download files']];
+const FORMATS = [['mindmap','Mind map'],['scripts','Coach scripts'],['slides','Coach slides (PPT)'],['student','Student slides (PPT)'],['word','Word doc'],['excel','Excel tracker'],['quiz','Quiz'],['teaser','Social teaser'],['artifacts','Artifacts'],['markdown','Markdown (.md)'],['files','Download files']];
 const CFORMATS = [['overview','Overview'],['mindmap','Mind map'],['trailer','Trailer'],['slides','Slides (PPT)'],['excel','Excel tracker'],['units','Days and bonuses'],['files','Download files']];
 
 async function getJSON(p){ const r = await fetch(p); if(!r.ok) throw new Error(p); return r.json(); }
@@ -111,7 +115,7 @@ function hub(){
   setAcc(null);
   const rows = index.domains.map(d => `<div class="domain"><div class="name">${esc(d.name)}<small>${esc(d.day)}</small></div>` +
     d.courses.map(c => `<a class="card" style="--c:#${esc(c.accent)}" href="#${esc(c.slug)}"><b>${esc(c.short)}</b><span>${esc(c.tagline)}</span></a>`).join('') + '</div>').join('');
-  app.innerHTML = `<section class="hero"><h1>Fourteen 3-day courses, two ways into every enterprise domain</h1><p>Each domain has a Consulting course (deliver) and an Architect course (design), built on the ILH format: 3 days of 5 videos, then 3 bonuses of 3 videos. Open any course to see every file in the page: mind maps, coach scripts, slides, Word documents, Excel trackers, quizzes, teasers and artifacts.</p></section>${rows}`;
+  app.innerHTML = `<section class="hero"><h1>Fourteen 3-day courses, two ways into every enterprise domain</h1><p>Each domain has a Consulting course (deliver) and an Architect course (design), built on the ILH format: 3 days of 5 videos, then 3 bonuses of 3 videos. Open any course to see every file in the page: mind maps, coach scripts, coach slides, student slides with a time stamp on every segment, Word documents, Excel trackers, quizzes, teasers and artifacts.</p></section>${rows}`;
 }
 
 function tabs(list, cur, base){ return '<nav class="tabs" role="tablist">' + list.map(([k,l]) => `<button role="tab" aria-selected="${k===cur}" data-go="${base}-${k}">${esc(l)}</button>`).join('') + '</nav>'; }
@@ -140,7 +144,11 @@ function deckHTML(slides){
   let prev = '';
   const items = slides.map((s,i) => {
     const notes = s.notes && s.notes !== prev ? s.notes : ''; if(s.notes) prev = s.notes;
-    const face = s.kind === 'cover'
+    const face = s.kind === 'segment'
+      ? `<div class="face seg"><span class="stamp">${esc(s.stamp)}</span><span class="vid">${esc(s.video)}</span><img src="assets/sla-logo-160.png" alt=""><h4>${esc(s.title)}</h4><ul>${s.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`
+      : s.kind === 'divider'
+      ? `<div class="face div"><img src="assets/sla-logo-160.png" alt=""><p>${esc(s.lines[0])}</p><h4>${esc(s.title)}</h4><ul>${s.lines.slice(1).map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`
+      : s.kind === 'cover'
       ? `<div class="face cover"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><h4>${esc(s.title)}</h4>${s.lines.map(l=>`<p>${esc(l)}</p>`).join('')}</div>`
       : `<div class="face"><img src="assets/sla-logo-160.png" alt=""><h4>${esc(s.title)}</h4><ul>${s.lines.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul></div>`;
     return `<div class="slide" id="sl${i}">${face}${notes ? `<details class="notes"><summary>Speaker notes (coach's script)</summary>${notes.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</details>` : ''}</div>`;
@@ -183,6 +191,8 @@ function unitView(c, u, f){
   if(f==='mindmap') body = `<div class="mm">${u.mindmap}</div>`;
   else if(f==='scripts') body = u.videos.map(videoHTML).join('');
   else if(f==='slides') body = deckHTML(u.slides);
+  else if(f==='student') body = `<p class="meta">What learners see while they watch. Every segment carries its time stamp inside the video. Total running time about ${esc(u.student.total)}.</p>` + deckHTML(u.student.slides) +
+      `<h3>Timeline</h3>` + u.student.plan.map(p => `<h4>Video ${p.n} · ${esc(p.title)} (${esc(p.length)}, starts at ${esc(p.unit_start)})</h4><div class="scroll"><table class="stack"><thead><tr><th>Time</th><th>Segment</th></tr></thead><tbody>${p.segments.map(x=>`<tr><td>${esc(x.stamp)}</td><td>${esc(x.title)}</td></tr>`).join('')}</tbody></table></div>`).join('');
   else if(f==='word') body = wordHTML(c, u);
   else if(f==='excel') body = trackerHTML([u], base);
   else if(f==='quiz') body = quizHTML(u.quiz, base);
