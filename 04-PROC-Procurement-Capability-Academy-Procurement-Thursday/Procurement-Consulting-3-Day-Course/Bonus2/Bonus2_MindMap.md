@@ -1,0 +1,21 @@
+# Procurement Consulting: Bonus 2: Buyer and Supplier Adoption: Land the Change on Both Sides: mind map
+
+- **Bonus 2** (Procurement Consulting)
+  - **B2V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 1: Client Mastery: Status, RAID and Change Requests)
+    - What is this course all about
+    - Finish in one sitting
+  - **B2V2 In-Depth Concept: Buyer and Supplier Adoption: Land the Change on Both Sides**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Buyer and Supplier Adoption Plan)
+    - CTA: share your notes below; next video
+  - **B2V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 3: Your Consulting Career Kit: Certification, Portfolio and the Path to Procurement Architect

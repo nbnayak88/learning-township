@@ -1,0 +1,31 @@
+# Procurement Architect: Day 3: Concepts 4-6, Journey, Connect the Dots: mind map
+
+- **Day 3** (Procurement Architect)
+  - **D3V1 Concept 4: Quality and Spend: Perform and Prove the Value**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below (next video)
+  - **D3V2 Concept 5: Risk and Intelligence: See Ahead, Decide on Evidence**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below (next video)
+  - **D3V3 Concept 6: AI and Integration: Intelligence That Connects**
+    - Did you share your notes in the previous video?
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - CTA: share your notes below (next video)
+  - **D3V4 Journey**
+    - Did you share your notes in the previous video?
+    - What to expect: stages STARTER, PRO, STAR, each with Time, Skills, Traits
+    - Demand commitment: focus, effort, dedication, surrender to the system
+    - Share their commitment (next video)
+  - **D3V5 Connect Dots**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 1

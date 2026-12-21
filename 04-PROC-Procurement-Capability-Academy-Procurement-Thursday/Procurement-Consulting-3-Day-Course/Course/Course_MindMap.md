@@ -1,0 +1,33 @@
+# Procurement Consulting: the whole course: mind map
+
+- **Procurement Consulting** (24 videos)
+  - **Day1 Foundation**
+    - D1V1 Orientation
+    - D1V2 Model
+    - D1V3 Self Discovery
+    - D1V4 Intention & Goal Setting
+    - D1V5 Community Context
+  - **Day2 Skills, Concepts 1-3, Acceleration**
+    - D2V1 Skills
+    - D2V2 Concept 1: Discover and Prepare: Start Right
+    - D2V3 Concept 2: Explore: Fit-to-Standard and the Fit-Gap Backlog
+    - D2V4 Concept 3: Realize: Configure in Sprints, Record Every Decision
+    - D2V5 Acceleration
+  - **Day3 Concepts 4-6, Journey, Connect the Dots**
+    - D3V1 Concept 4: Realize: Integrate and Migrate Data
+    - D3V2 Concept 5: Test: Prove It Works Before Anyone Depends on It
+    - D3V3 Concept 6: Deploy and Run: Cutover, Go-Live and Hypercare
+    - D3V4 Journey
+    - D3V5 Connect Dots
+  - **Bonus1 Client Mastery: Status, RAID and Change Requests**
+    - B1V1 Welcome / Intro
+    - B1V2 In-Depth Concept: Client Mastery: Status, RAID and Change Requests
+    - B1V3 Outro
+  - **Bonus2 Buyer and Supplier Adoption: Land the Change on Both Sides**
+    - B2V1 Welcome / Intro
+    - B2V2 In-Depth Concept: Buyer and Supplier Adoption: Land the Change on Both Sides
+    - B2V3 Outro
+  - **Bonus3 Your Consulting Career Kit: Certification, Portfolio and the Path to Procurement Architect**
+    - B3V1 Welcome / Intro
+    - B3V2 In-Depth Concept: Your Consulting Career Kit: Certification, Portfolio and the Path to Procurement Architect
+    - B3V3 Outro
