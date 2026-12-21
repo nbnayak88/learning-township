@@ -1,0 +1,21 @@
+# Supply Chain Consulting: Bonus 2: Change and Training: Land Adoption with Planners, Warehouse and Shop-Floor Users: mind map
+
+- **Bonus 2** (Supply Chain Consulting)
+  - **B2V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 1: Client Mastery: Status, RAID and Change Requests)
+    - What is this course all about
+    - Finish in one sitting
+  - **B2V2 In-Depth Concept: Change and Training: Land Adoption with Planners, Warehouse and Shop-Floor Users**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Change Impact and Training Plan)
+    - CTA: share your notes below; next video
+  - **B2V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: Bonus 3: Your Consulting Career Kit: Certification, Portfolio and the Path to Supply Chain Architect

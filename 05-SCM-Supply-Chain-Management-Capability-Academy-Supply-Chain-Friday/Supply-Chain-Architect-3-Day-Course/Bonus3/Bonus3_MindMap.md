@@ -1,0 +1,21 @@
+# Supply Chain Architect: Bonus 3: Architecture Governance and Your Capstone Portfolio: mind map
+
+- **Bonus 3** (Supply Chain Architect)
+  - **B3V1 Welcome / Intro**
+    - Welcome
+    - Watch the previous course (Bonus 2: Target Architecture and Roadmap)
+    - What is this course all about
+    - Finish in one sitting
+  - **B3V2 In-Depth Concept: Architecture Governance and Your Capstone Portfolio**
+    - Take notes / share towards the end
+    - What is the concept?
+    - Why is it important?
+    - Benefits of implementing it the right way
+    - How to do it? Tactical (step by step)
+    - Resources: Tool (Design Authority Pack and Capstone Template)
+    - CTA: share your notes below; next video
+  - **B3V3 Outro**
+    - Congratulate learners
+    - Ask them to share their biggest learnings (pause and share)
+    - Talk about your L3 certification / high-ticket coaching: link to the waitlist / Zoom showcase
+    - Go to the next course: [next course: add]
