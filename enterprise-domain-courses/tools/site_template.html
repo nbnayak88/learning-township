@@ -46,6 +46,7 @@ h3{font-size:18px;margin:20px 0 6px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
 th{background:var(--acc);color:#fff}
+.deck,.deckbar{max-width:980px;margin-inline:auto}
 .deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px}
 .slide{flex:0 0 100%;scroll-snap-align:start}
 .face{aspect-ratio:16/9;background:#fff;color:#1f2a44;border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden;padding:5.5% 6% 4%;container-type:inline-size}
@@ -230,7 +231,7 @@ async function route(){
     deckPos = 0; window.scrollTo(0,0);
   }catch(e){ app.innerHTML = '<p id="status">This part of the library could not be loaded. Please reload the page.</p>'; }
 }
-function deckGo(d){ const deck = document.getElementById('deck'); if(!deck) return; const n = deck.children.length; deckPos = Math.max(0, Math.min(n-1, deckPos+d)); deck.children[deckPos].scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'}); document.getElementById('deckn').textContent = (deckPos+1)+' / '+n; }
+function deckGo(d){ const deck = document.getElementById('deck'); if(!deck) return; const n = deck.children.length; deckPos = Math.max(0, Math.min(n-1, deckPos+d)); deck.scrollTo({left: deck.children[deckPos].offsetLeft - deck.offsetLeft, behavior:'smooth'}); document.getElementById('deckn').textContent = (deckPos+1)+' / '+n; }
 
 document.addEventListener('click', e => {
   const g = e.target.closest('[data-go]'); if(g){ location.hash = g.dataset.go; return; }

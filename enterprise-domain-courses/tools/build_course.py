@@ -323,7 +323,7 @@ def video_slides(D, v, u):
         D.content("Top 10 skills (cont.) and your scorecard", [f"10. {S['skills'][9][0]}", "Rate yourself 1-5 on each skill", "Circle your lowest two"], sc, 20)
     elif vid == "D2V5":
         D.content("Six acceleration principles", [f"{i+1}. {p}: {d}" for i, (p, d) in enumerate(S['acceleration']['principles'])], sc, 18)
-        D.content("Before Day 3", ["Leave a 5.0-star review on Trustpilot", clean(S['teasers']['into_day3'])[:200]], sc, 20)
+        D.content("Before Day 3", ["Leave a 5.0-star review on Trustpilot"] + sents(S['teasers']['into_day3']), sc, 19)
     elif vid == "D1V2":
         for i, p in enumerate(S['model']['paras']):
             D.content(S['model']['name'] + (f" ({i+1}/{len(S['model']['paras'])})"), sents(p), sc, 18)
