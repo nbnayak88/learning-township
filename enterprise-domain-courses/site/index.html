@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuccessLabs Enterprise Domain Courses</title>
+<meta name="claude:search" content="A course library of fourteen 3-day ILH courses, a Consulting and an Architect version for seven enterprise domains: HR, CX, Finance, Procurement, Supply Chain, Business Transformation and Leadership. Each course opens to its days and bonuses, and every file format is viewable in the page: mind maps, coach scripts, slide decks, Word-style documents, Excel trackers, quizzes, social teasers and artifacts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1f2a44,#e8eaf0);--mute:light-dark(#5b6478,#a4abbb);--line:light-dark(#dfe3ea,#2c313a);--card:light-dark(#f6f7fa,#1b1e23);--paper:light-dark(#ffffff,#1b1e23);--acc:#0F6E7A;--soft:light-dark(#EEF7F8,#16262a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Comfortaa,"Trebuchet MS",Arial,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+pre,.scroll{overflow-x:auto}
+header.top{display:flex;align-items:center;gap:14px;padding:12px 20px;border-bottom:1px solid var(--line)}
+header.top img{width:52px;height:52px}
+header.top b{font-size:18px}
+header.top span{color:var(--mute);font-size:13px;display:block}
+main{max-width:1240px;margin:0 auto;padding:0 18px 60px}
+.hero{background:var(--acc);color:#fff;padding:34px 22px;margin:0 -18px 22px}
+.hero h1{font-size:clamp(28px,4.4vw,46px);line-height:1.08;margin:0 0 10px}
+.hero p{margin:0;max-width:70ch;opacity:.95}
+.crumb{font-size:14px;margin:14px 0}
+.crumb a{text-decoration:none}
+h2{font-size:24px;margin:28px 0 10px}
+h3{font-size:18px;margin:20px 0 6px}
+.domain{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch;padding:12px 0;border-top:1px solid var(--line)}
+.domain .name{font-weight:700;padding-top:10px}
+.domain .name small{display:block;color:var(--mute);font-weight:400}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c,var(--acc));border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.card b{display:block;font-size:17px;margin-bottom:4px}
+.card span{color:var(--mute);font-size:14px}
+.card:hover,.card:focus-visible{outline:2px solid var(--c,var(--acc))}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 18px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+.video{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 16px;background:var(--card)}
+.video h3{margin-top:0}
+.meta{color:var(--mute);font-size:14px}
+.cue{color:var(--acc);font-size:13px;font-weight:700}
+.mm{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:auto}
+.mm svg{width:100%;height:auto;display:block;min-width:640px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--acc);color:#fff}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px}
+.slide{flex:0 0 100%;scroll-snap-align:start}
+.face{aspect-ratio:16/9;background:#fff;color:#1f2a44;border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden;padding:5.5% 6% 4%;container-type:inline-size}
+.face:before{content:"";position:absolute;left:0;right:0;top:0;height:4.5%;background:var(--acc)}
+.face img{position:absolute;right:2.5%;top:7%;width:7%}
+.face h4{margin:2% 9% 2% 0;font-size:clamp(14px,3.6cqi,30px);color:var(--acc);line-height:1.15}
+.face ul{margin:0;padding-left:1.2em;font-size:clamp(11px,2cqi,19px);line-height:1.45}
+.face.cover{background:var(--soft);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.face.cover:before{display:none}
+.face.cover img{position:static;width:22%;margin-bottom:2%}
+.face.cover h4{margin:0 0 1%;font-size:clamp(16px,4.2cqi,36px)}
+.face.cover p{margin:.3em 0;font-size:clamp(11px,2.1cqi,18px)}
+.deckbar{display:flex;gap:10px;align-items:center;margin:8px 0 18px}
+.deckbar button,.btn{font:inherit;font-size:14px;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--acc)}
+details.notes{font-size:14px;margin-top:8px}
+.paper{background:var(--paper);border:1px solid var(--line);box-shadow:0 2px 14px rgba(0,0,0,.08);max-width:820px;margin:0 auto;padding:48px 56px}
+.paper .cov{text-align:center;padding:30px 0 40px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.paper .cov img{width:150px}
+.paper h1{color:var(--acc);font-size:30px;line-height:1.15}
+.paper h2{color:var(--acc)}
+.quiz li{margin-bottom:14px}
+.quiz label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}
+.quiz label.ok{background:#d9f2e3;color:#14532d}
+.quiz label.no{background:#fbe0e0;color:#7f1d1d}
+.quiz input{width:18px;height:18px;margin-right:8px;vertical-align:-3px}
+pre.md{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px;white-space:pre-wrap}
+.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.dl a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;background:var(--card)}
+.dl a small{display:block;color:var(--mute)}
+.pill{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--acc);margin:2px 4px 2px 0}
+#status{color:var(--mute);padding:30px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+footer{color:var(--mute);font-size:13px;text-align:center;padding:20px}
+input:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:700px){.domain{grid-template-columns:minmax(0,1fr)}.paper{padding:24px 18px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><div><b>SuccessLabs Academy</b><span>Enterprise Domain Courses · Learn · Architect · Transform · Lead</span></div></header>
+<main id="app"><p id="status">Loading the course library…</p></main>
+<footer>SuccessLabs Academy · Architecting Experiences for a Better World</footer>
+<script>
+{
+const TARGET = "pages", FILES = "../../", REPO = "https://github.com/nbnayak88/learning-township/tree/main/";
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(pause|pause and share|screen share|show slide[^\]]*|on screen[^\]]*)\]/g, '<span class="cue">[$1]</span>');
+const cache = {}; let index = null; let deckPos = 0;
+const FORMATS = [['mindmap','Mind map'],['scripts','Coach scripts'],['slides','Slides (PPT)'],['word','Word doc'],['excel','Excel tracker'],['quiz','Quiz'],['teaser','Social teaser'],['artifacts','Artifacts'],['markdown','Markdown (.md)'],['files','Download files']];
+const CFORMATS = [['overview','Overview'],['mindmap','Mind map'],['trailer','Trailer'],['slides','Slides (PPT)'],['excel','Excel tracker'],['units','Days and bonuses'],['files','Download files']];
+
+async function getJSON(p){ const r = await fetch(p); if(!r.ok) throw new Error(p); return r.json(); }
+async function course(slug){ if(!cache[slug]){ app.innerHTML = '<p id="status">Loading course…</p>'; cache[slug] = await getJSON('data/'+slug+'.json'); } return cache[slug]; }
+function setAcc(c){ document.documentElement.style.setProperty('--acc', '#'+(c?.accent||'0F6E7A')); document.documentElement.style.setProperty('--soft', c ? 'light-dark(#'+c.accent_soft+',#1b2126)' : ''); }
+function fileLink(path){ return FILES + path.split('/').map(encodeURIComponent).join('/'); }
+
+function hub(){
+  setAcc(null);
+  const rows = index.domains.map(d => `<div class="domain"><div class="name">${esc(d.name)}<small>${esc(d.day)}</small></div>` +
+    d.courses.map(c => `<a class="card" style="--c:#${esc(c.accent)}" href="#${esc(c.slug)}"><b>${esc(c.short)}</b><span>${esc(c.tagline)}</span></a>`).join('') + '</div>').join('');
+  app.innerHTML = `<section class="hero"><h1>Fourteen 3-day courses, two ways into every enterprise domain</h1><p>Each domain has a Consulting course (deliver) and an Architect course (design), built on the ILH format: 3 days of 5 videos, then 3 bonuses of 3 videos. Open any course to see every file in the page: mind maps, coach scripts, slides, Word documents, Excel trackers, quizzes, teasers and artifacts.</p></section>${rows}`;
+}
+
+function tabs(list, cur, base){ return '<nav class="tabs" role="tablist">' + list.map(([k,l]) => `<button role="tab" aria-selected="${k===cur}" data-go="${base}-${k}">${esc(l)}</button>`).join('') + '</nav>'; }
+
+function videoHTML(v){
+  let html = '', list = null;
+  for(const p of v.script){
+    const m = p.match(/^(?:- |(\d+)\. )(.*)$/s);
+    if(m){ const t = m[1] ? 'ol' : 'ul'; if(list!==t){ if(list) html += `</${list}>`; html += `<${t}>`; list = t; } html += `<li>${fmt(m[2])}</li>`; continue; }
+    if(list){ html += `</${list}>`; list = null; }
+    html += `<p>${fmt(p)}</p>`;
+  }
+  if(list) html += `</${list}>`;
+  return `<article class="video"><h3>${esc(v.id)} · ${esc(v.title)}</h3><p class="meta">${esc(v.dur)} · ${esc(v.purpose)}</p>
+  <details><summary>Beats from the ILH mind map</summary><ul>${v.beats.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></details>${html}
+  <p class="meta"><b>On-screen cues:</b> ${esc(v.cues.join('; '))}<br><b>Closing CTA:</b> ${esc(v.cta)}</p></article>`;
+}
+function artifactHTML(a){
+  let h = `<h3>${esc(a.title)}</h3><p>${fmt(a.intro)}</p>`;
+  if(a.table) h += `<div class="scroll"><table class="stack"><thead><tr>${a.table[0].map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${a.table.slice(1).map(r=>`<tr>${r.map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  if(a.fields) h += '<ul>' + a.fields.map(f=>`<li>${fmt(f)}: ____________</li>`).join('') + '</ul>';
+  if(a.bullets) h += '<ul>' + a.bullets.map(f=>`<li>${fmt(f)}</li>`).join('') + '</ul>';
+  return h;
+}
+function deckHTML(slides){
+  let prev = '';
+  const items = slides.map((s,i) => {
+    const notes = s.notes && s.notes !== prev ? s.notes : ''; if(s.notes) prev = s.notes;
+    const face = s.kind === 'cover'
+      ? `<div class="face cover"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><h4>${esc(s.title)}</h4>${s.lines.map(l=>`<p>${esc(l)}</p>`).join('')}</div>`
+      : `<div class="face"><img src="assets/sla-logo-160.png" alt=""><h4>${esc(s.title)}</h4><ul>${s.lines.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul></div>`;
+    return `<div class="slide" id="sl${i}">${face}${notes ? `<details class="notes"><summary>Speaker notes (coach's script)</summary>${notes.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</details>` : ''}</div>`;
+  }).join('');
+  return `<div class="deckbar"><button data-deck="-1">Previous</button><button data-deck="1">Next</button><span id="deckn">1 / ${slides.length}</span></div><div class="deck" id="deck" tabindex="0">${items}</div>`;
+}
+function trackerHTML(units, key){
+  const rows = units.flatMap(u => u.videos.map(v => [u.label.split(':')[0], v]));
+  let saved = {}; try{ saved = JSON.parse(localStorage.getItem('trk-'+key) || '{}'); }catch(e){}
+  const st = ['Not started','Scripted','Recorded','Edited','Published'];
+  return `<p class="meta">Same columns as the Excel tracker. Status and notes-shared ticks are kept in this browser only.</p><div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Video</th><th>Title</th><th>Purpose</th><th>Key beats</th><th>CTA</th><th>Resources</th><th>Notes shared?</th><th>Status</th></tr></thead><tbody>` +
+    rows.map(([un,v]) => `<tr><td>${esc(un)}</td><td>${esc(v.id)}</td><td>${esc(v.title)}</td><td>${esc(v.purpose)}</td><td>${esc(v.beats.join('; '))}</td><td>${esc(v.cta)}</td><td>${esc(v.resources||'-')}</td>
+      <td><input type="checkbox" data-trk="${esc(key)}" data-id="${esc(v.id)}n" ${saved[v.id+'n']?'checked':''} aria-label="Notes shared for ${esc(v.id)}"></td>
+      <td><select data-trk="${esc(key)}" data-id="${esc(v.id)}s" aria-label="Status for ${esc(v.id)}">${st.map(o=>`<option ${saved[v.id+'s']===o?'selected':''}>${o}</option>`).join('')}</select></td></tr>`).join('') + '</tbody></table></div>';
+}
+function quizHTML(q, key){
+  return `<ol class="quiz" id="quiz">${q.map((x,i)=>`<li><p><b>${esc(x.q)}</b></p>${x.o.map((o,j)=>`<label><input type="radio" name="${esc(key)}q${i}" value="${j}">${'ABCD'[j]}. ${esc(o)}</label>`).join('')}</li>`).join('')}</ol>
+  <p><button class="btn" data-check="${esc(key)}">Check my answers</button> <span id="score"></span></p>`;
+}
+function teaserHTML(t, tags){
+  return `<div class="video"><p><b>Hook:</b> ${fmt(t.hook)}</p><h3>Caption</h3><p>${fmt(t.caption)}</p><h3>20-second reel</h3><ul><li>0-3s: ${fmt(t.hook)}</li><li>3-12s: ${fmt(t.middle)}</li><li>12-17s: ${fmt(t.turn)}</li><li>17-20s: Link in bio. Join the Inner Circle.</li></ul><p><b>Hashtags:</b> ${esc(tags)}</p><p class="meta">Draft only. Nothing has been posted.</p></div>`;
+}
+function filesHTML(list){
+  return `<p class="meta">${TARGET==='claude' ? 'These open the original files on the SuccessLabs GitHub Pages site.' : 'Download the original files.'}</p><div class="dl">` +
+    list.map(([label, path, kind]) => `<a href="${kind==='folder' ? REPO + path.split('/').map(encodeURIComponent).join('/') : fileLink(path)}"${TARGET==='claude'?' target="_blank" rel="noopener"':''}>${esc(label)}<small>${esc(path.split('/').pop())}</small></a>`).join('') + '</div>';
+}
+function wordHTML(c, u){
+  return `<div class="paper"><div class="cov"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><h1>${esc(u.label)}</h1><p>${esc(c.title)}</p><p><i>${esc(c.tagline)}</i></p></div>
+  <h2>Outline</h2><div class="scroll"><table class="stack"><thead><tr><th>Video</th><th>Title</th><th>Duration</th><th>Purpose</th><th>CTA</th></tr></thead><tbody>${u.videos.map(v=>`<tr><td>${esc(v.id)}</td><td>${esc(v.title)}</td><td>${esc(v.dur)}</td><td>${esc(v.purpose)}</td><td>${esc(v.cta)}</td></tr>`).join('')}</tbody></table></div>
+  <h2>Mind map</h2><div class="mm">${u.mindmap}</div>
+  <h2>Videos and coach's scripts</h2>${u.videos.map(videoHTML).join('')}
+  <h2>Artifacts</h2>${u.artifacts.map(artifactHTML).join('')}
+  <h2>Quiz</h2><ol>${u.quiz.map(x=>`<li>${esc(x.q)}<ul>${x.o.map((o,j)=>`<li>${'ABCD'[j]}. ${esc(o)}${j===x.a?' (answer)':''}</li>`).join('')}</ul></li>`).join('')}</ol>
+  <h2>Social media teaser</h2><p><b>Hook:</b> ${fmt(u.teaser.hook)}</p><p>${fmt(u.teaser.caption)}</p></div>`;
+}
+
+function unitView(c, u, f){
+  const base = `${c.slug}-${u.key.toLowerCase()}`;
+  let body = '';
+  if(f==='mindmap') body = `<div class="mm">${u.mindmap}</div>`;
+  else if(f==='scripts') body = u.videos.map(videoHTML).join('');
+  else if(f==='slides') body = deckHTML(u.slides);
+  else if(f==='word') body = wordHTML(c, u);
+  else if(f==='excel') body = trackerHTML([u], base);
+  else if(f==='quiz') body = quizHTML(u.quiz, base);
+  else if(f==='teaser') body = teaserHTML(u.teaser, c.course.hashtags);
+  else if(f==='artifacts') body = u.artifacts.map(artifactHTML).join('');
+  else if(f==='markdown') body = `<p><button class="btn ghost" data-copy="md">Copy Markdown</button></p><pre class="md" id="md">${esc(u.md)}</pre>`;
+  else body = filesHTML(u.files);
+  const i = c.units.indexOf(u), prev = c.units[i-1], next = c.units[i+1];
+  app.innerHTML = `<section class="hero"><h1>${esc(u.label)}</h1><p>${esc(c.title)}</p></section>
+    <p class="crumb"><a href="#home">All courses</a> › <a href="#${esc(c.slug)}">${esc(c.short)}</a> › ${esc(u.label.split(':')[0])}</p>
+    ${tabs(FORMATS, f, base)}<section>${body}</section>
+    <p class="crumb">${prev?`<a href="#${c.slug}-${prev.key.toLowerCase()}">‹ ${esc(prev.label.split(':')[0])}</a>`:''} ${next?` · <a href="#${c.slug}-${next.key.toLowerCase()}">${esc(next.label.split(':')[0])} ›</a>`:''}</p>`;
+}
+function courseView(c, f){
+  const base = c.slug; let body = '';
+  const C = c.course;
+  if(f==='overview') body = `<p>${fmt(c.summary)}</p><p><b>Who it's for:</b> ${fmt(c.audience)}</p><p><b>${esc(c.flavour)}:</b> ${fmt(c.flavour_line)}</p>
+    <div class="cols"><div><h3>The six concepts</h3><ol>${C.concepts.map(x=>`<li><b>${esc(x.title)}</b>: ${esc(x.dot)}</li>`).join('')}</ol></div>
+    <div><h3>Bonuses</h3><ol>${C.bonuses.map(x=>`<li><b>${esc(x.title)}</b> (tool: ${esc(x.tool)})</li>`).join('')}</ol>
+    <h3>Your journey</h3><ul>${C.stages.map(s=>`<li><b>${esc(s.label)}, ${esc(s.name)}</b> (${esc(s.time)}): ${esc(s.outcome)}</li>`).join('')}</ul></div></div>
+    <h3>ILH format check</h3><p>${C.compliance.map(([n,ok])=>`<span class="pill">${ok?'✓':'✗'} ${esc(n)}</span>`).join('')}</p>`;
+  else if(f==='mindmap') body = `<div class="mm">${C.mindmap}</div>`;
+  else if(f==='trailer') body = `<div class="video"><p class="meta">Length: ${esc(C.trailer.length)}</p>${C.trailer.script.map(p=>`<p>${fmt(p)}</p>`).join('')}<h3>Visuals brief</h3><ul>${C.trailer.visuals.map(v=>`<li>${esc(v)}</li>`).join('')}</ul></div>${teaserHTML(C.teaser, C.hashtags)}`;
+  else if(f==='slides') body = deckHTML(C.slides);
+  else if(f==='excel') body = trackerHTML(c.units, base);
+  else if(f==='units') body = '';
+  else body = filesHTML(c.files);
+  const unitCards = `<h2>Days and bonuses</h2><div class="units">${c.units.map(u=>`<a class="card" href="#${c.slug}-${u.key.toLowerCase()}"><b>${esc(u.label.split(':')[0])}</b><span>${esc(u.label.split(': ').slice(1).join(': '))} · ${u.videos.length} videos</span></a>`).join('')}</div>`;
+  app.innerHTML = `<section class="hero"><h1>${esc(c.title)}</h1><p>${esc(c.tagline)}</p></section>
+    <p class="crumb"><a href="#home">All courses</a> › ${esc(c.short)}</p>${tabs(CFORMATS, f, base)}<section>${body}</section>${unitCards}`;
+}
+
+async function route(){
+  const h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  try{
+    if(!index) index = await getJSON('data/index.json');
+    if(h==='home'){ hub(); return; }
+    const all = index.domains.flatMap(d=>d.courses);
+    const c0 = all.filter(c => h===c.slug || h.startsWith(c.slug+'-')).sort((a,b)=>b.slug.length-a.slug.length)[0];
+    if(!c0){ hub(); return; }
+    const c = await course(c0.slug); setAcc(c);
+    const rest = h.slice(c0.slug.length+1);
+    const u = c.units.find(x => rest===x.key.toLowerCase() || rest.startsWith(x.key.toLowerCase()+'-'));
+    if(u){ const f = rest.slice(u.key.length+1) || 'mindmap'; unitView(c, u, FORMATS.some(x=>x[0]===f) ? f : 'mindmap'); }
+    else courseView(c, CFORMATS.some(x=>x[0]===rest) ? rest : 'overview');
+    deckPos = 0; window.scrollTo(0,0);
+  }catch(e){ app.innerHTML = '<p id="status">This part of the library could not be loaded. Please reload the page.</p>'; }
+}
+function deckGo(d){ const deck = document.getElementById('deck'); if(!deck) return; const n = deck.children.length; deckPos = Math.max(0, Math.min(n-1, deckPos+d)); deck.children[deckPos].scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'}); document.getElementById('deckn').textContent = (deckPos+1)+' / '+n; }
+
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-go]'); if(g){ location.hash = g.dataset.go; return; }
+  const d = e.target.closest('[data-deck]'); if(d){ deckGo(+d.dataset.deck); return; }
+  const k = e.target.closest('[data-check]');
+  if(k){ let s = 0, n = 0; document.querySelectorAll('#quiz > li').forEach((li,i) => { n++; const key = k.dataset.check, c = cache[key.split('-').slice(0,2).join('-')];
+      const u = c.units.find(x => key.endsWith('-'+x.key.toLowerCase())) ; const ans = u.quiz[i].a;
+      li.querySelectorAll('label').forEach((lb,j) => { lb.classList.remove('ok','no'); const inp = lb.querySelector('input'); if(j===ans) lb.classList.add('ok'); else if(inp.checked) lb.classList.add('no'); });
+      if(li.querySelector('input:checked')?.value == ans) s++; });
+    document.getElementById('score').textContent = `You got ${s} of ${n} right. Correct answers are shown in green.`; return; }
+  const cp = e.target.closest('[data-copy]'); if(cp){ navigator.clipboard?.writeText(document.getElementById('md').textContent).then(()=>{cp.textContent='Copied';}, ()=>{cp.textContent='Copy not allowed here';}); }
+});
+document.addEventListener('change', e => { const t = e.target.closest('[data-trk]'); if(!t) return; try{ const key = 'trk-'+t.dataset.trk; const s = JSON.parse(localStorage.getItem(key)||'{}'); s[t.dataset.id] = t.type==='checkbox' ? t.checked : t.value; localStorage.setItem(key, JSON.stringify(s)); }catch(err){} });
+document.addEventListener('keydown', e => { if(!document.getElementById('deck') || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return; if(e.key==='ArrowRight') deckGo(1); if(e.key==='ArrowLeft') deckGo(-1); });
+document.addEventListener('scroll', () => {}, {passive:true});
+addEventListener('hashchange', route);
+route();
+}
+</script>
+<script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
+</body>
+</html>

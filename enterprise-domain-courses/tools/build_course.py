@@ -16,6 +16,9 @@ OUT = sys.argv[2]
 LOGO = os.path.join(HERE, "sla-logo-512.png"); LOGO_S = os.path.join(HERE, "sla-logo-160.png")
 FONT = "Comfortaa"; INK = "1F2A44"; ACC = S['accent']; SOFT = S['accent_soft']
 units = ilh.compose(S)
+JSON_ONLY = os.environ.get("ILH_JSON_ONLY") == "1"
+EXPORT = dict(code=S['code'], title=S['title'], short=S['short'], flavour=S['flavour'], tagline=S['tagline'], summary=S['summary'],
+              audience=S['audience'], flavour_line=S['flavour_line'], accent=S['accent'], accent_soft=S['accent_soft'], units=[], course={})
 COMPLIANCE = ilh.check(S, units)
 TITLE = S['title']
 os.makedirs(OUT, exist_ok=True)
@@ -165,7 +168,7 @@ def mindmap(path_base, title, center, branches):
             svg.append(f'<text x="{bx + 14}" y="{by + hh + 24 + 25 * i}" font-size="14.5" fill="#{INK}">• {html.escape(b)}</text>')
     svg.append(f'<text x="{cx}" y="{H - 22}" text-anchor="middle" font-size="15" fill="#{INK}">SuccessLabs Academy · Architecting Experiences for a Better World</text></svg>')
     open(path_base + ".svg", "w").write("\n".join(svg))
-    subprocess.run(["soffice", "--headless", "--convert-to", "png", "--outdir", os.path.dirname(path_base), path_base + ".svg"],
+    if not JSON_ONLY: subprocess.run(["soffice", "--headless", "--convert-to", "png", "--outdir", os.path.dirname(path_base), path_base + ".svg"],
                    check=False, capture_output=True, timeout=180)
     md = [f"# {title}: mind map", "", f"- **{center[0]}** ({center[1]})"]
     for bt, items in branches: md += [f"  - **{bt}**"] + [f"    - {i}" for i in items]
@@ -254,6 +257,7 @@ from pptx.enum.text import PP_ALIGN
 
 class Deck:
     def __init__(s):
+        s.rec = []
         s.p = Presentation(); s.p.slide_width = PI(13.333); s.p.slide_height = PI(7.5); s.blank = s.p.slide_layouts[6]
 
     def tx(s, sl, x, y, w, h, text, size=20, bold=False, color=INK, align=PP_ALIGN.LEFT):
@@ -270,6 +274,7 @@ class Deck:
         sl.shapes.add_picture(LOGO_S, PI(12.25), PI(0.45), height=PI(0.85))
 
     def cover(s, title, sub, big=True):
+        s.rec.append(dict(kind="cover", title=title, lines=[plain(x) for x in (sub if isinstance(sub, list) else [sub])]))
         sl = s.p.slides.add_slide(s.blank)
         bg = sl.shapes.add_shape(1, 0, 0, s.p.slide_width, s.p.slide_height); bg.fill.solid(); bg.fill.fore_color.rgb = PR.from_string(SOFT); bg.line.fill.background()
         sl.shapes.add_picture(LOGO, PI(5.17), PI(0.5), height=PI(3.0))
@@ -278,6 +283,7 @@ class Deck:
         return sl
 
     def content(s, title, lines, notes=None, size=20):
+        s.rec.append(dict(kind="content", title=title, lines=[plain(x) for x in lines[:9]], notes=notes or ""))
         sl = s.p.slides.add_slide(s.blank); s.frame(sl)
         s.tx(sl, 0.6, 0.55, 11.4, 0.9, title, 28, True, ACC)
         lines = lines[:9]
@@ -285,7 +291,8 @@ class Deck:
         if notes: sl.notes_slide.notes_text_frame.text = notes
         return sl
 
-    def save(s, path): s.p.save(path)
+    def save(s, path):
+        if not JSON_ONLY: s.p.save(path)
 
 
 def short(t, n=110):
@@ -399,7 +406,7 @@ for u in units:
     for a in A: doc_art(doc, a)
     doc.add_heading("Quiz", 1); doc_quiz(doc, Q)
     doc.add_heading("Social media teaser", 1); t = S['teaser'][k]; rich(doc, f"**Hook:** {t['hook']}"); doc.add_paragraph(t['caption'])
-    doc.save(f"{d}/{k}.docx")
+    if not JSON_ONLY: doc.save(f"{d}/{k}.docx")
     # pptx
     D = Deck(); D.cover(u['label'], [TITLE, S['tagline']])
     D.content("Today's videos", [f"{v['id']} · {v['title']} ({v['dur']})" for v in u['videos']])
@@ -408,7 +415,10 @@ for u in units:
     D.content("Knowledge check", [f"Q{i+1}. {short(q, 100)}" for i, (q, o, a) in enumerate(Q)][:8], None, 16)
     D.cover("Share your notes below", ["See you in the next video", "SuccessLabs Academy · Learn · Architect · Transform · Lead"])
     D.save(f"{d}/{k}.pptx")
-    tracker(f"{d}/{k}_Tracker.xlsx", f"{TITLE}: {u['label']}", [u])
+    if not JSON_ONLY: tracker(f"{d}/{k}_Tracker.xlsx", f"{TITLE}: {u['label']}", [u])
+    EXPORT['units'].append(dict(key=k, label=u['label'], videos=u['videos'], artifacts=A,
+        quiz=[dict(q=q, o=o, a=a) for q, o, a in Q], teaser=S['teaser'][k], slides=D.rec,
+        mindmap=open(f"{d}/{k}_MindMap.svg").read()))
     # course roll-ups
     course_md += [f"# {u['label']}", ""] + sum((video_md(v) for v in u['videos']), [])
     course_doc.add_heading(u['label'], 1)
@@ -420,11 +430,11 @@ c = os.path.join(OUT, "Course"); os.makedirs(c, exist_ok=True)
 open(f"{c}/Course_Full.md", "w").write("\n".join(course_md) + "\n")
 course_doc.add_heading("Course trailer", 1)
 for p in S['trailer']['script']: rich(course_doc, p)
-course_doc.save(f"{c}/Course_Full.docx")
+if not JSON_ONLY: course_doc.save(f"{c}/Course_Full.docx")
 course_deck.content("Your journey", [f"{s['label']} ({s['name']}): {s['time']}" for s in S['stages']])
 course_deck.cover("Start Day 1 now", [S['tagline'], "SuccessLabs Academy"])
 course_deck.save(f"{c}/Course_Full.pptx")
-tracker(f"{c}/Course_Tracker.xlsx", f"{TITLE}: all 24 videos", units)
+if not JSON_ONLY: tracker(f"{c}/Course_Tracker.xlsx", f"{TITLE}: all 24 videos", units)
 mindmap(f"{c}/Course_MindMap", f"{S['short']}: the whole course", (S['short'], "24 videos"), [mm_branches[u['key']] for u in units])
 tr = S['trailer']
 open(f"{c}/Course_Trailer.md", "w").write("\n".join(
@@ -449,6 +459,11 @@ R += ["", "## Placeholders still to fill", "", "Survey, GST Form and Telegram li
       + (" The Bonus 3 next-course pointer." if "[" in S['next_course'] else ""), "",
       f"Built with `enterprise-domain-courses/tools/build_course.py` from `specs/{sys.argv[1]}.py`. Edit the spec and rebuild; don't hand-edit the generated files."]
 open(os.path.join(OUT, "README.md"), "w").write("\n".join(R) + "\n")
+EXPORT['course'] = dict(slides=course_deck.rec, mindmap=open(f"{c}/Course_MindMap.svg").read(), trailer=S['trailer'], teaser=S['teaser']['Course'],
+    concepts=[dict(title=x['title'], dot=x['dot']) for x in S['concepts']], bonuses=[dict(title=b['title'], tool=b['tool']) for b in S['bonuses']],
+    stages=S['stages'], compliance=COMPLIANCE, hashtags=S['hashtags'])
+import json
+open(os.path.join(OUT, "course.json"), "w").write(json.dumps(EXPORT, ensure_ascii=False))
 print(OUT, "compliance:", sum(ok for _, ok in COMPLIANCE), "/", len(COMPLIANCE))
 for name, ok in COMPLIANCE:
     if not ok: print("  FAIL", name)
