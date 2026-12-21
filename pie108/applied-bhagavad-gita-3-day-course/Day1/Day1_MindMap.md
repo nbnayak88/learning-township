@@ -1,0 +1,45 @@
+# Applied Bhagavad-gītā: One Gītā, Every Life · Day 1 mind map
+
+![Day 1 mind map](Day1_MindMap.png)
+
+- **Day 1 · Foundation**
+    - **D1 V1 · Orientation**
+        - Warm, happy welcome; thank you; serve
+        - Shock: most people read the Gītā and change nothing
+        - Orientation journey: Day 1, 2, 3 and 3 bonuses
+        - Links below: Inner Circle, survey (persona choice), GST form, Telegram
+        - Arjuna's confession in BG 2.7
+        - Intention: why did you join?
+        - Next video
+    - **D1 V2 · Model: Discover, Understand, Apply**
+        - Intro: earn the right
+        - Take notes; share at the end
+        - Story / mission (Niladri, 60–90 s)
+        - In-depth concept: DUA (Discover, Understand, Apply)
+        - Why this order: BG 4.34, disciplic succession
+        - PIE 108 dashboard
+        - CTA: share your notes below
+    - **D1 V3 · Self Discovery: find your persona**
+        - Welcome; did you share your notes in the previous video?
+        - The 16 personas in 4 bands
+        - Point them to the resource (PIE 108)
+        - Strengths and watch-outs
+        - BG 3.35: your own duty
+        - Parents do this with children
+        - CTA: share your notes below
+        - See you in the next video
+    - **D1 V4 · Intention and goal setting**
+        - Did you share your notes in the previous video?
+        - The Strangest Secret: we become what we think about
+        - BG 8.6: what we remember at the end
+        - Saṅkalpa (goal) card template
+        - Visualisation, 1 minute (optional)
+        - Listen to The Strangest Secret (optional)
+        - CTA: share your notes below
+    - **D1 V5 · Community**
+        - Did you share your notes in the previous video?
+        - BG 3.21: others follow our example
+        - Code of Honour (4 points)
+        - Community do's and don'ts
+        - Accountability: find a Gītā partner
+        - Day 2 teaser (reverse psychology); congratulate
