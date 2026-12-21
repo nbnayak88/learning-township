@@ -10,6 +10,8 @@ A free (optional contribution) 3-day course in the ILH Course Creation Challenge
 | Day 1 pack | Built (Day1/) |
 | Day 2 pack | Built (Day2/) |
 | Day 3 pack | Built (Day3/) |
-| Bonus 1–3 packs | Scripts written; packs to come |
+| Bonus 1 pack | Built (Bonus1/) |
+| Bonus 2 pack | Built (Bonus2/) |
+| Bonus 3 pack | Built (Bonus3/) |
 
 Links in square brackets, such as [Telegram link], are placeholders still to be filled.
