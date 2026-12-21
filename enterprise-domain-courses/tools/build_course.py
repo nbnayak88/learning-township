@@ -253,43 +253,104 @@ def doc_quiz(d, Q):
 from pptx import Presentation
 from pptx.util import Inches as PI, Pt as PP
 from pptx.dml.color import RGBColor as PR
-from pptx.enum.text import PP_ALIGN
+from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+
+
+BG_C = os.path.join(HERE, "bg_content.jpg"); BG_B = os.path.join(HERE, "bg_bright.jpg")
+PFONT = "Calibri"; BLACK = "0B0B0B"; LIME = "A8E05A"; WHITE = "FFFFFF"
+FOOT = f"SuccessLabs Academy | ILH Course | {TITLE}"
+
+
+def tc(t):
+    """Title Case for headings: every word starts with a capital, the rest is kept as written."""
+    return re.sub(r"(^|[\s(/\-:·])([a-z])(?=\S)", lambda m: m.group(1) + m.group(2).upper(), plain(t))
 
 
 class Deck:
-    def __init__(s):
-        s.rec = []
+    """sla-ppt style: green gradient background, black chip with lime text, white title,
+    white rounded card for the body, logo top right, footer and slide number on every slide."""
+    def __init__(s, chip=""):
+        s.rec = []; s.chip = chip; s.n = 0
         s.p = Presentation(); s.p.slide_width = PI(13.333); s.p.slide_height = PI(7.5); s.blank = s.p.slide_layouts[6]
 
-    def tx(s, sl, x, y, w, h, text, size=20, bold=False, color=INK, align=PP_ALIGN.LEFT):
+    def tx(s, sl, x, y, w, h, text, size=20, bold=False, color=BLACK, align=PP_ALIGN.LEFT, anchor=None):
         tb = sl.shapes.add_textbox(PI(x), PI(y), PI(w), PI(h)); tf = tb.text_frame; tf.word_wrap = True
+        if anchor is not None: tf.vertical_anchor = anchor
         lines = text if isinstance(text, list) else [text]
         for i, line in enumerate(lines):
             para = tf.paragraphs[0] if i == 0 else tf.add_paragraph(); para.alignment = align
-            r = para.add_run(); r.text = plain(line); r.font.size = PP(size); r.font.bold = bold; r.font.name = FONT
+            r = para.add_run(); r.text = plain(line); r.font.size = PP(size); r.font.bold = bold; r.font.name = PFONT
             r.font.color.rgb = PR.from_string(color); para.space_after = PP(6)
         return tb
 
-    def frame(s, sl):
-        band = sl.shapes.add_shape(1, 0, 0, s.p.slide_width, PI(0.35)); band.fill.solid(); band.fill.fore_color.rgb = PR.from_string(ACC); band.line.fill.background()
-        sl.shapes.add_picture(LOGO_S, PI(12.25), PI(0.45), height=PI(0.85))
+    def pill(s, sl, x, y, w, h, text, size=13, fill=BLACK, color=LIME, bold=True):
+        sh = sl.shapes.add_shape(5, PI(x), PI(y), PI(w), PI(h)); sh.adjustments[0] = 0.5
+        sh.fill.solid(); sh.fill.fore_color.rgb = PR.from_string(fill); sh.line.fill.background(); sh.shadow.inherit = False
+        tf = sh.text_frame; tf.word_wrap = True; tf.margin_left = tf.margin_right = PI(0.15); tf.margin_top = tf.margin_bottom = 0
+        tf.vertical_anchor = MSO_ANCHOR.MIDDLE; para = tf.paragraphs[0]; para.alignment = PP_ALIGN.CENTER
+        r = para.add_run(); r.text = plain(text); r.font.size = PP(size); r.font.bold = bold; r.font.name = PFONT; r.font.color.rgb = PR.from_string(color)
+        return sh
 
-    def cover(s, title, sub, big=True):
-        s.rec.append(dict(kind="cover", title=title, lines=[plain(x) for x in (sub if isinstance(sub, list) else [sub])]))
-        sl = s.p.slides.add_slide(s.blank)
-        bg = sl.shapes.add_shape(1, 0, 0, s.p.slide_width, s.p.slide_height); bg.fill.solid(); bg.fill.fore_color.rgb = PR.from_string(SOFT); bg.line.fill.background()
-        sl.shapes.add_picture(LOGO, PI(5.17), PI(0.5), height=PI(3.0))
-        s.tx(sl, 0.8, 3.75, 11.7, 1.2, title, 34, True, ACC, PP_ALIGN.CENTER)
-        s.tx(sl, 0.8, 5.0, 11.7, 1.6, sub if isinstance(sub, list) else [sub], 18, False, INK, PP_ALIGN.CENTER)
+    def base(s, bright=False, logo=True):
+        sl = s.p.slides.add_slide(s.blank); s.n += 1
+        sl.shapes.add_picture(BG_B if bright else BG_C, 0, 0, s.p.slide_width, s.p.slide_height)
+        if logo: sl.shapes.add_picture(LOGO_S, PI(12.0), PI(0.3), height=PI(1.0))
+        s.tx(sl, 0.67, 6.98, 10.4, 0.4, FOOT, 11, True, WHITE)
+        s.pill(sl, 12.2, 6.98, 0.75, 0.34, str(s.n), 11)
         return sl
 
-    def content(s, title, lines, notes=None, size=20):
-        s.rec.append(dict(kind="content", title=title, lines=[plain(x) for x in lines[:9]], notes=notes or ""))
-        sl = s.p.slides.add_slide(s.blank); s.frame(sl)
-        s.tx(sl, 0.6, 0.55, 11.4, 0.9, title, 28, True, ACC)
-        lines = lines[:9]
-        s.tx(sl, 0.7, 1.6, 11.9, 5.6, [("• " + l) if not l.startswith(("•", "1", "2", "3", "4", "5", "6", "7", "8", "9")) else l for l in lines], size)
+    def card(s, sl, lines, x=0.67, y=1.95, w=12.0, h=4.85, size=None):
+        c = sl.shapes.add_shape(5, PI(x), PI(y), PI(w), PI(h)); c.adjustments[0] = 0.06
+        c.fill.solid(); c.fill.fore_color.rgb = PR.from_string(WHITE); c.line.fill.background(); c.shadow.inherit = False
+        n = sum(len(l) for l in lines) + 40 * len(lines)
+        size = size or (22 if n < 380 else 20 if n < 520 else 18 if n < 680 else 16 if n < 860 else 14)
+        body = [(plain(l) if re.match(r"^(\d+\.|Q\d+\.|•)", plain(l)) else "• " + plain(l)) for l in lines]
+        s.tx(sl, x + 0.3, y + 0.25, w - 0.6, h - 0.45, body, size, False, BLACK)
+
+    def cover(s, title, sub, big=True):
+        subs = [plain(x) for x in (sub if isinstance(sub, list) else [sub])]
+        s.rec.append(dict(kind="cover", title=tc(title), lines=subs, foot=FOOT))
+        sl = s.base(bright=True, logo=False)
+        sl.shapes.add_picture(LOGO, PI(5.42), PI(0.45), height=PI(2.5))
+        s.tx(sl, 0.8, 3.1, 11.7, 1.3, tc(title), 38, True, WHITE, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+        y = 4.5
+        for line in subs[:3]:
+            w = min(11.5, 0.6 + 0.115 * len(line)); s.pill(sl, (13.333 - w) / 2, y, w, 0.5, line, 16, BLACK, WHITE, False); y += 0.65
+        return sl
+
+    def content(s, title, lines, notes=None, size=None, chip=None):
+        lines = [plain(x) for x in lines[:9]]
+        s.rec.append(dict(kind="content", chip=chip or s.chip, title=tc(title), lines=lines, notes=notes or "", foot=FOOT))
+        sl = s.base()
+        s.pill(sl, 0.67, 0.42, min(6.0, 0.5 + 0.1 * len(chip or s.chip)), 0.38, chip or s.chip)
+        s.tx(sl, 0.67, 0.88, 11.0, 1.0, tc(title), 30, True, WHITE)
+        s.card(sl, lines)
         if notes: sl.notes_slide.notes_text_frame.text = notes
+        return sl
+
+    def segment(s, stamp, video, title, lines, notes=None):
+        lines = [plain(x) for x in lines]
+        s.rec.append(dict(kind="segment", stamp=stamp, video=video, title=tc(title), lines=lines, foot=FOOT))
+        sl = s.base()
+        s.pill(sl, 0.67, 0.42, 2.3, 0.42, stamp, 16)
+        s.tx(sl, 3.1, 0.43, 8.5, 0.42, video, 15, True, WHITE)
+        s.tx(sl, 0.67, 0.95, 11.0, 1.0, tc(title), 30, True, WHITE)
+        s.card(sl, lines)
+        if notes: sl.notes_slide.notes_text_frame.text = notes
+        return sl
+
+    def divider(s, top, title, sub, lines):
+        s.rec.append(dict(kind="divider", chip=top, title=tc(title), sub=sub, lines=[plain(x) for x in lines], foot=FOOT))
+        sl = s.base(bright=True)
+        s.pill(sl, 0.67, 0.5, min(6.0, 0.5 + 0.11 * len(top)), 0.42, top, 15)
+        s.tx(sl, 0.67, 1.05, 11.0, 1.0, tc(title), 38, True, WHITE)
+        s.pill(sl, 0.67, 2.0, 3.2, 0.42, sub, 15, BLACK, WHITE, False)
+        half = (len(lines) + 1) // 2 if len(lines) > 6 else len(lines)
+        c = sl.shapes.add_shape(5, PI(0.67), PI(2.65), PI(12.0), PI(4.15)); c.adjustments[0] = 0.06
+        c.fill.solid(); c.fill.fore_color.rgb = PR.from_string(WHITE); c.line.fill.background(); c.shadow.inherit = False
+        fs = 18 if len(lines) <= 6 else 15
+        s.tx(sl, 0.95, 2.85, 5.8 if half < len(lines) else 11.4, 3.8, lines[:half], fs, False, BLACK)
+        if half < len(lines): s.tx(sl, 6.85, 2.85, 5.6, 3.8, lines[half:], fs, False, BLACK)
         return sl
 
     def save(s, path):
@@ -380,30 +441,17 @@ def tracker(path, title, rows_units):
 def student_deck(u, path):
     """Learner-facing deck: a divider per video, then one slide per segment stamped mm:ss-mm:ss."""
     plan, total = student.unit_plan(S, u)
-    D = Deck(); rec = []
+    D = Deck(f"{S['short']} · {u['label'].split(':')[0]} · Student"); rec = []
     D.cover(u['label'], [TITLE, f"Student slides · total running time about {total}"])
     D.content("What's in this " + ("day" if u['key'].startswith("Day") else "bonus"),
               [f"Video {p['n']} · {p['title']} · starts at {p['unit_start']} · {p['length']}" for p in plan], None, 18)
     for p in plan:
-        sl = D.p.slides.add_slide(D.blank)
-        bg = sl.shapes.add_shape(1, 0, 0, D.p.slide_width, D.p.slide_height); bg.fill.solid(); bg.fill.fore_color.rgb = PR.from_string(ACC); bg.line.fill.background()
-        sl.shapes.add_picture(LOGO_S, PI(12.0), PI(0.4), height=PI(1.0))
-        D.tx(sl, 0.8, 1.2, 11, 0.6, f"Video {p['n']} of {len(plan)} · {p['id']}", 20, False, "FFFFFF")
-        D.tx(sl, 0.8, 1.9, 11.5, 1.4, p['title'], 36, True, "FFFFFF")
-        D.tx(sl, 0.8, 3.3, 11.5, 0.6, f"Running time {p['length']}", 22, False, "FFFFFF")
-        D.tx(sl, 0.8, 4.1, 11.8, 3.2, [f"{x['stamp']}  {x['title']}" for x in p['segments']][:12], 14, False, "FFFFFF")
-        D.rec.append(dict(kind="divider", title=p['title'], lines=[f"Video {p['n']} of {len(plan)} · {p['id']}", f"Running time {p['length']}"] + [f"{x['stamp']}  {x['title']}" for x in p['segments']]))
+        D.divider(f"Video {p['n']} of {len(plan)} · {p['id']}", p['title'], f"Running time {p['length']}",
+                  [f"{x['stamp']}  {x['title']}" for x in p['segments']][:12])
         for x in p['segments']:
             chunks = [x['lines'][i:i + 6] for i in range(0, len(x['lines']), 6)] or [[]]
             for ci, ch in enumerate(chunks):
-                sl = D.p.slides.add_slide(D.blank); D.frame(sl)
-                pill = sl.shapes.add_shape(5, PI(0.6), PI(0.55), PI(2.4), PI(0.5)); pill.fill.solid(); pill.fill.fore_color.rgb = PR.from_string(ACC); pill.line.fill.background()
-                tf = pill.text_frame; tf.text = x['stamp']; r = tf.paragraphs[0].runs[0]; r.font.size = PP(16); r.font.bold = True; r.font.name = FONT; r.font.color.rgb = PR.from_string("FFFFFF")
-                tf.paragraphs[0].alignment = PP_ALIGN.CENTER
-                D.tx(sl, 3.2, 0.58, 8.6, 0.5, f"Video {p['n']} · {p['title']}", 14, False, "5B6478")
-                D.tx(sl, 0.6, 1.25, 11.4, 1.0, x['title'] + (" (cont.)" if ci else ""), 30, True, ACC)
-                D.tx(sl, 0.7, 2.35, 11.9, 4.9, [(plain(l) if re.match(r"^\d+\. ", l) else "• " + plain(l)) for l in ch], 22 if sum(len(l) for l in ch) < 420 else 18)
-                D.rec.append(dict(kind="segment", title=x['title'] + (" (cont.)" if ci else ""), stamp=x['stamp'], video=f"Video {p['n']} · {p['title']}", lines=[plain(l) for l in ch]))
+                D.segment(x['stamp'], f"Video {p['n']} · {p['title']}", x['title'] + (" (cont.)" if ci else ""), ch)
     D.cover("Share your notes below", ["See you in the next video", "SuccessLabs Academy · Learn · Architect · Transform · Lead"])
     D.save(path)
     md = [f"# {u['label']}: student slides and timings", "", f"*{TITLE}*", "", f"Total running time: about {total}. Times are suggested, from each video's planned length.", ""]
@@ -418,7 +466,7 @@ def student_deck(u, path):
 # ---------------------------------------------------------------- build units
 course_md = [f"# {TITLE}: full course", f"*{S['tagline']}*", "", S['summary'], ""]
 course_doc = new_doc(TITLE, "Full course: 3 days + 3 bonuses, 24 videos")
-course_deck = Deck(); course_deck.cover(TITLE, [S['tagline'], "Full course · 24 videos"])
+course_deck = Deck(f"{S['short']} · Full Course"); course_deck.cover(TITLE, [S['tagline'], "Full course · 24 videos"])
 course_deck.content("Who this is for", [S['audience'], S['promise_line']])
 course_deck.content(S['model']['name'], [plain(p) for p in S['model']['paras']][:6], None, 17)
 mm_branches = {}
@@ -448,7 +496,7 @@ for u in units:
     doc.add_heading("Social media teaser", 1); t = S['teaser'][k]; rich(doc, f"**Hook:** {t['hook']}"); doc.add_paragraph(t['caption'])
     if not JSON_ONLY: doc.save(f"{d}/{k}.docx")
     # pptx
-    D = Deck(); D.cover(u['label'], [TITLE, S['tagline']])
+    D = Deck(f"{S['short']} · {u['label'].split(':')[0]} · Coach"); D.cover(u['label'], [TITLE, S['tagline']])
     D.content("Today's videos", [f"{v['id']} · {v['title']} ({v['dur']})" for v in u['videos']])
     for v in u['videos']: video_slides(D, v, u)
     D.content("Artifacts for this " + ("day" if k.startswith("Day") else "bonus"), [a['title'] for a in A])

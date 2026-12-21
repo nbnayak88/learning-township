@@ -49,20 +49,24 @@ th{background:var(--acc);color:#fff}
 .deck,.deckbar{max-width:980px;margin-inline:auto}
 .deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px}
 .slide{flex:0 0 100%;scroll-snap-align:start}
-.face{aspect-ratio:16/9;background:#fff;color:#1f2a44;border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden;padding:5.5% 6% 4%;container-type:inline-size}
-.face:before{content:"";position:absolute;left:0;right:0;top:0;height:4.5%;background:var(--acc)}
-.face img{position:absolute;right:2.5%;top:7%;width:7%}
-.face h4{margin:2% 9% 2% 0;font-size:clamp(14px,3.6cqi,30px);color:var(--acc);line-height:1.15}
-.face ul{margin:0;padding-left:1.2em;font-size:clamp(11px,2cqi,19px);line-height:1.45}
-.stamp{position:absolute;left:5%;top:7%;background:var(--acc);color:#fff;border-radius:999px;padding:.2em .9em;font-weight:700;font-size:clamp(10px,1.8cqi,16px)}
-.vid{position:absolute;left:24%;top:8%;color:#5b6478;font-size:clamp(9px,1.4cqi,13px)}
-.face.seg h4{margin-top:7%}
-.face.div{background:var(--acc);color:#fff}.face.div:before{display:none}.face.div h4{color:#fff}.face.div ul{list-style:none;padding:0;font-size:clamp(9px,1.5cqi,14px)}
-.face.cover{background:var(--soft);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.face.cover:before{display:none}
-.face.cover img{position:static;width:22%;margin-bottom:2%}
-.face.cover h4{margin:0 0 1%;font-size:clamp(16px,4.2cqi,36px)}
-.face.cover p{margin:.3em 0;font-size:clamp(11px,2.1cqi,18px)}
+.face{aspect-ratio:16/9;background:linear-gradient(121deg,#12260e 0%,#2b5a14 50%,#4f9a1e 100%);color:#fff;border-radius:10px;position:relative;overflow:hidden;padding:4.2% 5% 7%;container-type:inline-size;font-family:Calibri,Carlito,Comfortaa,Arial,sans-serif;display:flex;flex-direction:column}
+.face img{position:absolute;right:2.2%;top:4%;width:7.5%}
+.face .chip{align-self:flex-start;background:#0b0b0b;color:#a8e05a;border-radius:999px;padding:.25em 1em;font-weight:700;font-size:clamp(9px,1.5cqi,14px);margin-right:12%}
+.face h4{margin:1.2% 11% 1.6% 0;font-size:clamp(14px,3.4cqi,30px);color:#fff;line-height:1.15;font-weight:700}
+.face .body{background:#fff;color:#0b0b0b;border-radius:14px;padding:2.4% 3%;flex:1;overflow:hidden}
+.face ul{margin:0;padding-left:1.1em;font-size:clamp(11px,2cqi,19px);line-height:1.4}
+.face .foot{position:absolute;left:5%;bottom:2.6%;font-size:clamp(7px,1.05cqi,11px);font-weight:700;color:#fff;right:12%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.face .num{position:absolute;right:2.5%;bottom:2.2%;background:#0b0b0b;color:#a8e05a;border-radius:999px;padding:.1em .9em;font-size:clamp(7px,1.05cqi,11px);font-weight:700}
+.face .toprow{display:flex;align-items:center;gap:2%}
+.face .vid{color:#fff;font-weight:700;font-size:clamp(9px,1.5cqi,14px)}
+.face.div,.face.cover{background:linear-gradient(121deg,#12260e 0%,#2b5a14 45%,#8fd13a 100%)}
+.face.div h4{font-size:clamp(16px,4cqi,38px)}
+.face .sub{align-self:flex-start;background:#0b0b0b;color:#fff;border-radius:999px;padding:.25em 1em;font-size:clamp(9px,1.5cqi,14px);margin-bottom:2%}
+.face.div ul{list-style:none;padding:0;columns:2;column-gap:4%;font-size:clamp(9px,1.6cqi,15px)}
+.face.cover{text-align:center;align-items:center;justify-content:center;padding-bottom:8%}
+.face.cover img{position:static;width:20%;margin-bottom:1.5%}
+.face.cover h4{margin:0 0 2%;font-size:clamp(16px,4cqi,38px);text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.face.cover p{margin:.35em 0;background:#0b0b0b;color:#fff;border-radius:999px;padding:.3em 1.2em;font-size:clamp(10px,1.7cqi,16px)}
 .deckbar{display:flex;gap:10px;align-items:center;margin:8px 0 18px}
 .deckbar button,.btn{font:inherit;font-size:14px;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--acc)}
@@ -144,13 +148,15 @@ function deckHTML(slides){
   let prev = '';
   const items = slides.map((s,i) => {
     const notes = s.notes && s.notes !== prev ? s.notes : ''; if(s.notes) prev = s.notes;
+    const L = `<img src="assets/sla-logo-160.png" alt="">`, F = `<span class="foot">${esc(s.foot||'')}</span><span class="num">${i+1}</span>`;
+    const ul = ls => `<ul>${ls.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul>`;
     const face = s.kind === 'segment'
-      ? `<div class="face seg"><span class="stamp">${esc(s.stamp)}</span><span class="vid">${esc(s.video)}</span><img src="assets/sla-logo-160.png" alt=""><h4>${esc(s.title)}</h4><ul>${s.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`
+      ? `<div class="face seg">${L}<div class="toprow"><span class="chip">${esc(s.stamp)}</span><span class="vid">${esc(s.video)}</span></div><h4>${esc(s.title)}</h4><div class="body">${ul(s.lines)}</div>${F}</div>`
       : s.kind === 'divider'
-      ? `<div class="face div"><img src="assets/sla-logo-160.png" alt=""><p>${esc(s.lines[0])}</p><h4>${esc(s.title)}</h4><ul>${s.lines.slice(1).map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`
+      ? `<div class="face div">${L}<span class="chip">${esc(s.chip||s.lines[0])}</span><h4>${esc(s.title)}</h4><span class="sub">${esc(s.sub||'')}</span><div class="body">${ul(s.sub ? s.lines : s.lines.slice(2))}</div>${F}</div>`
       : s.kind === 'cover'
-      ? `<div class="face cover"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><h4>${esc(s.title)}</h4>${s.lines.map(l=>`<p>${esc(l)}</p>`).join('')}</div>`
-      : `<div class="face"><img src="assets/sla-logo-160.png" alt=""><h4>${esc(s.title)}</h4><ul>${s.lines.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul></div>`;
+      ? `<div class="face cover"><img src="assets/sla-logo-160.png" alt="SuccessLabs Academy"><h4>${esc(s.title)}</h4>${s.lines.map(l=>`<p>${esc(l)}</p>`).join('')}${F}</div>`
+      : `<div class="face">${L}${s.chip ? `<span class="chip">${esc(s.chip)}</span>` : ''}<h4>${esc(s.title)}</h4><div class="body">${ul(s.lines)}</div>${F}</div>`;
     return `<div class="slide" id="sl${i}">${face}${notes ? `<details class="notes"><summary>Speaker notes (coach's script)</summary>${notes.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</details>` : ''}</div>`;
   }).join('');
   return `<div class="deckbar"><button data-deck="-1">Previous</button><button data-deck="1">Next</button><span id="deckn">1 / ${slides.length}</span></div><div class="deck" id="deck" tabindex="0">${items}</div>`;
