@@ -42,6 +42,7 @@ tpl = open(os.path.join(HERE, "site_template.html")).read()
 for target, out, files, extra in [("pages", "site", "../../", SUCCESS_AI), ("claude", "claude", PAGES, "")]:
     o = os.path.join(HERE, "..", out); shutil.rmtree(o, ignore_errors=True); os.makedirs(o + "/data"); os.makedirs(o + "/assets")
     shutil.copy(os.path.join(HERE, "sla-logo-160.png"), o + "/assets/sla-logo-160.png")
+    shutil.copytree(os.path.join(HERE, "icons"), o + "/assets/icons", ignore=shutil.ignore_patterns("LICENSE*"))
     json.dump(idx, open(o + "/data/index.json", "w"), ensure_ascii=False)
     for slug, c in found.items(): json.dump(c, open(f"{o}/data/{slug}.json", "w"), ensure_ascii=False)
     open(o + "/index.html", "w").write(tpl.replace("%%TARGET%%", target).replace("%%FILES%%", files).replace("%%SUCCESSAI%%", extra))

@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, "..", "specs"))
 import ilh
 import student
+import visual
 
 S = importlib.import_module(sys.argv[1]).SPEC
 OUT = sys.argv[2]
@@ -257,7 +258,7 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 
 
 BG_C = os.path.join(HERE, "bg_content.jpg"); BG_B = os.path.join(HERE, "bg_bright.jpg")
-PFONT = "Calibri"; BLACK = "0B0B0B"; LIME = "A8E05A"; WHITE = "FFFFFF"
+PFONT = "Comfortaa"; BLACK = "0B0B0B"; LIME = "A8E05A"; WHITE = "FFFFFF"
 FOOT = f"SuccessLabs Academy | ILH Course | {TITLE}"
 
 
@@ -318,39 +319,44 @@ class Deck:
             w = min(11.5, 0.6 + 0.115 * len(line)); s.pill(sl, (13.333 - w) / 2, y, w, 0.5, line, 16, BLACK, WHITE, False); y += 0.65
         return sl
 
+    def header(s, sl, chip, title, size=28):
+        s.pill(sl, 0.67, 0.42, min(6.5, 0.6 + 0.12 * len(chip)), 0.4, chip, 12)
+        s.tx(sl, 0.67, 0.9, 11.0, 1.0, tc(title), size if len(title) < 60 else size - 4, True, WHITE)
+
     def content(s, title, lines, notes=None, size=None, chip=None):
-        lines = [plain(x) for x in lines[:9]]
-        s.rec.append(dict(kind="content", chip=chip or s.chip, title=tc(title), lines=lines, notes=notes or "", foot=FOOT))
-        sl = s.base()
-        s.pill(sl, 0.67, 0.42, min(6.0, 0.5 + 0.1 * len(chip or s.chip)), 0.38, chip or s.chip)
-        s.tx(sl, 0.67, 0.88, 11.0, 1.0, tc(title), 30, True, WHITE)
-        s.card(sl, lines)
+        lines = [plain(x) for x in lines[:10]]
+        kind, items = visual.plan(lines)
+        s.rec.append(dict(kind="content", chip=chip or s.chip, title=tc(title), lines=lines, layout=kind, items=items, notes=notes or "", foot=FOOT))
+        sl = s.base(); s.header(sl, chip or s.chip, title)
+        visual.draw(sl, kind, items)
         if notes: sl.notes_slide.notes_text_frame.text = notes
+        return sl
+
+    def timeline(s, title, segs, chip=None, notes=None):
+        s.rec.append(dict(kind="content", chip=chip or s.chip, title=tc(title), lines=[f"{x['label']} {x['title']}" for x in segs], layout="timeline", items=segs, notes=notes or "", foot=FOOT))
+        sl = s.base(); s.header(sl, chip or s.chip, title)
+        visual.draw_timeline(sl, segs)
         return sl
 
     def segment(s, stamp, video, title, lines, notes=None):
         lines = [plain(x) for x in lines]
-        s.rec.append(dict(kind="segment", stamp=stamp, video=video, title=tc(title), lines=lines, foot=FOOT))
+        kind, items = visual.plan(lines)
+        s.rec.append(dict(kind="segment", stamp=stamp, video=video, title=tc(title), lines=lines, layout=kind, items=items, foot=FOOT))
         sl = s.base()
-        s.pill(sl, 0.67, 0.42, 2.3, 0.42, stamp, 16)
-        s.tx(sl, 3.1, 0.43, 8.5, 0.42, video, 15, True, WHITE)
-        s.tx(sl, 0.67, 0.95, 11.0, 1.0, tc(title), 30, True, WHITE)
-        s.card(sl, lines)
+        s.pill(sl, 0.67, 0.42, 2.4, 0.44, stamp, 15)
+        s.tx(sl, 3.25, 0.45, 8.4, 0.42, video, 14, True, WHITE)
+        s.tx(sl, 0.67, 0.95, 11.0, 1.0, tc(title), 28 if len(title) < 60 else 24, True, WHITE)
+        visual.draw(sl, kind, items)
         if notes: sl.notes_slide.notes_text_frame.text = notes
         return sl
 
-    def divider(s, top, title, sub, lines):
-        s.rec.append(dict(kind="divider", chip=top, title=tc(title), sub=sub, lines=[plain(x) for x in lines], foot=FOOT))
+    def divider(s, top, title, sub, segs):
+        s.rec.append(dict(kind="divider", chip=top, title=tc(title), sub=sub, lines=[f"{x['label']}  {x['title']}" for x in segs], layout="timeline", items=segs, foot=FOOT))
         sl = s.base(bright=True)
-        s.pill(sl, 0.67, 0.5, min(6.0, 0.5 + 0.11 * len(top)), 0.42, top, 15)
-        s.tx(sl, 0.67, 1.05, 11.0, 1.0, tc(title), 38, True, WHITE)
-        s.pill(sl, 0.67, 2.0, 3.2, 0.42, sub, 15, BLACK, WHITE, False)
-        half = (len(lines) + 1) // 2 if len(lines) > 6 else len(lines)
-        c = sl.shapes.add_shape(5, PI(0.67), PI(2.65), PI(12.0), PI(4.15)); c.adjustments[0] = 0.06
-        c.fill.solid(); c.fill.fore_color.rgb = PR.from_string(WHITE); c.line.fill.background(); c.shadow.inherit = False
-        fs = 18 if len(lines) <= 6 else 15
-        s.tx(sl, 0.95, 2.85, 5.8 if half < len(lines) else 11.4, 3.8, lines[:half], fs, False, BLACK)
-        if half < len(lines): s.tx(sl, 6.85, 2.85, 5.6, 3.8, lines[half:], fs, False, BLACK)
+        s.pill(sl, 0.67, 0.42, min(6.5, 0.6 + 0.13 * len(top)), 0.44, top, 14)
+        s.tx(sl, 0.67, 0.95, 8.2, 1.0, tc(title), 32 if len(title) <= 26 else 26 if len(title) <= 38 else 20 if len(title) <= 58 else 17, True, WHITE)
+        s.pill(sl, 9.0, 1.08, 2.85, 0.5, sub, 14, BLACK, WHITE, False)
+        visual.draw_timeline(sl, segs, (0.67, 2.0, 12.0, 4.8))
         return sl
 
     def save(s, path):
@@ -381,8 +387,8 @@ def video_slides(D, v, u):
         D.content("Benefits of doing it right", c['benefits'], sc, 22)
         D.content(f"Your template: {c['artifact']['title']}", [c['artifact']['use']] + (["Columns: " + ", ".join(c['artifact']['table'][0])] if c['artifact'].get('table') else []) + sents(c['lens']), sc, 17)
     elif vid == "D2V1":
-        D.content("Top 10 skills", [f"{i+1}. {a}" for i, (a, b) in enumerate(S['skills'])][:9] + [], sc, 18)
-        D.content("Top 10 skills (cont.) and your scorecard", [f"10. {S['skills'][9][0]}", "Rate yourself 1-5 on each skill", "Circle your lowest two"], sc, 20)
+        D.content("Top 10 skills", [f"{i+1}. {a}" for i, (a, b) in enumerate(S['skills'])][:10], sc, 18)
+        D.content("Your skills scorecard", ["Rate yourself 1-5 on each of the ten skills", "Circle your lowest two: those are your focus for the next 90 days"], sc, 20)
     elif vid == "D2V5":
         D.content("Six acceleration principles", [f"{i+1}. {p}: {d}" for i, (p, d) in enumerate(S['acceleration']['principles'])], sc, 18)
         D.content("Before Day 3", ["Leave a 5.0-star review on Trustpilot"] + sents(S['teasers']['into_day3']), sc, 19)
@@ -443,11 +449,11 @@ def student_deck(u, path):
     plan, total = student.unit_plan(S, u)
     D = Deck(f"{S['short']} · {u['label'].split(':')[0]} · Student"); rec = []
     D.cover(u['label'], [TITLE, f"Student slides · total running time about {total}"])
-    D.content("What's in this " + ("day" if u['key'].startswith("Day") else "bonus"),
-              [f"Video {p['n']} · {p['title']} · starts at {p['unit_start']} · {p['length']}" for p in plan], None, 18)
+    D.timeline("What's in this " + ("day" if u['key'].startswith("Day") else "bonus"),
+               [dict(label=p['unit_start'], title=f"Video {p['n']} · {p['title']} ({p['length']})", secs=visual.mmss_to_secs(p['length'])) for p in plan])
     for p in plan:
         D.divider(f"Video {p['n']} of {len(plan)} · {p['id']}", p['title'], f"Running time {p['length']}",
-                  [f"{x['stamp']}  {x['title']}" for x in p['segments']][:12])
+                  [dict(label=x['stamp'], title=x['title'], secs=visual.secs_of(x['stamp'])) for x in p['segments']][:12])
         for x in p['segments']:
             chunks = [x['lines'][i:i + 6] for i in range(0, len(x['lines']), 6)] or [[]]
             for ci, ch in enumerate(chunks):
