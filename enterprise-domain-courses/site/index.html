@@ -149,7 +149,7 @@ function deckHTML(slides){
   const items = slides.map((s,i) => {
     const notes = s.notes && s.notes !== prev ? s.notes : ''; if(s.notes) prev = s.notes;
     const L = `<img src="assets/sla-logo-160.png" alt="">`, F = `<span class="foot">${esc(s.foot||'')}</span><span class="num">${i+1}</span>`;
-    const ul = ls => `<ul>${ls.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul>`;
+    const ul = ls => { const n = ls.join('').length + 40*ls.length; const fs = n > 900 ? 'font-size:clamp(9px,1.45cqi,14px)' : n > 680 ? 'font-size:clamp(9px,1.65cqi,16px)' : n > 480 ? 'font-size:clamp(10px,1.82cqi,17px)' : ''; return `<ul style="${fs}">${ls.map(l=>`<li>${esc(l.replace(/^•\s*/,''))}</li>`).join('')}</ul>`; };
     const face = s.kind === 'segment'
       ? `<div class="face seg">${L}<div class="toprow"><span class="chip">${esc(s.stamp)}</span><span class="vid">${esc(s.video)}</span></div><h4>${esc(s.title)}</h4><div class="body">${ul(s.lines)}</div>${F}</div>`
       : s.kind === 'divider'
