@@ -1,0 +1,45 @@
+# Applied Bhagavad-gītā: One Gītā, Every Life · Day 3 · Concepts 4–6, Journey, Connect the Dots mind map
+
+![Mind map](Day3_MindMap.png)
+
+- **Day 3 · Concepts 4–6, Journey, Connect the Dots**
+    - **D3 V1 · Concept 4: The three modes of nature**
+        - Welcome to Day 3; did you share your notes?
+        - What: goodness, passion, ignorance bind the soul (BG 14.5)
+        - Food in the three modes (BG 17.8–10)
+        - Why: know the influence, stop blaming, change it
+        - Benefits: better choices; wrong way: labelling others
+        - Apply it as your persona in PIE 108
+        - CTA: share your notes below; next video
+    - **D3 V2 · Concept 5: Time and the Supreme controller**
+        - Did you share your notes in the previous video?
+        - Five truths: īśvara, jīva, prakṛti, kāla, karma
+        - What: pearls on a thread (BG 7.7); the source (BG 10.8); time (BG 11.32)
+        - Why: we act as if we were the controller
+        - Benefits: less anxiety, more urgency; wrong way: fatalism
+        - Apply it as your persona in PIE 108
+        - CTA: share your notes below; next video
+    - **D3 V3 · Concept 6: Bhakti, the heart of the Gītā**
+        - Did you share your notes in the previous video?
+        - What: a leaf, flower, fruit or water with love (BG 9.26)
+        - Think of Me, be My devotee (BG 9.34, 18.65); surrender (18.66)
+        - Why: without bhakti, the rest is self-improvement
+        - Benefits: an offered life, fearlessness; wrong way: giving up duty
+        - Apply it as your persona in PIE 108
+        - CTA: share your notes below; next video
+    - **D3 V4 · Journey**
+        - Did you share your notes in the previous video?
+        - BG 12.8–11: a ladder with a next step for everyone
+        - Starter (Śraddhā): first 30 days
+        - Pro (Sādhana): 3 to 6 months
+        - Star (Sharing): helping others apply
+        - Demand commitment: focus, effort, dedication, surrender
+        - Share your commitment; next video
+    - **D3 V5 · Connect the Dots**
+        - Congratulate learners
+        - Connect the six concepts
+        - BG 18.73: illusion gone, ready to act
+        - Pause and share your biggest learning
+        - Next step / waitlist and Zoom showcase
+        - Contribution page (optional)
+        - Go to Bonus 1
