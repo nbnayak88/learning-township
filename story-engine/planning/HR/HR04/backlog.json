@@ -6,10 +6,25 @@
       "id": "HR04-ST001",
       "category": "Missing successor",
       "region": "US",
-      "title": "What would you do when missing successor?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "The CEO Has Resigned. Why Are All Three Successors Unavailable?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "SEC Division of Corporation Finance",
+          "url": "https://www.sec.gov/rules-regulations/staff-guidance/staff-legal-bulletins/shareholder-proposals-staff-legal-bulletin-no-14e-cf",
+          "date": "2009-10-27",
+          "accessed": "2026-12-22",
+          "jurisdiction": "US",
+          "verifiedFacts": [
+            "Section C identifies CEO succession as a significant corporate governance issue and describes continuity planning as a key board function.",
+            "Staff changed its approach to exclusion of shareholder proposals on CEO succession under the ordinary-business provision."
+          ],
+          "limitations": "Staff views, not a Commission rule; not evidence of an actual vacancy or a prescribed readiness metric."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 90,
+      "storyPath": "story-engine/stories/HR/HR04/HR04-ST001.json"
     },
     {
       "id": "HR04-ST002",
