@@ -1,0 +1,129 @@
+{
+  "id": "HR04-ST001",
+  "stream": "HR04",
+  "category": "Missing successor",
+  "region": "US",
+  "title": "The CEO Has Resigned. Why Are All Three Successors Unavailable?",
+  "technicalTitle": "Executive succession readiness and leadership continuity architecture",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "publisher": "SEC Division of Corporation Finance",
+      "url": "https://www.sec.gov/rules-regulations/staff-guidance/staff-legal-bulletins/shareholder-proposals-staff-legal-bulletin-no-14e-cf",
+      "date": "2009-10-27",
+      "accessed": "2026-12-22",
+      "jurisdiction": "US",
+      "verifiedFacts": [
+        "Section C identifies CEO succession as a significant corporate governance issue and describes continuity planning as a key board function.",
+        "Staff changed its approach to exclusion of shareholder proposals on CEO succession under the ordinary-business provision."
+      ],
+      "limitations": "Staff views, not a Commission rule; not evidence of an actual vacancy or a prescribed readiness metric."
+    }
+  ],
+  "fictionalEnterprise": "OmniVerse Energy Ltd.",
+  "sector": "Energy",
+  "fictional": true,
+  "hook": "A fictional CEO resigns before a major financing decision. Three nominees appear on the succession dashboard, but none can assume the role today.",
+  "dialogue": [
+    {
+      "persona": "Board chair",
+      "line": "Who can sign tomorrow's financing decision?"
+    },
+    {
+      "persona": "CHRO",
+      "line": "Our dashboard counts nominations, not availability or validated readiness."
+    },
+    {
+      "persona": "Candidate",
+      "line": "I can lead operations, but I have not handled a financing negotiation."
+    },
+    {
+      "persona": "Architect",
+      "line": "Activate the board-approved interim authority plan and validate readiness independently."
+    }
+  ],
+  "ELIM5": "Three spare keys are no help if none opens the door.",
+  "centralDecision": "Activate an authorized interim leadership plan rather than automatically appointing the highest-scored nominee.",
+  "whatWhyHow": {
+    "what": "Separate nomination, readiness, availability and appointment authority.",
+    "why": "A vacancy can disrupt decisions even with a populated talent pool.",
+    "how": "Validate role criteria, evidence freshness, candidate consent and delegated authority in a board exercise."
+  },
+  "architecture": {
+    "Business": "Board owns CEO appointment and continuity; HR maintains talent evidence.",
+    "Process": "Identify critical roles, nominate, assess, develop, confirm availability, exercise continuity, approve interim or permanent appointment.",
+    "Data": "Effective-dated role criteria, evidence provenance, availability, consent and delegation expiry.",
+    "Application": "Succession planning with restricted board decision records.",
+    "Integration": "Reconcile position, learning and competency records; flag stale evidence.",
+    "Technology": "Versioned readiness rules and auditable snapshots.",
+    "Security": "Restricted candidate data, role separation, no automated appointment.",
+    "Governance": "Board review, conflict disclosure, candidate correction process and emergency delegation."
+  },
+  "asIs": "Nomination count drives green status without readiness or availability checks.",
+  "toBe": "Evidence-backed readiness and availability are separate gates; board retains appointment authority.",
+  "sapFeaturedSolution": {
+    "name": "SAP SuccessFactors Succession & Development",
+    "limitation": "Proposed fit; configuration and board workflow integration not verified."
+  },
+  "alternatives": [
+    {
+      "name": "Workday",
+      "status": "Unranked evaluation candidate; specific fit not verified"
+    },
+    {
+      "name": "Oracle Fusion Cloud HCM",
+      "status": "Unranked evaluation candidate; specific fit not verified"
+    },
+    {
+      "name": "Cornerstone",
+      "status": "Unranked evaluation candidate; specific fit not verified"
+    },
+    {
+      "name": "TalentGuard",
+      "status": "Unranked evaluation candidate; specific fit not verified"
+    },
+    {
+      "name": "UKG",
+      "status": "Unranked evaluation candidate; specific fit not verified"
+    }
+  ],
+  "tours": {
+    "discovery": "Map critical decisions and vacancy impact.",
+    "build": "Design readiness evidence contract and interim authority matrix.",
+    "run": "Simulate sudden vacancy and expired delegation.",
+    "referenceStatus": "Proposed exercises; published tours not verified."
+  },
+  "experiment": {
+    "input": "Synthetic candidates A/B/C have readiness 90/75/60 and availability false/true/true. Illustrative threshold 85.",
+    "expected": "Zero candidates meet both gates; escalate to board-approved interim plan. Readiness score alone never authorizes appointment.",
+    "negativeTests": [
+      "Stale assessment",
+      "Candidate declines",
+      "Expired interim authority",
+      "Unauthorized candidate data access",
+      "Conflicting board approvals"
+    ]
+  },
+  "challenge": "Design a continuity decision table that preserves authorized decisions during a vacancy without bypassing candidate fairness.",
+  "reflection": "What evidence distinguishes a named successor from a ready successor?",
+  "credentialEvidence": [
+    "Critical-role inventory",
+    "Readiness evidence matrix",
+    "Delegation decision table",
+    "Emergency succession BPMN",
+    "Five negative test results"
+  ],
+  "cta": "Run the emergency succession exercise and defend your continuity architecture.",
+  "cqi": {
+    "curiosity": 23,
+    "businessRelevance": 19,
+    "evidenceIntegrity": 17,
+    "humanConnection": 13,
+    "architecturalPotential": 9,
+    "clarityOriginality": 9,
+    "total": 90,
+    "assessment": "Editorial self-assessment only"
+  }
+}
