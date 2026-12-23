@@ -5,7 +5,7 @@ SuperLabs 20 · Research & Innovation Lab (RIL) · Intent: Innovate. Built in th
 Research and innovation in action, not a paper factory: innovations people use today, across 11 GICS sector labs and 7 enterprise domain labs (HCM, CX and Revenue, Finance, Procurement, Supply Chain, Business Transformation, Leadership).
 
 - Live page: https://nbnayak88.github.io/learning-township/research-innovation/
-- `index.html`: self-contained explorer (data embedded). Views: overview, each of the 18 labs, innovations in use, scorecard, research radar, 2027 calendar, all events, lab activities, founder's pen, how we check. Lab-kind pills, origin, evidence, date-status and quarter filters, Colours picker (ColorsLab-108), light/dark.
+- `index.html`: self-contained explorer (data embedded). Views: overview, each of the 18 labs, innovations in use, scorecard, research radar, 2027 calendar, all events, lab activities (one at a time like slides, with a showcase mode: 1-minute thinking timer and generated thinking music), founder's pen, how we check. Lab-kind pills, origin, evidence, date-status and quarter filters, Colours picker (ColorsLab-108), light/dark.
 - `sheets.html`: the workbook online, with search, filters and sorting.
 - `data/research-innovation-2027.xlsx`: one Excel workbook (About, Labs, Innovations in use, Scorecard, Events 2027, Lab activities, Research radar, Founder's pen).
 - `data/events-2027.ics`: every dated 2027 event, to add to a calendar.

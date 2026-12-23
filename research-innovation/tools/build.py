@@ -192,6 +192,23 @@ EXTRA_CSS = """
 .src{font-size:12px;font-weight:700}.tot{font-weight:700;color:var(--deep)}
 .bar5{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}@media(max-width:900px){.bar5{grid-template-columns:1fr 1fr}}
 .bar5 div{background:var(--panel);color:var(--text);border-radius:var(--r);padding:12px 14px;border-top:6px solid var(--p1);box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:13px}.bar5 b{display:block;color:var(--deep);margin-bottom:4px}
+.deck{background:var(--panel);border-radius:var(--r);padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);border-top:6px solid var(--p1);color:var(--text);outline:none}
+.deck:focus-visible{box-shadow:0 0 0 3px var(--deep)}
+.dhd{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;color:var(--deep);font-size:13px;margin-bottom:10px;flex-wrap:wrap}
+.dots{display:flex;gap:8px}.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--deep);background:transparent;padding:0;cursor:pointer}.dot.on{background:var(--deep)}
+.slide h3{font-size:22px;line-height:1.2;margin:10px 0 8px;color:var(--text)}.slide p{font-size:15px;line-height:1.55;margin:6px 0}.slide p b{color:var(--deep)}
+.slide.big h3{font-size:clamp(26px,4vw,46px)}.slide.big p{font-size:clamp(16px,2vw,22px)}
+.dctl{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.dbtn{font:700 13px/1 Comfortaa,sans-serif;border:2px solid var(--deep);background:transparent;color:var(--deep);border-radius:999px;padding:10px 16px;cursor:pointer;min-height:42px}
+.dbtn.pri{background:var(--deep);color:#fff}.dbtn:disabled{opacity:.35;cursor:default}.dbtn:focus-visible{outline:3px solid var(--p1);outline-offset:2px}
+.dsel{font:700 13px Comfortaa,sans-serif;border:2px solid var(--deep);border-radius:999px;padding:8px 12px;color:var(--deep);background:transparent;min-height:42px}
+.show{position:fixed;inset:0;z-index:1000;background:rgba(5,12,3,.86);display:flex;align-items:center;justify-content:center;padding:16px}
+.shin{background:var(--panel);color:var(--text);border-radius:22px;width:min(1120px,100%);max-height:100%;overflow:auto;padding:22px 28px;border-top:10px solid var(--p1);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.stop{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;color:var(--deep);font-size:14px}
+.trow{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:2px solid var(--tint)}
+.ring{--p:100;width:124px;height:124px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--deep) calc(var(--p)*1%),var(--tint) 0);flex:none}
+.ring b{width:100px;height:100px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:700 28px Comfortaa,sans-serif;color:var(--deep)}
+.tmsg{flex:1;min-width:220px;font-size:15px;line-height:1.5}.tmsg small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
 #xc{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Comfortaa,sans-serif;text-decoration:none;color:var(--deep)}#xc:hover{text-decoration:none;background:var(--tint)}@media(max-width:820px){#xc b{display:none}}
 """
 
@@ -255,8 +272,41 @@ function vLab(){const l=LB[st.lab],m=$('#main'),C=cs(l.code),E=evs(l.code);
  else m.append(el('div',{class:'three'},el('div',{class:'list'},el('h3',{},'Research signals'),el('ul',{},l.signals.map(t=>el('li',{},t)))),el('div',{class:'list'},el('h3',{},'Experiences to run'),el('ul',{},l.experiences.map(t=>el('li',{},t)))),el('div',{class:'list'},el('h3',{},'Architecture moves'),el('ul',{},l.moves.map(t=>el('li',{},t))))));
  m.append(el('h2',{},'Innovations in use'),C.length?el('div',{class:'cols'},C.map(ccard)):el('div',{class:'empty'},'No innovations match these filters.'));
  m.append(el('h2',{},'2027 events and experiences'),E.length?el('div',{class:'cols'},E.map(ecard)):el('div',{class:'empty'},'No events match these filters.'));
- m.append(el('h2',{},'Lab activities'),acards(l))}
+ m.append(el('h2',{},'Lab activities'),deck(l))}
 function acards(l){return el('div',{class:'cols'},D.acts.map(([c,t,f,d,w,o])=>el('div',{class:'card'},el('div',{class:'k'},el('span',{class:'tag P'},(l?l.code+'-':'')+c),el('span',{class:'tag'},f),el('span',{class:'tag'},d)),el('b',{},t),el('div',{class:'m'},w),l?el('div',{class:'m'},'Focus: '+(l.question||l.desc)):null,el('div',{class:'m'},'Output: '+o))))}
+const SH={l:null,i:0,len:60,left:60,run:false,iv:null,music:true,ac:null,mus:null,ov:null};
+const NA=D.acts.length;
+function dbtn(t,f,dis,cls,lab){const b=el('button',{class:'dbtn'+(cls?' '+cls:''),type:'button'},t);if(lab)b.setAttribute('aria-label',lab);if(dis)b.disabled=true;b.onclick=f;return b}
+function slide(l,i,big){const [c,t,f,d,w,o]=D.acts[i];return el('div',{class:'slide'+(big?' big':'')},el('div',{class:'k'},el('span',{class:'tag P'},(l?l.code+'-':'')+c),el('span',{class:'tag'},f),el('span',{class:'tag'},d)),el('h3',{},t),el('p',{},w),l?el('p',{},el('b',{},'Focus: '),l.question||l.desc):null,el('p',{},el('b',{},'Output: '),o))}
+function deck(l){const box=el('div',{class:'deck',tabindex:'0','aria-label':'Lab activities, one at a time. Use the arrow keys to move.'});let i=0;
+ const draw=()=>{box.replaceChildren(el('div',{class:'dhd'},el('span',{},'Activity '+(i+1)+' of '+NA),el('div',{class:'dots'},D.acts.map((a,j)=>{const b=el('button',{class:'dot'+(j===i?' on':''),type:'button','aria-label':'Activity '+(j+1)+': '+a[1]});b.onclick=()=>{i=j;draw()};return b}))),slide(l,i,false),
+  el('div',{class:'dctl'},dbtn('◀ Previous',()=>{i--;draw()},i===0),dbtn('Next ▶',()=>{i++;draw()},i===NA-1),dbtn('Showcase with timer',()=>openShow(l,i),false,'pri')))};
+ box.addEventListener('keydown',e=>{if(e.target!==box)return;if(e.key==='ArrowRight'&&i<NA-1){i++;draw();e.preventDefault()}else if(e.key==='ArrowLeft'&&i>0){i--;draw();e.preventDefault()}});draw();return box}
+function fmt(n){return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
+function musicStart(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;const ac=SH.ac||(SH.ac=new AC());if(ac.resume)ac.resume();musicStop(true);
+ const out=ac.createGain();out.gain.setValueAtTime(0,ac.currentTime);out.gain.linearRampToValueAtTime(0.9,ac.currentTime+2);const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1600;lp.connect(out);out.connect(ac.destination);
+ const CH=[[130.81,196,246.94,329.63],[110,164.81,261.63,329.63],[87.31,174.61,220,329.63],[98,146.83,246.94,293.66]],PN=[523.25,587.33,659.25,783.99,880,1046.5];let k=0;
+ const pad=()=>{const t=ac.currentTime;CH[k++%4].forEach(f=>{const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.045,t+1.4);g.gain.linearRampToValueAtTime(0,t+4.8);o.connect(g);g.connect(lp);o.start(t);o.stop(t+4.9)})};
+ const bell=()=>{if(Math.random()<0.5){const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=PN[Math.floor(Math.random()*PN.length)];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.03,t+0.03);g.gain.exponentialRampToValueAtTime(0.0001,t+2);o.connect(g);g.connect(lp);o.start(t);o.stop(t+2.1)}};
+ pad();SH.mus={out,iv:[setInterval(pad,4000),setInterval(bell,1000)]}}catch(e){}}
+function musicStop(now){const m=SH.mus;if(!m)return;m.iv.forEach(clearInterval);try{const t=SH.ac.currentTime;m.out.gain.cancelScheduledValues(t);m.out.gain.setValueAtTime(m.out.gain.value,t);m.out.gain.linearRampToValueAtTime(0,t+(now?0.2:1.5))}catch(e){}SH.mus=null}
+function chime(){try{const ac=SH.ac;if(!ac)return;[880,1318.51].forEach((f,j)=>{const t=ac.currentTime+j*0.4,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0.12,t);g.gain.exponentialRampToValueAtTime(0.0001,t+2.2);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+2.3)})}catch(e){}}
+function tStop(){clearInterval(SH.iv);SH.iv=null;SH.run=false;musicStop()}
+function tReset(){tStop();SH.left=SH.len}
+function tToggle(){if(SH.run){tStop();drawShow();return}if(SH.left<=0)SH.left=SH.len;SH.run=true;if(SH.music)musicStart();SH.iv=setInterval(()=>{SH.left--;if(SH.left<=0){SH.left=0;tStop();chime()}drawShow()},1000);drawShow()}
+function openShow(l,i){SH.l=l;SH.i=i;tReset();const ov=el('div',{class:'show',role:'dialog','aria-modal':'true','aria-label':'Activity showcase'});SH.ov=ov;document.body.append(ov);
+ ov.addEventListener('keydown',showKeys);ov.tabIndex=-1;drawShow();ov.focus();try{if(ov.requestFullscreen)ov.requestFullscreen().catch(()=>{})}catch(e){}}
+function closeShow(){tStop();if(SH.ov){SH.ov.remove();SH.ov=null}try{if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen()}catch(e){}}
+function moveShow(d){const n=SH.i+d;if(n<0||n>=NA)return;SH.i=n;tReset();drawShow()}
+function showKeys(e){if(e.key==='Escape'){closeShow();e.preventDefault()}else if(e.key==='ArrowRight'){moveShow(1);e.preventDefault()}else if(e.key==='ArrowLeft'){moveShow(-1);e.preventDefault()}else if(e.key===' '&&!/BUTTON|SELECT/.test(e.target.tagName)){tToggle();e.preventDefault()}else if(e.key==='m'||e.key==='M'){SH.music=!SH.music;if(!SH.music)musicStop();else if(SH.run)musicStart();drawShow()}}
+function drawShow(){const ov=SH.ov;if(!ov)return;const l=SH.l,done=SH.left<=0;
+ const ring=el('div',{class:'ring',style:'--p:'+Math.round(SH.left/SH.len*100),role:'timer','aria-live':'off'},el('b',{},fmt(SH.left)));
+ const sel=el('select',{class:'dsel','aria-label':'Thinking time'},...[[60,'1 min'],[120,'2 min'],[180,'3 min'],[300,'5 min']].map(([v,t])=>{const o=el('option',{value:String(v)},t+' thinking time');if(v===SH.len)o.selected=true;return o}));sel.onchange=e=>{SH.len=+e.target.value;tReset();drawShow()};if(SH.run)sel.disabled=true;
+ const msg=done?'Time’s up. Finish your notes, then move to the next activity.':SH.run?'Think quietly and make notes. The music stops when time is up.':'Read the activity, then start the timer to think and make notes.';
+ ov.replaceChildren(el('div',{class:'shin'},el('div',{class:'stop'},el('span',{},(l?l.name+' lab':'Research & Innovation Lab')+' · Activity '+(SH.i+1)+' of '+NA),dbtn('✕ Close',closeShow,false,'','Close showcase')),slide(l,SH.i,true),
+  el('div',{class:'trow'},ring,el('div',{class:'tmsg'},msg,el('small',{},'Keys: Space starts or pauses, M turns music on or off, arrows move, Esc closes.')),el('div',{class:'dctl',style:'margin-top:0'},dbtn(SH.run?'❚❚ Pause':(done?'↻ Start again':'▶ Start timer'),tToggle,false,'pri'),dbtn('Reset',()=>{tReset();drawShow()}),dbtn('Music: '+(SH.music?'on':'off'),()=>{SH.music=!SH.music;if(!SH.music)musicStop();else if(SH.run)musicStart();drawShow()}),sel)),
+  el('div',{class:'dctl'},dbtn('◀ Previous',()=>moveShow(-1),SH.i===0),dbtn('Next ▶',()=>moveShow(1),SH.i===NA-1))));
+ if(!ov.contains(document.activeElement))ov.focus()}
 function vCases(){const m=$('#main'),C=cs();m.append(...hero('Innovations in use','Every innovation in the explorer','Filter by lab kind in the header, or by origin and evidence on the right. Each card links to the source we read.',[[C.length,'shown'],[C.filter(c=>c.status==='verified').length,'verified']]));m.append(C.length?el('div',{class:'cols'},C.map(ccard)):el('div',{class:'empty'},'No innovations match.'))}
 function vScore(){const m=$('#main'),C=cs().sort((a,b)=>b.total-a.total);m.append(...hero('Scorecard','Five lenses, 25 points','Our judgement for learning, not a ranking of companies. Proof scores lower where figures come only from the innovator itself.',[[C.length,'innovations']]));
  m.append(el('div',{class:'bar5'},D.scores.map(([k,l,d])=>el('div',{},el('b',{},l),d))));
@@ -270,7 +320,7 @@ function vEvents(){const m=$('#main'),E=evs();m.append(...hero('All events','Eve
  const t=el('table',{},el('thead',{},el('tr',{},...['Dates','Event','Labs','Where','Status'].map(h=>el('th',{},h)))),el('tbody',{},E.map(e=>el('tr',{},el('td',{style:'white-space:nowrap'},e.when),el('td',{},el('a',{href:e.url,target:'_blank',rel:'noopener'},e.name),el('div',{style:'font-size:12px;color:var(--muted)'},e.why),el('div',{style:'font-size:12px;color:var(--muted)'},'Try: '+e.exp)),el('td',{},e.labs.map(c=>el('span',{class:'chip'},LB[c].name))),el('td',{},e.city+', '+e.country),el('td',{},stag(e))))));
  m.append(E.length?el('div',{class:'sc'},t):el('div',{class:'empty'},'No events match.'))}
 function vActs(){const m=$('#main');m.append(...hero('Lab activities','Five steps, eighteen labs','The Research & Innovation Lab loop: frame the challenge, explore the evidence, create an artifact, validate it against real criteria, and reflect. Every activity follows the SuperLabs activity contract.',[[D.acts.length,'activity types'],[D.acts.length*18,'lab activities']]));
- m.append(acards(null),el('h2',{},'Pick a lab'));const g=el('div',{class:'cols'});D.labs.filter(l=>kindOk([l.code])).forEach(l=>{const b=el('button',{class:'card',style:'text-align:left'},el('div',{class:'k'},el('span',{class:'tag P'},l.code),el('span',{class:'tag'},l.kind)),el('b',{},l.name),el('div',{class:'m'},l.question||l.desc));b.onclick=()=>go('lab',l.code);g.append(b)});m.append(g)}
+ m.append(deck(null),el('h2',{},'Pick a lab'));const g=el('div',{class:'cols'});D.labs.filter(l=>kindOk([l.code])).forEach(l=>{const b=el('button',{class:'card',style:'text-align:left'},el('div',{class:'k'},el('span',{class:'tag P'},l.code),el('span',{class:'tag'},l.kind)),el('b',{},l.name),el('div',{class:'m'},l.question||l.desc));b.onclick=()=>go('lab',l.code);g.append(b)});m.append(g)}
 function vPen(){const m=$('#main');m.append(...hero('From the founder\\'s pen','Why each lab matters to me','A short note from Dr. Niladri Bihari Nayak in every lab.',[[D.labs.length+1,'notes']]));m.append(pen(D.pen));D.labs.filter(l=>kindOk([l.code])).forEach(l=>{const h=el('button',{class:'sl',style:'margin-top:14px'},el('span',{class:'orb'}),l.name+' lab →');h.onclick=()=>go('lab',l.code);m.append(h,pen(l.pen))})}
 function vMethod(){const m=$('#main');m.append(...hero('How we check','Evidence first','What makes an innovation count, and how we read the sources.',[[D.cases.length,'innovations'],[D.events.length,'events']]));
  m.append(el('div',{class:'list'},el('ul',{},[
