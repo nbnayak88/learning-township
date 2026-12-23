@@ -1,5 +1,10 @@
 {
- "n": "01", "intent": "Discover", "name": "Product Discovery Lab", "acr": "PDL", "slug": "product-discovery", "folder": "01-Discover",
+ "n": "01",
+ "intent": "Discover",
+ "name": "Product Discovery Lab",
+ "acr": "PDL",
+ "slug": "product-discovery",
+ "folder": "01-Discover",
  "notion": "https://app.notion.com/p/c40ce6de608982de9c4181deb8b456af",
  "stage": "Beginner",
  "core": "Understand Enterprise products, Ecosystems, Business value, and Transformation possibilities",
@@ -8,123 +13,785 @@
  "promise": "Observe. Identify. Understand.",
  "lead": "Learn to see enterprise products as possibilities. Walk through real product tours, map the ecosystem around them, and write down the problem each one solves for a real person before you judge anything.",
  "loop": [
-  ["Frame", "Pick one product question", "Who uses it and for what job"],
-  ["Explore", "Walk the product", "Tours, demos and field notes"],
-  ["Create", "Map what you found", "Ecosystem and value on one page"],
-  ["Validate", "Test your reading", "Evidence level for each claim"],
-  ["Reflect", "Name the possibility", "Three insights, one idea"]
+  [
+   "Frame",
+   "Pick one product question",
+   "Who uses it and for what job"
+  ],
+  [
+   "Explore",
+   "Walk the product",
+   "Tours, demos and field notes"
+  ],
+  [
+   "Create",
+   "Map what you found",
+   "Ecosystem and value on one page"
+  ],
+  [
+   "Validate",
+   "Test your reading",
+   "Evidence level for each claim"
+  ],
+  [
+   "Reflect",
+   "Name the possibility",
+   "Three insights, one idea"
+  ]
  ],
  "rules": [
-  ["Discover before you judge", "Approach every product and ecosystem with curiosity, not conclusions. Your first job is to understand the landscape."],
-  ["Think business value, not features", "Never ask what it does. Ask what problem it solves, and for whom, and connect every capability to real business intent."],
-  ["Map the ecosystem, not just the product", "Enterprises live in connected systems. See how products relate, integrate and create value together."],
-  ["Bring one real question to every session", "Anchor your learning to a real scenario. Come with your curiosity in writing."],
-  ["Walk through, then write down", "After every demo or walkthrough, capture three insights and one transformation possibility."],
-  ["Respect the GICS lens", "Ask how a product's value shifts across sectors. What serves a bank differs from what serves a hospital or a utility."],
-  ["No question is too basic", "This is a Beginner-stage lab. Asking early protects you from confusion later."],
-  ["Honor the mission", "You discover solutions so you can one day architect experiences that make the world better."]
+  [
+   "Discover before you judge",
+   "Approach every product and ecosystem with curiosity, not conclusions. Your first job is to understand the landscape."
+  ],
+  [
+   "Think business value, not features",
+   "Never ask what it does. Ask what problem it solves, and for whom, and connect every capability to real business intent."
+  ],
+  [
+   "Map the ecosystem, not just the product",
+   "Enterprises live in connected systems. See how products relate, integrate and create value together."
+  ],
+  [
+   "Bring one real question to every session",
+   "Anchor your learning to a real scenario. Come with your curiosity in writing."
+  ],
+  [
+   "Walk through, then write down",
+   "After every demo or walkthrough, capture three insights and one transformation possibility."
+  ],
+  [
+   "Respect the GICS lens",
+   "Ask how a product's value shifts across sectors. What serves a bank differs from what serves a hospital or a utility."
+  ],
+  [
+   "No question is too basic",
+   "This is a Beginner-stage lab. Asking early protects you from confusion later."
+  ],
+  [
+   "Honor the mission",
+   "You discover solutions so you can one day architect experiences that make the world better."
+  ]
  ],
  "dos": [
-  ["Approach every product with curiosity and an open mind", "Dismiss a solution before you understand its business intent"],
-  ["Ask what problem this solves for every feature", "Memorize feature lists without context"],
-  ["Map how products connect across the ecosystem", "Study products in isolation"],
-  ["Bring one real scenario or question to each session", "Show up passive and expect to absorb everything"],
-  ["Capture 3 insights and 1 transformation idea per walkthrough", "Watch demos without taking notes"],
-  ["Ask basic questions freely", "Stay silent out of fear of looking inexperienced"],
-  ["Explore how value shifts across the 11 GICS sectors", "Assume one product fits every industry the same way"],
-  ["Compare competing products to understand trade-offs", "Accept marketing claims as proven business value"],
-  ["Revisit ecosystem maps as your understanding grows", "Expect to get it all in one pass"]
+  [
+   "Approach every product with curiosity and an open mind",
+   "Dismiss a solution before you understand its business intent"
+  ],
+  [
+   "Ask what problem this solves for every feature",
+   "Memorize feature lists without context"
+  ],
+  [
+   "Map how products connect across the ecosystem",
+   "Study products in isolation"
+  ],
+  [
+   "Bring one real scenario or question to each session",
+   "Show up passive and expect to absorb everything"
+  ],
+  [
+   "Capture 3 insights and 1 transformation idea per walkthrough",
+   "Watch demos without taking notes"
+  ],
+  [
+   "Ask basic questions freely",
+   "Stay silent out of fear of looking inexperienced"
+  ],
+  [
+   "Explore how value shifts across the 11 GICS sectors",
+   "Assume one product fits every industry the same way"
+  ],
+  [
+   "Compare competing products to understand trade-offs",
+   "Accept marketing claims as proven business value"
+  ],
+  [
+   "Revisit ecosystem maps as your understanding grows",
+   "Expect to get it all in one pass"
+  ]
  ],
  "pen": {
-  "home": "My first SAP screens were HCM transactions, and I learned them long before I understood why a company had bought them. This lab reverses that order for you: understand the person and the problem first, then the product. Discovery is where the architect's eye opens.",
+  "home": "My career began in SAP HCM, and I have seen people learn a product's screens long before they learn why a company bought it. This lab reverses that order for you: understand the person and the problem first, then the product. Discovery is where the architect's eye opens.",
   "sectors": "An engineering degree from NIST gave me a habit of asking how a thing works. Sector work added a second question: works for whom? Walk the same product through a refinery, a hospital and a bank, and you will see three different products.",
   "domains": "Payroll taught me that one screen can carry a family's month. When you discover a product in a domain, look past the menu for the moment it changes someone's day, and write that moment down first."
  },
  "plays": [
-  {"id": "PDL-P1", "title": "Guided tour walk-along", "when": "First contact with a product you have never used.", "how": "Open an official interactive tour or recorded demo and narrate it aloud as if to a colleague. Pause at every screen to say who would use it and what they would do next.", "output": "Walk-along notes with three insights and one transformation idea", "origin": "SuccessLabs, from the lab rule book"},
-  {"id": "PDL-P2", "title": "Jobs-to-be-done statement", "when": "When a feature list hides the real reason people buy.", "how": "Write the job as 'When [situation], I want to [motivation], so I can [outcome]'. Test it by asking whether the job exists even without this product.", "output": "Three job statements per product", "origin": "Jobs to Be Done theory, Christensen Institute"},
-  {"id": "PDL-P3", "title": "Persona sketch from evidence", "when": "When you need to know who the product serves.", "how": "Build a persona only from what you observed or read in a real source: role, goals, frustrations, a day in their work. Mark every line with where it came from.", "output": "One evidence-tagged persona card", "origin": "UX research practice (Nielsen Norman Group)"},
-  {"id": "PDL-P4", "title": "Ecosystem constellation", "when": "When a product only makes sense with its neighbours.", "how": "Put the product at the centre, then draw the systems, partners and data it depends on and the ones that depend on it. Label each link with what flows across it in plain words.", "output": "One-page ecosystem map", "origin": "SuccessLabs"},
-  {"id": "PDL-P5", "title": "Opportunity-solution tree", "when": "When you are tempted to jump to a solution.", "how": "Start from one desired outcome, branch into the opportunities (needs and pains) you found, and only then hang possible product capabilities under them.", "output": "A tree with one outcome, three opportunities and their candidate solutions", "origin": "Teresa Torres, Product Talk"},
-  {"id": "PDL-P6", "title": "Assumption map", "when": "Before you believe a product claim.", "how": "List what must be true for the product to deliver its value. Plot each assumption by how important it is and how much evidence you have.", "output": "Two-by-two assumption map with the riskiest three circled", "origin": "Product discovery practice"},
-  {"id": "PDL-P7", "title": "Evidence ladder", "when": "When notes mix opinion with observation.", "how": "Tag every finding as opinion (someone said it), observation (you saw it) or behaviour (people did it repeatedly). Only behaviour can carry a decision.", "output": "Findings list tagged by evidence level", "origin": "SuccessLabs Discover Fieldbook"},
-  {"id": "PDL-P8", "title": "Product value one-pager", "when": "When you need to explain a product to someone new.", "how": "On one page: the job it serves, who it serves, the three capabilities that matter, the neighbours it needs, and the value in a sentence a sponsor would repeat.", "output": "A product value one-pager", "origin": "SuccessLabs"}
+  {
+   "id": "PDL-P1",
+   "title": "Guided tour walk-along",
+   "when": "First contact with a product you have never used.",
+   "how": "Open an official interactive tour or recorded demo and narrate it aloud as if to a colleague. Pause at every screen to say who would use it and what they would do next.",
+   "output": "Walk-along notes with three insights and one transformation idea",
+   "origin": "SuccessLabs, from the lab rule book"
+  },
+  {
+   "id": "PDL-P2",
+   "title": "Jobs-to-be-done statement",
+   "when": "When a feature list hides the real reason people buy.",
+   "how": "Write the job as 'When [situation], I want to [motivation], so I can [outcome]'. Test it by asking whether the job exists even without this product.",
+   "output": "Three job statements per product",
+   "origin": "Jobs to Be Done theory, Christensen Institute"
+  },
+  {
+   "id": "PDL-P3",
+   "title": "Persona sketch from evidence",
+   "when": "When you need to know who the product serves.",
+   "how": "Build a persona only from what you observed or read in a real source: role, goals, frustrations, a day in their work. Mark every line with where it came from.",
+   "output": "One evidence-tagged persona card",
+   "origin": "UX research practice (Nielsen Norman Group)"
+  },
+  {
+   "id": "PDL-P4",
+   "title": "Ecosystem constellation",
+   "when": "When a product only makes sense with its neighbours.",
+   "how": "Put the product at the centre, then draw the systems, partners and data it depends on and the ones that depend on it. Label each link with what flows across it in plain words.",
+   "output": "One-page ecosystem map",
+   "origin": "SuccessLabs"
+  },
+  {
+   "id": "PDL-P5",
+   "title": "Opportunity-solution tree",
+   "when": "When you are tempted to jump to a solution.",
+   "how": "Start from one desired outcome, branch into the opportunities (needs and pains) you found, and only then hang possible product capabilities under them.",
+   "output": "A tree with one outcome, three opportunities and their candidate solutions",
+   "origin": "Teresa Torres, Product Talk"
+  },
+  {
+   "id": "PDL-P6",
+   "title": "Assumption map",
+   "when": "Before you believe a product claim.",
+   "how": "List what must be true for the product to deliver its value. Plot each assumption by how important it is and how much evidence you have.",
+   "output": "Two-by-two assumption map with the riskiest three circled",
+   "origin": "Product discovery practice"
+  },
+  {
+   "id": "PDL-P7",
+   "title": "Evidence ladder",
+   "when": "When notes mix opinion with observation.",
+   "how": "Tag every finding as opinion (someone said it), observation (you saw it) or behaviour (people did it repeatedly). Only behaviour can carry a decision.",
+   "output": "Findings list tagged by evidence level",
+   "origin": "SuccessLabs Discover Fieldbook"
+  },
+  {
+   "id": "PDL-P8",
+   "title": "Product value one-pager",
+   "when": "When you need to explain a product to someone new.",
+   "how": "On one page: the job it serves, who it serves, the three capabilities that matter, the neighbours it needs, and the value in a sentence a sponsor would repeat.",
+   "output": "A product value one-pager",
+   "origin": "SuccessLabs"
+  }
  ],
  "focus": [
-  {"code": "ENE", "kind": "Sector", "n": "01", "gics": "10", "name": "Energy", "question": "Which products help field crews see the state of remote assets, and what does each one let them decide sooner?", "challenges": ["Walk an asset management product tour from the eyes of a field technician on a night shift", "Map the systems a work order touches between a sensor alert and a repaired pump", "Find the job behind a mobile maintenance app and write it as one statement"], "sap": "Walk the SAP S/4HANA asset management and SAP Field Service Management tours and note which screen a crew lead would open first.", "agnostic": "Compare how any enterprise asset management suite and a field service app share one work order, whatever the brand.", "artifact": "Field crew persona and asset-visibility ecosystem map"},
-  {"code": "MAT", "kind": "Sector", "n": "02", "gics": "15", "name": "Materials", "question": "Which products let a plant trace a batch from raw material to shipped product, and who relies on that trace?", "challenges": ["Discover how a quality inspector records a failed batch and who hears about it next", "List the products a chemicals plant needs to answer one customer complaint about purity", "Write the evidence level of each claim in a batch-traceability demo"], "sap": "Explore batch management and quality inspection in the SAP S/4HANA tours and note the hand-offs between them.", "agnostic": "Sketch the trace path from supplier lot to customer delivery across any ERP, quality and lab system.", "artifact": "Batch-traceability product value one-pager"},
-  {"code": "IND", "kind": "Sector", "n": "03", "gics": "20", "name": "Industrials", "question": "What does a plant-floor supervisor actually need from the products on the shop floor, and what do they ignore?", "challenges": ["Observe a recorded production demo and count how often the supervisor leaves the screen", "Write three job statements for a manufacturing execution product", "Map the products that touch one machine breakdown"], "sap": "Walk the SAP Digital Manufacturing tour and the S/4HANA production planning screens side by side.", "agnostic": "Place an MES, an ERP and a maintenance tool on one ecosystem map and mark what each owns.", "artifact": "Shop-floor supervisor persona with jobs"},
-  {"code": "CDI", "kind": "Sector", "n": "04", "gics": "25", "name": "Consumer Discretionary", "question": "Which products shape what a shopper sees before, during and after a purchase, and where does each one hand over?", "challenges": ["Walk an online store from browse to return and name the product behind each step", "Find the job a shopper hires a loyalty app to do", "Tag the claims in a commerce demo as opinion, observation or behaviour"], "sap": "Explore SAP Commerce Cloud and SAP Emarsys tours and note where customer data passes between them.", "agnostic": "Draw the shopper path across storefront, order management, payment and loyalty on any stack.", "artifact": "Shopper-journey ecosystem constellation"},
-  {"code": "CST", "kind": "Sector", "n": "05", "gics": "30", "name": "Consumer Staples", "question": "Which products help a brand keep its goods on the shelf, and what does each one know that the others do not?", "challenges": ["Discover how a store manager learns a product is out of stock", "Map the products between a demand signal and a replenishment order", "Write an assumption map for a demand-sensing demo"], "sap": "Walk SAP Integrated Business Planning demand screens and the S/4HANA order-to-delivery tours.", "agnostic": "Compare how planning, warehouse and retail execution tools share one shelf signal on any platform.", "artifact": "Shelf-availability opportunity-solution tree"},
-  {"code": "HLT", "kind": "Sector", "n": "06", "gics": "35", "name": "Health Care", "question": "Which products touch a patient's journey from booking to follow-up, and which of them does the patient ever see?", "challenges": ["Map a patient's visit against the products the hospital runs behind it", "Write a persona for a ward nurse from a recorded walkthrough", "Find one product claim in a health demo that needs behaviour-level evidence"], "sap": "Explore how SAP S/4HANA supply and SAP SuccessFactors scheduling appear in a hospital landscape, beside clinical systems SAP does not provide.", "agnostic": "Place clinical records, scheduling, billing and supply products on one patient-journey map.", "artifact": "Patient-journey ecosystem map with evidence tags"},
-  {"code": "FIN", "kind": "Sector", "n": "07", "gics": "40", "name": "Financials", "question": "Where does a new customer feel friction while opening an account, and which product causes each moment?", "challenges": ["Walk a digital onboarding demo and mark every pause the customer would feel", "List the products behind one know-your-customer check", "Write three jobs a relationship manager hires a CRM to do"], "sap": "Explore SAP Sales Cloud and SAP S/4HANA for financial services tours and note what each shows the banker.", "agnostic": "Map onboarding across identity, core banking, CRM and document products on any stack.", "artifact": "Onboarding-friction findings tagged by evidence level"},
-  {"code": "ITC", "kind": "Sector", "n": "08", "gics": "45", "name": "Information Technology", "question": "What does a developer need from a platform before they will build on it, and how fast do they find it?", "challenges": ["Time how long a tutorial takes from sign-up to first working call", "Write a persona for a developer evaluating a platform", "Map the services a simple app needs on a cloud platform"], "sap": "Walk SAP Discovery Center missions and the SAP Build tours and note the first decision each asks of a developer.", "agnostic": "Compare the first-hour experience on any two developer platforms using the same checklist.", "artifact": "Developer-experience walk-along notes"},
-  {"code": "COM", "kind": "Sector", "n": "09", "gics": "50", "name": "Communication Services", "question": "Which products carry a subscriber from sign-up to renewal, and where do they lose sight of the person?", "challenges": ["Map a subscriber lifecycle against the products that hold their data", "Find the job behind a self-service account app", "Tag the churn claims in a telecom demo by evidence level"], "sap": "Explore SAP Billing and Revenue Innovation Management and SAP Service Cloud tours.", "agnostic": "Draw the subscriber path across billing, CRM and service products on any platform.", "artifact": "Subscriber-lifecycle product value one-pager"},
-  {"code": "UTL", "kind": "Sector", "n": "10", "gics": "55", "name": "Utilities", "question": "What does a field technician need on their phone when they arrive at a meter or a substation?", "challenges": ["Walk a field service mobile tour as a technician without signal", "Write three jobs for a meter-reading product", "Map the products from outage report to restored supply"], "sap": "Walk SAP S/4HANA Utilities and SAP Field Service Management tours and note what works offline.", "agnostic": "Compare how any work-management and customer-service product share an outage record.", "artifact": "Field technician persona with day-in-the-work"},
-  {"code": "RES", "kind": "Sector", "n": "11", "gics": "60", "name": "Real Estate", "question": "Which products let a facility team know who uses a space and what it costs, and who reads that answer?", "challenges": ["Discover how a lease change reaches finance and the facility team", "Map the products behind one building's occupancy dashboard", "Write an assumption map for a smart-building demo"], "sap": "Explore SAP real estate management in S/4HANA and note how leases meet accounting.", "agnostic": "Place lease, workplace booking, maintenance and accounting products on one map for any vendor.", "artifact": "Lease and facility ecosystem constellation"},
-  {"code": "HCM", "kind": "Domain", "n": "12", "day": "Workforce Monday", "name": "Human Capital", "question": "Which HR products does an employee meet in their first year, and what job does each one do for them?", "challenges": ["Walk an onboarding tour as a new joiner and as their manager", "Map the HR products that touch one pay change", "Write the job a learning platform is hired for"], "sap": "Walk the SAP SuccessFactors tours (Employee Central, Onboarding, Learning) listed in the lab's product tour catalogue.", "agnostic": "Map the employee year across core HR, payroll, learning and talent products from any vendor.", "artifact": "First-year employee journey with the product behind each moment"},
-  {"code": "CX", "kind": "Domain", "n": "13", "day": "Revenue Tuesday", "name": "Customer Experience and Revenue", "question": "Which products shape what a customer feels between a first ad and a renewal?", "challenges": ["Walk sales, service and marketing tours and mark where the customer record changes hands", "Write a persona for a service agent from a demo", "List the evidence behind one customer-360 claim"], "sap": "Explore SAP Sales Cloud, SAP Service Cloud and SAP Emarsys tours from the catalogue.", "agnostic": "Map marketing, sales, service and commerce products around one customer on any stack.", "artifact": "Customer-360 ecosystem map"},
-  {"code": "FNC", "kind": "Domain", "n": "14", "day": "Finance Wednesday", "name": "Finance", "question": "What does a finance team see in its products during the month, and what only appears at close?", "challenges": ["Walk a close and an accounts payable tour and list who uses each screen", "Write three jobs for a finance analytics product", "Map the products behind one supplier invoice"], "sap": "Walk SAP S/4HANA finance tours and SAP Analytics Cloud planning screens.", "agnostic": "Place ledger, payables, planning and reporting products on one map for any vendor.", "artifact": "Finance product value one-pager"},
-  {"code": "PRC", "kind": "Domain", "n": "15", "day": "Procurement Thursday", "name": "Procurement", "question": "Which products does a buyer, a requester and a supplier each see during one purchase?", "challenges": ["Walk a guided buying tour as an employee with a simple need", "Map the products that touch a supplier from onboarding to payment", "Write a persona for a category buyer"], "sap": "Explore SAP Ariba guided buying and SAP Fieldglass tours.", "agnostic": "Map requisition, sourcing, contract and supplier portals around one purchase on any stack.", "artifact": "Three-viewpoint purchase walk-along"},
-  {"code": "SCM", "kind": "Domain", "n": "16", "day": "Supply Chain Friday", "name": "Supply Chain", "question": "Which products know where an order is right now, and who asks them?", "challenges": ["Walk a warehouse tour as a picker and as a planner", "Map the products between a customer order and a delivered parcel", "Write the job a transportation product is hired for"], "sap": "Walk SAP Extended Warehouse Management and SAP Transportation Management tours.", "agnostic": "Draw order, warehouse, transport and tracking products on one map for any vendor.", "artifact": "Order-visibility ecosystem constellation"},
-  {"code": "BTM", "kind": "Domain", "n": "17", "day": "Transformation Saturday", "name": "Business Transformation", "question": "Which products help a company see how it works today before it changes anything?", "challenges": ["Walk a process insight or adoption tool tour and list the questions it answers", "Write a persona for a transformation office lead", "Map the products a change programme uses to track adoption"], "sap": "Explore SAP Signavio and SAP Enable Now tours as products, noting who in a programme opens each.", "agnostic": "Place process insight, digital adoption and portfolio tools on one map for any vendor.", "artifact": "Transformation-office persona and toolkit map"},
-  {"code": "LIT", "kind": "Domain", "n": "18", "day": "Source Sunday", "name": "Leadership and Identity", "question": "Which products help a leader understand their people and themselves, and which only produce reports?", "challenges": ["Walk an employee listening or analytics tour as a first-time manager", "Write three jobs a leader hires a people-insight product to do", "Tag the claims in a leadership analytics demo by evidence level"], "sap": "Explore SAP SuccessFactors people analytics and Qualtrics employee experience tours.", "agnostic": "Map listening, analytics and coaching products around one leader on any platform.", "artifact": "Leader persona with jobs and evidence tags"}
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "Which products help field crews see the state of remote assets, and what does each one let them decide sooner?",
+   "challenges": [
+    "Walk an asset management product tour from the eyes of a field technician on a night shift",
+    "Map the systems a work order touches between a sensor alert and a repaired pump",
+    "Find the job behind a mobile maintenance app and write it as one statement"
+   ],
+   "sap": "Walk the SAP S/4HANA asset management and SAP Field Service Management tours and note which screen a crew lead would open first.",
+   "agnostic": "Compare how any enterprise asset management suite and a field service app share one work order, whatever the brand.",
+   "artifact": "Field crew persona and asset-visibility ecosystem map"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "Which products let a plant trace a batch from raw material to shipped product, and who relies on that trace?",
+   "challenges": [
+    "Discover how a quality inspector records a failed batch and who hears about it next",
+    "List the products a chemicals plant needs to answer one customer complaint about purity",
+    "Write the evidence level of each claim in a batch-traceability demo"
+   ],
+   "sap": "Explore batch management and quality inspection in the SAP S/4HANA tours and note the hand-offs between them.",
+   "agnostic": "Sketch the trace path from supplier lot to customer delivery across any ERP, quality and lab system.",
+   "artifact": "Batch-traceability product value one-pager"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "What does a plant-floor supervisor actually need from the products on the shop floor, and what do they ignore?",
+   "challenges": [
+    "Observe a recorded production demo and count how often the supervisor leaves the screen",
+    "Write three job statements for a manufacturing execution product",
+    "Map the products that touch one machine breakdown"
+   ],
+   "sap": "Walk the SAP Digital Manufacturing tour and the S/4HANA production planning screens side by side.",
+   "agnostic": "Place an MES, an ERP and a maintenance tool on one ecosystem map and mark what each owns.",
+   "artifact": "Shop-floor supervisor persona with jobs"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "Which products shape what a shopper sees before, during and after a purchase, and where does each one hand over?",
+   "challenges": [
+    "Walk an online store from browse to return and name the product behind each step",
+    "Find the job a shopper hires a loyalty app to do",
+    "Tag the claims in a commerce demo as opinion, observation or behaviour"
+   ],
+   "sap": "Explore SAP Commerce Cloud and SAP Emarsys tours and note where customer data passes between them.",
+   "agnostic": "Draw the shopper path across storefront, order management, payment and loyalty on any stack.",
+   "artifact": "Shopper-journey ecosystem constellation"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "Which products help a brand keep its goods on the shelf, and what does each one know that the others do not?",
+   "challenges": [
+    "Discover how a store manager learns a product is out of stock",
+    "Map the products between a demand signal and a replenishment order",
+    "Write an assumption map for a demand-sensing demo"
+   ],
+   "sap": "Walk SAP Integrated Business Planning demand screens and the S/4HANA order-to-delivery tours.",
+   "agnostic": "Compare how planning, warehouse and retail execution tools share one shelf signal on any platform.",
+   "artifact": "Shelf-availability opportunity-solution tree"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "Which products touch a patient's journey from booking to follow-up, and which of them does the patient ever see?",
+   "challenges": [
+    "Map a patient's visit against the products the hospital runs behind it",
+    "Write a persona for a ward nurse from a recorded walkthrough",
+    "Find one product claim in a health demo that needs behaviour-level evidence"
+   ],
+   "sap": "Explore how SAP S/4HANA supply and SAP SuccessFactors scheduling appear in a hospital landscape, beside clinical systems SAP does not provide.",
+   "agnostic": "Place clinical records, scheduling, billing and supply products on one patient-journey map.",
+   "artifact": "Patient-journey ecosystem map with evidence tags"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "Where does a new customer feel friction while opening an account, and which product causes each moment?",
+   "challenges": [
+    "Walk a digital onboarding demo and mark every pause the customer would feel",
+    "List the products behind one know-your-customer check",
+    "Write three jobs a relationship manager hires a CRM to do"
+   ],
+   "sap": "Explore SAP Sales Cloud and SAP S/4HANA for financial services tours and note what each shows the banker.",
+   "agnostic": "Map onboarding across identity, core banking, CRM and document products on any stack.",
+   "artifact": "Onboarding-friction findings tagged by evidence level"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "What does a developer need from a platform before they will build on it, and how fast do they find it?",
+   "challenges": [
+    "Time how long a tutorial takes from sign-up to first working call",
+    "Write a persona for a developer evaluating a platform",
+    "Map the services a simple app needs on a cloud platform"
+   ],
+   "sap": "Walk SAP Discovery Center missions and the SAP Build tours and note the first decision each asks of a developer.",
+   "agnostic": "Compare the first-hour experience on any two developer platforms using the same checklist.",
+   "artifact": "Developer-experience walk-along notes"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "Which products carry a subscriber from sign-up to renewal, and where do they lose sight of the person?",
+   "challenges": [
+    "Map a subscriber lifecycle against the products that hold their data",
+    "Find the job behind a self-service account app",
+    "Tag the churn claims in a telecom demo by evidence level"
+   ],
+   "sap": "Explore SAP Billing and Revenue Innovation Management and SAP Service Cloud tours.",
+   "agnostic": "Draw the subscriber path across billing, CRM and service products on any platform.",
+   "artifact": "Subscriber-lifecycle product value one-pager"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "What does a field technician need on their phone when they arrive at a meter or a substation?",
+   "challenges": [
+    "Walk a field service mobile tour as a technician without signal",
+    "Write three jobs for a meter-reading product",
+    "Map the products from outage report to restored supply"
+   ],
+   "sap": "Walk SAP S/4HANA Utilities and SAP Field Service Management tours and note what works offline.",
+   "agnostic": "Compare how any work-management and customer-service product share an outage record.",
+   "artifact": "Field technician persona with day-in-the-work"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "Which products let a facility team know who uses a space and what it costs, and who reads that answer?",
+   "challenges": [
+    "Discover how a lease change reaches finance and the facility team",
+    "Map the products behind one building's occupancy dashboard",
+    "Write an assumption map for a smart-building demo"
+   ],
+   "sap": "Explore SAP real estate management in S/4HANA and note how leases meet accounting.",
+   "agnostic": "Place lease, workplace booking, maintenance and accounting products on one map for any vendor.",
+   "artifact": "Lease and facility ecosystem constellation"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "Which HR products does an employee meet in their first year, and what job does each one do for them?",
+   "challenges": [
+    "Walk an onboarding tour as a new joiner and as their manager",
+    "Map the HR products that touch one pay change",
+    "Write the job a learning platform is hired for"
+   ],
+   "sap": "Walk the SAP SuccessFactors tours (Employee Central, Onboarding, Learning) listed in the lab's product tour catalogue.",
+   "agnostic": "Map the employee year across core HR, payroll, learning and talent products from any vendor.",
+   "artifact": "First-year employee journey with the product behind each moment"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "Which products shape what a customer feels between a first ad and a renewal?",
+   "challenges": [
+    "Walk sales, service and marketing tours and mark where the customer record changes hands",
+    "Write a persona for a service agent from a demo",
+    "List the evidence behind one customer-360 claim"
+   ],
+   "sap": "Explore SAP Sales Cloud, SAP Service Cloud and SAP Emarsys tours from the catalogue.",
+   "agnostic": "Map marketing, sales, service and commerce products around one customer on any stack.",
+   "artifact": "Customer-360 ecosystem map"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "What does a finance team see in its products during the month, and what only appears at close?",
+   "challenges": [
+    "Walk a close and an accounts payable tour and list who uses each screen",
+    "Write three jobs for a finance analytics product",
+    "Map the products behind one supplier invoice"
+   ],
+   "sap": "Walk SAP S/4HANA finance tours and SAP Analytics Cloud planning screens.",
+   "agnostic": "Place ledger, payables, planning and reporting products on one map for any vendor.",
+   "artifact": "Finance product value one-pager"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "Which products does a buyer, a requester and a supplier each see during one purchase?",
+   "challenges": [
+    "Walk a guided buying tour as an employee with a simple need",
+    "Map the products that touch a supplier from onboarding to payment",
+    "Write a persona for a category buyer"
+   ],
+   "sap": "Explore SAP Ariba guided buying and SAP Fieldglass tours.",
+   "agnostic": "Map requisition, sourcing, contract and supplier portals around one purchase on any stack.",
+   "artifact": "Three-viewpoint purchase walk-along"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "Which products know where an order is right now, and who asks them?",
+   "challenges": [
+    "Walk a warehouse tour as a picker and as a planner",
+    "Map the products between a customer order and a delivered parcel",
+    "Write the job a transportation product is hired for"
+   ],
+   "sap": "Walk SAP Extended Warehouse Management and SAP Transportation Management tours.",
+   "agnostic": "Draw order, warehouse, transport and tracking products on one map for any vendor.",
+   "artifact": "Order-visibility ecosystem constellation"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "Which products help a company see how it works today before it changes anything?",
+   "challenges": [
+    "Walk a process insight or adoption tool tour and list the questions it answers",
+    "Write a persona for a transformation office lead",
+    "Map the products a change programme uses to track adoption"
+   ],
+   "sap": "Explore SAP Signavio and SAP Enable Now tours as products, noting who in a programme opens each.",
+   "agnostic": "Place process insight, digital adoption and portfolio tools on one map for any vendor.",
+   "artifact": "Transformation-office persona and toolkit map"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "Which products help a leader understand their people and themselves, and which only produce reports?",
+   "challenges": [
+    "Walk an employee listening or analytics tour as a first-time manager",
+    "Write three jobs a leader hires a people-insight product to do",
+    "Tag the claims in a leadership analytics demo by evidence level"
+   ],
+   "sap": "Explore SAP SuccessFactors people analytics and Qualtrics employee experience tours.",
+   "agnostic": "Map listening, analytics and coaching products around one leader on any platform.",
+   "artifact": "Leader persona with jobs and evidence tags"
+  }
  ],
  "activities": [
-  {"id": "PDL-A01", "step": "Frame", "title": "One real product question", "format": "Solo warm-up", "time": "20 min", "what": "Write the product, the role you will look through, and one question you want answered. Keep it to one sentence each. Share it before the session starts.", "output": "A written product question card", "prompt": "Whose working day are you about to look through, and what do they need from this product before lunch?"},
-  {"id": "PDL-A02", "step": "Frame", "title": "Job statement first", "format": "Pair", "time": "30 min", "what": "Before opening any demo, write three jobs-to-be-done statements you expect the product to serve. Your partner challenges each one: would this job exist without the product?", "output": "Three job statements, each challenged once", "prompt": "If this product disappeared tomorrow, what would people go back to doing, and why?"},
-  {"id": "PDL-A03", "step": "Explore", "title": "Tour walk-along", "format": "Solo with narration", "time": "45 min", "what": "Open one official product tour from the lab catalogue and narrate it aloud. Stop at every screen to say who would use it and what they would do next. Record what surprised you.", "output": "Walk-along notes", "prompt": "Which screen did you expect to matter most, and which one actually did?"},
-  {"id": "PDL-A04", "step": "Explore", "title": "Field observation hour", "format": "Fieldwork", "time": "1 h", "what": "Watch a real user do the job the product serves, at their desk or on a recorded session they share. Note what they do, not what they say. Count workarounds.", "output": "Observation log with workarounds counted", "prompt": "What did they do that no tour would ever show?"},
-  {"id": "PDL-A05", "step": "Create", "title": "Ecosystem constellation", "format": "Studio", "time": "1 h", "what": "Draw the product at the centre and every system, partner and data flow around it. Label each line in plain words. Circle the neighbour without which the product fails.", "output": "One-page ecosystem map", "prompt": "Which neighbour would break this product first if it went quiet?"},
-  {"id": "PDL-A06", "step": "Create", "title": "Product value one-pager", "format": "Solo", "time": "45 min", "what": "Fill the one-pager: job, who it serves, three capabilities that matter, neighbours, and the value in one sentence a sponsor would repeat. Leave out every feature that serves no job.", "output": "Product value one-pager", "prompt": "What is the one sentence a busy sponsor would repeat about this product?"},
-  {"id": "PDL-A07", "step": "Validate", "title": "Evidence ladder check", "format": "Peer review", "time": "30 min", "what": "Swap notes with a peer. They tag every claim as opinion, observation or behaviour. Rewrite or drop any claim that rests on opinion alone.", "output": "Findings with evidence tags and a list of claims dropped", "prompt": "Which of your favourite findings turned out to be only an opinion?"},
-  {"id": "PDL-A08", "step": "Validate", "title": "Riskiest assumption test", "format": "Pair", "time": "40 min", "what": "Plot the assumptions behind your one-pager on importance and evidence. Pick the riskiest one and find a source or a user who can confirm or break it.", "output": "Assumption map and one tested assumption", "prompt": "What must be true for this product to deliver its value, that you have not yet seen with your own eyes?"},
-  {"id": "PDL-A09", "step": "Reflect", "title": "Three insights, one possibility", "format": "Journal", "time": "20 min", "what": "Write three insights from this walkthrough and one transformation possibility it opens. Keep each to one line. Add the sector in which the possibility matters most.", "output": "Insight card", "prompt": "What could this product make possible that nobody in the demo talked about?"},
-  {"id": "PDL-A10", "step": "Reflect", "title": "Same product, another sector", "format": "Group discussion", "time": "30 min", "what": "Take the product you studied and move it to a different GICS sector. Say what value changes, what stays the same and who the new user would be.", "output": "Cross-sector value note", "prompt": "Who would this product help most in a sector you have never worked in?"}
+  {
+   "id": "PDL-A01",
+   "step": "Frame",
+   "title": "One real product question",
+   "format": "Solo warm-up",
+   "time": "20 min",
+   "what": "Write the product, the role you will look through, and one question you want answered. Keep it to one sentence each. Share it before the session starts.",
+   "output": "A written product question card",
+   "prompt": "Whose working day are you about to look through, and what do they need from this product before lunch?"
+  },
+  {
+   "id": "PDL-A02",
+   "step": "Frame",
+   "title": "Job statement first",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Before opening any demo, write three jobs-to-be-done statements you expect the product to serve. Your partner challenges each one: would this job exist without the product?",
+   "output": "Three job statements, each challenged once",
+   "prompt": "If this product disappeared tomorrow, what would people go back to doing, and why?"
+  },
+  {
+   "id": "PDL-A03",
+   "step": "Explore",
+   "title": "Tour walk-along",
+   "format": "Solo with narration",
+   "time": "45 min",
+   "what": "Open one official product tour from the lab catalogue and narrate it aloud. Stop at every screen to say who would use it and what they would do next. Record what surprised you.",
+   "output": "Walk-along notes",
+   "prompt": "Which screen did you expect to matter most, and which one actually did?"
+  },
+  {
+   "id": "PDL-A04",
+   "step": "Explore",
+   "title": "Field observation hour",
+   "format": "Fieldwork",
+   "time": "1 h",
+   "what": "Watch a real user do the job the product serves, at their desk or on a recorded session they share. Note what they do, not what they say. Count workarounds.",
+   "output": "Observation log with workarounds counted",
+   "prompt": "What did they do that no tour would ever show?"
+  },
+  {
+   "id": "PDL-A05",
+   "step": "Create",
+   "title": "Ecosystem constellation",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Draw the product at the centre and every system, partner and data flow around it. Label each line in plain words. Circle the neighbour without which the product fails.",
+   "output": "One-page ecosystem map",
+   "prompt": "Which neighbour would break this product first if it went quiet?"
+  },
+  {
+   "id": "PDL-A06",
+   "step": "Create",
+   "title": "Product value one-pager",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Fill the one-pager: job, who it serves, three capabilities that matter, neighbours, and the value in one sentence a sponsor would repeat. Leave out every feature that serves no job.",
+   "output": "Product value one-pager",
+   "prompt": "What is the one sentence a busy sponsor would repeat about this product?"
+  },
+  {
+   "id": "PDL-A07",
+   "step": "Validate",
+   "title": "Evidence ladder check",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "Swap notes with a peer. They tag every claim as opinion, observation or behaviour. Rewrite or drop any claim that rests on opinion alone.",
+   "output": "Findings with evidence tags and a list of claims dropped",
+   "prompt": "Which of your favourite findings turned out to be only an opinion?"
+  },
+  {
+   "id": "PDL-A08",
+   "step": "Validate",
+   "title": "Riskiest assumption test",
+   "format": "Pair",
+   "time": "40 min",
+   "what": "Plot the assumptions behind your one-pager on importance and evidence. Pick the riskiest one and find a source or a user who can confirm or break it.",
+   "output": "Assumption map and one tested assumption",
+   "prompt": "What must be true for this product to deliver its value, that you have not yet seen with your own eyes?"
+  },
+  {
+   "id": "PDL-A09",
+   "step": "Reflect",
+   "title": "Three insights, one possibility",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "Write three insights from this walkthrough and one transformation possibility it opens. Keep each to one line. Add the sector in which the possibility matters most.",
+   "output": "Insight card",
+   "prompt": "What could this product make possible that nobody in the demo talked about?"
+  },
+  {
+   "id": "PDL-A10",
+   "step": "Reflect",
+   "title": "Same product, another sector",
+   "format": "Group discussion",
+   "time": "30 min",
+   "what": "Take the product you studied and move it to a different GICS sector. Say what value changes, what stays the same and who the new user would be.",
+   "output": "Cross-sector value note",
+   "prompt": "Who would this product help most in a sector you have never worked in?"
+  }
  ],
  "rubric": [
-  {"key": "job", "name": "Job clarity", "what": "Is the real job the product serves written clearly?", "l1": "Describes features only", "l3": "Names a job but mixes it with the product", "l5": "A job statement that holds even without the product"},
-  {"key": "person", "name": "Person in view", "what": "Is a real user visible behind the findings?", "l1": "No user named", "l3": "A role is named with goals from guesswork", "l5": "An evidence-tagged persona with a day in their work"},
-  {"key": "eco", "name": "Ecosystem sight", "what": "Are the product's neighbours and flows visible?", "l1": "Product shown alone", "l3": "Neighbours named, flows unclear", "l5": "Every link labelled with what flows across it"},
-  {"key": "evidence", "name": "Evidence level", "what": "How much of the finding rests on behaviour rather than opinion?", "l1": "Mostly claims from the demo", "l3": "A mix, with observations marked", "l5": "Key findings backed by observed behaviour"},
-  {"key": "possibility", "name": "Possibility", "what": "Does the work name a transformation it could enable?", "l1": "None named", "l3": "A generic benefit", "l5": "A specific possibility for a named sector and user"}
+  {
+   "key": "job",
+   "name": "Job clarity",
+   "what": "Is the real job the product serves written clearly?",
+   "l1": "Describes features only",
+   "l3": "Names a job but mixes it with the product",
+   "l5": "A job statement that holds even without the product"
+  },
+  {
+   "key": "person",
+   "name": "Person in view",
+   "what": "Is a real user visible behind the findings?",
+   "l1": "No user named",
+   "l3": "A role is named with goals from guesswork",
+   "l5": "An evidence-tagged persona with a day in their work"
+  },
+  {
+   "key": "eco",
+   "name": "Ecosystem sight",
+   "what": "Are the product's neighbours and flows visible?",
+   "l1": "Product shown alone",
+   "l3": "Neighbours named, flows unclear",
+   "l5": "Every link labelled with what flows across it"
+  },
+  {
+   "key": "evidence",
+   "name": "Evidence level",
+   "what": "How much of the finding rests on behaviour rather than opinion?",
+   "l1": "Mostly claims from the demo",
+   "l3": "A mix, with observations marked",
+   "l5": "Key findings backed by observed behaviour"
+  },
+  {
+   "key": "possibility",
+   "name": "Possibility",
+   "what": "Does the work name a transformation it could enable?",
+   "l1": "None named",
+   "l3": "A generic benefit",
+   "l5": "A specific possibility for a named sector and user"
+  }
  ],
  "shelf": [
-  {"title": "Jobs to Be Done theory", "publisher": "Christensen Institute", "url": "https://www.christenseninstitute.org/resources/theory/jobs-to-be-done/", "kind": "Framework", "why": "The idea behind every job statement in this lab: people hire products to make progress.", "checked": "The page describes Jobs to Be Done as the theory that helps innovators understand how and why people make decisions.", "status": "verified"},
-  {"title": "Opportunity Solution Tree", "publisher": "Product Talk (Teresa Torres)", "url": "https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/", "kind": "Method", "why": "Keeps you from jumping to solutions by putting needs between the outcome and the product.", "checked": "The page defines the tree as a visual of the paths a team might take to a desired outcome, developed by Teresa Torres.", "status": "verified"},
-  {"title": "Value Proposition Canvas", "publisher": "Strategyzer", "url": "https://strategyzer.com/canvas/value-proposition-canvas", "kind": "Framework", "why": "Pairs a customer's jobs, pains and gains with what a product offers.", "checked": "The page presents the canvas as a tool to map what customers are trying to get done, with a customer profile and a value map.", "status": "verified"},
-  {"title": "Personas study guide", "publisher": "Nielsen Norman Group", "url": "https://www.nngroup.com/articles/personas-study-guide/", "kind": "Research", "why": "How to build a persona from research rather than imagination.", "checked": "The guide defines a persona as a fictional yet realistic description of a typical or target user.", "status": "verified"},
-  {"title": "Field studies", "publisher": "Nielsen Norman Group", "url": "https://www.nngroup.com/articles/field-studies/", "kind": "Research", "why": "The method behind the field observation hour: watch people where they work.", "checked": "The article describes field studies as research in the user's own environment rather than a lab.", "status": "verified"},
-  {"title": "SAP Discovery Center", "publisher": "SAP (described on SAP Learning)", "url": "https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/sap-discovery-center", "kind": "Official product resource", "why": "A catalogue of SAP BTP services and step-by-step missions to explore what the platform can do.", "checked": "The SAP Learning page describes a service catalogue, a mission catalogue and guidance, with the site at discovery-center.cloud.sap.", "status": "verified"},
-  {"title": "What's New Viewer for SAP S/4HANA", "publisher": "SAP Community blog", "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/revolutionized-what-s-new-viewer-experience-in-sap-s-4hana-and-sap-s-4hana/ba-p/13903774", "kind": "Official product resource", "why": "Shows which new features apply to which edition, so you discover what changed before you judge.", "checked": "The post says the viewer shows which new features apply to SAP S/4HANA, the private edition, or both. Author and date were not shown in the copy we read.", "status": "partly-verified"},
-  {"title": "Gartner Peer Insights", "publisher": "Gartner", "url": "https://www.gartner.com/peer-insights/about-us", "kind": "Community", "why": "Read what end users say about products in their own words, to test vendor claims.", "checked": "The page describes a free platform of end-user ratings and reviews of enterprise software, marked as Gartner-verified.", "status": "verified"},
-  {"title": "Stanford d.school", "publisher": "Stanford University", "url": "https://dschool.stanford.edu/", "kind": "Community", "why": "Free tools and stories on seeing problems through people's eyes.", "checked": "The home page describes a place at Stanford where people discover and build new possibilities, with tools and workshops.", "status": "verified"}
+  {
+   "title": "Jobs to Be Done theory",
+   "publisher": "Christensen Institute",
+   "url": "https://www.christenseninstitute.org/resources/theory/jobs-to-be-done/",
+   "kind": "Framework",
+   "why": "The idea behind every job statement in this lab: people hire products to make progress.",
+   "checked": "The page describes Jobs to Be Done as the theory that helps innovators understand how and why people make decisions.",
+   "status": "verified"
+  },
+  {
+   "title": "Opportunity Solution Tree",
+   "publisher": "Product Talk (Teresa Torres)",
+   "url": "https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/",
+   "kind": "Method",
+   "why": "Keeps you from jumping to solutions by putting needs between the outcome and the product.",
+   "checked": "The page defines the tree as a visual of the paths a team might take to a desired outcome, developed by Teresa Torres.",
+   "status": "verified"
+  },
+  {
+   "title": "Value Proposition Canvas",
+   "publisher": "Strategyzer",
+   "url": "https://strategyzer.com/canvas/value-proposition-canvas",
+   "kind": "Framework",
+   "why": "Pairs a customer's jobs, pains and gains with what a product offers.",
+   "checked": "The page presents the canvas as a tool to map what customers are trying to get done, with a customer profile and a value map.",
+   "status": "verified"
+  },
+  {
+   "title": "Personas study guide",
+   "publisher": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/personas-study-guide/",
+   "kind": "Research",
+   "why": "How to build a persona from research rather than imagination.",
+   "checked": "The guide defines a persona as a fictional yet realistic description of a typical or target user.",
+   "status": "verified"
+  },
+  {
+   "title": "Field studies",
+   "publisher": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/field-studies/",
+   "kind": "Research",
+   "why": "The method behind the field observation hour: watch people where they work.",
+   "checked": "The article describes field studies as research in the user's own environment rather than a lab.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Discovery Center",
+   "publisher": "SAP (described on SAP Learning)",
+   "url": "https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/sap-discovery-center",
+   "kind": "Official product resource",
+   "why": "A catalogue of SAP BTP services and step-by-step missions to explore what the platform can do.",
+   "checked": "The SAP Learning page describes a service catalogue, a mission catalogue and guidance, with the site at discovery-center.cloud.sap.",
+   "status": "verified"
+  },
+  {
+   "title": "What's New Viewer for SAP S/4HANA",
+   "publisher": "SAP Community blog",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/revolutionized-what-s-new-viewer-experience-in-sap-s-4hana-and-sap-s-4hana/ba-p/13903774",
+   "kind": "Official product resource",
+   "why": "Shows which new features apply to which edition, so you discover what changed before you judge.",
+   "checked": "The post says the viewer shows which new features apply to SAP S/4HANA, the private edition, or both. Author and date were not shown in the copy we read.",
+   "status": "partly-verified"
+  },
+  {
+   "title": "Gartner Peer Insights",
+   "publisher": "Gartner",
+   "url": "https://www.gartner.com/peer-insights/about-us",
+   "kind": "Community",
+   "why": "Read what end users say about products in their own words, to test vendor claims.",
+   "checked": "The page describes a free platform of end-user ratings and reviews of enterprise software, marked as Gartner-verified.",
+   "status": "verified"
+  },
+  {
+   "title": "Stanford d.school",
+   "publisher": "Stanford University",
+   "url": "https://dschool.stanford.edu/",
+   "kind": "Community",
+   "why": "Free tools and stories on seeing problems through people's eyes.",
+   "checked": "The home page describes a place at Stanford where people discover and build new possibilities, with tools and workshops.",
+   "status": "verified"
+  }
  ],
  "assets": [
-  {"title": "SAP Product Tour Catalogue", "url": "https://github.com/nbnayak88/SuperLabs/blob/main/01-Discover/SuccessLabs_SAP_Product_Tour_Catalogue.md", "what": "71 official SAP tour references across six domains, with IDs and source notes"},
-  {"title": "Product Discovery Catalogue principles", "url": "https://github.com/nbnayak88/SuperLabs/blob/main/01-Discover/Product_Discovery_Catalogue_Principles.md", "what": "Taxonomy, data model and governance for the discovery catalogue"},
-  {"title": "OmniVerse Energy: Talent Intelligence Hub journey", "url": "https://nbnayak88.github.io/SuperLabs/01-Discover/activities/omniverse-energy-talent-intelligence-hub/", "what": "Seven missions and 21 learning positions with links to the official SAP journeys"},
-  {"title": "Product Discovery Lab prototype", "url": "https://nbnayak88.github.io/SuperLabs/01-Discover/", "what": "The lab's prototype portal with the discovery catalogue"},
-  {"title": "Discover Fieldbook plan (SLA-20B-01)", "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/01-discover-fieldbook.md", "what": "The lab's book outline: fieldwork method, templates and an 11-sector lens"}
+  {
+   "title": "SAP Product Tour Catalogue",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/01-Discover/SuccessLabs_SAP_Product_Tour_Catalogue.md",
+   "what": "71 official SAP tour references across six domains, with IDs and source notes"
+  },
+  {
+   "title": "Product Discovery Catalogue principles",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/01-Discover/Product_Discovery_Catalogue_Principles.md",
+   "what": "Taxonomy, data model and governance for the discovery catalogue"
+  },
+  {
+   "title": "OmniVerse Energy: Talent Intelligence Hub journey",
+   "url": "https://nbnayak88.github.io/SuperLabs/01-Discover/activities/omniverse-energy-talent-intelligence-hub/",
+   "what": "Seven missions and 21 learning positions with links to the official SAP journeys"
+  },
+  {
+   "title": "Product Discovery Lab prototype",
+   "url": "https://nbnayak88.github.io/SuperLabs/01-Discover/",
+   "what": "The lab's prototype portal with the discovery catalogue"
+  },
+  {
+   "title": "Discover Fieldbook plan (SLA-20B-01)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/01-discover-fieldbook.md",
+   "what": "The lab's book outline: fieldwork method, templates and an 11-sector lens"
+  }
  ],
  "not_here": [
-  ["End-to-end process maps and value streams", "Process Excellence Lab"],
-  ["Capability maps and target architecture", "Strategy & Architecture Lab"],
-  ["Demos given to win a deal", "Presales Precision Lab"],
-  ["Building a prototype of your own", "Product Prototyping Lab"],
-  ["Sector scans, vendor battle cards and events", "Industry Intelligence explorer"],
-  ["Innovations in use and research sources", "Research & Innovation explorer"]
+  [
+   "End-to-end process maps and value streams",
+   "Process Excellence Lab"
+  ],
+  [
+   "Capability maps and target architecture",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Demos given to win a deal",
+   "Presales Precision Lab"
+  ],
+  [
+   "Building a prototype of your own",
+   "Product Prototyping Lab"
+  ],
+  [
+   "Sector scans, vendor battle cards and events",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Innovations in use and research sources",
+   "Research & Innovation explorer"
+  ]
  ],
  "glossary": [
-  ["Product tour", "A guided, clickable walk through a real product, published by its maker."],
-  ["Walkthrough", "A step-by-step look at how a product is used, narrated as you go."],
-  ["Job to be done", "The progress a person is trying to make, which they hire a product to help with."],
-  ["Persona", "A realistic portrait of a typical user, built from research."],
-  ["Ecosystem", "The connected products, partners and data that create value together."],
-  ["Opportunity", "An unmet need or pain that a product could address."],
-  ["Assumption", "Something that must be true for a product to deliver its value."],
-  ["Evidence level", "How strong a finding is: opinion, observation or repeated behaviour."],
-  ["Field study", "Research done where people actually work."],
-  ["Value one-pager", "A single page that says what job a product serves, for whom and why it matters."]
+  [
+   "Product tour",
+   "A guided, clickable walk through a real product, published by its maker."
+  ],
+  [
+   "Walkthrough",
+   "A step-by-step look at how a product is used, narrated as you go."
+  ],
+  [
+   "Job to be done",
+   "The progress a person is trying to make, which they hire a product to help with."
+  ],
+  [
+   "Persona",
+   "A realistic portrait of a typical user, built from research."
+  ],
+  [
+   "Ecosystem",
+   "The connected products, partners and data that create value together."
+  ],
+  [
+   "Opportunity",
+   "An unmet need or pain that a product could address."
+  ],
+  [
+   "Assumption",
+   "Something that must be true for a product to deliver its value."
+  ],
+  [
+   "Evidence level",
+   "How strong a finding is: opinion, observation or repeated behaviour."
+  ],
+  [
+   "Field study",
+   "Research done where people actually work."
+  ],
+  [
+   "Value one-pager",
+   "A single page that says what job a product serves, for whom and why it matters."
+  ]
  ]
 }

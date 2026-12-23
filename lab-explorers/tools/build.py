@@ -109,7 +109,7 @@ function go(v,lab){st.view=v;if(lab!==undefined)st.lab=lab;try{history.replaceSt
 function hero(badge,title,lead,tiles){return [el('span',{class:'badge'},badge),el('h1',{},title),el('p',{class:'lead'},lead),el('div',{class:'tiles'},tiles.map(([n,l])=>el('div',{class:'tile'},el('b',{},String(n)),el('span',{},l))))]}
 function labBtn(l,i){const b=el('button',{class:'sl'+(st.view==='lab'&&st.lab===l.code?' on':'')},el('span',{class:'orb',style:`background:linear-gradient(135deg,${mixK(i*7%60)},${mixK(30+i*5%50)})`}),el('span',{},l.n+' · '+l.name,el('em',{},l.kind==='Sector'?'GICS '+l.gics:l.day)));b.onclick=()=>go('lab',l.code);return b}
 const VIEWS=[['home','Overview'],['plays','Signature plays'],['activities','Lab activities'],['check','Self-check'],['shelf','Reference shelf'],['assets','Already in this lab'],['glossary','Glossary'],['pen','Founder\\'s pen'],['method','How we built this']];
-function chrome(){const p=$('#pills');p.replaceChildren();[['ALL','All labs'],['Sector','11 sectors'],['Domain','7 domains']].forEach(([k,l])=>{const b=el('button',{class:'pill'+(st.kind===k?' on':'')},l);b.onclick=()=>{st.kind=k;render()};p.append(b)});
+function chrome(){const p=$('#pills');p.replaceChildren();[['ALL','All'],['Sector','Sectors'],['Domain','Domains']].forEach(([k,l])=>{const b=el('button',{class:'pill'+(st.kind===k?' on':'')},l);b.onclick=()=>{st.kind=k;render()};p.append(b)});
  const L=$('#left');L.replaceChildren();
  if(st.kind!=='Domain'){L.append(el('h6',{},'11 sector labs'));D.focus.filter(l=>l.kind==='Sector').forEach((l,i)=>L.append(labBtn(l,i)))}
  if(st.kind!=='Sector'){L.append(el('h6',{},'7 domain labs'));D.focus.filter(l=>l.kind==='Domain').forEach((l,i)=>L.append(labBtn(l,i+11)))}
