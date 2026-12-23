@@ -223,7 +223,7 @@ function chrome(){const p=$('#pills');p.replaceChildren();[['ALL','All regions']
  const R=$('#right');R.replaceChildren(el('h6',{},'Explore'));[['home','Overview'],['calendar','2027 calendar'],['events','All events'],['activities','Lab activities'],['thought','Thought leadership'],['ai','AI alignment'],['erp','SAP & ERP alignment'],['themes','Cross-sector themes']].forEach(([v,l])=>{const b=el('button',{class:'sl'+(st.view===v?' on':'')},el('span',{class:'orb'}),l);b.onclick=()=>go(v,null);R.append(b)});
  const sel=(id,lab,opts)=>[el('label',{for:id},lab),el('select',{id},...opts.map(([v,t])=>el('option',{value:v},t)))];
  R.append(...sel('fst','Event dates',[['','All events'],['ok','Dates confirmed'],['pend','Not yet confirmed']]),...sel('fqt','Quarter',[['','All of 2027'],['Q1','Q1 · Jan to Mar'],['Q2','Q2 · Apr to Jun'],['Q3','Q3 · Jul to Sep'],['Q4','Q4 · Oct to Dec']]),...sel('fmat','AI maturity',[['','All'],['Now','Now'],['Scaling','Scaling'],['Emerging','Emerging']]));
- R.append(el('div',{class:'legend'},el('div',{},el('span',{class:'tag ok'},'Dates confirmed'),'on the organiser\\'s own site'),el('div',{},el('span',{class:'tag pend'},'Not yet dated'),'usual month shown'),el('div',{},el('span',{class:'tag now'},'Now'),el('span',{class:'tag scaling'},'Scaling'),el('span',{class:'tag emerging'},'Emerging'))));
+ R.append(el('div',{class:'legend'},el('div',{},el('span',{class:'tag ok'},'Dates confirmed'),' on the organiser\\'s own site'),el('div',{},el('span',{class:'tag pend'},'Not yet dated'),' usual month shown'),el('div',{},el('span',{class:'tag now'},'Now'),el('span',{class:'tag scaling'},'Scaling'),el('span',{class:'tag emerging'},'Emerging'))));
  $('#fst').value=st.st;$('#fqt').value=st.qt;$('#fmat').value=st.mat;$('#fst').onchange=e=>{st.st=e.target.value;render()};$('#fqt').onchange=e=>{st.qt=e.target.value;render()};$('#fmat').onchange=e=>{st.mat=e.target.value;render()}}
 function vHome(){const m=$('#main');const cal=el('button',{class:'sl'},'Open the 2027 calendar →');cal.onclick=()=>go('calendar',null);m.append(cal);
  const ok=D.events.filter(e=>e.st==='confirmed').length;
@@ -267,6 +267,8 @@ $('#q').addEventListener('input',()=>{if(q()&&!['events','thought','calendar','s
 $('#theme').onclick=()=>{document.body.classList.toggle('light')};
 try{const h=location.hash.slice(1).toLowerCase();const c=Object.keys(SC).find(k=>k.toLowerCase()===h);if(c){st.sec=c;st.view='sector'}else if(['calendar','events','activities','thought','ai','erp','themes'].includes(h))st.view=h}catch(e){}
 render();
+function fromHash(){const h=location.hash.slice(1).toLowerCase();const c=Object.keys(SC).find(k=>k.toLowerCase()===h);if(c){st.sec=c;st.view='sector'}else if(['home','calendar','events','activities','thought','ai','erp','themes'].includes(h))st.view=h;else return;render();window.scrollTo(0,0)}
+window.addEventListener('hashchange',fromHash);
 /* Page colours: BootCamp lime green by default, or any ColorsLab-108 studio gradient (nbnayak88/ColorsLab-108, data/palettes.json). */
 __CL__
 __PAL__</script><script src="https://nbnayak88.github.io/learning-township/assets/success-ai.js" defer></script>
