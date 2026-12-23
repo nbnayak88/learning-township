@@ -1,0 +1,11 @@
+Do,Don't
+Think about quality from day one,Treat quality as a last-minute checkbox
+Design tests around real business scenarios,Test isolated buttons without context
+Re-test what already worked (regression),Assume old functionality still works after changes
+Treat each defect as a lesson,Hide or dismiss defects
+Manage defects with discipline and tracking,Fix issues without logging them
+Apply rigor and healthy skepticism,Assume a system works just because it looks fine
+Calibrate testing to the stakes of each sector,Apply identical risk tolerance across all sectors
+Run UAT and SIT against business expectations,Sign off without proper user acceptance testing
+Protect users by catching issues before go-live,Let preventable defects reach production
+Document test cases and results clearly,Rely on memory for what was tested

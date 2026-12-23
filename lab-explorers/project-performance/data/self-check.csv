@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Outcome line of sight,Can every plan item be traced to the business outcome?,Activities with no stated outcome,"Outcome stated, not linked to the plan",Charter measures linked to deliverables and reported each cycle
+Governance clarity,"Is it clear who decides what, and when?",No decision rights defined,"Steering exists, thresholds unclear","Decision rights, cadence and escalation thresholds agreed and used"
+Plan and control,Is progress measured against a baseline rather than by feel?,Status by opinion,"Schedule tracked, cost not linked",Baseline with earned value trend and forecast at completion
+Risk discipline,Are risks and dependencies owned and acted on?,Risks listed once at kick-off,"RAID log kept, owners missing","Weekly RAID review with owners, dates and escalations"
+Stakeholder alignment,Are the right people engaged in the right way?,Stakeholders informed only at go-live,Regular updates without tailoring,Mapped stakeholders with tailored engagement and visible support

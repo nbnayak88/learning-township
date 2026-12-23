@@ -1,0 +1,9 @@
+Asset,What it is,Asset link
+Document Handbook plan (SLA-20B-17),"The lab's book outline: document types, the handbook method, capture interview sheet and an industry lens",https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/17-document-handbook.md
+SuperLabs 20-book plan,"One signature book per lab, each with the same six-section shape",https://github.com/nbnayak88/SuperLabs/tree/main/17-Document/plan-20-books
+Book 04: Runbook,"A full book built from the plan, on SAP Enable Now operations",https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-04-runbook/
+Book 05: Build Workbook,"A full book built from the plan, on Activate implementation",https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-05-build-workbook/
+"One builder, twenty specs",Why the books share one builder and one spec file each,https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/BUILD-APPROACH.md
+Book builder,The shared builder that turns each book spec into a page,https://github.com/nbnayak88/SuperLabs/tree/main/17-Document/plan-20-books/builder
+Carousel: How To Write An SOP,Day 17 LinkedIn carousel built from the Document Handbook,https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/carousels-dashboard/pdf/day-17-how-to-write-an-sop.pdf
+Document Handbook free edition,The free lead-magnet PDF for this lab,https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/lead-magnets-desk/pdf/17.pdf

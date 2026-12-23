@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Blueprint coverage,Does the preparation follow the exam's published topics and weights?,Studies whatever feels familiar,"All topics listed, hours not tied to weight",Hours and review rounds ranked by weight times gap
+Retrieval strength,Is knowledge tested from memory rather than re-read?,Re-reading and highlighting only,"Some quizzes, mostly before the exam","Spaced retrieval from the first week, with results tracked"
+Scenario reasoning,Can the learner explain why an answer is right and why each distractor is wrong?,Picks answers by recognition,Explains the right answer only,Names the constraint in the stem and a reason for every rejected option
+Error learning,Do mistakes turn into rules that are retested?,"Wrong answers noted, then forgotten",Error log kept without causes,"Every error has a cause, a rule and a retest date"
+Readiness evidence,Is the decision to sit the exam based on evidence?,Readiness judged by feeling,One mock passed once,"Repeated timed mocks above target, with a stable trend and a routine for exam day"

@@ -1,0 +1,1761 @@
+{
+ "AMS": {
+  "name": "Application Management Services Lab",
+  "slug": "application-management-services",
+  "plays": [
+   "What-Why-How impact chain",
+   "Priority calibration against vendor definitions",
+   "Two-step ticket classification",
+   "Five whys to a known error",
+   "Blameless incident review",
+   "Shift-left ladder",
+   "Vendor case pack",
+   "Monthly service review"
+  ],
+  "activities": [
+   "Impact before priority",
+   "Classify the ticket",
+   "KBA search sprint",
+   "Ticket trend dig",
+   "Build a vendor case pack",
+   "Write a known error article",
+   "Priority challenge panel",
+   "SLA clock check",
+   "Blameless review circle",
+   "Pick the next two improvements"
+  ],
+  "artifacts": [
+   "Field incident impact statement and escalation path",
+   "Blocked-release incident record with workaround risk",
+   "Plant incident first-response script",
+   "Peak-weekend priority rule card",
+   "Seasonal support plan with self-help articles",
+   "Support shift handover template with P1 definition",
+   "Close-deadline impact statement",
+   "Ticket cause classification sheet",
+   "Customer-impact priority matrix",
+   "Billing exception triage guide",
+   "Reproduction evidence pack",
+   "Payroll-blocking incident case using AMS-PR-001",
+   "Revenue-at-risk incident ranking",
+   "Monthly finance service review",
+   "Supplier incident ownership matrix",
+   "Warehouse escalation matrix",
+   "AMS scope and SLA schedule",
+   "Root-cause recognition scorecard"
+  ],
+  "rubric": [
+   "Business impact evidence",
+   "Classification accuracy",
+   "Root cause depth",
+   "Knowledge reuse",
+   "Service transparency"
+  ],
+  "glossary": [
+   "Incident",
+   "Service request",
+   "Problem",
+   "Known error",
+   "Workaround",
+   "Priority",
+   "SLA",
+   "Shift-left",
+   "Knowledge Base Article (KBA)",
+   "SAP Note"
+  ],
+  "shelf": [
+   "https://comm.peoplecert.org/Peoplecert/Home/Candidates/products/ITIL-4",
+   "https://www.iso.org/standard/70636.html",
+   "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation/introducing-sap-for-me",
+   "https://support.sap.com/content/s4m/help/support/cases/manage.html",
+   "https://learning.sap.com/learning-journeys/getting-started-with-support-from-sap-support-accreditation/using-the-knowledge-base-for-self-service-and-case-prevention_c0185aa6-7e5e-4308-bb9b-1d969452ca14",
+   "https://community.sap.com/t5/additional-blog-posts-by-sap/incidents-priorities-at-sap/ba-p/13216856",
+   "https://library.serviceinnovation.org/KCS/Principles_and_Core_Concepts",
+   "https://www.atlassian.com/itsm/problem-management",
+   "https://sre.google/sre-book/postmortem-culture/"
+  ],
+  "not_here": [
+   [
+    "Proactive run routines, jobs and health checks",
+    "Operations Optimization Lab"
+   ],
+   [
+    "Testing fixes before they are released",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Documentation systems and knowledge-base governance in general",
+    "Knowledge Keystone Lab"
+   ],
+   [
+    "Cutover and hypercare entry",
+    "Migration Modernization Lab"
+   ],
+   [
+    "Interface design and error-handling patterns",
+    "Integration Intelligence Lab"
+   ],
+   [
+    "Expert communities and user groups",
+    "Experts Connect explorer"
+   ]
+  ]
+ },
+ "SCALE": {
+  "name": "School of Career Acceleration Lab for Excellence",
+  "slug": "career-acceleration",
+  "plays": [
+   "Target role brief",
+   "Skill level ladder",
+   "Impact bullet rewrite",
+   "Five-second profile test",
+   "STAR story bank",
+   "Reverse interview questions",
+   "Proof-of-work portfolio",
+   "30-60-90 day plan"
+  ],
+  "activities": [
+   "Market reading hour",
+   "Target role one-liner",
+   "Skill level ladder",
+   "Career story timeline",
+   "CV impact rewrite",
+   "Profile headline and About draft",
+   "Mock behavioural interview",
+   "Case and technical drill",
+   "Offer decision matrix",
+   "First 90 days plan"
+  ],
+  "artifacts": [
+   "Energy asset-digital target role brief",
+   "Quality systems skill ladder with a priority gap",
+   "Operations-to-transformation CV rewrite",
+   "Marketer-to-product proof-of-work piece",
+   "Demand planning lead positioning statement",
+   "Practitioner-to-digital-health CV with honest depth markers",
+   "Analyst-to-risk-lead skill ladder",
+   "Engineer-to-architect proof-of-work portfolio",
+   "Creator-to-strategist positioning statement",
+   "Technician-to-analyst 90-day sprint plan",
+   "Facility-to-workplace-tech 30-60-90 plan",
+   "HR consultant-to-architect tailored CV",
+   "CX architect target role brief",
+   "Finance transformation STAR story set",
+   "Sourcing systems lead skill ladder",
+   "Supply chain architect proof-of-work piece",
+   "Transformation lead 30-60-90 plan",
+   "Leadership identity statement with supporting STAR stories"
+  ],
+  "rubric": [
+   "Story coherence",
+   "Evidence of impact",
+   "Target fit",
+   "Interview readiness",
+   "Move plan"
+  ],
+  "glossary": [
+   "Target role",
+   "Positioning statement",
+   "Impact bullet",
+   "Applicant tracking system",
+   "Proof of work",
+   "STAR",
+   "Behavioural interview",
+   "Case interview",
+   "Level of responsibility",
+   "30-60-90 day plan"
+  ],
+  "shelf": [
+   "https://www.bls.gov/ooh/about/teachers-guide.htm",
+   "https://www.onetonline.org/help/onet/",
+   "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/",
+   "https://sfia-online.org/en/about-sfia/how-sfia-works",
+   "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews",
+   "https://www.mckinsey.com/careers/interviewing",
+   "https://careerservices.fas.harvard.edu/resources/gsas-evaluating-and-negotiating-job-offers/",
+   "https://www.imd.org/research-knowledge/leadership/books/first-90-days/"
+  ],
+  "not_here": [
+   [
+    "Writing and posting content, carousels and short video",
+    "Media & Content Lab"
+   ],
+   [
+    "Mentors, expert communities and networking",
+    "Experts Connect explorer"
+   ],
+   [
+    "Passing the certification exam itself",
+    "Certification Command Lab"
+   ],
+   [
+    "Pitching a solution to a client",
+    "Presales Precision Lab"
+   ],
+   [
+    "Sector scans and future-of-industry views",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Leading a project team once you are in the role",
+    "Project Performance Lab"
+   ]
+  ]
+ },
+ "CCL": {
+  "name": "Certification Command Lab",
+  "slug": "certification-command",
+  "plays": [
+   "Blueprint weight map",
+   "Cold diagnostic quiz",
+   "Spaced revision calendar",
+   "Brain dump retrieval",
+   "Concept map from memory",
+   "Root-cause error log",
+   "Exam-rules mock",
+   "Scenario stem breakdown"
+  ],
+  "activities": [
+   "Blueprint to weight table",
+   "Exam date and hour budget",
+   "Cold diagnostic",
+   "Confidence calibration",
+   "Spaced revision calendar",
+   "Concept map studio",
+   "Full mock under exam rules",
+   "Error log clinic",
+   "Exam-day routine card",
+   "Teach-back and recertification plan"
+  ],
+  "artifacts": [
+   "Energy scenario question bank with answer rationales",
+   "Plant quality concept map with a retrieval deck",
+   "Interleaved Industrials practice set with a timing log",
+   "Commerce scenario stems with distractor rationales",
+   "Demand-to-shelf concept map with spaced review dates",
+   "Compliance trap sheet with a misread log",
+   "Risk and control confidence log",
+   "Knowledge-and-task practice plan with a rebuild log",
+   "Interleaved weekly quiz with a topic retirement rule",
+   "Utilities sequence drill with an error trend",
+   "Property formula sheet with worked examples",
+   "HR data concept map with an error log",
+   "Lead-to-order sequence drill",
+   "Posting trace map with a rule list",
+   "Look-alike terms contrast table",
+   "Supply chain calculation drill with retest dates",
+   "Framework vocabulary deck in your own words",
+   "Judgement rationale log with an exam-day routine"
+  ],
+  "rubric": [
+   "Blueprint coverage",
+   "Retrieval strength",
+   "Scenario reasoning",
+   "Error learning",
+   "Readiness evidence"
+  ],
+  "glossary": [
+   "Exam blueprint",
+   "Topic weight",
+   "Diagnostic quiz",
+   "Retrieval practice",
+   "Spacing",
+   "Interleaving",
+   "Concept map",
+   "Error log",
+   "Distractor",
+   "Recertification"
+  ],
+  "shelf": [
+   "https://www.retrievalpractice.org/retrievalpractice/",
+   "https://ctl.wustl.edu/learningcenter/?p=767",
+   "https://www.psychologicalscience.org/journals/pspi/1529100612453266/",
+   "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "https://www.betterevaluation.org/node/532",
+   "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain1.html",
+   "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience",
+   "https://learning.sap.com/helpcenter/certification-support/exam-essentials",
+   "https://www.pearsonvue.com/gb/en/test-takers/onvue-online-proctoring.html",
+   "https://learningcenter.unc.edu/tips-and-tools/tackling-test-anxiety"
+  ],
+  "not_here": [
+   [
+    "The list of SAP certifications and learning journeys",
+    "SAP Learn → Prove explorer (https://nbnayak88.github.io/learning-township/sap-explorer/)"
+   ],
+   [
+    "Yoodli simulation practice for certification",
+    "SAP Learn → Prove explorer, Yoodli guide (https://nbnayak88.github.io/learning-township/sap-explorer/yoodli-guide/)"
+   ],
+   [
+    "Showing credentials on your CV and LinkedIn profile",
+    "School of Career Acceleration Lab for Excellence"
+   ],
+   [
+    "Test cases, UAT and ISTQB terms",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Building the hands-on configuration skill itself",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Study groups, mentors and expert AMAs",
+    "Experts Connect explorer"
+   ],
+   [
+    "Turning study notes into a reusable knowledge base",
+    "Knowledge Keystone Lab"
+   ]
+  ]
+ },
+ "ETL": {
+  "name": "Emerging Technologies Lab",
+  "slug": "emerging-technologies",
+  "plays": [
+   "Four-ring technology radar",
+   "Readiness ladder",
+   "Hype position check",
+   "Four-function AI risk register",
+   "Risk-tier triage",
+   "Agent sandbox charter",
+   "Prompt card with test cases",
+   "Three-horizon adoption roadmap"
+  ],
+  "activities": [
+   "Claim source card",
+   "Gut ring, evidence ring",
+   "One-hour sandbox",
+   "Prompt card trial",
+   "Readiness rating",
+   "Horizon roadmap draft",
+   "Risk register sprint",
+   "Risk-tier challenge",
+   "Skills shift map",
+   "Quarterly radar review"
+  ],
+  "artifacts": [
+   "Energy operations technology radar with readiness ratings",
+   "Readiness and risk-tier sheet for plant vision technologies",
+   "Maintenance assistant evaluation sheet with a skills-shift map",
+   "Retail service automation radar with transparency notes",
+   "Three-horizon adoption roadmap for a staples brand",
+   "Hospital administration AI risk register",
+   "Document review readiness test with a control map",
+   "Agent sandbox charter with a radar placement",
+   "Generative media hype position chart with a labelling rule",
+   "Cloud and edge pattern sketch for smart meter analytics",
+   "Smart-building radar with a privacy control",
+   "HR AI readiness and risk-tier sheet",
+   "Customer experience agent sandbox charter",
+   "Finance automation readiness ladder",
+   "Procurement prompt cards with test results",
+   "Supply chain technology radar with a skills column",
+   "Technology entry criteria for a transformation programme",
+   "Leader's personal technology radar"
+  ],
+  "rubric": [
+   "Evidence over hype",
+   "Readiness honesty",
+   "Risk and responsibility",
+   "Safe experimentation",
+   "Skills impact"
+  ],
+  "glossary": [
+   "Technology radar",
+   "Ring",
+   "Technology readiness level",
+   "Hype cycle",
+   "AI risk management",
+   "Risk tier",
+   "Sandbox",
+   "Agent",
+   "Guardrail",
+   "Edge computing"
+  ],
+  "shelf": [
+   "https://www.thoughtworks.com/en-gb/radar/faq",
+   "https://esto.nasa.gov/trl",
+   "https://www.nist.gov/itl/ai-risk-management-framework",
+   "https://oecd.ai/en/ai-principles",
+   "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "https://www.iso.org/standard/42001",
+   "https://www.anthropic.com/research/building-effective-agents",
+   "https://www.sap.com/sea/products/artificial-intelligence/ai-assistant.html"
+  ],
+  "not_here": [
+   [
+    "AI use-case canvases by sector",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Innovations already in use and proof-of-use tests",
+    "Research & Innovation explorer"
+   ],
+   [
+    "Certification exams for new technologies",
+    "Certification Command Lab"
+   ],
+   [
+    "Packaging a tested idea as a reusable accelerator",
+    "Product Prototyping Lab"
+   ],
+   [
+    "Target architecture and landscape roadmaps",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Process mining and process KPIs",
+    "Process Excellence Lab"
+   ]
+  ]
+ },
+ "IIL": {
+  "name": "Implementation Intelligence Lab",
+  "slug": "implementation-intelligence",
+  "plays": [
+   "Demo-and-delta workshop",
+   "Requirement-to-scope trace",
+   "Configuration workbook row",
+   "Change log by environment",
+   "Extension ladder",
+   "Sprint build showcase",
+   "Solution walkthrough sign-off",
+   "Delta triage"
+  ],
+  "activities": [
+   "Problem behind the request",
+   "Scope item match",
+   "Fit-to-standard rehearsal",
+   "Delta sort",
+   "Configuration workbook sprint",
+   "Extension ladder decision",
+   "Sprint showcase",
+   "Walkthrough sign-off",
+   "Who changed that setting?",
+   "Builder's handover note"
+  ],
+  "artifacts": [
+   "Contractor eligibility configuration workbook",
+   "Quality-release configuration log with a showcase record",
+   "Plant and shift calendar workbook with variants",
+   "Seasonal-staffing configuration workbook",
+   "Pricing configuration workbook with sample-order showcase",
+   "Clinical workforce rule catalogue with sign-off",
+   "Regulatory configuration register with compliance walkthrough",
+   "Global template with a country variant log",
+   "Subscription bundle configuration and showcase record",
+   "Tariff configuration workbook with sample-bill walkthrough",
+   "Lease configuration workbook with three tested scenarios",
+   "Employee Central configuration workbook with a release plan",
+   "Sales structure workbook with an extension decision",
+   "Finance organisation workbook with controller sign-off",
+   "Approval rule configuration with showcase evidence",
+   "Warehouse structure workbook with showcase record",
+   "Triaged realise-phase backlog with a standard-fit ratio",
+   "Workshop facilitation plan with a sign-off message"
+  ],
+  "rubric": [
+   "Problem trace",
+   "Standard first",
+   "Configuration record",
+   "Extension restraint",
+   "Demonstrable increment"
+  ],
+  "glossary": [
+   "Fit-to-standard",
+   "Delta requirement",
+   "Scope item",
+   "Configuration workbook",
+   "Configuration log",
+   "Key user extensibility",
+   "Developer extensibility",
+   "Side-by-side extension",
+   "Increment",
+   "Solution walkthrough"
+  ],
+  "shelf": [
+   "https://www.sap.com/products/erp/activate-methodology.html",
+   "https://learning.sap.com/courses/exploring-sap-cloud-erp/navigating-the-sap-best-practice-solution-processes-via-sap-signavio-process-navigator",
+   "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/conducting-fit-to-standard-workshops",
+   "https://learning.sap.com/courses/administrating-sap-s-4hana-cloud-public-edition/introducing-extensibility-options_f2a7854e-77d7-4ae7-8fdb-c6c9a770366d",
+   "https://learning.sap.com/courses/expanding-sap-s-4hana-using-key-user-side-by-side-extensibility/side-by-side-extensibility-in-a-nutshell",
+   "https://learning.sap.com/courses/configuring-sap-s-4hana-cloud-public-edition-manufacturing-execution/introducing-sap-central-business-configuration",
+   "https://support.sap.com/en/alm/sap-cloud-alm/implementation.html",
+   "https://www.sap.com/products/hcm/employee-central-hris/technical-information.html",
+   "https://www.scrumguides.org/scrum-guide.html",
+   "https://dora.dev/guides/dora-metrics/"
+  ],
+  "not_here": [
+   [
+    "Sector ERP fit-gap hot spots",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Data migration and mock loads",
+    "Migration Modernization Lab"
+   ],
+   [
+    "Test strategy, SIT and UAT",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Project charter, RAID and steering",
+    "Project Performance Lab"
+   ],
+   [
+    "Clean-core strategy and target architecture",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Interface mapping and build",
+    "Integration Intelligence Lab"
+   ],
+   [
+    "Implementing SAP Enable Now step by step",
+    "Build Workbook (Book 05), already built"
+   ]
+  ]
+ },
+ "IEL": {
+  "name": "Integration Intelligence Lab",
+  "slug": "integration-intelligence",
+  "plays": [
+   "Interface contract card",
+   "Pattern picker",
+   "Interface catalogue with owners",
+   "Edge-row mapping specification",
+   "Failure path design",
+   "Business key trace",
+   "API security quick check",
+   "Integration style decision with ISA-M"
+  ],
+  "activities": [
+   "Two systems, one conversation",
+   "Interface census",
+   "Business Accelerator Hub safari",
+   "Pattern match-up",
+   "Mapping spec with edge rows",
+   "Design the unhappy path",
+   "Bad message drill",
+   "Security contract check",
+   "Silent failure hunt",
+   "Version day"
+  ],
+  "artifacts": [
+   "Equipment alarm event contract with offline buffering rule",
+   "Lab result mapping spec with unmatched-message rule",
+   "Order release and confirmation interface pair",
+   "Order-to-ERP mapping spec with retry policy",
+   "Trading partner onboarding checklist",
+   "FHIR-to-ERP field minimisation map",
+   "Payment message map with rejection handling",
+   "Partner API contract with security checklist",
+   "Order-to-activate event chain with compensating step",
+   "Meter reading interface spec with completeness check",
+   "Shared space identifier and event map",
+   "Employee replication trace with dependency rule",
+   "Lead-to-cash handoff table with mechanism per step",
+   "Finance interface control-total design",
+   "Purchase order message pair with error routing",
+   "Delivery status event and stuck-message alert rule",
+   "Integration guideline with style table",
+   "Interface ownership charter"
+  ],
+  "rubric": [
+   "Contract clarity",
+   "Pattern fit",
+   "Mapping completeness",
+   "Failure handling",
+   "Observability"
+  ],
+  "glossary": [
+   "API",
+   "Interface contract",
+   "Middleware",
+   "iPaaS",
+   "Request-reply",
+   "Publish-subscribe",
+   "Idempotency",
+   "Dead-letter queue",
+   "Message mapping",
+   "Correlation ID"
+  ],
+  "shelf": [
+   "https://www.sap.com/products/technology-platform/integration-suite/what-is-sap-integration-suite.html",
+   "https://learning.sap.com/courses/exploring-sap-business-technology-platform/illustrating-the-sap-business-accelerator-hub_c913055d-dbfb-4b85-84c9-508eb7468236",
+   "https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite/describing-the-sap-integration-solution-advisory-methodology-isa-m-_c512a424-4a3f-4514-952e-faafe0443781",
+   "https://enterpriseintegrationpatterns.com/eaipatterns.html",
+   "https://spec.openapis.org/oas/v3.1.1",
+   "https://www.asyncapi.com/docs/reference/specification/latest",
+   "https://cloudevents.io/",
+   "https://owasp.org/www-project-api-security/",
+   "https://www.hl7.org/fhir/overview.html",
+   "https://www.iso20022.org/about-iso-20022"
+  ],
+  "not_here": [
+   [
+    "One-time data loads and cutover",
+    "Migration Modernization Lab"
+   ],
+   [
+    "End-to-end process models",
+    "Process Excellence Lab"
+   ],
+   [
+    "Architecture roadmaps and capability maps",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Test strategy and SIT planning",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Incident handling when an interface fails in production",
+    "Application Management Services Lab"
+   ],
+   [
+    "New integration technology and agent sandboxes",
+    "Emerging Technologies Lab"
+   ],
+   [
+    "Platform battle cards by sector",
+    "Industry Intelligence explorer"
+   ]
+  ]
+ },
+ "KKL": {
+  "name": "Knowledge Keystone Lab",
+  "slug": "knowledge-keystone",
+  "plays": [
+   "SECI spiral session",
+   "Expert capture interview",
+   "Four-type sort",
+   "Mind map before the draft",
+   "Playbook skeleton",
+   "Tag and taxonomy pass",
+   "Owner, version, review stamp",
+   "Docs-as-code flow"
+  ],
+  "activities": [
+   "Single-holder list",
+   "Reader and purpose card",
+   "Capture interview",
+   "Knowledge mind map",
+   "Draft in the right type",
+   "Tag and file",
+   "First-time reader test",
+   "Plain-language pass",
+   "Stamp and schedule",
+   "Library health check"
+  ],
+  "artifacts": [
+   "Safety how-to guide with an owner, version and review stamp",
+   "Recipe decision mind map with an explanation page",
+   "Maintenance manual set split by documentation type",
+   "Store knowledge library structure from a card sort",
+   "Product specification reference template with a change log",
+   "Plain-language procedure with a sign-off and review rule",
+   "Policy library metadata scheme",
+   "Docs-as-code repository with review rules",
+   "Editorial knowledge base taxonomy with a retire log",
+   "Field job how-to guide from a shadowing session",
+   "Property handover file template",
+   "Country payroll rules reference page with sources",
+   "Sales and service knowledge structure from a card sort",
+   "Finance decision record set",
+   "Category explanation page with a sourcing playbook skeleton",
+   "First-week tutorial for a warehouse supervisor",
+   "Tagged programme lessons library",
+   "Leader's decision-habits mind map and guide"
+  ],
+  "rubric": [
+   "Usable without the author",
+   "Right document type",
+   "Findability",
+   "Currency and ownership",
+   "Plain language"
+  ],
+  "glossary": [
+   "Tacit knowledge",
+   "Explicit knowledge",
+   "SECI spiral",
+   "Documentation type",
+   "Playbook",
+   "Mind map",
+   "Taxonomy",
+   "Metadata",
+   "Content owner",
+   "Docs as code"
+  ],
+  "shelf": [
+   "https://www.diataxis.fr/start-here/",
+   "https://www.writethedocs.org/guide/docs-as-code/",
+   "https://www.strategy-business.com/article/08407",
+   "https://www.iso.org/standard/68683.html",
+   "https://developers.google.com/style",
+   "https://docs.oasis-open.org/dita/v1.1/overview/overview.html",
+   "https://digital.gov/guides/plain-language",
+   "https://www.dublincore.org/specifications/dublin-core/dces/",
+   "https://www.nngroup.com/articles/card-sorting-definition/"
+  ],
+  "not_here": [
+   [
+    "Known errors, KBAs and support tickets",
+    "Application Management Services Lab"
+   ],
+   [
+    "Packaging knowledge as a sellable accelerator",
+    "Product Prototyping Lab"
+   ],
+   [
+    "Social posts, reels and public content",
+    "Media & Content Lab"
+   ],
+   [
+    "Architecture decision records",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Period-end runbooks for live systems",
+    "Operations Optimization Lab"
+   ]
+  ]
+ },
+ "MCL": {
+  "name": "Media & Content Lab",
+  "slug": "media-content",
+  "plays": [
+   "Content pillar wheel",
+   "Hook ladder",
+   "Problem, story, lesson",
+   "Carousel storyboard",
+   "One idea, five formats",
+   "60-second reel script",
+   "Disclosure first",
+   "Keep one, change one"
+  ],
+  "activities": [
+   "Draw your pillar wheel",
+   "One reader, one promise",
+   "Story mining",
+   "Ten first lines",
+   "Teaching post draft",
+   "Carousel or reel build",
+   "Pre-publish check",
+   "Read-aloud test",
+   "Four-post signal review",
+   "Next month's calendar"
+  ],
+  "artifacts": [
+   "Energy explainer carousel with sourced visuals",
+   "Materials content pillar with ten post ideas",
+   "Shop-floor reel script with captions and alt text",
+   "Teach-first rewrite with a disclosure line",
+   "Launch content calendar with a three-to-one teaching ratio",
+   "Patient-friendly explainer post with an accessibility check",
+   "Plain-language finance post with a disclosure and podcast questions",
+   "Technical decision carousel storyboard",
+   "Podcast episode outline with a hook and three segments",
+   "Two-audience post pair with a chosen measure",
+   "Saveable property checklist post and carousel",
+   "Workforce Monday note with a reel version",
+   "Revenue Tuesday hook bank of ten",
+   "Finance Wednesday drawn note with alt text",
+   "Procurement Thursday four-week plan",
+   "Supply Chain Friday reel and carousel comparison",
+   "Transformation Saturday lesson post with a confidentiality check",
+   "Personal brand voice card with a Sunday post"
+  ],
+  "rubric": [
+   "Teaching value",
+   "Hook strength",
+   "Human voice",
+   "Accessibility",
+   "Credibility and disclosure"
+  ],
+  "glossary": [
+   "Content pillar",
+   "Hook",
+   "Carousel",
+   "Reel",
+   "Repurposing",
+   "Content calendar",
+   "Engagement signal",
+   "Disclosure",
+   "Alt text",
+   "Brand voice"
+  ],
+  "shelf": [
+   "https://ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers/",
+   "https://ascionline.in/wp-content/uploads/2025/01/Press-Note-Advisory-for-LinkedIn-Influencers-2025.pdf",
+   "https://members.linkedin.com/linkedin-creators-resources/content-best-practices",
+   "https://www.youtube.com/creators/how-things-work/getting-started/",
+   "https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/",
+   "https://podcasters.apple.com/support/5570-get-started-with-apple-podcasts",
+   "https://www.section508.gov/create/social-media/",
+   "https://wiki.creativecommons.org/Best_practices_for_attribution"
+  ],
+  "not_here": [
+   [
+    "Resume, CV and LinkedIn profile",
+    "Career Acceleration Lab"
+   ],
+   [
+    "Internal guides, SOPs and knowledge bases",
+    "Knowledge Keystone Lab"
+   ],
+   [
+    "Expert AMAs and fireside sessions",
+    "Experts Connect explorer"
+   ],
+   [
+    "Thought-leadership publisher lists and industry signals",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Demos and proposals that win a deal",
+    "Presales Precision Lab"
+   ]
+  ]
+ },
+ "MEL": {
+  "name": "Migration Modernization Lab",
+  "slug": "migration-modernization",
+  "plays": [
+   "Transition path decision grid",
+   "Move-method sweep",
+   "Six-dimension data profile",
+   "Field-by-field mapping sheet",
+   "Mock load ladder",
+   "Count, sum, sample reconciliation",
+   "Cutover countdown with a point of no return",
+   "Retire and retain plan"
+  ],
+  "activities": [
+   "Name what is moving",
+   "Pick the transition path",
+   "Profile a legacy extract",
+   "Migration Cockpit object walk",
+   "Write the mapping sheet",
+   "Cutover countdown",
+   "Mock load and reconcile",
+   "Go/no-go rehearsal",
+   "Load error to rule log",
+   "Retire the old system"
+  ],
+  "artifacts": [
+   "Asset hierarchy migration object tracker with reconciliation results",
+   "Batch history move, archive or retire decision sheet",
+   "Plant cutover runbook with point of no return",
+   "Store wave plan with pilot rehearsal timings",
+   "Peak-aware migration window and load order",
+   "Sensitivity-tagged data inventory with masking rules",
+   "Layered balance reconciliation pack",
+   "Move-method sheet with a strangler slice plan",
+   "Cohort migration plan with delta strategy",
+   "Billing-cycle-aligned cutover calendar",
+   "Lease consolidation mapping with survivorship rules",
+   "Parallel payroll reconciliation plan",
+   "Account match-and-merge rule sheet",
+   "Finance history cut-off and audit access note",
+   "Open purchase order cutover rule set",
+   "Stock freeze and bin mapping plan",
+   "Transition path comparison and move sequence",
+   "Go/no-go decision brief with rollback authority"
+  ],
+  "rubric": [
+   "Inventory coverage",
+   "Mapping clarity",
+   "Reconciliation proof",
+   "Cutover control",
+   "Data care"
+  ],
+  "glossary": [
+   "Transition path",
+   "System conversion",
+   "Selective data transition",
+   "Migration object",
+   "Staging table",
+   "Data profiling",
+   "Mock load",
+   "Reconciliation",
+   "Point of no return",
+   "Decommissioning"
+  ],
+  "shelf": [
+   "https://community.sap.com/topics/s4hana-migration-cockpit",
+   "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition/describing-the-customer-transition-paths-to-sap-s-4hana-cloud-private-edition_b8aa0951-21d6-44d0-b9f5-81cd24b2b8bb",
+   "https://support.sap.com/en/alm/sap-cloud-alm/transformation/btc/transition-paths.html",
+   "https://pages.community.sap.com/topics/selective-data-transition-engagement",
+   "https://pages.community.sap.com/topics/readiness-check",
+   "https://www.gov.uk/government/news/meet-the-data-quality-dimensions",
+   "https://www.iso.org/standard/81745.html",
+   "https://help.sap.com/saphelp_SNC700_ehp01/helpdata/en/29/5cb0bdba784096bef0f3fe53924f9f/content.htm",
+   "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+   "https://www.martinfowler.com/bliki/StranglerFigApplication.html"
+  ],
+  "not_here": [
+   [
+    "Interfaces that keep systems exchanging data after go-live",
+    "Integration Intelligence Lab"
+   ],
+   [
+    "Test strategy, SIT and UAT",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Daily run routines and scheduled jobs after go-live",
+    "Operations Optimization Lab"
+   ],
+   [
+    "Support tickets once hypercare hands over",
+    "Application Management Services Lab"
+   ],
+   [
+    "Programme schedule, RAID log and steering",
+    "Project Performance Lab"
+   ],
+   [
+    "Target architecture and transition-state roadmaps",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Sector scans and platform battle cards",
+    "Industry Intelligence explorer"
+   ]
+  ]
+ },
+ "OOL": {
+  "name": "Operations Optimization Lab",
+  "slug": "operations-optimization",
+  "plays": [
+   "Run calendar",
+   "Job chain map",
+   "Golden-signal health board",
+   "SLO and error budget sheet",
+   "Five-part runbook",
+   "Restore rehearsal",
+   "Toil audit",
+   "Access hygiene sweep"
+  ],
+  "activities": [
+   "Service and stakeholder card",
+   "Rhythm of the run",
+   "Shadow an admin day",
+   "Reading a job log",
+   "First runbook",
+   "Health board on one screen",
+   "Newcomer run-through",
+   "Restore tabletop",
+   "Toil tally",
+   "Operator's log entry"
+  ],
+  "artifacts": [
+   "Overnight work-list job chain map with an SLO",
+   "Batch-data housekeeping calendar",
+   "Shift-change health checklist with four signals",
+   "Peak-weekend capacity and job deferral plan",
+   "Warehouse daily run calendar with an on-time SLO",
+   "Planned-downtime runbook with a recovery checklist",
+   "End-of-day batch chain with an overrun runbook",
+   "Service SLO sheet with error budget policy",
+   "Billing-cycle run calendar",
+   "Storm-readiness checklist and continuity drill record",
+   "Month-end rent-run runbook",
+   "Pay-period run calendar with a payroll access sweep",
+   "Nightly pricing-run runbook",
+   "Period-end system run calendar",
+   "Procurement housekeeping and access routine",
+   "Planning-run overrun runbook",
+   "Continuity tabletop record with recovery objectives",
+   "One-page operations review for leaders"
+  ],
+  "rubric": [
+   "Routine coverage",
+   "Health signal",
+   "Runbook usability",
+   "Recovery readiness",
+   "Toil reduction"
+  ],
+  "glossary": [
+   "Runbook",
+   "Run calendar",
+   "Job chain",
+   "Housekeeping",
+   "Golden signals",
+   "Service level indicator",
+   "Service level objective",
+   "Error budget",
+   "Toil",
+   "Recovery point objective"
+  ],
+  "shelf": [
+   "https://sre.google/workbook/implementing-slos/",
+   "https://sre.google/sre-book/monitoring-distributed-systems/",
+   "https://sre.google/sre-book/eliminating-toil/",
+   "https://support.sap.com/en/alm/sap-cloud-alm/operations/expert-portal/job-monitoring.html",
+   "https://learning.sap.com/courses/operating-with-sap-cloud-alm/health-monitoring",
+   "https://learning.sap.com/courses/administrating-sap-s-4hana-cloud-public-edition/introducing-application-jobs_cf77594e-9dd1-454b-b8d1-05079dfee508",
+   "https://support.sap.com/en/offerings-programs/support-services/earlywatch-alert.html",
+   "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+   "https://iso.org/standard/75106.html",
+   "https://docs.aws.amazon.com/wellarchitected/latest/framework/oe-design-principles.html"
+  ],
+  "not_here": [
+   [
+    "Tickets, incidents, problems and SLA reports",
+    "Application Management Services Lab"
+   ],
+   [
+    "Test cycles and regression packs",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Cutover rehearsal and hypercare entry",
+    "Migration Modernization Lab"
+   ],
+   [
+    "Interface monitoring and retries",
+    "Integration Intelligence Lab"
+   ],
+   [
+    "Configuration changes",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Process redesign",
+    "Process Excellence Lab"
+   ],
+   [
+    "Operating SAP Enable Now step by step",
+    "Runbook (Book 04), already built"
+   ]
+  ]
+ },
+ "PSL": {
+  "name": "Presales Precision Lab",
+  "slug": "presales-precision",
+  "plays": [
+   "MEDDPICC qualification scan",
+   "Value hypothesis canvas",
+   "SPIN discovery ladder",
+   "Last-thing-first demo storyboard",
+   "Commercial insight reframe",
+   "Four-lens business case",
+   "Win theme and proof point ladder",
+   "Objection to evidence map"
+  ],
+  "activities": [
+   "Qualification scan",
+   "Value hypothesis before the call",
+   "Discovery call role-play",
+   "Buying group map",
+   "Demo storyboard",
+   "Business case one-pager",
+   "Proof-of-concept scope card",
+   "Orals and objection rehearsal",
+   "Win-loss review",
+   "Pitch improvement note"
+  ],
+  "artifacts": [
+   "Energy value hypothesis and demo storyboard",
+   "Materials business case on yield and rework",
+   "Industrials buying group map with two talk tracks",
+   "Commerce RFP win themes with proof points",
+   "Availability value hypothesis and qualification scorecard",
+   "Health care proof-of-concept scope card",
+   "Financials executive summary with objection map",
+   "Technical proof-of-concept plan with success criteria",
+   "Churn value model and RFI response draft",
+   "Utilities orals rehearsal pack",
+   "Real estate proposal outline with win themes",
+   "HR business case for a CHRO and CFO",
+   "CX revenue value hypothesis",
+   "Finance close demo storyboard",
+   "Procurement RFP compliance matrix with win themes",
+   "Supply chain proof-of-concept scope card",
+   "Transformation value case for a board sponsor",
+   "Personal presales integrity code"
+  ],
+  "rubric": [
+   "Client problem first",
+   "Value quantified",
+   "Story and demo flow",
+   "Proof and credibility",
+   "Decision path clarity"
+  ],
+  "glossary": [
+   "Qualification",
+   "Economic buyer",
+   "Champion",
+   "Paper process",
+   "Value hypothesis",
+   "Discovery call",
+   "Demo storyboard",
+   "Proof of concept",
+   "Win theme",
+   "Discriminator"
+  ],
+  "shelf": [
+   "https://presalescollective.com/about",
+   "https://meddicc.com/meddpicc",
+   "https://www.routledge.com/SPIN-Selling-1st-Edition/Rackham/p/book/9780566076893",
+   "https://pragmaticinstitute.com/resources/webinars/product/create-and-deliver-surprisingly-compelling-software-demonstrations",
+   "https://challengerinc.com/what-is-challenger-sales-methodology/",
+   "https://www.forrester.com/policies/tei",
+   "https://www.apmp.org/assets/BoK-BW-M.v4.pdf",
+   "https://www.sap.com/products/business-transformation-management/value-case-creation-agent.html"
+  ],
+  "not_here": [
+   [
+    "Vendor battle cards, competitor scans and sector scans",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Learning-oriented product tours and walkthroughs",
+    "Product Discovery Lab"
+   ],
+   [
+    "Building the prototype or accelerator you might pitch",
+    "Product Prototyping Lab"
+   ],
+   [
+    "Delivering the project once the deal is won",
+    "Project Performance Lab"
+   ],
+   [
+    "Fit-to-standard workshops after the contract",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Your personal brand and public posts",
+    "Media & Content Lab"
+   ]
+  ]
+ },
+ "PEL": {
+  "name": "Process Excellence Lab",
+  "slug": "process-excellence",
+  "plays": [
+   "SIPOC boundary sheet",
+   "BPMN swimlane redraw",
+   "Value stream with the clock on",
+   "Process hierarchy placement",
+   "Event-log conformance check",
+   "Variant Pareto",
+   "Handoff and wait ledger",
+   "Process owner KPI card"
+  ],
+  "activities": [
+   "Trigger-to-outcome sentence",
+   "SIPOC on one sheet",
+   "Staple yourself to a case",
+   "First look at an event log",
+   "Swimlane redraw",
+   "Value stream with the clock on",
+   "Practitioner walkthrough",
+   "Friction count and baseline",
+   "To-be flow with one owner",
+   "From click to current"
+  ],
+  "artifacts": [
+   "Permit-to-work swimlane with a wait-time ledger",
+   "Batch-release value stream with flow efficiency",
+   "Order-to-cash swimlane with value-add tags",
+   "Return-to-refund handoff ledger",
+   "Replenishment value stream with a process owner card",
+   "Patient-admission swimlane with measured waits",
+   "Loan-approval variant chart with first-pass yield",
+   "Order-to-activation SIPOC and swimlane",
+   "Order-to-connect value stream",
+   "Outage-handling swimlane with a handoff ledger",
+   "Lease-to-cash swimlane with hierarchy placement",
+   "Hire-to-first-pay swimlane with a data re-entry count",
+   "Quote-to-order flow with approval-loop count",
+   "Record-to-report dependency swimlane",
+   "Requisition-to-order flow with first-pass yield",
+   "Order-to-ship value stream with flow efficiency",
+   "Process hierarchy with owners and three KPI cards",
+   "Decision-flow before and after map"
+  ],
+  "rubric": [
+   "End-to-end scope",
+   "Notation discipline",
+   "Measured friction",
+   "Customer outcome",
+   "Owner and control"
+  ],
+  "glossary": [
+   "BPMN",
+   "Swimlane",
+   "SIPOC",
+   "Value stream map",
+   "Cycle time",
+   "Touch time",
+   "First-pass yield",
+   "Event log",
+   "Process variant",
+   "Conformance checking"
+  ],
+  "shelf": [
+   "https://www.omg.org/spec/BPMN/",
+   "https://www.apqc.org/pcf-pdf",
+   "https://www.lean.org/lexicon/value-stream-mapping",
+   "https://asq.org/quality-resources/sipoc",
+   "https://asq.org/quality-resources/dmaic",
+   "https://www.sap.com/products/business-transformation-management/signavio-process-manager.html",
+   "https://www.sap.com/products/business-transformation-management/process-mining.html",
+   "https://tfpm.compute.dtu.dk/resources/manifesto",
+   "https://www.cardiff.ac.uk/research/explore/research-units/lean-enterprise-research-centre"
+  ],
+  "not_here": [
+   [
+    "Capability maps and operating model",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Configuring the process in a system",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Test scripts for a process",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Incident-to-fix support flows",
+    "Application Management Services Lab"
+   ],
+   [
+    "Automation technology trends",
+    "Emerging Technologies Lab"
+   ],
+   [
+    "Product tours and ecosystem maps",
+    "Product Discovery Lab"
+   ],
+   [
+    "Sector value chains and scans",
+    "Industry Intelligence explorer"
+   ]
+  ]
+ },
+ "PDL": {
+  "name": "Product Discovery Lab",
+  "slug": "product-discovery",
+  "plays": [
+   "Guided tour walk-along",
+   "Jobs-to-be-done statement",
+   "Persona sketch from evidence",
+   "Ecosystem constellation",
+   "Opportunity-solution tree",
+   "Assumption map",
+   "Evidence ladder",
+   "Product value one-pager"
+  ],
+  "activities": [
+   "One real product question",
+   "Job statement first",
+   "Tour walk-along",
+   "Field observation hour",
+   "Ecosystem constellation",
+   "Product value one-pager",
+   "Evidence ladder check",
+   "Riskiest assumption test",
+   "Three insights, one possibility",
+   "Same product, another sector"
+  ],
+  "artifacts": [
+   "Field crew persona and asset-visibility ecosystem map",
+   "Batch-traceability product value one-pager",
+   "Shop-floor supervisor persona with jobs",
+   "Shopper-journey ecosystem constellation",
+   "Shelf-availability opportunity-solution tree",
+   "Patient-journey ecosystem map with evidence tags",
+   "Onboarding-friction findings tagged by evidence level",
+   "Developer-experience walk-along notes",
+   "Subscriber-lifecycle product value one-pager",
+   "Field technician persona with day-in-the-work",
+   "Lease and facility ecosystem constellation",
+   "First-year employee journey with the product behind each moment",
+   "Customer-360 ecosystem map",
+   "Finance product value one-pager",
+   "Three-viewpoint purchase walk-along",
+   "Order-visibility ecosystem constellation",
+   "Transformation-office persona and toolkit map",
+   "Leader persona with jobs and evidence tags"
+  ],
+  "rubric": [
+   "Job clarity",
+   "Person in view",
+   "Ecosystem sight",
+   "Evidence level",
+   "Possibility"
+  ],
+  "glossary": [
+   "Product tour",
+   "Walkthrough",
+   "Job to be done",
+   "Persona",
+   "Ecosystem",
+   "Opportunity",
+   "Assumption",
+   "Evidence level",
+   "Field study",
+   "Value one-pager"
+  ],
+  "shelf": [
+   "https://www.christenseninstitute.org/resources/theory/jobs-to-be-done/",
+   "https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/",
+   "https://strategyzer.com/canvas/value-proposition-canvas",
+   "https://www.nngroup.com/articles/personas-study-guide/",
+   "https://www.nngroup.com/articles/field-studies/",
+   "https://learning.sap.com/courses/technical-implementation-and-operation-i-of-sap-s-4hana-and-sap-business-suite/sap-discovery-center",
+   "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/revolutionized-what-s-new-viewer-experience-in-sap-s-4hana-and-sap-s-4hana/ba-p/13903774",
+   "https://www.gartner.com/peer-insights/about-us",
+   "https://dschool.stanford.edu/"
+  ],
+  "not_here": [
+   [
+    "End-to-end process maps and value streams",
+    "Process Excellence Lab"
+   ],
+   [
+    "Capability maps and target architecture",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Demos given to win a deal",
+    "Presales Precision Lab"
+   ],
+   [
+    "Building a prototype of your own",
+    "Product Prototyping Lab"
+   ],
+   [
+    "Sector scans, vendor battle cards and events",
+    "Industry Intelligence explorer"
+   ],
+   [
+    "Innovations in use and research sources",
+    "Research & Innovation explorer"
+   ]
+  ]
+ },
+ "PPL": {
+  "name": "Product Prototyping Lab",
+  "slug": "product-prototyping",
+  "plays": [
+   "Repeat-work audit",
+   "Accelerator canvas",
+   "Core-and-variant split",
+   "Clickable asset prototype",
+   "Version stamp and release note",
+   "Licence and pricing logic",
+   "Adoption funnel",
+   "Productisation roadmap"
+  ],
+  "activities": [
+   "Ten deliverables audit",
+   "Reuser roster",
+   "Variant hunt",
+   "Build-or-borrow check",
+   "Fill the accelerator canvas",
+   "Click-through build",
+   "Five-reuser pilot",
+   "Adoption target setting",
+   "Version and licence call",
+   "Now, next, later, retire"
+  ],
+  "artifacts": [
+   "Shift-handover accelerator canvas with a clickable prototype",
+   "Core-and-variant map for a materials starter kit",
+   "Operator dashboard accelerator, version 1.1 with release notes",
+   "Returns-rule configurator prototype with click-count evidence",
+   "Seasonal launch accelerator with an adoption target sheet",
+   "Clinician shift-swap prototype with a do-not-reuse conditions list",
+   "Onboarding accelerator with a licence boundary note",
+   "Versioned starter template with a time-to-first-build measure",
+   "Plan-picker module prototype with a licensing logic note",
+   "Tariff configurator prototype with a territory adoption log",
+   "Space-booking module with a now-next-later roadmap",
+   "Core-plus-country HR accelerator with a reuse log",
+   "Lead-routing rule pack with an adoption funnel",
+   "Allocation calculator prototype with a version history",
+   "Supplier scorecard accelerator with a version 2.0 impact note",
+   "Warehouse slotting kit with an hours-saved measure",
+   "Programme intake accelerator with a first-year roadmap",
+   "Self-run leadership kit with a chosen licence"
+  ],
+  "rubric": [
+   "Reuse breadth",
+   "Core and variant design",
+   "Adoption evidence",
+   "Time saved",
+   "IP readiness"
+  ],
+  "glossary": [
+   "Accelerator",
+   "Productisation",
+   "Reuse candidate",
+   "Core and variant",
+   "Clickable prototype",
+   "Fidelity",
+   "Semantic version",
+   "Release note",
+   "Licence",
+   "Adoption funnel"
+  ],
+  "shelf": [
+   "https://www.sap.com/products/technology-platform/low-code-app-builder.html",
+   "https://help.figma.com/hc/en-us/articles/360040314193",
+   "https://www.nngroup.com/articles/paper-prototyping/",
+   "https://theleanstartup.com/principles",
+   "https://gv.com/sprint/",
+   "https://semver.org/",
+   "https://choosealicense.com/",
+   "https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/",
+   "https://www.atlassian.com/agile/product-management/product-roadmaps"
+  ],
+  "not_here": [
+   [
+    "Innovations already in use and their evidence",
+    "Research & Innovation explorer"
+   ],
+   [
+    "Writing guides, SOPs and knowledge bases",
+    "Knowledge Keystone Lab"
+   ],
+   [
+    "Discovering what existing products do and for whom",
+    "Product Discovery Lab"
+   ],
+   [
+    "Proof-of-concept scoping and demos to win a deal",
+    "Presales Precision Lab"
+   ],
+   [
+    "Rating whether a new technology is ready",
+    "Emerging Technologies Lab"
+   ],
+   [
+    "Acceptance testing of a delivered solution",
+    "Quality Assurance Lab"
+   ]
+  ]
+ },
+ "PML": {
+  "name": "Project Performance Lab",
+  "slug": "project-performance",
+  "plays": [
+   "One-page charter",
+   "Deliverable-based WBS",
+   "RAID review rhythm",
+   "One-accountable RACI",
+   "Earned value health check",
+   "Decision-ready status report",
+   "Scope change gate",
+   "Late project recovery"
+  ],
+  "activities": [
+   "Charter in one page",
+   "Governance and decision rights",
+   "Stakeholder map and plan",
+   "Risk pre-mortem",
+   "WBS and schedule build",
+   "RACI matrix",
+   "Earned value health check",
+   "Steering committee simulation",
+   "Lessons learned retrospective",
+   "Benefits check and leadership journal"
+  ],
+  "artifacts": [
+   "Energy programme charter with a dependency-rich RAID log",
+   "Plant expansion schedule with protected production windows",
+   "Capital project earned value dashboard",
+   "Peak-season backward schedule with a scope trade-off log",
+   "Multi-site rollout wave plan with a RACI",
+   "Clinical stakeholder plan with safety risks in the RAID log",
+   "Regulatory change charter with a traceability column",
+   "Programme planning board with team objectives and dependencies",
+   "Multi-vendor governance model with an integrated plan",
+   "Tranche-gated phase plan with a benefits report",
+   "Construction WBS with a tenant change log",
+   "HR programme plan anchored on payroll dates",
+   "Cross-functional customer programme charter",
+   "Finance programme schedule with blackout windows",
+   "Supplier onboarding wave plan",
+   "Supply chain critical path with escalation thresholds",
+   "Portfolio benefits map with a steering cadence",
+   "Weekly leadership journal with a sponsor conversation plan"
+  ],
+  "rubric": [
+   "Outcome line of sight",
+   "Governance clarity",
+   "Plan and control",
+   "Risk discipline",
+   "Stakeholder alignment"
+  ],
+  "glossary": [
+   "Project charter",
+   "Work breakdown structure",
+   "Critical path",
+   "Baseline",
+   "RAID log",
+   "RACI",
+   "Steering committee",
+   "Earned value",
+   "Change control",
+   "Program increment"
+  ],
+  "shelf": [
+   "https://www.pmi.org/standards/pmbok/about",
+   "https://www.peoplecert.org/jp/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579",
+   "https://framework.scaledagile.com/pi-planning/",
+   "https://www.gao.gov/assets/a77186.html",
+   "https://www.gov.uk/government/publications/project-delivery-functional-standard",
+   "https://www.atlassian.com/work-management/project-management/raci-chart",
+   "https://apm.org.uk/news/apm-body-of-knowledge-7th-edition-hits-the-bookshelves",
+   "https://arxiv.org/pdf/1409.0003"
+  ],
+  "not_here": [
+   [
+    "Test strategy, UAT plans and quality gates",
+    "Quality Assurance Lab"
+   ],
+   [
+    "Cutover runbook content and rehearsals",
+    "Migration Modernization Lab"
+   ],
+   [
+    "Proposals, bids and deal business cases",
+    "Presales Precision Lab"
+   ],
+   [
+    "Configuration sprints and fit-to-standard workshops",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Architecture roadmaps and transition states",
+    "Strategy & Architecture Lab"
+   ],
+   [
+    "Running the system after go-live",
+    "Operations Optimization Lab"
+   ]
+  ]
+ },
+ "QAL": {
+  "name": "Quality Assurance Lab",
+  "slug": "quality-assurance",
+  "plays": [
+   "Risk-based test scope matrix",
+   "Entry and exit gate card",
+   "Expected result first",
+   "Boundary and partition drill",
+   "Pairwise combination set",
+   "Traceability thread",
+   "Defect triage huddle",
+   "Exploratory charter session"
+  ],
+  "activities": [
+   "Worst-day list",
+   "Gate card first",
+   "Requirement to scenario mining",
+   "Timeboxed exploration",
+   "Write tests, expected results first",
+   "Regression pack builder",
+   "Execute and log",
+   "Triage huddle",
+   "Missed-by-test review",
+   "Coverage honesty check"
+  ],
+  "artifacts": [
+   "Permit-to-work test scenarios with exit criteria",
+   "Boundary and pairwise test set for inspection",
+   "Risk-ranked production test scope matrix",
+   "Peak-day performance test plan",
+   "Promotion decision table with UAT scenarios",
+   "Risk-scaled validation test plan with evidence rules",
+   "Invoice-to-bank SIT pack with negative cases",
+   "Automation candidate list by pyramid layer",
+   "Plan-change state transition tests with expected bills",
+   "Tariff equivalence class test set",
+   "Lease life-cycle test cases with expected postings",
+   "Hire-to-payslip SIT scenario set",
+   "Customer journey test scenarios with exploratory charters",
+   "Close requirement-to-test traceability matrix",
+   "Approval decision table and match variance tests",
+   "Outbound regression pack",
+   "Programme test strategy with quality gates",
+   "Quality risk statement for sponsors"
+  ],
+  "rubric": [
+   "Business scenario focus",
+   "Risk calibration",
+   "Test design technique",
+   "Evidence and traceability",
+   "Defect discipline"
+  ],
+  "glossary": [
+   "Test basis",
+   "Test oracle",
+   "Equivalence partition",
+   "Boundary value",
+   "SIT",
+   "UAT",
+   "Regression test",
+   "Entry criteria",
+   "Exit criteria",
+   "Defect severity"
+  ],
+  "shelf": [
+   "https://astqb.org/resources/glossary-of-software-testing-terms/",
+   "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0",
+   "https://www.iso.org/standard/81291.html",
+   "https://support.sap.com/en/alm/sap-cloud-alm/implementation/sap-cloud-alm-implementation-expert-portal/testmanagement.html",
+   "https://www.sap.com/products/technology-platform/test-automation.html",
+   "https://martinfowler.com/articles/practical-test-pyramid.html",
+   "https://csrc.nist.gov/Projects/automated-combinatorial-testing-for-software",
+   "https://www.gov.uk/service-manual/technology/exploratory-testing",
+   "https://ispe.org/pharmaceutical-engineering/january-february-2023/what-you-need-know-about-gampr-5-guide-2nd-edition"
+  ],
+  "not_here": [
+   [
+    "Production incidents and root-cause analysis",
+    "Application Management Services Lab"
+   ],
+   [
+    "Certification exam practice, including ISTQB exams",
+    "Certification Command Lab"
+   ],
+   [
+    "Acceptance of prototypes and accelerators",
+    "Product Prototyping Lab"
+   ],
+   [
+    "Configuration decisions and build sprints",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Migration loads and reconciliation",
+    "Migration Modernization Lab"
+   ],
+   [
+    "Programme status and steering reports",
+    "Project Performance Lab"
+   ],
+   [
+    "Proof-of-use tests for innovations",
+    "Research & Innovation explorer"
+   ]
+  ]
+ },
+ "SAL": {
+  "name": "Strategy & Architecture Lab",
+  "slug": "strategy-architecture",
+  "plays": [
+   "Capability map with heat",
+   "Operating Model Canvas",
+   "Architecture principles card",
+   "Architecture decision record",
+   "Layered ArchiMate view",
+   "TIME portfolio sort",
+   "Transition plateaus",
+   "Core or edge placement"
+  ],
+  "activities": [
+   "Driver-to-goal chain",
+   "Principles before pictures",
+   "Level-one capability map",
+   "Heat the map",
+   "Operating model canvas pair",
+   "Three-layer target view",
+   "Decision record clinic",
+   "Mock architecture review board",
+   "Two plateaus to the target",
+   "Design debt note"
+  ],
+  "artifacts": [
+   "Asset and grid capability heat map with a placement decision",
+   "Site-versus-centre principles card and target view",
+   "Smart-manufacturing capability heat map with TIME sort",
+   "Omnichannel target view with one ADR",
+   "Direct-to-consumer operating model canvas pair",
+   "Connected-care target view with data principles",
+   "Core-modernisation roadmap of plateaus",
+   "Platform capability map with build-once principles",
+   "Fast-launch target view with core-or-edge placements",
+   "Smart-meter capability roadmap with one ADR",
+   "Property portfolio capability map with TIME sort",
+   "Global-local HR capability map with a payroll ADR",
+   "Front-office target view with data principles",
+   "Finance target view with a roadmap of plateaus",
+   "Two procurement operating models with one ADR",
+   "Control-tower capability map with decision principles",
+   "Architecture governance pack: charter, decision log, compliance check",
+   "Architecture decision-rights matrix"
+  ],
+  "rubric": [
+   "Goal traceability",
+   "Capability clarity",
+   "Layer coherence",
+   "Decision rationale",
+   "Transition realism"
+  ],
+  "glossary": [
+   "Business capability",
+   "Capability heat map",
+   "Operating model",
+   "Baseline architecture",
+   "Target architecture",
+   "Transition state",
+   "Architecture principle",
+   "Architecture decision record",
+   "Viewpoint",
+   "Clean core"
+  ],
+  "shelf": [
+   "https://www.opengroup.org/togaf",
+   "https://pubs.opengroup.org/architecture/archimate32-doc.singlepage",
+   "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capabilities.html",
+   "https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/outlining-the-sap-enterprise-architecture-framework",
+   "https://architecture.learning.sap.com/docs/exploreallrefarch",
+   "https://ashridgeonoperatingmodels.com/2014/03/01/the-operating-model-canvas/",
+   "https://adr.github.io",
+   "https://www.iso.org/standard/74393.html",
+   "https://www.sap.com/products/erp/rise/methodology/clean-core.html",
+   "https://www.leanix.net/en/wiki/ea/gartner-time-model"
+  ],
+  "not_here": [
+   [
+    "Process modelling and value streams",
+    "Process Excellence Lab"
+   ],
+   [
+    "Integration patterns and API design",
+    "Integration Intelligence Lab"
+   ],
+   [
+    "Key-user and side-by-side extension build",
+    "Implementation Intelligence Lab"
+   ],
+   [
+    "Project plans, RAID and steering",
+    "Project Performance Lab"
+   ],
+   [
+    "Technology radar and readiness levels",
+    "Emerging Technologies Lab"
+   ],
+   [
+    "Architecture sketches of innovations",
+    "Research & Innovation explorer"
+   ],
+   [
+    "Sector scans and platform battle cards",
+    "Industry Intelligence explorer"
+   ]
+  ]
+ }
+}

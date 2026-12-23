@@ -1,0 +1,11 @@
+Term,Definition
+Business capability,"Something the enterprise must be able to do, described without reference to teams or tools."
+Capability heat map,"A capability map coloured to show maturity, importance or cost, so problem areas stand out."
+Operating model,"How people, process, information and technology combine to deliver an organisation's value promise."
+Baseline architecture,A description of the architecture as it is today.
+Target architecture,A description of the architecture the enterprise intends to reach.
+Transition state,"A stable, valuable intermediate architecture on the way from baseline to target, also called a plateau."
+Architecture principle,"A lasting rule, with reasons and implications, that guides design choices."
+Architecture decision record,"A short document capturing one design decision, the options and its consequences."
+Viewpoint,A convention for building a view of an architecture for particular stakeholders and concerns.
+Clean core,Keeping the ERP close to standard and moving custom change to governed extensions.

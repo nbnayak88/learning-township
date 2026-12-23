@@ -1,0 +1,11 @@
+Term,Definition
+Test basis,"The requirements, stories or documents a test is derived from."
+Test oracle,The source you trust to say what the correct result should be.
+Equivalence partition,"A group of inputs the system should treat the same way, so one test can stand for the group."
+Boundary value,"A value at the edge of a partition, where rule defects most often hide."
+SIT,System integration testing: proving connected systems work together on business scenarios.
+UAT,User acceptance testing: business users confirming the system meets their real needs.
+Regression test,"A re-run of tests that passed before, to show a change broke nothing."
+Entry criteria,Conditions that must be true before a test cycle may start.
+Exit criteria,Conditions that must be true before a test cycle may be called finished.
+Defect severity,"How much harm a defect does, kept separate from how urgently it is fixed."

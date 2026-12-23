@@ -1,0 +1,799 @@
+{
+ "n": "06",
+ "intent": "Move",
+ "name": "Migration Modernization Lab",
+ "acr": "MEL",
+ "slug": "migration-modernization",
+ "folder": "06-Move",
+ "notion": "https://app.notion.com/p/d44ce6de60898322987e8184d41c1ba6",
+ "stage": "Intermediate",
+ "core": "Learn how enterprise data and systems transition from legacy to modern environments",
+ "outcome": "Handle migration activities confidently",
+ "typical": "Data migration, cutover planning, validation, reconciliation",
+ "promise": "Map. Move. Reconcile.",
+ "lead": "Learn to carry an enterprise's past into its new platform without losing a single truth. Choose the transition path, profile and map the legacy data, rehearse the loads and the cutover, and prove every record arrived before anyone switches the old system off.",
+ "loop": [
+  [
+   "Frame",
+   "Name what moves",
+   "Objects, sources and volumes"
+  ],
+  [
+   "Explore",
+   "Profile the legacy",
+   "Data quality and path options"
+  ],
+  [
+   "Create",
+   "Map and plan the move",
+   "Rules, loads and cutover"
+  ],
+  [
+   "Validate",
+   "Rehearse and reconcile",
+   "Mock loads and go/no-go"
+  ],
+  [
+   "Reflect",
+   "Close the old world",
+   "Lessons, retirement and retention"
+  ]
+ ],
+ "rules": [
+  [
+   "Move is your intent",
+   "You are learning how enterprise data and systems transition from legacy to modern environments."
+  ],
+  [
+   "Validate everything, twice",
+   "Migrated data is guilty until proven correct. Reconcile relentlessly."
+  ],
+  [
+   "Plan the cutover like a launch",
+   "Sequence, timing and rollback plans turn risky moves into smooth transitions."
+  ],
+  [
+   "Map before you move",
+   "Understand source-to-target mapping fully before any data travels."
+  ],
+  [
+   "Respect data as truth",
+   "Behind every record is a real person or transaction. Handle it with care."
+  ],
+  [
+   "Rise to the Intermediate challenge",
+   "This is an Intermediate-stage lab. Precision and patience are your tools."
+  ],
+  [
+   "Migrate across the 11 GICS sectors",
+   "Data sensitivity and rules differ by sector. Learn what each demands."
+  ],
+  [
+   "Carry the mission forward",
+   "Safe migration preserves the foundation on which better experiences are built."
+  ]
+ ],
+ "dos": [
+  [
+   "Validate migrated data at least twice",
+   "Assume migrated data is correct"
+  ],
+  [
+   "Map source to target fully before moving anything",
+   "Move data without a clear mapping"
+  ],
+  [
+   "Plan cutover with sequencing and rollback",
+   "Attempt a cutover without a fallback plan"
+  ],
+  [
+   "Reconcile records meticulously",
+   "Skip reconciliation to save time"
+  ],
+  [
+   "Treat data as real human truth",
+   "Treat records as just rows in a table"
+  ],
+  [
+   "Apply precision and patience at the Intermediate level",
+   "Rush a migration, because haste corrupts data"
+  ],
+  [
+   "Learn sector-specific data rules",
+   "Ignore how data sensitivity differs by sector"
+  ],
+  [
+   "Test migrations in a safe environment first",
+   "Run untested migrations on live data"
+  ],
+  [
+   "Keep a clear audit trail of every move",
+   "Leave migration steps undocumented"
+  ],
+  [
+   "Protect data integrity above all",
+   "Trade accuracy for speed"
+  ]
+ ],
+ "pen": {
+  "home": "My career was built in SAP HCM, SuccessFactors and Employee Central Payroll, where data that moves badly turns into a pay error a real person notices. That is why the Move intent starts with mapping and ends with reconciliation, never with the load button. Carry the old system's truth into the new one, then prove it.",
+  "sectors": "My Postgraduate Diploma in Supply Chain Management at Symbiosis taught me to see any movement as a chain of checkpoints. Moving data through a bank, a hospital or a utility follows the same chain, but each sector sets its own checkpoint. Learn that rule before you load the first record.",
+  "domains": "Global payroll transformation on S/4HANA is a lesson in calendars: every domain has a moment when a move is safe and a moment when it is not. Finance closes, HR pays and warehouses ship on their own clocks. Plan the cutover around the domain's calendar, not the project's."
+ },
+ "plays": [
+  {
+   "id": "MEL-P1",
+   "title": "Transition path decision grid",
+   "when": "At the start, before anyone promises a go-live date.",
+   "how": "Score the three SAP transition paths (new implementation, system conversion, selective data transition) against history to keep, process change wanted, custom code and downtime allowed. Write one sentence on why the losing paths lost.",
+   "output": "A scored grid with the chosen path and its reasons",
+   "origin": "SAP transition path guidance, arranged by SuccessLabs"
+  },
+  {
+   "id": "MEL-P2",
+   "title": "Move-method sweep",
+   "when": "When the architecture portfolio sort has already marked a set of applications to migrate.",
+   "how": "Take only the applications marked Migrate and give each one way to move: rehost, relocate, replatform, repurchase or refactor. Keep or retire decisions stay with the portfolio sort in the Strategy & Architecture Lab.",
+   "output": "A move list with one method and one reason per application",
+   "origin": "Migration strategies in AWS Prescriptive Guidance (the moving Rs)"
+  },
+  {
+   "id": "MEL-P3",
+   "title": "Six-dimension data profile",
+   "when": "Before you write any mapping rule.",
+   "how": "Run a sample extract through accuracy, completeness, uniqueness, consistency, timeliness and validity checks. Record a score and the worst offending field for each dimension.",
+   "output": "A data quality profile per migration object",
+   "origin": "DAMA UK data quality dimensions"
+  },
+  {
+   "id": "MEL-P4",
+   "title": "Field-by-field mapping sheet",
+   "when": "Once the target objects are known.",
+   "how": "For each target field write the source field, the transformation rule, the default when the source is empty and who owns the decision. Any field with no owner is a blocker, not a detail.",
+   "output": "A signed source-to-target mapping sheet",
+   "origin": "SuccessLabs Move Launchbook"
+  },
+  {
+   "id": "MEL-P5",
+   "title": "Mock load ladder",
+   "when": "When the mapping is stable enough to try.",
+   "how": "Run at least three loads of growing size: a small sample, a full mock and a dress rehearsal on production-like volumes. Each rung must pass reconciliation before you climb to the next.",
+   "output": "A load log with errors, timings and fixes per rung",
+   "origin": "Data migration delivery practice"
+  },
+  {
+   "id": "MEL-P6",
+   "title": "Count, sum, sample reconciliation",
+   "when": "After every load, mock or final.",
+   "how": "Compare record counts, then control sums of key amounts and quantities, then a random sample checked field by field. Stop when any layer breaks and trace the cause before reloading.",
+   "output": "A three-layer reconciliation report",
+   "origin": "SuccessLabs"
+  },
+  {
+   "id": "MEL-P7",
+   "title": "Cutover countdown with a point of no return",
+   "when": "When the go-live weekend is being planned.",
+   "how": "Write every cutover task backwards from go-live with owner, start time and duration. Mark the point of no return and the rollback trigger that must be checked just before it.",
+   "output": "A timed cutover plan with go/no-go gates and rollback trigger",
+   "origin": "SuccessLabs Move Launchbook"
+  },
+  {
+   "id": "MEL-P8",
+   "title": "Retire and retain plan",
+   "when": "When the new system is live and the old one still runs.",
+   "how": "Decide for each legacy system what history moves, what is archived, how long it must be kept and how auditors will reach it. Only then set the switch-off date.",
+   "output": "A decommissioning plan with retention rules",
+   "origin": "SAP Information Lifecycle Management practice"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "What must survive when years of asset and plant records move to a new platform, and how will you prove it did?",
+   "challenges": [
+    "Profile equipment records from two legacy maintenance systems for duplicates and missing locations",
+    "Write mapping rules that merge two asset numbering schemes into one target hierarchy",
+    "Reconcile open work orders and maintenance plans between source and target after a mock load"
+   ],
+   "sap": "Look at the SAP S/4HANA Migration Cockpit objects for equipment, functional locations and maintenance plans, and read SAP Readiness Check findings before choosing the path.",
+   "agnostic": "Any asset data move follows the same order: hierarchy first, then assets, then open orders, each reconciled before the next.",
+   "artifact": "Asset hierarchy migration object tracker with reconciliation results"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How do you move batch, material and quality records without breaking the trace a customer may ask for years later?",
+   "challenges": [
+    "Decide which closed batches move, which archive and which stay in a read-only store",
+    "Profile material records for unit-of-measure conflicts across plants",
+    "Design a sample-based reconciliation for batch characteristics after load"
+   ],
+   "sap": "Compare loading material and batch data through the Migration Cockpit with keeping older history in an SAP ILM retention warehouse.",
+   "agnostic": "Split history into move, archive and retire buckets on any platform, with a written retention reason for each.",
+   "artifact": "Batch history move, archive or retire decision sheet"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How does a plant switch to a new production system over a weekend without stopping the line on Monday?",
+   "challenges": [
+    "Build a cutover sequence for open production orders, stock and routings",
+    "Plan a master data freeze with the plant and name who may lift it",
+    "Write the rollback trigger if stock does not reconcile before the point of no return"
+   ],
+   "sap": "Compare system conversion and selective data transition for production planning data, and review custom code findings from SAP Readiness Check.",
+   "agnostic": "Any plant cutover needs frozen master data, counted stock and an agreed point of no return.",
+   "artifact": "Plant cutover runbook with point of no return"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do you move a store network to a new system in waves without customers noticing at the till?",
+   "challenges": [
+    "Group stores into migration waves by size and risk",
+    "Map legacy price and promotion records to the new structure",
+    "Rehearse one pilot-store cutover and time every step"
+   ],
+   "sap": "Look at moving article and site master data with the Migration Cockpit and at sequencing store waves within a selective data transition.",
+   "agnostic": "Wave planning, a pilot store and then scale works on any retail platform; the pilot sets the real timings.",
+   "artifact": "Store wave plan with pilot rehearsal timings"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you carry customer, pricing and open order data to a new system before a seasonal peak, not during it?",
+   "challenges": [
+    "Choose the migration window against the trading calendar",
+    "Profile customer records for duplicates across sales channels",
+    "Reconcile open sales orders and their values after the mock load"
+   ],
+   "sap": "Study the Migration Cockpit objects for business partners and open sales orders and the order in which they must load.",
+   "agnostic": "Any consumer goods move starts from the trading calendar, then loads partners, prices and open orders in that order.",
+   "artifact": "Peak-aware migration window and load order"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you move patient-adjacent records so no history is lost and access stays lawful?",
+   "challenges": [
+    "Tag every field by sensitivity before anyone builds a mapping",
+    "Design masking rules so real patient data never sits in a test load",
+    "Decide which historical records stay in a retained legacy archive"
+   ],
+   "sap": "Look at how SAP ILM retention rules and Migration Cockpit staging tables could separate active data from history on the hospital's ERP side.",
+   "agnostic": "Any health data move needs sensitivity tags, masked rehearsals and a retention decision for every record class.",
+   "artifact": "Sensitivity-tagged data inventory with masking rules"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you move balances and open items so the ledger proves itself on day one?",
+   "challenges": [
+    "Design a reconciliation from trial balance down to open items",
+    "Profile customer and vendor accounts for duplicates and dormant records",
+    "Write the finance sign-off sequence that comes before the go/no-go call"
+   ],
+   "sap": "Study the SAP S/4HANA migration objects for balances and open items, and how a system conversion keeps finance history that a new implementation leaves behind.",
+   "agnostic": "Any core finance move reconciles in layers: totals, then subledgers, then a sample of documents.",
+   "artifact": "Layered balance reconciliation pack"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you modernise a large legacy application step by step instead of in one risky big bang?",
+   "challenges": [
+    "Pick the first slice of a legacy app to move behind a routing layer",
+    "Choose a move method for each of the twenty internal applications marked to migrate",
+    "Plan how data stays in step while old and new run side by side"
+   ],
+   "sap": "Compare lift and shift of an SAP system to a hyperscaler with a selective data transition, using SAP's transition path guidance.",
+   "agnostic": "Use the strangler fig approach and a move-method sweep on any platform.",
+   "artifact": "Move-method sheet with a strangler slice plan"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do you migrate millions of subscriber accounts without double billing or lost balances?",
+   "challenges": [
+    "Plan the move in subscriber cohorts with a reconciliation per cohort",
+    "Map legacy tariff codes to new product offers",
+    "Design the delta load for accounts that change during the migration window"
+   ],
+   "sap": "Look at moving business partner and contract account data into SAP S/4HANA with delta handling between the mock and final loads.",
+   "agnostic": "Any subscriber move needs cohorts, a delta strategy and a balance check per cohort.",
+   "artifact": "Cohort migration plan with delta strategy"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you move meter, installation and premise data so the first bill after go-live is right?",
+   "challenges": [
+    "Profile meter-to-premise links for orphans and duplicates",
+    "Choose the last billing date before cutover for each billing cycle",
+    "Reconcile meter reading history counts between source and target"
+   ],
+   "sap": "Study SAP S/4HANA Utilities migration objects for devices and installations and how billing cycles limit the cutover date.",
+   "agnostic": "Any utility data move aligns cutover with billing cycles and checks meter links before billing restarts.",
+   "artifact": "Billing-cycle-aligned cutover calendar"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you consolidate lease and property records from several regional systems into one?",
+   "challenges": [
+    "Map three regional lease formats into one target structure",
+    "Profile leases for missing end dates and conflicting rents",
+    "Plan the retirement of each regional system after consolidation"
+   ],
+   "sap": "Consider real estate management in SAP S/4HANA as the target and the Migration Cockpit file templates as the load route.",
+   "agnostic": "Any consolidation needs one target structure, a survivorship rule for conflicts and a retirement plan per source.",
+   "artifact": "Lease consolidation mapping with survivorship rules"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you move employees and their pay data so the first payroll on the new system matches the last one on the old?",
+   "challenges": [
+    "Decide how much employment history moves and how much is archived",
+    "Plan a parallel payroll run and the tolerance for differences",
+    "Reconcile headcount, assignments and pay components after the load"
+   ],
+   "sap": "Study data migration into SAP SuccessFactors Employee Central with its import templates, and how a payroll parallel run is planned before cutover.",
+   "agnostic": "Any HR move proves itself through headcount, then pay, then a parallel run within a written tolerance.",
+   "artifact": "Parallel payroll reconciliation plan"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you move customer accounts, contacts and open opportunities without creating duplicates in the new CRM?",
+   "challenges": [
+    "Design match-and-merge rules for duplicate accounts before the load",
+    "Decide which closed opportunities are worth migrating",
+    "Reconcile open pipeline value before and after the load"
+   ],
+   "sap": "Look at data migration into SAP Sales Cloud with its import templates and at deduplication before the load.",
+   "agnostic": "Any CRM move starts with match-and-merge rules, then loads accounts, contacts and opportunities in that order.",
+   "artifact": "Account match-and-merge rule sheet"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "Which finance history must move, which can be archived, and how will auditors still reach both?",
+   "challenges": [
+    "Set the years of documents that move versus archive",
+    "Plan opening balances by company code and currency",
+    "Design an audit access route to retired ledgers"
+   ],
+   "sap": "Compare moving historical documents into SAP S/4HANA with keeping them in an SAP ILM retention warehouse after decommissioning.",
+   "agnostic": "Any finance move needs a history cut-off, opening balances and a lawful way to read what was not moved.",
+   "artifact": "Finance history cut-off and audit access note"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you move suppliers, contracts and open purchase orders so buying does not stop on day one?",
+   "challenges": [
+    "Cleanse supplier records for duplicates and blocked accounts",
+    "Decide how open orders and partial receipts cross the cutover",
+    "Reconcile contract values and validity dates after the load"
+   ],
+   "sap": "Study the Migration Cockpit objects for suppliers, purchasing info records and open purchase orders.",
+   "agnostic": "Any procurement move loads suppliers, then contracts, then open orders, and settles partial receipts by a written rule.",
+   "artifact": "Open purchase order cutover rule set"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you move stock, bins and open deliveries so the warehouse ships on go-live morning?",
+   "challenges": [
+    "Plan a stock count and freeze before cutover",
+    "Map legacy bin locations to the new warehouse structure",
+    "Reconcile quantities and values by plant and storage location"
+   ],
+   "sap": "Look at Migration Cockpit objects for stock and at warehouse data loads for SAP Extended Warehouse Management.",
+   "agnostic": "Any warehouse move needs counted, frozen stock, a bin map and a quantity and value reconciliation.",
+   "artifact": "Stock freeze and bin mapping plan"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How does a transformation programme choose the transition path and the order of moves across many systems?",
+   "challenges": [
+    "Compare new implementation, system conversion and selective data transition for one landscape",
+    "Sequence three migrations so shared master data moves first",
+    "Draft the switch-off order of legacy systems after the last wave"
+   ],
+   "sap": "Use SAP's transition path guidance and SAP Readiness Check results to argue for one path per system.",
+   "agnostic": "Any programme picks a path per system with a move method and orders moves by data dependency.",
+   "artifact": "Transition path comparison and move sequence"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a migration lead make a go/no-go call that sponsors can trust?",
+   "challenges": [
+    "Write the go/no-go criteria before the rehearsal, not after it",
+    "Decide who holds rollback authority and how it is announced",
+    "Brief sponsors on open migration risks in plain words"
+   ],
+   "sap": "Use reconciliation results and load logs from the Migration Cockpit as the evidence on the go/no-go table.",
+   "agnostic": "On any platform, a go/no-go call rests on named criteria, named owners and a rollback authority agreed in advance.",
+   "artifact": "Go/no-go decision brief with rollback authority"
+  }
+ ],
+ "activities": [
+  {
+   "id": "MEL-A01",
+   "step": "Frame",
+   "title": "Name what is moving",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "List every migration object, its source system, rough volume and business owner. Mark the objects other objects depend on. Share the list before the session.",
+   "output": "Migration object census",
+   "prompt": "Which object, if it moved wrong, would hurt someone first?"
+  },
+  {
+   "id": "MEL-A02",
+   "step": "Frame",
+   "title": "Pick the transition path",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Score new implementation, system conversion and selective data transition for one landscape. Your partner argues for the path you rejected. Write down why it still lost.",
+   "output": "Scored transition path grid",
+   "prompt": "What would you lose forever if you chose the fastest path?"
+  },
+  {
+   "id": "MEL-A03",
+   "step": "Explore",
+   "title": "Profile a legacy extract",
+   "format": "Solo lab",
+   "time": "1 h",
+   "what": "Take a sample extract and score it on the six data quality dimensions. Name the worst field in each dimension and guess its cause.",
+   "output": "Six-dimension data profile",
+   "prompt": "Which data problem would you have missed without measuring it?"
+  },
+  {
+   "id": "MEL-A04",
+   "step": "Explore",
+   "title": "Migration Cockpit object walk",
+   "format": "Solo with documentation",
+   "time": "45 min",
+   "what": "Read the SAP S/4HANA Migration Cockpit material for three objects you need. Note the approach each supports and which objects must load first.",
+   "output": "Object load-order note",
+   "prompt": "What must already exist in the target before your object can land?"
+  },
+  {
+   "id": "MEL-A05",
+   "step": "Create",
+   "title": "Write the mapping sheet",
+   "format": "Studio",
+   "time": "1 h 30 min",
+   "what": "Fill a source-to-target mapping for one object: field, rule, default and owner. Flag every field with no owner in red.",
+   "output": "Source-to-target mapping sheet",
+   "prompt": "Which field had no owner, and who should decide it?"
+  },
+  {
+   "id": "MEL-A06",
+   "step": "Create",
+   "title": "Cutover countdown",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Write the cutover plan backwards from go-live with owner, timing and duration. Mark the point of no return and the rollback trigger before it.",
+   "output": "Timed cutover plan",
+   "prompt": "What has to be true one minute before the point of no return?"
+  },
+  {
+   "id": "MEL-A07",
+   "step": "Validate",
+   "title": "Mock load and reconcile",
+   "format": "Pair",
+   "time": "1 h 30 min",
+   "what": "Run a simulated load on spreadsheets from source to target. Reconcile by count, then control sum, then a sample of ten records field by field.",
+   "output": "Three-layer reconciliation report",
+   "prompt": "Where did the numbers first disagree, and why?"
+  },
+  {
+   "id": "MEL-A08",
+   "step": "Validate",
+   "title": "Go/no-go rehearsal",
+   "format": "Group role-play",
+   "time": "45 min",
+   "what": "One learner leads the go/no-go call with sponsors, data owners and the cutover manager played by peers. Decide using only the written criteria and the reconciliation evidence.",
+   "output": "Go/no-go decision record",
+   "prompt": "Would you have said go if the sponsor had pushed harder?"
+  },
+  {
+   "id": "MEL-A09",
+   "step": "Reflect",
+   "title": "Load error to rule log",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "For each error from your mock load, write the cleansing or mapping rule that will stop it next time. Note which errors repeated.",
+   "output": "Error-to-rule log",
+   "prompt": "Which error told you most about the legacy system's history?"
+  },
+  {
+   "id": "MEL-A10",
+   "step": "Reflect",
+   "title": "Retire the old system",
+   "format": "Group discussion",
+   "time": "30 min",
+   "what": "Decide what happens to the legacy system and its history: archive, retain read-only or destroy after a retention period. Agree who can still reach it and how.",
+   "output": "Retire and retain decision note",
+   "prompt": "Who will need the old data in five years, and how will they find it?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "scope",
+   "name": "Inventory coverage",
+   "what": "Are all objects, sources and dependencies known?",
+   "l1": "Objects listed without sources or volumes",
+   "l3": "Main objects listed with sources",
+   "l5": "Every object with source, volume, owner and dependency"
+  },
+  {
+   "key": "mapping",
+   "name": "Mapping clarity",
+   "what": "Can someone else run the mapping without asking you?",
+   "l1": "Field list without rules",
+   "l3": "Rules for most fields, gaps unowned",
+   "l5": "Every field has a rule, a default and an owner"
+  },
+  {
+   "key": "proof",
+   "name": "Reconciliation proof",
+   "what": "How strongly is it proven that nothing was lost or changed?",
+   "l1": "Record counts only",
+   "l3": "Counts and control sums",
+   "l5": "Counts, sums and a field-level sample with every break explained"
+  },
+  {
+   "key": "control",
+   "name": "Cutover control",
+   "what": "Is the move sequenced and reversible?",
+   "l1": "Task list without timing",
+   "l3": "Timed plan without rollback",
+   "l5": "Timed plan with point of no return, rollback trigger and named authority"
+  },
+  {
+   "key": "care",
+   "name": "Data care",
+   "what": "Are sensitivity, masking and retention handled?",
+   "l1": "Not considered",
+   "l3": "Sensitive fields named",
+   "l5": "Sensitivity tagged, masked in rehearsals and retention set for every record class"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "SAP S/4HANA Migration Cockpit topic page",
+   "publisher": "SAP Community",
+   "url": "https://community.sap.com/topics/s4hana-migration-cockpit",
+   "kind": "Official product resource",
+   "why": "The starting point for the tool most SAP data loads in this lab use, with its three load approaches explained.",
+   "checked": "The page says the cockpit moves business data into SAP S/4HANA and SAP S/4HANA Cloud using XML files, staging tables or a direct transfer from an SAP ERP source.",
+   "status": "verified"
+  },
+  {
+   "title": "Describing the customer transition paths to SAP S/4HANA Cloud Private Edition",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/learning-journeys/implementing-sap-s-4hana-cloud-private-edition/describing-the-customer-transition-paths-to-sap-s-4hana-cloud-private-edition_b8aa0951-21d6-44d0-b9f5-81cd24b2b8bb",
+   "kind": "Official product resource",
+   "why": "Explains the paths you score in the transition path grid.",
+   "checked": "The lesson describes new implementation, system conversion, selective data transition and lift and shift as the main paths.",
+   "status": "verified"
+  },
+  {
+   "title": "Transition paths tools overview",
+   "publisher": "SAP Support Portal",
+   "url": "https://support.sap.com/en/alm/sap-cloud-alm/transformation/btc/transition-paths.html",
+   "kind": "Official product resource",
+   "why": "Shows which SAP tools sit behind each kind of conversion and data transition.",
+   "checked": "The page covers the Software Update Manager conversion options, Lean Selective Data Transition and the migration cockpit.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP S/4HANA Selective Data Transition engagement",
+   "publisher": "SAP Community",
+   "url": "https://pages.community.sap.com/topics/selective-data-transition-engagement",
+   "kind": "Official product resource",
+   "why": "Read this before you assume a migration must be all new or all converted.",
+   "checked": "The page presents selective data transition as a hybrid of system conversion and new implementation, backed by SAP and named partners.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Readiness Check",
+   "publisher": "SAP Community",
+   "url": "https://pages.community.sap.com/topics/readiness-check",
+   "kind": "Official product resource",
+   "why": "Use its findings as evidence when you inventory a legacy SAP landscape and choose a path.",
+   "checked": "The page describes self-service tools that analyse current SAP systems to plan moves to SAP S/4HANA and other targets.",
+   "status": "verified"
+  },
+  {
+   "title": "Meet the data quality dimensions",
+   "publisher": "GOV.UK Government Data Quality Hub",
+   "url": "https://www.gov.uk/government/news/meet-the-data-quality-dimensions",
+   "kind": "Framework",
+   "why": "The six dimensions behind every data profile in this lab.",
+   "checked": "The 2021 news story lists accuracy, completeness, uniqueness, consistency, timeliness and validity as defined by DAMA UK.",
+   "status": "verified"
+  },
+  {
+   "title": "ISO 8000-1:2022 Data quality, Part 1: Overview",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/81745.html",
+   "kind": "Standard",
+   "why": "The international standard series on data quality, for when a client asks what good data means formally.",
+   "checked": "The page gives the title and an abstract describing an overview of the ISO 8000 series, its principles and structure.",
+   "status": "verified"
+  },
+  {
+   "title": "Using ILM Retention Warehouse for system decommissioning",
+   "publisher": "SAP Help Portal",
+   "url": "https://help.sap.com/saphelp_SNC700_ehp01/helpdata/en/29/5cb0bdba784096bef0f3fe53924f9f/content.htm",
+   "kind": "Official product resource",
+   "why": "Shows how legacy data can be kept lawfully after the old system is switched off.",
+   "checked": "The page describes moving legacy data to a retention warehouse governed by retention rules until it can be destroyed. It sits in an older release's help set.",
+   "status": "partly-verified"
+  },
+  {
+   "title": "About the migration strategies (the 7 Rs)",
+   "publisher": "AWS Prescriptive Guidance",
+   "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html",
+   "kind": "Method",
+   "why": "A vendor-neutral way to decide what each application's move should be.",
+   "checked": "The page lists retire, retain, rehost, relocate, repurchase, replatform and refactor as the seven strategies.",
+   "status": "verified"
+  },
+  {
+   "title": "Strangler Fig",
+   "publisher": "Martin Fowler",
+   "url": "https://www.martinfowler.com/bliki/StranglerFigApplication.html",
+   "kind": "Method",
+   "why": "The classic pattern for modernising a legacy application in slices instead of one big bang.",
+   "checked": "The article describes growing new code around the old system and moving behaviour across gradually.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Migration Modernization Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/06-Move",
+   "what": "The lab's scaffold in the SuperLabs repo, with the Move loop and the reusable activity contract"
+  },
+  {
+   "title": "Move Launchbook plan (SLA-20B-06)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/06-move-launchbook.md",
+   "what": "The lab's book outline: launch method, cutover checklist, readiness scorecard and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Interfaces that keep systems exchanging data after go-live",
+   "Integration Intelligence Lab"
+  ],
+  [
+   "Test strategy, SIT and UAT",
+   "Quality Assurance Lab"
+  ],
+  [
+   "Daily run routines and scheduled jobs after go-live",
+   "Operations Optimization Lab"
+  ],
+  [
+   "Support tickets once hypercare hands over",
+   "Application Management Services Lab"
+  ],
+  [
+   "Programme schedule, RAID log and steering",
+   "Project Performance Lab"
+  ],
+  [
+   "Target architecture and transition-state roadmaps",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Sector scans and platform battle cards",
+   "Industry Intelligence explorer"
+  ]
+ ],
+ "glossary": [
+  [
+   "Transition path",
+   "The overall route from a legacy system to the new one, such as new implementation, system conversion or selective data transition."
+  ],
+  [
+   "System conversion",
+   "Turning an existing system into the new release in place, keeping its data and history."
+  ],
+  [
+   "Selective data transition",
+   "Moving chosen parts of the data and processes into a new system, between a full conversion and a fresh start."
+  ],
+  [
+   "Migration object",
+   "One business data type that is loaded as a unit, such as suppliers or open orders."
+  ],
+  [
+   "Staging table",
+   "A holding table where data waits, already shaped, before it is loaded into the target."
+  ],
+  [
+   "Data profiling",
+   "Measuring the real condition of source data before you decide how to move it."
+  ],
+  [
+   "Mock load",
+   "A full practice load into a test target, used to find errors and measure timings."
+  ],
+  [
+   "Reconciliation",
+   "Comparing source and target to prove nothing was lost, added or changed."
+  ],
+  [
+   "Point of no return",
+   "The moment in a cutover after which rolling back costs more than going forward."
+  ],
+  [
+   "Decommissioning",
+   "Switching off a legacy system once its needed history is moved, archived or retained."
+  ]
+ ]
+}

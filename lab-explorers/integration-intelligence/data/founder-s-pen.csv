@@ -1,0 +1,4 @@
+Where,Note (draft for review)
+Overview,"Integration architecture runs through my work across SuccessFactors, S/4HANA and BTP, and it is where most project surprises hide. This lab teaches the Connect intent by treating every connection as a contract with two signatures. Read the contract before you trust the flow."
+Sector labs,"My doctoral research at SSBM Geneva, the 9P4V framework, is about seeing many parts as one working whole. Integration is that idea in daily practice: a hospital, a grid or a bank only works when its systems agree on what a message means. Learn the sector's message standard before you design the interface."
+Domain labs,"As an enterprise architect I read a landscape by the lines between the boxes, not the boxes. In each domain, ask which line carries the most value and which one would fail most quietly. Master that line first."

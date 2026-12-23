@@ -1,0 +1,811 @@
+{
+ "lab": {
+  "n": "16",
+  "intent": "Share",
+  "name": "Media & Content Lab",
+  "acr": "MCL",
+  "slug": "media-content",
+  "folder": "16-Share",
+  "notion": "https://app.notion.com/p/c62ce6de6089826691c481f1e9a8e297",
+  "stage": "Beginner",
+  "core": "Build visibility and authority through professional content creation",
+  "outcome": "Communicate ideas confidently in public",
+  "typical": "LinkedIn posts, videos, podcasts, thought leadership content",
+  "promise": "Teach in public.",
+  "lead": "Build a public voice that teaches before it sells. Choose your content pillars, write first lines that earn the second, turn one idea into a post, a carousel, a short video and a podcast segment, and read what lands, with honest disclosure every time."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Pick the lesson and the listener",
+   "One idea, one audience, one promise"
+  ],
+  [
+   "Explore",
+   "Find the story in your work",
+   "Moments, hooks and angles"
+  ],
+  [
+   "Create",
+   "Make the piece",
+   "Post, carousel, reel or episode"
+  ],
+  [
+   "Validate",
+   "Check before you publish",
+   "Clarity, access and disclosure"
+  ],
+  [
+   "Reflect",
+   "Read the signals",
+   "What landed and what to repeat"
+  ]
+ ],
+ "rules": [
+  [
+   "Share is your intent",
+   "You build visibility and authority through professional content creation."
+  ],
+  [
+   "Teach, don't sell",
+   "Lead with generosity. Give value first, and authority follows naturally."
+  ],
+  [
+   "Start before you feel ready",
+   "This is a Beginner-stage lab. Your imperfect first post beats your perfect unpublished one."
+  ],
+  [
+   "Be consistent over clever",
+   "Showing up regularly builds trust more than occasional brilliance."
+  ],
+  [
+   "Speak human",
+   "Whether LinkedIn, video or podcast, communicate clearly and warmly, not corporately."
+  ],
+  [
+   "Build thought leadership patiently",
+   "Authority compounds. Each piece adds to the platform you are building."
+  ],
+  [
+   "Share across the 11 GICS sectors",
+   "Speak to the realities of different sectors to widen your relevance."
+  ],
+  [
+   "Your voice serves the mission",
+   "Sharing spreads the knowledge that builds a better world. Speak up."
+  ]
+ ],
+ "dos": [
+  [
+   "Lead with generosity and teaching",
+   "Make every post a sales pitch"
+  ],
+  [
+   "Start before you feel ready",
+   "Wait for perfection to publish"
+  ],
+  [
+   "Show up consistently",
+   "Post once and disappear"
+  ],
+  [
+   "Communicate clearly and warmly",
+   "Hide behind corporate jargon"
+  ],
+  [
+   "Build authority patiently over time",
+   "Expect instant influence"
+  ],
+  [
+   "Speak to different sectors' realities",
+   "Write only for one of the 11 GICS sectors"
+  ],
+  [
+   "Share genuine insights and experience",
+   "Copy others or post empty content"
+  ],
+  [
+   "Engage authentically with your audience",
+   "Broadcast without listening"
+  ],
+  [
+   "Treat your voice as a gift to others",
+   "Undervalue what you have to share"
+  ],
+  [
+   "Use content to lift others up",
+   "Create only to boost your own ego"
+  ]
+ ],
+ "pen": {
+  "home": "I studied at a government school in Odisha, and much of what I have learned since came from people who chose to share what they knew. This lab is where you return that favour in public, one clear post, one short video, one honest episode at a time. SuccessLabs Academy exists for the same reason: knowledge grows when it is shared.",
+  "sectors": "An MBA at Manipal and a supply chain diploma at Symbiosis taught me that every industry speaks its own language. When you write for people in Energy or Health Care, borrow their words, not yours, and your content will read as help rather than noise.",
+  "domains": "After nearly two decades in SAP and payroll, I have explained the same idea to HR, finance and IT in three different ways. Treat each weekday domain in this lab as a different audience: the same expertise, a new hook, a fresh example and an honest disclosure whenever a brand is involved."
+ },
+ "plays": [
+  {
+   "id": "MCL-P1",
+   "title": "Content pillar wheel",
+   "when": "Before you post anything, and whenever ideas feel random.",
+   "how": "Choose three to five pillars where your expertise meets your audience's need. Every idea must sit under one pillar, or it waits.",
+   "output": "A pillar wheel with five ideas under each pillar",
+   "origin": "Content strategy practice"
+  },
+  {
+   "id": "MCL-P2",
+   "title": "Hook ladder",
+   "when": "When a good idea gets no attention.",
+   "how": "Write ten first lines for the same idea in different shapes: a question, a number, a contrast, a confession, a myth to break. Read them to two peers and keep the one they want to finish.",
+   "output": "Ten hooks with one chosen",
+   "origin": "SuccessLabs Share Storybook"
+  },
+  {
+   "id": "MCL-P3",
+   "title": "Problem, story, lesson",
+   "when": "When a post feels like a lecture.",
+   "how": "Open with the problem the reader feels, tell a short situation from your work, then give the lesson and one action the reader can take today.",
+   "output": "A teaching post of under 250 words",
+   "origin": "Story structure (hook, conflict, resolution)"
+  },
+  {
+   "id": "MCL-P4",
+   "title": "Carousel storyboard",
+   "when": "When an idea has steps or parts.",
+   "how": "Give each slide one idea and one line. Open with the hook, end with a summary slide worth saving, and keep the whole set to about eight to ten slides.",
+   "output": "A slide-by-slide carousel storyboard",
+   "origin": "SuccessLabs LinkedIn carousel practice"
+  },
+  {
+   "id": "MCL-P5",
+   "title": "One idea, five formats",
+   "when": "When you have one piece that worked.",
+   "how": "Cascade it: long post, then carousel, then 60-second reel, then a podcast segment, then a newsletter line. Change the hook for each format; keep the lesson.",
+   "output": "A repurposing plan for one idea",
+   "origin": "Content repurposing practice"
+  },
+  {
+   "id": "MCL-P6",
+   "title": "60-second reel script",
+   "when": "When you want to teach on video without rambling.",
+   "how": "Hook in the first three seconds, one point, one example or screen, one question for the comments. Write captions as you script, not after.",
+   "output": "A timed reel script with captions",
+   "origin": "SuccessLabs reels practice"
+  },
+  {
+   "id": "MCL-P7",
+   "title": "Disclosure first",
+   "when": "Whenever a brand, employer, client or gift is connected to what you share.",
+   "how": "Put a plain label such as Ad, Sponsored or Partnership in the post itself, near the start, not hidden in hashtags or a link. Say it in video, not only in the description.",
+   "output": "A disclosure line placed where readers will see it",
+   "origin": "FTC Disclosures 101 and ASCI influencer guidelines"
+  },
+  {
+   "id": "MCL-P8",
+   "title": "Keep one, change one",
+   "when": "After every four posts.",
+   "how": "Record saves, comments, shares and new followers for each post. Keep the one thing the best post did and change one thing in the weakest.",
+   "output": "A four-post signal review",
+   "origin": "SuccessLabs"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "How do you explain a complex energy topic to non-specialists in one post without losing accuracy?",
+   "challenges": [
+    "Write three hooks for a post on why grid outages take time to fix",
+    "Turn one plant safety lesson into a 60-second reel script",
+    "Build a five-slide carousel that explains one energy term with a field example"
+   ],
+   "sap": "Use screens from public SAP S/4HANA asset management material as visuals only where reuse is allowed, and credit the source.",
+   "agnostic": "Any design or video tool will do; accuracy and a clear example matter more than polish.",
+   "artifact": "Energy explainer carousel with sourced visuals"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "What story from a materials plant would make a quality or supply lesson stick for a professional audience?",
+   "challenges": [
+    "Write a problem-story-lesson post about a batch that failed inspection",
+    "Script a two-minute podcast segment on why traceability matters",
+    "Name a materials content pillar and list ten post ideas under it"
+   ],
+   "sap": "Show batch traceability in SAP S/4HANA as a short screen recording from a demo system, with no customer data.",
+   "agnostic": "Record any demo system or draw the flow by hand; the story carries the lesson.",
+   "artifact": "Materials content pillar with ten post ideas"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How do you make shop-floor expertise visible to people who have never seen a factory?",
+   "challenges": [
+    "Script a 45-second reel that explains one machine-downtime lesson",
+    "Repurpose one plant walkthrough into a post, a carousel and a podcast question",
+    "Write alt text and captions for an operator dashboard image"
+   ],
+   "sap": "Use SAP Digital Manufacturing demo screens as illustration, credited and free of client data.",
+   "agnostic": "Use hand-drawn notes or any tool's screenshots under the same rule: no client data.",
+   "artifact": "Shop-floor reel script with captions and alt text"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How does a brand story change when you tell it as a teacher instead of a seller?",
+   "challenges": [
+    "Rewrite a promotional post as a teaching post with one practical tip",
+    "Write the disclosure line for a post about a brand you have worked with",
+    "Plan a two-week calendar of shopper-journey lessons"
+   ],
+   "sap": "Use public SAP Commerce Cloud material as a reference, and say so when you mention a vendor you are linked to.",
+   "agnostic": "Any channel works; the teach-first rule and the disclosure rule do not change.",
+   "artifact": "Teach-first rewrite with a disclosure line"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you build an audience around a product launch without making every post an advert?",
+   "challenges": [
+    "Plan a launch content calendar with three teaching posts for every promotional one",
+    "Write ten hooks about how products reach the shelf",
+    "Track saves and comments for the first four launch posts"
+   ],
+   "sap": "Draw on public SAP Integrated Business Planning demos to explain demand planning in plain words.",
+   "agnostic": "Use any planning example; the ratio of teaching to promotion is the lesson.",
+   "artifact": "Launch content calendar with a three-to-one teaching ratio"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you share health-related knowledge in public responsibly, in plain language and with clear limits?",
+   "challenges": [
+    "Write a plain-language post that explains one hospital process for patients",
+    "Add a line that says what the post does not advise",
+    "Check the post for alt text, captions and colour contrast"
+   ],
+   "sap": "Use SAP SuccessFactors scheduling as an example of hospital workforce planning, never patient data.",
+   "agnostic": "Any example works if it is free of patient information and checked for plain language.",
+   "artifact": "Patient-friendly explainer post with an accessibility check"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you write about money and financial systems so readers trust you, and what must you disclose?",
+   "challenges": [
+    "Write a post that explains one banking process with no jargon",
+    "Add a disclosure for any financial product or firm you are linked to",
+    "Turn the post into a three-question podcast segment"
+   ],
+   "sap": "Base examples on SAP S/4HANA finance concepts from public SAP Learning content.",
+   "agnostic": "The trust rules hold on any platform: plain words, sources and disclosure.",
+   "artifact": "Plain-language finance post with a disclosure and podcast questions"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you turn a technical decision into a story a non-developer will finish reading?",
+   "challenges": [
+    "Write a before-and-after post on one technical decision and its trade-off",
+    "Storyboard an eight-slide carousel explaining one technical concept",
+    "Repurpose a long technical post into a 60-second reel"
+   ],
+   "sap": "Use screens from your own SAP BTP or SAP Build trial account as visuals.",
+   "agnostic": "Any trial account or a whiteboard sketch works as a visual.",
+   "artifact": "Technical decision carousel storyboard"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "What can you learn from how media and creators package stories, and how would you apply it to enterprise content?",
+   "challenges": [
+    "Study three creator videos and name the hook pattern each one uses",
+    "Write a podcast episode outline with an opening hook and three segments",
+    "Set a weekly publishing rhythm you can keep for twelve weeks"
+   ],
+   "sap": "Apply the same packaging to an explainer on SAP Billing and Revenue Innovation Management for subscription businesses.",
+   "agnostic": "The packaging lessons transfer to any topic or platform.",
+   "artifact": "Podcast episode outline with a hook and three segments"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you explain why utilities work the way they do, from tariffs to outages, so customers and professionals both understand?",
+   "challenges": [
+    "Write two versions of one tariff post: one for customers, one for professionals",
+    "Script a reel that answers one common outage question",
+    "Choose the measure that will tell you which version worked"
+   ],
+   "sap": "Check your facts against public SAP S/4HANA Utilities material before you publish.",
+   "agnostic": "Check facts against any official source before you publish, whatever the system.",
+   "artifact": "Two-audience post pair with a chosen measure"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you turn property and facility work into content that people save and share?",
+   "challenges": [
+    "Write a checklist post on moving into a new office that readers would save",
+    "Repurpose the checklist into a carousel",
+    "Draft a question list for a podcast episode with a facility manager guest"
+   ],
+   "sap": "Use SAP S/4HANA real estate demos to illustrate lease ideas, credited.",
+   "agnostic": "Use any illustration under the same credit rule.",
+   "artifact": "Saveable property checklist post and carousel"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "What HR lesson from your work would help a new HR professional this Monday, and how would you tell it?",
+   "challenges": [
+    "Draft a Workforce Monday note with one hook and one lesson",
+    "Repurpose the note into a 45-second reel",
+    "Track saves and comments on four Monday notes"
+   ],
+   "sap": "Use SAP SuccessFactors demo screens as visuals, never real employee data.",
+   "agnostic": "Hand-drawn notes or any tool work; the weekday rhythm builds trust.",
+   "artifact": "Workforce Monday note with a reel version"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you write about customer experience without sounding like a sales pitch?",
+   "challenges": [
+    "Rewrite a feature announcement as a customer lesson",
+    "Write ten Revenue Tuesday hooks",
+    "Add a disclosure wherever a vendor link exists"
+   ],
+   "sap": "Mention SAP Sales Cloud and SAP Service Cloud only where they illustrate the lesson.",
+   "agnostic": "Any CRM example works; teach the customer lesson first.",
+   "artifact": "Revenue Tuesday hook bank of ten"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you make a finance concept visual and simple for a mid-week audience?",
+   "challenges": [
+    "Draw one finance concept as a hand-drawn note",
+    "Turn the note into a five-slide carousel",
+    "Write alt text that explains the drawing to a screen-reader user"
+   ],
+   "sap": "Use SAP S/4HANA finance terms from SAP Learning to keep vocabulary accurate.",
+   "agnostic": "Accuracy and simple visuals matter more than the tool.",
+   "artifact": "Finance Wednesday drawn note with alt text"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "Which procurement story would make a buyer or supplier stop scrolling on a Thursday?",
+   "challenges": [
+    "Write a problem-story-lesson post about a purchase that went wrong",
+    "Script a two-question podcast segment for procurement newcomers",
+    "Plan four Thursday posts under one procurement pillar"
+   ],
+   "sap": "Use SAP Ariba guided buying demo screens as visuals, credited.",
+   "agnostic": "Use any source-to-pay example under the same credit rule.",
+   "artifact": "Procurement Thursday four-week plan"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you show the hidden work of supply chains in a format people finish?",
+   "challenges": [
+    "Script a reel that follows one parcel in 30 seconds",
+    "Write a carousel on three causes of late deliveries",
+    "Compare the reach of the reel and the carousel for the same idea"
+   ],
+   "sap": "Use SAP Transportation Management demo views as background visuals.",
+   "agnostic": "Any map or hand drawing tells the same story.",
+   "artifact": "Supply Chain Friday reel and carousel comparison"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How do you share transformation lessons honestly, including what did not work?",
+   "challenges": [
+    "Write a post on one lesson from a change that struggled",
+    "Turn it into a podcast segment with a clear takeaway",
+    "Check that the post holds no client-confidential detail"
+   ],
+   "sap": "Mention SAP Signavio or SAP Enable Now only where they help explain the lesson.",
+   "agnostic": "Lessons travel across platforms; keep client details out.",
+   "artifact": "Transformation Saturday lesson post with a confidentiality check"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "What does your own voice sound like when you write about leadership and identity on a Sunday?",
+   "challenges": [
+    "Write a voice card: five words you use, five you avoid",
+    "Draft a Source Sunday reflection post in that voice",
+    "Ask three readers which line sounded most like you"
+   ],
+   "sap": "SAP tools stay in the background here; the voice is yours.",
+   "agnostic": "Voice is platform-free; test it on any channel.",
+   "artifact": "Personal brand voice card with a Sunday post"
+  }
+ ],
+ "acts": [
+  {
+   "id": "MCL-A01",
+   "step": "Frame",
+   "title": "Draw your pillar wheel",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "Choose three to five content pillars where your expertise meets a real audience need. List five ideas under each. Name the reader each pillar serves.",
+   "output": "Pillar wheel with 15 to 25 ideas",
+   "prompt": "Which pillar could you write about every week for a year without running dry?"
+  },
+  {
+   "id": "MCL-A02",
+   "step": "Frame",
+   "title": "One reader, one promise",
+   "format": "Pair",
+   "time": "20 min",
+   "what": "Write the single person your next piece is for and the one thing they will be able to do after reading it. Your partner checks whether the draft keeps that promise.",
+   "output": "Reader and promise card",
+   "prompt": "If only one person read this, who would you want it to be, and what would change for them?"
+  },
+  {
+   "id": "MCL-A03",
+   "step": "Explore",
+   "title": "Story mining",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "List five moments from your week's work when someone learned something, struggled or was surprised. Pick the one with the clearest lesson and write it in three sentences.",
+   "output": "Five story seeds with one chosen",
+   "prompt": "Which moment from this week would you tell a friend over dinner?"
+  },
+  {
+   "id": "MCL-A04",
+   "step": "Explore",
+   "title": "Ten first lines",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Write ten hooks for your chosen story using different shapes. Read them aloud to your partner, who picks the one they most want to finish. Ask why.",
+   "output": "Ten hooks with the winner marked",
+   "prompt": "Which first line made your partner lean in, and what did it promise?"
+  },
+  {
+   "id": "MCL-A05",
+   "step": "Create",
+   "title": "Teaching post draft",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Write the post as problem, story, lesson and one action. Keep it under 250 words and end with a question readers can answer in the comments.",
+   "output": "Teaching post draft",
+   "prompt": "What will a reader do differently tomorrow because of this post?"
+  },
+  {
+   "id": "MCL-A06",
+   "step": "Create",
+   "title": "Carousel or reel build",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Turn the post into an eight-slide carousel storyboard or a 60-second reel script with captions. Change the hook to suit the format and keep the lesson.",
+   "output": "Carousel storyboard or reel script",
+   "prompt": "What did you have to cut to make the lesson fit the format, and did it get better?"
+  },
+  {
+   "id": "MCL-A07",
+   "step": "Validate",
+   "title": "Pre-publish check",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "A peer checks your piece for four things: is the lesson clear, is it accessible (alt text, captions, contrast), is every brand link disclosed upfront, and is anything client-confidential.",
+   "output": "Checked piece with fixes listed",
+   "prompt": "What would a reader need to know about your connections to trust this piece?"
+  },
+  {
+   "id": "MCL-A08",
+   "step": "Validate",
+   "title": "Read-aloud test",
+   "format": "Pair",
+   "time": "20 min",
+   "what": "Read your piece aloud to a partner. Mark every line that sounds like a press release or a manual. Rewrite those lines as you would say them.",
+   "output": "Rewritten lines in your own voice",
+   "prompt": "Which sentence would you never say out loud to a colleague?"
+  },
+  {
+   "id": "MCL-A09",
+   "step": "Reflect",
+   "title": "Four-post signal review",
+   "format": "Journal",
+   "time": "30 min",
+   "what": "Record saves, comments, shares and new followers for your last four posts. Write the one thing the strongest post did and one change you will test next.",
+   "output": "Signal review with one keep and one change",
+   "prompt": "Which signal matters most for what you want your content to do, and why?"
+  },
+  {
+   "id": "MCL-A10",
+   "step": "Reflect",
+   "title": "Next month's calendar",
+   "format": "Group discussion",
+   "time": "40 min",
+   "what": "Take your best piece and cascade it into five formats across next month. Place each piece on a calendar you can keep, and share it with your group for honest feedback on the rhythm.",
+   "output": "Four-week content calendar",
+   "prompt": "What rhythm could you keep even in your busiest week?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "teach",
+   "name": "Teaching value",
+   "what": "Does the reader leave able to do or understand something new?",
+   "l1": "Opinion with no takeaway",
+   "l3": "A takeaway, but general",
+   "l5": "One clear lesson and one action the reader can take today"
+  },
+  {
+   "key": "hook",
+   "name": "Hook strength",
+   "what": "Does the first line earn the second?",
+   "l1": "Starts with background or a greeting",
+   "l3": "A topic line without tension",
+   "l5": "A first line that names a felt problem or surprise"
+  },
+  {
+   "key": "voice",
+   "name": "Human voice",
+   "what": "Does it sound like a person, not a brochure?",
+   "l1": "Corporate jargon throughout",
+   "l3": "Mostly plain with stiff lines",
+   "l5": "Reads aloud naturally in your own words"
+  },
+  {
+   "key": "access",
+   "name": "Accessibility",
+   "what": "Can everyone take in the piece?",
+   "l1": "No alt text or captions",
+   "l3": "Some captions or alt text",
+   "l5": "Alt text, captions, contrast and plain language all checked"
+  },
+  {
+   "key": "trust",
+   "name": "Credibility and disclosure",
+   "what": "Are sources credited and connections disclosed?",
+   "l1": "Uncredited visuals or hidden links to brands",
+   "l3": "Credits present, disclosure late or vague",
+   "l5": "Sources credited and every connection labelled upfront"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "Disclosures 101 for Social Media Influencers",
+   "publisher": "US Federal Trade Commission",
+   "url": "https://ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers/",
+   "kind": "Standard",
+   "why": "The clearest public guide to when and how to label a connection to a brand.",
+   "checked": "The page says to disclose financial, employment, personal or family links, place the label with the endorsement, and say it in the video itself.",
+   "status": "verified"
+  },
+  {
+   "title": "Advisory for LinkedIn influencers (2025)",
+   "publisher": "Advertising Standards Council of India (ASCI)",
+   "url": "https://ascionline.in/wp-content/uploads/2025/01/Press-Note-Advisory-for-LinkedIn-Influencers-2025.pdf",
+   "kind": "Standard",
+   "why": "India's self-regulator reminds professionals on LinkedIn that material connections must be disclosed upfront.",
+   "checked": "The 14 January 2025 note urges LinkedIn influencers to disclose material connections with labels such as Ad or Partnership, not hidden in hashtags or links.",
+   "status": "verified"
+  },
+  {
+   "title": "Content best practices for creators",
+   "publisher": "LinkedIn",
+   "url": "https://members.linkedin.com/linkedin-creators-resources/content-best-practices",
+   "kind": "Official product resource",
+   "why": "LinkedIn's own entry point to post-writing guidance and its community policies.",
+   "checked": "The page links to a creation best-practices section and to the Professional Community Policies; it does not list the practices itself.",
+   "status": "partly-verified"
+  },
+  {
+   "title": "Getting started on YouTube",
+   "publisher": "YouTube for Creators",
+   "url": "https://www.youtube.com/creators/how-things-work/getting-started/",
+   "kind": "Official product resource",
+   "why": "Official first steps for a channel: set-up, branding, YouTube Studio and formats from Shorts to podcasts.",
+   "checked": "The page walks through creating a channel, setting up branding, using YouTube Studio and choosing formats such as Shorts, long form, live and podcasts.",
+   "status": "verified"
+  },
+  {
+   "title": "Best Practices education hub for creators",
+   "publisher": "Meta (Instagram)",
+   "url": "https://about.fb.com/news/2024/10/best-practices-education-hub-creators-instagram/",
+   "kind": "Official product resource",
+   "why": "Shows what Instagram itself teaches creators about creation, engagement and reach for reels.",
+   "checked": "The October 2024 announcement describes an in-app hub covering creation, engagement, reach, monetisation and guidelines.",
+   "status": "verified"
+  },
+  {
+   "title": "Get started with Apple Podcasts",
+   "publisher": "Apple Podcasts for Creators",
+   "url": "https://podcasters.apple.com/support/5570-get-started-with-apple-podcasts",
+   "kind": "Official product resource",
+   "why": "A step-by-step path for launching a podcast, from artwork to a trailer to analytics.",
+   "checked": "The guide covers setting up a show, artwork, listing details, launch preparation and growing an audience with analytics.",
+   "status": "verified"
+  },
+  {
+   "title": "Social media accessibility",
+   "publisher": "Section508.gov (US GSA)",
+   "url": "https://www.section508.gov/create/social-media/",
+   "kind": "Standard",
+   "why": "Practical rules for alt text, captions, contrast, hashtags and plain language in posts.",
+   "checked": "The page recommends alt text, captions, audio description, colour contrast ratios, capitalised multi-word hashtags and plain language.",
+   "status": "verified"
+  },
+  {
+   "title": "Recommended practices for attribution",
+   "publisher": "Creative Commons",
+   "url": "https://wiki.creativecommons.org/Best_practices_for_attribution",
+   "kind": "Community",
+   "why": "How to credit images and material you reuse, so your content stays credible.",
+   "checked": "The page recommends giving title, author, source and licence (TASL) when attributing CC-licensed work.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Social Media Hub",
+   "url": "https://nbnayak88.github.io/SuperLabs/16-Share/social-media-hub/",
+   "what": "One page that opens every review desk of this lab, with progress for each"
+  },
+  {
+   "title": "LinkedIn Notes Review Desk",
+   "url": "https://nbnayak88.github.io/SuperLabs/16-Share/notes-dashboard/",
+   "what": "Year-round desk for the seven weekday notes series, HCM Monday to Source Sunday"
+  },
+  {
+   "title": "LinkedIn Carousel Review Desk",
+   "url": "https://nbnayak88.github.io/SuperLabs/16-Share/carousels-dashboard/",
+   "what": "Daily review of the 20 book carousels and their posts"
+  },
+  {
+   "title": "Reels Review Desk",
+   "url": "https://nbnayak88.github.io/SuperLabs/16-Share/reels-dashboard/",
+   "what": "Daily review of the academy's reels, covers and captions"
+  },
+  {
+   "title": "Lead Magnet Review Desk",
+   "url": "https://nbnayak88.github.io/SuperLabs/16-Share/lead-magnets-desk/",
+   "what": "The 20 free lead-magnet books with promo image, post text and reply for each"
+  },
+  {
+   "title": "108-Country Payroll Anthems",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/16-Share/payroll-anthems",
+   "what": "Ten language adaptations of the payroll anthem with music style prompts"
+  },
+  {
+   "title": "Carousel: How To Write A Hook",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/carousels-dashboard/pdf/day-16-how-to-write-a-hook.pdf",
+   "what": "Day 16 LinkedIn carousel built from the Share Storybook"
+  },
+  {
+   "title": "Share Storybook plan (SLA-20B-16)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/16-share-storybook.md",
+   "what": "The lab's book outline: story structures, formats, voice, repurposing, measurement and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Resume, CV and LinkedIn profile",
+   "Career Acceleration Lab"
+  ],
+  [
+   "Internal guides, SOPs and knowledge bases",
+   "Knowledge Keystone Lab"
+  ],
+  [
+   "Expert AMAs and fireside sessions",
+   "Experts Connect explorer"
+  ],
+  [
+   "Thought-leadership publisher lists and industry signals",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Demos and proposals that win a deal",
+   "Presales Precision Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Content pillar",
+   "A recurring theme you are known for, where your expertise meets your audience's need."
+  ],
+  [
+   "Hook",
+   "The first line or first seconds that make someone want to keep reading or watching."
+  ],
+  [
+   "Carousel",
+   "A post made of several swipeable slides, one idea per slide."
+  ],
+  [
+   "Reel",
+   "A short vertical video, usually under a minute, built around one point."
+  ],
+  [
+   "Repurposing",
+   "Turning one piece of content into other formats without starting again."
+  ],
+  [
+   "Content calendar",
+   "A plan of what you will publish, where and when."
+  ],
+  [
+   "Engagement signal",
+   "A reader action such as a save, comment or share that shows the piece mattered."
+  ],
+  [
+   "Disclosure",
+   "A clear label telling the audience about a paid, personal or work connection to a brand."
+  ],
+  [
+   "Alt text",
+   "A short written description of an image for people who cannot see it."
+  ],
+  [
+   "Brand voice",
+   "The consistent way you sound in public: your words, tone and rhythm."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

@@ -1,0 +1,797 @@
+{
+ "n": "11",
+ "intent": "Scale",
+ "name": "School of Career Acceleration Lab for Excellence",
+ "acr": "SCALE",
+ "slug": "career-acceleration",
+ "folder": "11-Scale",
+ "notion": "https://app.notion.com/p/0a7ce6de608982f1a6590145660eb733",
+ "stage": "Intermediate",
+ "core": "Help professionals Scale Up their capabilities  clearly in the volatile job market",
+ "outcome": "Build strong professional identity and confidence",
+ "typical": "Resume building, interview prep, LinkedIn branding, career strategy",
+ "promise": "Be seen. Be chosen.",
+ "lead": "Design your next career move the way you would design a system. Read the job market, choose a target role, build a CV and profile that tell one story of value, rehearse interviews in both directions, and plan your first 90 days before you start.",
+ "loop": [
+  [
+   "Frame",
+   "Choose the target role",
+   "Market reading and fit"
+  ],
+  [
+   "Explore",
+   "Read the gap",
+   "Skills, levels and evidence"
+  ],
+  [
+   "Create",
+   "Build the story",
+   "CV, profile and proof of work"
+  ],
+  [
+   "Validate",
+   "Test it in the room",
+   "Mock interviews and feedback"
+  ],
+  [
+   "Reflect",
+   "Plan the move",
+   "Offer decision and first 90 days"
+  ]
+ ],
+ "rules": [
+  [
+   "Position is your intent",
+   "Learn to position yourself clearly and powerfully in the job market."
+  ],
+  [
+   "Build a story, not just a resume",
+   "Your career is a narrative of value. Craft it with intention."
+  ],
+  [
+   "Brand with authenticity",
+   "A strong LinkedIn presence is honest self-advocacy, not bragging. Own your truth."
+  ],
+  [
+   "Prepare to be interviewed and to interview",
+   "Practise answering and asking. Great candidates evaluate too."
+  ],
+  [
+   "Strategize your next move",
+   "Career growth is architecture. Design your path with the same rigour you design systems."
+  ],
+  [
+   "Rise at the Intermediate level",
+   "This is an Intermediate-stage lab. You have skills; now learn to showcase them."
+  ],
+  [
+   "Target across the 11 GICS sectors",
+   "Different sectors value different strengths. Tailor your positioning to where you want to serve."
+  ],
+  [
+   "Your rise serves the mission",
+   "A bigger platform means more lives improved. Accelerate so you can give more."
+  ]
+ ],
+ "dos": [
+  [
+   "Craft your career as a story of value",
+   "List duties without showing impact"
+  ],
+  [
+   "Brand yourself authentically on LinkedIn",
+   "Exaggerate or fabricate your experience"
+  ],
+  [
+   "Prepare to both answer and ask in interviews",
+   "Treat interviews as one-way interrogations"
+  ],
+  [
+   "Design your career path with intention",
+   "Drift and hope opportunities find you"
+  ],
+  [
+   "Showcase your skills confidently",
+   "Undersell yourself out of false modesty"
+  ],
+  [
+   "Tailor your positioning to target sectors",
+   "Use one generic pitch for all 11 GICS sectors"
+  ],
+  [
+   "Own your achievements honestly",
+   "Hide your wins or credit only others"
+  ],
+  [
+   "Treat your rise as a way to serve more",
+   "Pursue advancement for ego alone"
+  ],
+  [
+   "Seek feedback on your resume and pitch",
+   "Assume your first draft is good enough"
+  ],
+  [
+   "Build a clear professional identity",
+   "Blend in when you can stand out authentically"
+  ]
+ ],
+ "pen": {
+  "home": "I built my career in SAP HCM and SuccessFactors implementation and grew it into enterprise architecture. Every step needed a clearer account of what I could do, told to people who had not seen my work. This lab helps you write that account with the rigour you would bring to designing a system.",
+  "sectors": "Global payroll transformation puts the same skills in front of very different sectors, each with its own idea of what good looks like. A professional who reads those differences can aim a CV at Energy or Financials with intent instead of luck. Position yourself for the sector you want to serve, not only the one where you started.",
+  "domains": "As founder and CEO of SuccessLabs Academy, I watch careers scale when people can name the domain they own and the one they are reaching for next. HR, finance and supply chain each have their own road from consultant to architect. Map your road, and your next move stops being a guess."
+ },
+ "plays": [
+  {
+   "id": "SCALE-P1",
+   "title": "Target role brief",
+   "when": "At the start of a career sprint, before you touch your CV.",
+   "how": "Collect ten live postings for one role in one sector. Tally the skills, levels, tools and outcomes that repeat, and write the role in five lines as a hiring manager would describe it.",
+   "output": "A one-page target role brief",
+   "origin": "SuccessLabs Scale Sprint Book (baseline and target role)"
+  },
+  {
+   "id": "SCALE-P2",
+   "title": "Skill level ladder",
+   "when": "When you know the target role and need to see the distance to it.",
+   "how": "List the role's core skills and place yourself and the role on a level scale for each, from follow to set strategy. Pick the single biggest gap that a hiring manager would notice first.",
+   "output": "A skill ladder with one priority gap and a plan to close it",
+   "origin": "SFIA levels of responsibility"
+  },
+  {
+   "id": "SCALE-P3",
+   "title": "Impact bullet rewrite",
+   "when": "When your CV reads like a job description.",
+   "how": "Rewrite each line as action, what changed, how much and for whom. Delete any line that has no change in it, and keep client names out.",
+   "output": "A CV section of impact bullets",
+   "origin": "Career services practice"
+  },
+  {
+   "id": "SCALE-P4",
+   "title": "Five-second profile test",
+   "when": "After you draft your LinkedIn headline and About section.",
+   "how": "Show your profile top to someone outside your field for five seconds, then ask what you do and for whom. If they cannot say it, rewrite the headline around role, domain and value.",
+   "output": "A tested headline and About section",
+   "origin": "SuccessLabs, informed by LinkedIn profile guidance"
+  },
+  {
+   "id": "SCALE-P5",
+   "title": "STAR story bank",
+   "when": "Before any behavioural or personal experience interview.",
+   "how": "Write eight stories, one per competency the role needs, in Situation, Task, Action, Result form. Keep most of each story on what you personally did and end on a measurable result.",
+   "output": "Eight rehearsed STAR stories mapped to competencies",
+   "origin": "STAR method (MIT Career Advising and Professional Development)"
+  },
+  {
+   "id": "SCALE-P6",
+   "title": "Reverse interview questions",
+   "when": "When you need to judge the role as much as the panel judges you.",
+   "how": "Prepare five questions that test the role: what success looks like at day 90, the hardest current problem, how decisions are made, and why the role is open. Listen for the gaps in the answers.",
+   "output": "A question set and notes on the employer's answers",
+   "origin": "SuccessLabs, from the lab rule book"
+  },
+  {
+   "id": "SCALE-P7",
+   "title": "Proof-of-work portfolio",
+   "when": "When your claims need evidence a stranger can check.",
+   "how": "Pick three pieces of work that show outcomes in the target role's language. For each, give the problem, your part, the result and what you would do next, with confidential details removed.",
+   "output": "A three-piece portfolio linked from your CV",
+   "origin": "SuccessLabs Scale Sprint Book (proof of work)"
+  },
+  {
+   "id": "SCALE-P8",
+   "title": "30-60-90 day plan",
+   "when": "Before the final interview and again in your first week.",
+   "how": "Write what you will learn, contribute and lead in each 30-day block, with the people you must meet and one early win. Aim for the point where the organisation needs you as much as you need the role.",
+   "output": "A one-page 30-60-90 day plan",
+   "origin": "Michael Watkins, The First 90 Days"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "What evidence does an Energy hiring manager need before trusting a field engineer with an asset-digital role?",
+   "challenges": [
+    "Read ten Energy postings for asset data or reliability roles and list the must-have skills",
+    "Rewrite three CV bullets so each shows a safety or uptime result",
+    "Prepare two STAR stories about decisions made under safety pressure"
+   ],
+   "sap": "Turn hands-on SAP S/4HANA asset management or SAP Asset Performance Management work into proof points that match the SAP skills Energy postings name.",
+   "agnostic": "On any platform, show that you link asset data to safer, longer-running operations.",
+   "artifact": "Energy asset-digital target role brief"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How does a plant chemist or quality analyst position for a quality systems lead role?",
+   "challenges": [
+    "Map your lab and quality skills to the levels a quality systems lead role needs",
+    "Write a headline that pairs chemistry with systems",
+    "Draft a portfolio piece on one batch problem you helped solve"
+   ],
+   "sap": "Show SAP S/4HANA quality management or batch management experience in the language of the target postings.",
+   "agnostic": "On any platform, position yourself as the person who connects lab results to plant decisions.",
+   "artifact": "Quality systems skill ladder with a priority gap"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "What makes an operations professional credible for a transformation role on the shop floor?",
+   "challenges": [
+    "Rewrite your experience section around improvements you led rather than shifts you ran",
+    "Prepare a STAR story on a change that met resistance",
+    "Write five reverse interview questions about the transformation's sponsor"
+   ],
+   "sap": "Frame SAP S/4HANA production or SAP Digital Manufacturing exposure as evidence that you can carry change into operations.",
+   "agnostic": "On any platform, show that you improved how the plant runs, not only that you ran it.",
+   "artifact": "Operations-to-transformation CV rewrite"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How does a marketer make a credible move into a product role in retail or consumer brands?",
+   "challenges": [
+    "List the product skills you already practise under a marketing title",
+    "Build a proof piece on one customer insight that changed a decision",
+    "Rehearse a case-style answer on improving repeat purchase"
+   ],
+   "sap": "Position SAP Emarsys or SAP Commerce Cloud experience as product thinking about the customer, not campaign execution.",
+   "agnostic": "On any platform, show you can turn customer evidence into a product decision.",
+   "artifact": "Marketer-to-product proof-of-work piece"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "What does a supply planner need to show to step up to a demand planning lead role?",
+   "challenges": [
+    "Quantify one forecast or availability improvement you contributed to",
+    "Write an About section that names the planning cycle you own",
+    "Prepare a STAR story about a stock-out you helped prevent"
+   ],
+   "sap": "Present SAP Integrated Business Planning or SAP S/4HANA planning work with the measures planning leads are judged on.",
+   "agnostic": "On any platform, show that your planning kept goods on shelves.",
+   "artifact": "Demand planning lead positioning statement"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How does a clinical or operations practitioner position for a digital health role without overstating technical depth?",
+   "challenges": [
+    "Separate what you used, configured and led in each digital project",
+    "Write impact bullets about patient or staff time saved",
+    "Prepare honest answers for technical questions beyond your depth"
+   ],
+   "sap": "Describe SAP SuccessFactors or SAP S/4HANA supply work in a hospital as operational change you enabled, in plain terms.",
+   "agnostic": "On any platform, show the bridge you build between clinical work and the systems behind it.",
+   "artifact": "Practitioner-to-digital-health CV with honest depth markers"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "What moves an analyst toward a risk lead role in a bank or insurer?",
+   "challenges": [
+    "Map your analysis work to the risk lead's decision rights",
+    "Rewrite three bullets around losses avoided or controls strengthened",
+    "Rehearse a case interview on a new regulatory requirement"
+   ],
+   "sap": "Show SAP S/4HANA Finance or SAP governance, risk and compliance exposure as control outcomes rather than transactions.",
+   "agnostic": "On any platform, show that your analysis changed a risk decision.",
+   "artifact": "Analyst-to-risk-lead skill ladder"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "What proves an engineer is ready to be hired as an architect?",
+   "challenges": [
+    "Collect three design decisions you made and the trade-offs behind them",
+    "Write a headline that names the architecture scope you work at",
+    "Prepare a technical interview walk-through of one system you shaped"
+   ],
+   "sap": "Present SAP BTP and integration architecture work as decisions and their consequences, using the SLA CV Maker's architecture track as a model.",
+   "agnostic": "On any stack, show the decisions you owned, not only the components you built.",
+   "artifact": "Engineer-to-architect proof-of-work portfolio"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How does a creator or channel specialist position for a strategist role in media or telecom?",
+   "challenges": [
+    "Translate audience or subscriber results into business outcomes on your CV",
+    "Write a STAR story about a strategy you changed with data",
+    "List the questions you would ask about how the strategist role is measured"
+   ],
+   "sap": "Frame SAP Analytics Cloud or SAP Service Cloud experience as evidence for decisions about subscribers.",
+   "agnostic": "On any platform, show you can set direction, not only produce output.",
+   "artifact": "Creator-to-strategist positioning statement"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "What does a grid or field technician need to show to move into a smart-grid or asset analyst role?",
+   "challenges": [
+    "Read postings for asset analyst roles in utilities and tally the data skills named",
+    "Build one portfolio piece from a field problem you diagnosed with data",
+    "Plan the one skill gap to close in the next 30 days"
+   ],
+   "sap": "Present SAP S/4HANA Utilities or asset management exposure as field knowledge turned into data.",
+   "agnostic": "On any platform, show you can read the grid both from the field and from the data.",
+   "artifact": "Technician-to-analyst 90-day sprint plan"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How does a facility manager position for a workplace technology lead role?",
+   "challenges": [
+    "Rewrite your experience around occupancy, cost and user experience results",
+    "Prepare a STAR story about introducing a new workplace tool",
+    "Write a 30-60-90 plan for a workplace technology lead"
+   ],
+   "sap": "Show SAP S/4HANA real estate management or workplace booking experience as decisions about space and cost.",
+   "agnostic": "On any platform, show that you connect buildings, people and data.",
+   "artifact": "Facility-to-workplace-tech 30-60-90 plan"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "What does an HR systems consultant need to show to be hired as an HR solution architect?",
+   "challenges": [
+    "Rewrite your CV around end-to-end HR designs rather than modules configured",
+    "Prepare STAR stories on an integration or payroll decision you owned",
+    "Write a target role brief for an HR solution architect in one sector"
+   ],
+   "sap": "Present SAP SuccessFactors and Employee Central Payroll work through the SLA CV Maker, with decisions, scope and outcomes in each role.",
+   "agnostic": "On any HR platform, show that you designed the employee journey, not only a screen.",
+   "artifact": "HR consultant-to-architect tailored CV"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How does a CRM consultant position for a customer experience architect role?",
+   "challenges": [
+    "List the customer outcomes behind your last three CRM projects",
+    "Write a headline that names the customer journey you design",
+    "Rehearse a case answer on reducing service handoffs"
+   ],
+   "sap": "Show SAP Sales Cloud and SAP Service Cloud work as journey design with measured results.",
+   "agnostic": "On any CRM platform, show that you shaped what the customer felt.",
+   "artifact": "CX architect target role brief"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "What lifts a finance systems consultant into a finance transformation lead role?",
+   "challenges": [
+    "Quantify one close or reporting improvement you led",
+    "Prepare a STAR story about winning a finance controller's trust",
+    "Write five reverse interview questions for a finance transformation sponsor"
+   ],
+   "sap": "Present SAP S/4HANA Finance work as transformation outcomes, such as faster close or cleaner data.",
+   "agnostic": "On any finance platform, show that you changed how the finance team works.",
+   "artifact": "Finance transformation STAR story set"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How does a procurement analyst position for a sourcing systems lead role?",
+   "challenges": [
+    "Rewrite bullets around savings protected and cycle time cut",
+    "Map your skills to the sourcing lead's level",
+    "Build a portfolio piece on one supplier onboarding you improved"
+   ],
+   "sap": "Show SAP Ariba and SAP S/4HANA procurement experience in terms of spend under control and supplier experience.",
+   "agnostic": "On any procurement platform, show that you made buying easier and safer.",
+   "artifact": "Sourcing systems lead skill ladder"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "What does a planner or warehouse lead need to show to become a supply chain architect?",
+   "challenges": [
+    "Collect evidence of one cross-functional supply decision you shaped",
+    "Write a headline that spans planning and execution",
+    "Prepare a technical interview answer on designing a fulfilment flow"
+   ],
+   "sap": "Present SAP Integrated Business Planning and SAP Extended Warehouse Management work as design choices with outcomes.",
+   "agnostic": "On any platform, show you see the chain end to end, not one link.",
+   "artifact": "Supply chain architect proof-of-work piece"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How does a change or process analyst position for a transformation lead role?",
+   "challenges": [
+    "Rewrite your CV around adoption and business results, not deliverables",
+    "Prepare a STAR story about a stakeholder who changed their mind",
+    "Write a 30-60-90 plan for joining a transformation office"
+   ],
+   "sap": "Show SAP Signavio or SAP Enable Now work as evidence that change landed with people.",
+   "agnostic": "On any platform, show the results a change delivered after go-live.",
+   "artifact": "Transformation lead 30-60-90 plan"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How do you state a leadership identity that is honest, specific and ready for a people-leader role?",
+   "challenges": [
+    "Write a three-line leadership identity statement and test it on a peer",
+    "Prepare STAR stories on developing someone and on a hard conversation",
+    "List what you will ask about a team before you accept leading it"
+   ],
+   "sap": "Use SAP SuccessFactors goal and performance experience only as evidence of how you lead people, not as a system skill.",
+   "agnostic": "On any platform or none, show how people grew because you led them.",
+   "artifact": "Leadership identity statement with supporting STAR stories"
+  }
+ ],
+ "activities": [
+  {
+   "id": "SCALE-A01",
+   "step": "Frame",
+   "title": "Market reading hour",
+   "format": "Solo research",
+   "time": "1 h",
+   "what": "Collect ten live postings for one role in one sector from at least three employers. Tally repeated skills, levels, tools and outcomes in a table. Check the role's outlook in an official occupational source.",
+   "output": "Posting tally and a five-line target role brief",
+   "prompt": "What does the market ask for again and again that you have never put on your CV?"
+  },
+  {
+   "id": "SCALE-A02",
+   "step": "Frame",
+   "title": "Target role one-liner",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Write one sentence: the role, the sector, the value you bring and the proof. Your partner asks 'so what?' until the sentence names a result a hiring manager cares about.",
+   "output": "A tested positioning one-liner",
+   "prompt": "If a hiring manager remembered one sentence about you, what should it be?"
+  },
+  {
+   "id": "SCALE-A03",
+   "step": "Explore",
+   "title": "Skill level ladder",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Place yourself and the target role on a level scale for each core skill. Circle the gap a hiring manager would notice first, and write the evidence that would close it.",
+   "output": "Skill ladder with one priority gap",
+   "prompt": "Which gap is real, and which is only a gap in how you describe yourself?"
+  },
+  {
+   "id": "SCALE-A04",
+   "step": "Explore",
+   "title": "Career story timeline",
+   "format": "Solo",
+   "time": "40 min",
+   "what": "Draw your roles on a line and mark turning points, hard problems and the value you created in each. Find the thread that joins them and name it in a few words.",
+   "output": "Career timeline with a named thread",
+   "prompt": "What thread has run through your work that you have never said out loud?"
+  },
+  {
+   "id": "SCALE-A05",
+   "step": "Create",
+   "title": "CV impact rewrite",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Rewrite your two most recent roles as impact bullets: action, change, measure, beneficiary. Cut duty lines. Tailor the order to the target role brief.",
+   "output": "Tailored CV with impact bullets",
+   "prompt": "Which line on your old CV would a hiring manager skip, and what replaced it?"
+  },
+  {
+   "id": "SCALE-A06",
+   "step": "Create",
+   "title": "Profile headline and About draft",
+   "format": "Solo",
+   "time": "40 min",
+   "what": "Draft a LinkedIn headline with role, domain and value, and a short first-person About section that matches your CV's thread. Run the five-second test with someone outside your field.",
+   "output": "Headline and About section",
+   "prompt": "Does your profile say the same thing as your CV, in a warmer voice?"
+  },
+  {
+   "id": "SCALE-A07",
+   "step": "Validate",
+   "title": "Mock behavioural interview",
+   "format": "Trio: candidate, interviewer, observer",
+   "time": "45 min",
+   "what": "The interviewer asks four competency questions from the target role. Answer with STAR stories. The observer times each part and notes where Action was thin or the Result had no measure.",
+   "output": "Observer notes and two improved stories",
+   "prompt": "Which story landed, and what made it land?"
+  },
+  {
+   "id": "SCALE-A08",
+   "step": "Validate",
+   "title": "Case and technical drill",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Your partner gives a short business case or a technical walk-through question from the target role. Think aloud, structure the problem, and end with a recommendation. Then swap.",
+   "output": "Case notes with structure and recommendation",
+   "prompt": "Where did you jump to an answer before you understood the question?"
+  },
+  {
+   "id": "SCALE-A09",
+   "step": "Reflect",
+   "title": "Offer decision matrix",
+   "format": "Solo",
+   "time": "30 min",
+   "what": "List what matters in the move: role scope, growth, sector, team, location and values. Weight each, score each option, and write the questions you still need to ask before you decide or negotiate.",
+   "output": "Weighted offer decision matrix",
+   "prompt": "Which factor would you regret ignoring a year from now?"
+  },
+  {
+   "id": "SCALE-A10",
+   "step": "Reflect",
+   "title": "First 90 days plan",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Write learn, contribute and lead goals for each 30-day block of the new role, the people to meet, and one early win. Note one achievement, one marketable skill and one next action from this sprint.",
+   "output": "30-60-90 day plan and sprint close note",
+   "prompt": "What will the people around you see you do in your first month?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "story",
+   "name": "Story coherence",
+   "what": "Do the CV, profile and interview answers tell one consistent story?",
+   "l1": "Each artifact says something different",
+   "l3": "A thread exists but is not named",
+   "l5": "One named thread runs through CV, profile and stories"
+  },
+  {
+   "key": "impact",
+   "name": "Evidence of impact",
+   "what": "Are claims backed by results a stranger can understand?",
+   "l1": "Duties and tools only",
+   "l3": "Results named without measures",
+   "l5": "Measured results with the learner's own part made clear"
+  },
+  {
+   "key": "fit",
+   "name": "Target fit",
+   "what": "Is the positioning aimed at a specific role and sector?",
+   "l1": "One generic version for every application",
+   "l3": "Role named, sector not considered",
+   "l5": "Tailored to a target role brief drawn from real postings"
+  },
+  {
+   "key": "interview",
+   "name": "Interview readiness",
+   "what": "Can the learner answer and ask well under pressure?",
+   "l1": "Unprepared, answers wander",
+   "l3": "Prepared stories, few questions of their own",
+   "l5": "Tight STAR stories, structured cases and sharp reverse questions"
+  },
+  {
+   "key": "plan",
+   "name": "Move plan",
+   "what": "Is the next move designed rather than hoped for?",
+   "l1": "No plan beyond applying",
+   "l3": "A target with loose steps",
+   "l5": "A dated sprint, an offer matrix and a 30-60-90 plan"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "Occupational Outlook Handbook: Teacher's Guide",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/ooh/about/teachers-guide.htm",
+   "kind": "Research",
+   "why": "Explains how to read the Handbook's occupation profiles, from duties to outlook, when you size up a target role.",
+   "checked": "The guide describes the Handbook as a career resource covering hundreds of occupations and lists the nine tabs of each profile, including What They Do, How to Become One and Job Outlook.",
+   "status": "verified"
+  },
+  {
+   "title": "O*NET OnLine overview",
+   "publisher": "U.S. Department of Labor, Employment and Training Administration",
+   "url": "https://www.onetonline.org/help/onet/",
+   "kind": "Research",
+   "why": "Breaks a target role into the knowledge, skills, tasks and activities employers expect.",
+   "checked": "The page describes O*NET as a free, continuously updated database of over 900 occupation profiles covering knowledge, skills, abilities, work activities and tasks.",
+   "status": "verified"
+  },
+  {
+   "title": "The Future of Jobs Report 2025: digest",
+   "publisher": "World Economic Forum",
+   "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/",
+   "kind": "Research",
+   "why": "A view of which skills employers expect to grow, to test your target role against the market.",
+   "checked": "The digest summarises an employer survey on jobs and skills to 2030 and names analytical thinking as the top core skill and AI and big data as the fastest growing.",
+   "status": "verified"
+  },
+  {
+   "title": "How SFIA works",
+   "publisher": "SFIA Foundation",
+   "url": "https://sfia-online.org/en/about-sfia/how-sfia-works",
+   "kind": "Framework",
+   "why": "The level scale behind the skill ladder: from follow to set strategy.",
+   "checked": "The page explains SFIA's seven levels of responsibility, its professional skills and generic attributes, and their use in career progression.",
+   "status": "verified"
+  },
+  {
+   "title": "Using the STAR method for your next behavioral interview",
+   "publisher": "MIT Career Advising and Professional Development",
+   "url": "https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews",
+   "kind": "Method",
+   "why": "The structure for your story bank, with a worksheet to draft from.",
+   "checked": "The page sets out Situation, Task, Action and Result, advises that most of an answer should be about your actions, and links a STAR worksheet.",
+   "status": "verified"
+  },
+  {
+   "title": "Interviewing at McKinsey",
+   "publisher": "McKinsey & Company",
+   "url": "https://www.mckinsey.com/careers/interviewing",
+   "kind": "Official product resource",
+   "why": "How a leading firm runs case and personal experience interviews, for your case drill.",
+   "checked": "The page describes a problem-solving case interview and a personal experience interview, and recommends practising with its sample cases.",
+   "status": "verified"
+  },
+  {
+   "title": "Evaluating and negotiating job offers (GSAS)",
+   "publisher": "Harvard FAS Mignone Center for Career Success",
+   "url": "https://careerservices.fas.harvard.edu/resources/gsas-evaluating-and-negotiating-job-offers/",
+   "kind": "Method",
+   "why": "Questions and norms for weighing and negotiating an offer honestly.",
+   "checked": "The guide covers preparing for offers, timing, negotiation norms, total compensation, evaluation questions and ethics such as not bluffing about other offers.",
+   "status": "verified"
+  },
+  {
+   "title": "The First 90 Days",
+   "publisher": "IMD (book by Michael D. Watkins, Harvard Business Review Press)",
+   "url": "https://www.imd.org/research-knowledge/leadership/books/first-90-days/",
+   "kind": "Book page",
+   "why": "The idea behind the 30-60-90 plan: reach your break-even point in a new role sooner.",
+   "checked": "The page describes the book as a guide to career transitions that aims to shorten the time to the break-even point, published by Harvard Business Review Press.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "SCALE lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/11-Scale/README.md",
+   "what": "The lab's scaffold, loop and activity list"
+  },
+  {
+   "title": "SLA CV Maker activity",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/11-Scale/activities/sla-cv-maker/README.md",
+   "what": "Architecture-led, two-page tailored CV method"
+  },
+  {
+   "title": "SLA CV Maker skill",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/11-Scale/templates/sla-cv-maker/SKILL.md",
+   "what": "The reusable skill that produces the Word CV and its online twin in one run"
+  },
+  {
+   "title": "Online CV gallery",
+   "url": "https://nbnayak88.github.io/SuperLabs/11-Scale/cv/",
+   "what": "Interactive, privacy-safe CV pages with focus filters and save as PDF"
+  },
+  {
+   "title": "Architecture track CV example",
+   "url": "https://nbnayak88.github.io/SuperLabs/11-Scale/cv/architecture/",
+   "what": "One online CV tailored to an architecture role"
+  },
+  {
+   "title": "Scale Sprint Book plan (SLA-20B-11)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/11-scale-sprint-book.md",
+   "what": "The lab's book outline: a 90-day career sprint, sprint tracker, scorecard and industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Writing and posting content, carousels and short video",
+   "Media & Content Lab"
+  ],
+  [
+   "Mentors, expert communities and networking",
+   "Experts Connect explorer"
+  ],
+  [
+   "Passing the certification exam itself",
+   "Certification Command Lab"
+  ],
+  [
+   "Pitching a solution to a client",
+   "Presales Precision Lab"
+  ],
+  [
+   "Sector scans and future-of-industry views",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Leading a project team once you are in the role",
+   "Project Performance Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Target role",
+   "The one role, in one sector, that your CV, profile and interviews are aimed at."
+  ],
+  [
+   "Positioning statement",
+   "One sentence naming the role, the value you bring and the proof behind it."
+  ],
+  [
+   "Impact bullet",
+   "A CV line that says what you did, what changed, by how much and for whom."
+  ],
+  [
+   "Applicant tracking system",
+   "Software employers use to collect, filter and track applications."
+  ],
+  [
+   "Proof of work",
+   "Real pieces of your work that let a stranger check your claims."
+  ],
+  [
+   "STAR",
+   "Situation, Task, Action, Result: a structure for answering behavioural questions."
+  ],
+  [
+   "Behavioural interview",
+   "An interview that asks how you acted in past situations to predict future conduct."
+  ],
+  [
+   "Case interview",
+   "An interview where you reason through a business problem aloud to a recommendation."
+  ],
+  [
+   "Level of responsibility",
+   "How much autonomy, influence and complexity a role carries, from follow to set strategy."
+  ],
+  [
+   "30-60-90 day plan",
+   "A plan for what you will learn, contribute and lead in your first three months in a role."
+  ]
+ ]
+}

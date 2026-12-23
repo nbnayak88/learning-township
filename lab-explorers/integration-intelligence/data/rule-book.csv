@@ -1,0 +1,9 @@
+No.,Rule,What it means for you
+1,Connect is your intent,You are learning how enterprise systems communicate and exchange data.
+2,Think in interfaces,"Every connection is a contract. Understand inputs, outputs and expectations on both sides."
+3,Trace the data journey,Follow data across APIs and middleware end to end. Know where it starts and where it lands.
+4,Monitor the connections,Integrations fail silently. Build the habit of watching the flow between systems.
+5,Map before you wire,Diagram interface mappings before building anything. Clarity prevents chaos.
+6,Embrace the Intermediate level,"This is an Intermediate-stage lab. Connectivity rewards careful, systematic thinkers."
+7,Integrate across the 11 GICS sectors,Integration patterns shift by sector. Learn which connections matter where.
+8,Connection serves the mission,"Connected systems create seamless experiences, the heart of a better world."

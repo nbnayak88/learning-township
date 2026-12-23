@@ -1,0 +1,805 @@
+{
+ "lab": {
+  "n": "12",
+  "intent": "Influence",
+  "name": "Presales Precision Lab",
+  "acr": "PSL",
+  "slug": "presales-precision",
+  "folder": "12-Influence",
+  "notion": "https://app.notion.com/p/6f8ce6de608983c887a3810209d9cc87",
+  "stage": "Advanced",
+  "core": "Learn how to communicate value and influence business decisions",
+  "outcome": "Develop consulting and client-facing mindset",
+  "typical": "Solution presentations, value positioning, demos, storytelling",
+  "promise": "Earn the honest yes.",
+  "lead": "Help a buyer make a good decision. Qualify the deal, find the pain in discovery, build a value hypothesis and business case, script a demo that shows the buyer's own future, and answer with a proposal and orals that win on value rather than volume."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Qualify the opportunity",
+   "Is there a real decision to win"
+  ],
+  [
+   "Explore",
+   "Run discovery",
+   "Pain, impact and how they buy"
+  ],
+  [
+   "Create",
+   "Build the value story",
+   "Hypothesis, demo storyboard, business case"
+  ],
+  [
+   "Validate",
+   "Test it with the buyer",
+   "Proof of concept, objections, orals"
+  ],
+  [
+   "Reflect",
+   "Review the decision",
+   "Win, loss and the next pitch"
+  ]
+ ],
+ "rules": [
+  [
+   "Influence is your intent",
+   "You learn to communicate value and influence business decisions."
+  ],
+  [
+   "Lead with the client's problem",
+   "Open with their pain, not your product. Value is felt, not announced."
+  ],
+  [
+   "Tell stories, show outcomes",
+   "A vivid story beats a feature list. Demo the future, not just the function."
+  ],
+  [
+   "Position value, not price",
+   "Anchor every conversation on the business value created; then price becomes context."
+  ],
+  [
+   "Listen to influence",
+   "The best presales professionals ask more than they pitch. Earn trust first."
+  ],
+  [
+   "Operate at the Advanced level",
+   "This is an Advanced-stage lab. Bring consulting maturity and client empathy."
+  ],
+  [
+   "Influence across the 11 GICS sectors",
+   "Each sector buys differently. Learn what drives decisions in each."
+  ],
+  [
+   "Influence serves the mission",
+   "Every yes you earn launches another step toward a better world."
+  ]
+ ],
+ "dos": [
+  [
+   "Open with the client's problem",
+   "Lead with your product or features"
+  ],
+  [
+   "Tell stories and show outcomes",
+   "Recite long feature lists"
+  ],
+  [
+   "Anchor conversations on business value",
+   "Compete on price alone"
+  ],
+  [
+   "Listen more than you pitch",
+   "Talk over the client to impress"
+  ],
+  [
+   "Bring consulting maturity at the Advanced level",
+   "Treat presales as just a sales demo"
+  ],
+  [
+   "Learn what drives decisions in each sector",
+   "Assume all 11 GICS sectors buy the same way"
+  ],
+  [
+   "Demo the future the client wants",
+   "Demo features the client never asked about"
+  ],
+  [
+   "Build trust before making the ask",
+   "Push for a yes before earning credibility"
+  ],
+  [
+   "Use persuasion in service of truth",
+   "Oversell what a solution can't deliver"
+  ],
+  [
+   "Tailor every message to the audience",
+   "Reuse one generic pitch everywhere"
+  ]
+ ],
+ "pen": {
+  "home": "Consulting at enterprise scale taught me that the most persuasive slide is the client's own problem, stated more clearly than they stated it. As an enterprise architect, I judge any proposal by whether it answers the question the business actually asked. This lab trains you to influence by understanding first and presenting second.",
+  "sectors": "My doctoral research at SSBM Geneva produced the 9P4V framework, and it keeps returning me to one question: what does this organisation value enough to change for? Every sector answers that question differently. Influence begins when your value story uses the sector's own answer.",
+  "domains": "In global payroll transformation the business case is rarely about software; it is about accuracy, compliance and confidence in every pay run. Whatever domain you present in, translate each capability into the outcome the domain owner is accountable for. That translation is the presales craft."
+ },
+ "plays": [
+  {
+   "id": "PSL-P1",
+   "title": "MEDDPICC qualification scan",
+   "when": "Before you invest in a demo, proposal or proof of concept.",
+   "how": "Score the opportunity on metrics, economic buyer, decision criteria, decision process, paper process, implicated pain, champion and competition. Every blank is a discovery question, and too many blanks is a reason to slow down.",
+   "output": "A qualification scorecard with open questions",
+   "origin": "MEDDICC and MEDDPICC qualification methodology"
+  },
+  {
+   "id": "PSL-P2",
+   "title": "Value hypothesis canvas",
+   "when": "Before the first meeting with a prospect.",
+   "how": "Write the likely pain for this buyer, its business impact, the metric it would move and the capability that could help. Treat every line as a hypothesis to confirm or drop in discovery.",
+   "output": "A one-page value hypothesis",
+   "origin": "SuccessLabs Influence Pitchbook"
+  },
+  {
+   "id": "PSL-P3",
+   "title": "SPIN discovery ladder",
+   "when": "During a discovery call, when the buyer has named a symptom but not its cost.",
+   "how": "Ask a few situation questions, then problem questions, then implication questions that reveal what the problem costs, and finally need-payoff questions so the buyer states the value in their own words.",
+   "output": "Discovery notes with pain, implication and value in the buyer's words",
+   "origin": "Neil Rackham, SPIN Selling"
+  },
+  {
+   "id": "PSL-P4",
+   "title": "Last-thing-first demo storyboard",
+   "when": "When you prepare a scripted demo for a qualified opportunity.",
+   "how": "Open on the outcome screen the buyer cares about, such as the report or decision at the end. Then show only the few steps that produce it, tied to the pains from discovery.",
+   "output": "A demo storyboard with opening outcome, key steps and talk track",
+   "origin": "Peter Cohan, Great Demo!"
+  },
+  {
+   "id": "PSL-P5",
+   "title": "Commercial insight reframe",
+   "when": "When the buyer sees no reason to change from the status quo.",
+   "how": "Bring one insight about their business they have not considered, tailor it to the person in the room, and steer the conversation to what it would take to act on it.",
+   "output": "An insight-led opening for the pitch",
+   "origin": "Challenger: teach, tailor, take control"
+  },
+  {
+   "id": "PSL-P6",
+   "title": "Four-lens business case",
+   "when": "When a sponsor must justify the investment to a finance approver.",
+   "how": "Lay out benefits, costs, flexibility for future options and risk, each with its assumption and source. Show a conservative case first and let the buyer adjust the inputs.",
+   "output": "A business case with assumptions the buyer can challenge",
+   "origin": "Forrester Total Economic Impact methodology"
+  },
+  {
+   "id": "PSL-P7",
+   "title": "Win theme and proof point ladder",
+   "when": "When you write an RFP response or a proposal.",
+   "how": "Write three win themes that link a buyer need to your discriminator and its benefit. Under each, place verifiable proof points, and check every section of the response carries at least one theme.",
+   "output": "Win themes with proof points and a compliance-checked outline",
+   "origin": "APMP Body of Knowledge"
+  },
+  {
+   "id": "PSL-P8",
+   "title": "Objection to evidence map",
+   "when": "After discovery and before orals, when concerns start to surface.",
+   "how": "List every objection heard, write the concern beneath it, and answer each with evidence rather than reassurance. Note which ones need the buyer's own data to resolve.",
+   "output": "An objection map with evidence-based answers",
+   "origin": "SuccessLabs"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "How do you build a value story for an Energy buyer around operational risk and emissions, not around features?",
+   "challenges": [
+    "Write a value hypothesis for a refinery maintenance head on unplanned downtime and emissions exposure",
+    "Storyboard a 20-minute demo that opens on the shutdown risk view the head would want",
+    "Answer the objection that a new system will disrupt turnaround season"
+   ],
+   "sap": "Build the demo storyline on SAP S/4HANA asset management and SAP Sustainability Footprint Management, opening on the outcome screen rather than the menu.",
+   "agnostic": "Tell the same story on any asset and emissions toolset; the value metric stays the buyer's, not the vendor's.",
+   "artifact": "Energy value hypothesis and demo storyboard"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "What would convince a plant director that better quality data is worth the disruption of a change?",
+   "challenges": [
+    "Run a discovery role-play that turns a yield complaint into a cost per tonne",
+    "Draft a business case on scrap and rework with conservative assumptions",
+    "Define success criteria for a four-week proof of concept on one production line"
+   ],
+   "sap": "Use SAP S/4HANA quality management and batch traceability in the demo to show the decision a plant director makes faster.",
+   "agnostic": "On any quality platform, anchor the pitch on yield and customer complaints the director already tracks.",
+   "artifact": "Materials business case on yield and rework"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How do you influence a buying group where operations wants uptime and finance wants a payback date?",
+   "challenges": [
+    "Map the buying group and name the economic buyer and the champion",
+    "Write two talk tracks for the same demo, one for operations and one for finance",
+    "Prepare evidence for the objection that the current MES already does this"
+   ],
+   "sap": "Storyboard SAP Digital Manufacturing and SAP S/4HANA plant maintenance around one machine breakdown and its cost.",
+   "agnostic": "On any manufacturing stack, show the minutes of downtime saved and when the investment pays back.",
+   "artifact": "Industrials buying group map with two talk tracks"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do you position a commerce solution around customer growth when the buyer measures conversion and repeat purchase?",
+   "challenges": [
+    "Write SPIN questions that uncover what a lost basket costs the retailer",
+    "Storyboard a demo that opens on a returning shopper's personalised offer",
+    "Draft win themes for an RFP from an online fashion retailer"
+   ],
+   "sap": "Use SAP Commerce Cloud and SAP Emarsys to show one shopper's journey that ends in a measured repeat order.",
+   "agnostic": "On any commerce stack, tie the story to conversion and repeat purchase the buyer already reports.",
+   "artifact": "Commerce RFP win themes with proof points"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "What value story moves a consumer goods buyer who cares about on-shelf availability and cost to serve?",
+   "challenges": [
+    "Build a value hypothesis on lost sales from stock-outs",
+    "Qualify an opportunity where the champion has no budget authority",
+    "Rehearse an orals answer on how the solution handles a promotion spike"
+   ],
+   "sap": "Demonstrate SAP Integrated Business Planning with a promotion scenario that ends on an availability forecast.",
+   "agnostic": "On any planning platform, let the demo answer one question: will the product be on the shelf?",
+   "artifact": "Availability value hypothesis and qualification scorecard"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you make a case to a hospital where outcomes and safety outrank cost?",
+   "challenges": [
+    "Run discovery with a nursing director and capture the safety implication of staff shortages",
+    "Write a business case where patient safety benefits are stated without overclaiming",
+    "Scope a proof of concept that uses only synthetic patient and staff data"
+   ],
+   "sap": "Show SAP SuccessFactors scheduling and SAP S/4HANA supply in a ward-level story that clinical staff recognise.",
+   "agnostic": "On any platform, lead with safer staffing and fewer missed supplies, and let cost follow.",
+   "artifact": "Health care proof-of-concept scope card"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you build compliance-led value for a bank where the regulator is an unseen member of the buying group?",
+   "challenges": [
+    "Map the paper process, including risk, legal and procurement sign-offs",
+    "Write an executive summary that leads with regulatory exposure reduced",
+    "Prepare objection answers on data residency and audit trails"
+   ],
+   "sap": "Frame SAP S/4HANA Finance and SAP governance, risk and compliance capabilities around one audit finding the bank wants closed.",
+   "agnostic": "On any platform, show how the solution shortens the path from regulation to evidence.",
+   "artifact": "Financials executive summary with objection map"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you influence a technical buyer who values speed and scale and distrusts slides?",
+   "challenges": [
+    "Replace a slide deck with a live, ten-minute build that solves the buyer's stated problem",
+    "Write decision criteria with the buyer's architect before the evaluation starts",
+    "Prepare a proof of concept with measurable performance targets"
+   ],
+   "sap": "Use SAP BTP and SAP Build to show a working extension built against the buyer's own scenario during the meeting.",
+   "agnostic": "On any platform, let a working result answer the technical buyer's doubt.",
+   "artifact": "Technical proof-of-concept plan with success criteria"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do you position value for a telecom or media buyer who measures churn and customer experience?",
+   "challenges": [
+    "Quantify the value of a one-point reduction in churn with the buyer's own numbers",
+    "Storyboard a demo that opens on a subscriber saved from cancelling",
+    "Draft responses to an RFI on billing flexibility"
+   ],
+   "sap": "Show SAP Billing and Revenue Innovation Management with SAP Service Cloud as one subscriber's story from complaint to retention.",
+   "agnostic": "On any platform, keep the churn metric at the centre of every slide and screen.",
+   "artifact": "Churn value model and RFI response draft"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you influence a regulated utility where reliability targets and rate cases shape every purchase?",
+   "challenges": [
+    "Map how a regulator's view enters the utility's decision process",
+    "Write a business case on outage minutes avoided",
+    "Rehearse orals with an evaluator panel playing operations, finance and regulatory affairs"
+   ],
+   "sap": "Use SAP S/4HANA Utilities and asset management in a storyline that ends on restored supply and a reliability report.",
+   "agnostic": "On any platform, show reliability and customer minutes lost, the measures a utility answers for.",
+   "artifact": "Utilities orals rehearsal pack"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "What value story persuades a property owner to invest in workplace and lease technology?",
+   "challenges": [
+    "Build a value hypothesis on unused space and lease cost",
+    "Qualify an opportunity where facilities and finance disagree on the problem",
+    "Draft a proposal outline with three win themes"
+   ],
+   "sap": "Show SAP S/4HANA real estate management linking a lease decision to occupancy and cost in one view.",
+   "agnostic": "On any platform, tie the pitch to cost per occupied desk and lease exposure.",
+   "artifact": "Real estate proposal outline with win themes"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you turn a CHRO's people problem into a business case a CFO will sign?",
+   "challenges": [
+    "Run SPIN discovery on attrition and turn its implication into a cost",
+    "Storyboard an SAP SuccessFactors demo that opens on a manager's retention risk view",
+    "Write the business case on four lenses with conservative attrition assumptions"
+   ],
+   "sap": "Build the storyline on SAP SuccessFactors and Employee Central Payroll, linking one HR decision to a financial outcome.",
+   "agnostic": "On any HR platform, translate people outcomes into the finance language the approver uses.",
+   "artifact": "HR business case for a CHRO and CFO"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you prove that a customer experience investment will show up in revenue?",
+   "challenges": [
+    "Write a value hypothesis linking service response time to renewals",
+    "Map the champion and economic buyer in a sales and service buying group",
+    "Rehearse an objection on adoption by field sales"
+   ],
+   "sap": "Show SAP Sales Cloud and SAP Service Cloud through one account's journey from case to renewal.",
+   "agnostic": "On any CRM, end the story on a renewal or an upsell the buyer can count.",
+   "artifact": "CX revenue value hypothesis"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you influence a finance leader who has heard every promise about a faster close?",
+   "challenges": [
+    "Ask implication questions that size the cost of a late close",
+    "Build a demo that opens on a closing cockpit with exceptions only",
+    "Prepare evidence, not claims, for the time saved per close"
+   ],
+   "sap": "Use SAP S/4HANA Finance closing tools in a storyline that starts on day one of close and ends on the report.",
+   "agnostic": "On any finance platform, prove time saved with a step-by-step comparison the controller can verify.",
+   "artifact": "Finance close demo storyboard"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you win a procurement buyer who will run a formal RFP with weighted scoring?",
+   "challenges": [
+    "Read an RFP and build a compliance matrix before writing a word",
+    "Write win themes that map to the highest-weighted criteria",
+    "Rehearse orals answers on supplier onboarding time"
+   ],
+   "sap": "Answer with SAP Ariba and SAP S/4HANA procurement capabilities mapped to each weighted requirement.",
+   "agnostic": "On any platform, respond to the scoring model the buyer wrote, not to your own feature list.",
+   "artifact": "Procurement RFP compliance matrix with win themes"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you scope a supply chain proof of concept that proves value without turning into a free project?",
+   "challenges": [
+    "Define three to five success criteria agreed with the buyer before the work starts",
+    "Set the data, time box and exit decision for the proof of concept",
+    "Present the proof of concept results as a decision, not a report"
+   ],
+   "sap": "Scope the proof of concept on SAP Extended Warehouse Management or SAP Transportation Management with one site and one flow.",
+   "agnostic": "On any platform, limit the proof of concept to the riskiest assumption the buyer holds.",
+   "artifact": "Supply chain proof-of-concept scope card"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How do you sell a transformation programme when the buyer cannot yet see the size of the problem?",
+   "challenges": [
+    "Use process evidence to quantify one inefficiency in the buyer's own terms",
+    "Draft a value case the sponsor can present to the board",
+    "Answer the objection that the organisation has change fatigue"
+   ],
+   "sap": "Use SAP Signavio process insights and its value case tooling to put a number on one process problem the sponsor already feels.",
+   "agnostic": "On any platform, let evidence of how work runs today size the case for change.",
+   "artifact": "Transformation value case for a board sponsor"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How do you hold your integrity in presales when the pressure to promise more is strong?",
+   "challenges": [
+    "Rewrite an overstated claim in a proposal as a claim you can prove",
+    "Practise saying 'we cannot do that' and offering the honest alternative",
+    "Write your personal rules for persuasion in service of truth"
+   ],
+   "sap": "When a requirement sits outside SAP's standard scope, say so plainly and point to documented extension options instead of implying a fit.",
+   "agnostic": "On any platform, credibility lost on one overclaim costs more than one lost deal.",
+   "artifact": "Personal presales integrity code"
+  }
+ ],
+ "acts": [
+  {
+   "id": "PSL-A01",
+   "step": "Frame",
+   "title": "Qualification scan",
+   "format": "Pair",
+   "time": "40 min",
+   "what": "Take one real or case opportunity and score it on the eight MEDDPICC elements. Your partner challenges every score you cannot back with something the buyer said or did. List the blanks as discovery questions.",
+   "output": "Qualification scorecard with open questions",
+   "prompt": "Who signs the order, and have you heard them say why they would?"
+  },
+  {
+   "id": "PSL-A02",
+   "step": "Frame",
+   "title": "Value hypothesis before the call",
+   "format": "Solo",
+   "time": "30 min",
+   "what": "Write the likely pain, its business impact, the metric it would move and the capability that could help. Mark each line as a guess to test in discovery.",
+   "output": "One-page value hypothesis",
+   "prompt": "Which line on your hypothesis are you most afraid is wrong?"
+  },
+  {
+   "id": "PSL-A03",
+   "step": "Explore",
+   "title": "Discovery call role-play",
+   "format": "Trio: presales, buyer, observer",
+   "time": "1 h",
+   "what": "Run a 25-minute discovery call using situation, problem, implication and need-payoff questions. The observer counts questions against statements and notes the moment the buyer named a cost.",
+   "output": "Discovery notes and the observer's question count",
+   "prompt": "Did you talk more than the buyer, and where did the real pain appear?"
+  },
+  {
+   "id": "PSL-A04",
+   "step": "Explore",
+   "title": "Buying group map",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Draw everyone who influences the decision: economic buyer, champion, evaluators, blockers and the paper process from approval to signature. Mark what each one needs to hear.",
+   "output": "Buying group and decision process map",
+   "prompt": "Who could stop this deal that you have not yet met?"
+  },
+  {
+   "id": "PSL-A05",
+   "step": "Create",
+   "title": "Demo storyboard",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Storyboard a demo that opens on the outcome the buyer wants, then shows only the steps that produce it. Write the talk track for each screen in the buyer's words from discovery.",
+   "output": "Demo storyboard with talk track",
+   "prompt": "What will the buyer see in the first three minutes that makes them lean in?"
+  },
+  {
+   "id": "PSL-A06",
+   "step": "Create",
+   "title": "Business case one-pager",
+   "format": "Solo",
+   "time": "1 h",
+   "what": "Build a business case on benefits, costs, flexibility and risk, with each assumption and its source shown. Start conservative and leave the inputs open for the buyer to adjust.",
+   "output": "Business case one-pager",
+   "prompt": "Which assumption would a sceptical finance approver attack first?"
+  },
+  {
+   "id": "PSL-A07",
+   "step": "Validate",
+   "title": "Proof-of-concept scope card",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Agree three to five success criteria with the buyer, the data to use, a time box and the decision that follows a pass. Remove anything that does not test a buyer doubt.",
+   "output": "Proof-of-concept scope card",
+   "prompt": "What result would make the buyer decide, and what result would make you walk away?"
+  },
+  {
+   "id": "PSL-A08",
+   "step": "Validate",
+   "title": "Orals and objection rehearsal",
+   "format": "Panel",
+   "time": "1 h",
+   "what": "Present your solution to a panel playing operations, finance and procurement evaluators. They raise objections from your objection map and score clarity, evidence and listening.",
+   "output": "Panel scores and a revised objection map",
+   "prompt": "Which objection did you answer with evidence, and which with hope?"
+  },
+  {
+   "id": "PSL-A09",
+   "step": "Reflect",
+   "title": "Win-loss review",
+   "format": "Group discussion",
+   "time": "40 min",
+   "what": "Take a decided opportunity, won or lost. Walk the qualification scorecard, discovery and demo again and name the moment the decision tipped. Agree one practice to keep and one to drop.",
+   "output": "Win-loss note with one keep and one drop",
+   "prompt": "When did the buyer decide, and did you notice at the time?"
+  },
+  {
+   "id": "PSL-A10",
+   "step": "Reflect",
+   "title": "Pitch improvement note",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "After each session, write one client need you heard, one value message that landed and one improvement to your pitch. Keep the notes together so patterns show.",
+   "output": "Pitch improvement note",
+   "prompt": "What did the client say that you will now say back to the next client?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "problem",
+   "name": "Client problem first",
+   "what": "Does the work open with the buyer's pain in their words?",
+   "l1": "Opens with the product",
+   "l3": "Names a generic industry pain",
+   "l5": "States the buyer's own pain, impact and metric from discovery"
+  },
+  {
+   "key": "value",
+   "name": "Value quantified",
+   "what": "Is the value expressed in numbers the buyer can check?",
+   "l1": "Benefits claimed without numbers",
+   "l3": "Numbers given without assumptions",
+   "l5": "A conservative case with visible assumptions the buyer can adjust"
+  },
+  {
+   "key": "flow",
+   "name": "Story and demo flow",
+   "what": "Does the demo or presentation tell the buyer's future as a story?",
+   "l1": "A tour of features",
+   "l3": "A logical flow that ignores the buyer's priorities",
+   "l5": "Opens on the outcome and shows only what produces it"
+  },
+  {
+   "key": "proof",
+   "name": "Proof and credibility",
+   "what": "Are claims backed by evidence and honest about limits?",
+   "l1": "Claims without proof, limits hidden",
+   "l3": "Some proof points, limits vague",
+   "l5": "Verifiable proof for each theme and limits stated plainly"
+  },
+  {
+   "key": "decision",
+   "name": "Decision path clarity",
+   "what": "Is it clear who decides, how and what happens next?",
+   "l1": "No view of the buying group",
+   "l3": "Economic buyer named, process unclear",
+   "l5": "Buying group, decision process and next step agreed with the buyer"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "About PreSales Collective",
+   "publisher": "PreSales Collective",
+   "url": "https://presalescollective.com/about",
+   "kind": "Community",
+   "why": "A global community of presales professionals with training, events and a podcast on the craft.",
+   "checked": "The page describes a global community of more than 20,000 presales professionals offering events, a Slack community, a podcast and training programmes.",
+   "status": "verified"
+  },
+  {
+   "title": "MEDDPICC",
+   "publisher": "MEDDICC",
+   "url": "https://meddicc.com/meddpicc",
+   "kind": "Framework",
+   "why": "The qualification language behind the scan: who decides, how, and why now.",
+   "checked": "The page spells out Metrics, Economic Buyer, Decision Criteria, Decision Process, Paper Process, Implicate Pain, Champion and Competition as a method to qualify complex B2B deals.",
+   "status": "verified"
+  },
+  {
+   "title": "SPIN-Selling (Neil Rackham)",
+   "publisher": "Routledge",
+   "url": "https://www.routledge.com/SPIN-Selling-1st-Edition/Rackham/p/book/9780566076893",
+   "kind": "Book page",
+   "why": "The research behind discovery questions that let the buyer state the value.",
+   "checked": "The page describes the book's study of over 35,000 sales calls and its four question types: Situation, Problem, Implication and Need-payoff.",
+   "status": "verified"
+  },
+  {
+   "title": "Create and Deliver Surprisingly Compelling Software Demonstrations",
+   "publisher": "Pragmatic Institute (webinar by Peter Cohan)",
+   "url": "https://pragmaticinstitute.com/resources/webinars/product/create-and-deliver-surprisingly-compelling-software-demonstrations",
+   "kind": "Method",
+   "why": "The source of 'do the last thing first', the rule behind the demo storyboard.",
+   "checked": "The page presents Peter Cohan's demonstration method, including doing the last thing first and addressing the customer's key business issues in the opening minutes.",
+   "status": "verified"
+  },
+  {
+   "title": "What is the Challenger Sales Methodology?",
+   "publisher": "Challenger",
+   "url": "https://challengerinc.com/what-is-challenger-sales-methodology/",
+   "kind": "Method",
+   "why": "How to teach a buyer something new about their business, tailor it and lead the conversation.",
+   "checked": "The page describes sellers who teach for differentiation, tailor messages to each stakeholder and take control of the sale.",
+   "status": "verified"
+  },
+  {
+   "title": "Total Economic Impact methodology",
+   "publisher": "Forrester",
+   "url": "https://www.forrester.com/policies/tei",
+   "kind": "Framework",
+   "why": "The four lenses behind a business case a finance approver respects.",
+   "checked": "The page describes TEI as Forrester's framework for the financial impact of a technology investment, with four components: cost, benefits, flexibility and risk.",
+   "status": "verified"
+  },
+  {
+   "title": "Body of Knowledge: Bid and Proposal Writing",
+   "publisher": "Association of Proposal Management Professionals (APMP)",
+   "url": "https://www.apmp.org/assets/BoK-BW-M.v4.pdf",
+   "kind": "Standard",
+   "why": "Compliance, win themes, proof points and orals for RFP and proposal work.",
+   "checked": "The document covers compliance matrices, features, benefits and discriminators, theme statements, proof points, value propositions, executive summaries and orals. We read the first 100,000 characters.",
+   "status": "verified"
+  },
+  {
+   "title": "Value Case Creation Agent",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/business-transformation-management/value-case-creation-agent.html",
+   "kind": "Official product resource",
+   "why": "Shows how process evidence can be turned into a draft value case with estimated impact.",
+   "checked": "The page describes an SAP Signavio agent that links process inefficiencies to improvements and estimates financial impact in editable value case drafts.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Presales Precision Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/12-Influence/README.md",
+   "what": "The lab's scaffold and the index of presales content packs"
+  },
+  {
+   "title": "Qualtrics EXM presales pack (2026)",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/12-Influence/content-packs/qualtrics-exm-2026",
+   "what": "Discovery questionnaire, weighted scorecard, and demo and POC script for an employee experience evaluation"
+  },
+  {
+   "title": "Digital Workplace Platforms presales pack (2026)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/12-Influence/content-packs/digital-workplace-platforms-2026/README.md",
+   "what": "Work Zone focused pack with weighted RFI, discovery and POC scenarios"
+  },
+  {
+   "title": "AI Sales Autopilot skills pack",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/12-Influence/content-packs/ai-sales-autopilot-2026/README.md",
+   "what": "Prospecting skill specs from ICP to reply copilot, mapped to existing skills"
+  },
+  {
+   "title": "HR Technology Market Intelligence",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/12-Influence/HR-Technology-Market-Intelligence/README.md",
+   "what": "30 HR technology categories with discovery, weighted RFI, demo and POC files per category"
+  },
+  {
+   "title": "Influence Pitchbook plan (SLA-20B-12)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/12-influence-pitchbook.md",
+   "what": "The lab's book outline: pitch method, demo script and proposal templates, and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Vendor battle cards, competitor scans and sector scans",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Learning-oriented product tours and walkthroughs",
+   "Product Discovery Lab"
+  ],
+  [
+   "Building the prototype or accelerator you might pitch",
+   "Product Prototyping Lab"
+  ],
+  [
+   "Delivering the project once the deal is won",
+   "Project Performance Lab"
+  ],
+  [
+   "Fit-to-standard workshops after the contract",
+   "Implementation Intelligence Lab"
+  ],
+  [
+   "Your personal brand and public posts",
+   "Media & Content Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Qualification",
+   "Checking whether an opportunity is real, winnable and worth the effort before investing in it."
+  ],
+  [
+   "Economic buyer",
+   "The person who can release the money and say yes when others say no."
+  ],
+  [
+   "Champion",
+   "A person inside the buying organisation who wants the change and sells it when you are not in the room."
+  ],
+  [
+   "Paper process",
+   "The steps from verbal approval to signed contract, such as legal, security and procurement reviews."
+  ],
+  [
+   "Value hypothesis",
+   "An early, testable guess about a buyer's pain, its cost and how a solution could help."
+  ],
+  [
+   "Discovery call",
+   "A conversation in which presales asks more than it tells, to understand the buyer's problem and its impact."
+  ],
+  [
+   "Demo storyboard",
+   "A planned sequence of screens and talk track that tells the buyer's story from outcome back to steps."
+  ],
+  [
+   "Proof of concept",
+   "A short, scoped test with agreed success criteria that answers a specific buyer doubt."
+  ],
+  [
+   "Win theme",
+   "A short message that links a buyer's need to what sets your solution apart and why it matters."
+  ],
+  [
+   "Discriminator",
+   "A feature or strength the buyer values that competing offers do not match."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

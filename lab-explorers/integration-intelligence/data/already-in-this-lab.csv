@@ -1,0 +1,11 @@
+Asset,What it is,Asset link
+ConnectLab 07 portal,The lab's GitHub Pages entry point with links to every integration page,https://nbnayak88.github.io/SuperLabs/07-Connect/
+SAP Integration Suite for CX learning hub,"20 topics, three browser simulations, architecture diagrams and a workbook",https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-cx/
+CX hands-on workbook,Practice exercises for the CX integration topics,https://github.com/nbnayak88/SuperLabs/blob/main/07-Connect/sap-integration-suite-cx/workbook.md
+SAP SuccessFactors integration page,Integration Suite learning page for HR flows,https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-successfactors/
+SAP S/4HANA Finance integration page,Integration Suite learning page for finance flows,https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-finance/
+Procurement and Spend integration page,Integration Suite learning page for procurement flows,https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-procurement/
+Supply Chain integration page,Integration Suite learning page for supply chain flows,https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-supply-chain/
+Business Transformation Management integration page,Integration learning page for transformation programmes,https://nbnayak88.github.io/SuperLabs/07-Connect/business-transformation-management/
+Employee Central to SAP S/4HANA replication plan,A Sprint Lab plan for employee replication through Cloud Integration with cost-centre dependencies,https://github.com/nbnayak88/SuperLabs/blob/main/07-Connect/examples/sap-successfactors-s4hana-2025/learning-implementation-plan.md
+Connect Pattern Book plan (SLA-20B-07),"The lab's book outline: pattern method, interface catalogue, readiness checklist and an industry lens",https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/07-connect-pattern-book.md

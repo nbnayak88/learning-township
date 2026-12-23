@@ -1,0 +1,8 @@
+Asset,What it is,Asset link
+Process Excellence Lab folder,"Lab README with the flow packages, simulation pilot and HR content pack",https://github.com/nbnayak88/SuperLabs/blob/main/02-Flow/README.md
+Process diagram list (705 BPMN diagrams),"Every published process diagram by domain and stream, with a CSV",https://github.com/nbnayak88/SuperLabs/blob/main/02-Flow/PROCESS-LIST.md
+Simulation Library pilot,"Catalogue of published simulations, filterable by domain, sector and format",https://nbnayak88.github.io/SuperLabs/02-Flow/simulations/
+HR process library index,159 SAP SuccessFactors HR processes in 15 areas mapped to the 12 HR streams,https://github.com/nbnayak88/SuperLabs/blob/main/02-Flow/content-packs/HR/process-library/README.md
+S/4HANA finance flows,Finance process flows redrawn in SuccessLabs format,https://nbnayak88.github.io/SuperLabs/02-Flow/finance/s4hana-finance-flows/
+SAP product flow pages,One flow page for each SAP product named in a scope item title,https://github.com/nbnayak88/SuperLabs/tree/main/02-Flow/products
+Flowbook plan (SLA-20B-02),"The lab's book outline: Flow method, templates and an industry lens",https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/02-flowbook.md

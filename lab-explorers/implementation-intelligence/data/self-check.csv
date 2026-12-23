@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Problem trace,Can each setting be traced to a business problem and requirement?,Settings with no stated reason,"Requirements listed, links to settings partial","Every setting linked to a requirement, a reason and an approver"
+Standard first,Was the standard process shown and adopted wherever it fits?,Requirements gathered before the standard was seen,"Standard shown, deltas accepted without challenge","Demo-and-delta used, every delta justified or returned to standard"
+Configuration record,Is the configuration written down well enough for someone else to rebuild?,Settings live only in the system,"Workbook started, gaps in reasons or variants",Complete workbook and change log by environment
+Extension restraint,Were extensions chosen at the lowest rung that meets the need?,Custom code by default,Extensions used with partial reasoning,Each extension placed on the ladder with reasons recorded
+Demonstrable increment,Is there a working build that the business has seen and accepted?,Only slides or documents,"Working build shown, feedback not acted on","Showcased build, feedback in the backlog and a signed walkthrough"

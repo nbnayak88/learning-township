@@ -1,0 +1,9 @@
+No.,Rule,What it means for you
+1,"Design, don't just describe",Your intent is to Design. Move from explaining systems to architecting how they should be.
+2,Capabilities over functions,"Think in business capabilities, what the enterprise must be able to do, not just org charts or modules."
+3,Always sketch the future state,"Architects hold a vision of to-be, not just as-is. Make the future visible through blueprints."
+4,Connect strategy to structure,Every architecture decision must trace back to a business goal. No design without intent.
+5,Embrace the intermediate climb,This is an Intermediate-stage lab. Expect ambiguity and treat it as the architect's natural habitat.
+6,Build operating-model fluency,"Understand how people, process and technology combine into a working model."
+7,Design across the 11 GICS sectors,A great architecture pattern adapts across sectors. Practise translating your blueprints to each.
+8,"Architect for the world, not just the org",Hold the mission close: you design experiences that make the world measurably better.

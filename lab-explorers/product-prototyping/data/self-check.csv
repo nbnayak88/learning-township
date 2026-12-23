@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Reuse breadth,Does the asset solve a pattern that recurs across engagements?,Built from one engagement only,Seen in two engagements of one kind,Evidence of the pattern across sectors or domains
+Core and variant design,Can the asset flex without being rewritten?,Every change needs a rewrite,"Some settings, some hard-coded choices","A stable core with named, switchable variants"
+Adoption evidence,Do people other than the author use it?,Only the author has used it,Tried by a pilot group,Reused on real work and recommended by others
+Time saved,"Is the value measured, not assumed?",No measure,An estimate from the author,Measured before and after with reusers
+IP readiness,"Is the asset ready to travel: versioned, licensed and priced in logic?",No version or licence,A version number but no licence decision,"Version history, release notes, licence and pricing logic in place"

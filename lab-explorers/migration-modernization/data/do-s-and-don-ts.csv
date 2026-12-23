@@ -1,0 +1,11 @@
+Do,Don't
+Validate migrated data at least twice,Assume migrated data is correct
+Map source to target fully before moving anything,Move data without a clear mapping
+Plan cutover with sequencing and rollback,Attempt a cutover without a fallback plan
+Reconcile records meticulously,Skip reconciliation to save time
+Treat data as real human truth,Treat records as just rows in a table
+Apply precision and patience at the Intermediate level,"Rush a migration, because haste corrupts data"
+Learn sector-specific data rules,Ignore how data sensitivity differs by sector
+Test migrations in a safe environment first,Run untested migrations on live data
+Keep a clear audit trail of every move,Leave migration steps undocumented
+Protect data integrity above all,Trade accuracy for speed

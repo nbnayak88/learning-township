@@ -1,0 +1,817 @@
+{
+ "lab": {
+  "n": "05",
+  "intent": "Build",
+  "name": "Implementation Intelligence Lab",
+  "acr": "IIL",
+  "slug": "implementation-intelligence",
+  "folder": "05-Build",
+  "notion": "https://app.notion.com/p/074ce6de60898365bd92015f18ea4bc4",
+  "stage": "Intermediate",
+  "core": "Configure, implement, and realize enterprise solutions to solve business problems",
+  "outcome": "Develop practical implementation capability",
+  "typical": "Configuration, workshops, deployments, solution realization",
+  "promise": "Listen. Configure. Realise.",
+  "lead": "Turn a business need into a working, documented solution. Run a fit-to-standard workshop, record every configuration decision with its reason, choose the lightest extension that works, and show a working build at the end of each sprint."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Capture the real need",
+   "Problem, process, scope item"
+  ],
+  [
+   "Explore",
+   "Fit to standard",
+   "Show the standard, find the delta"
+  ],
+  [
+   "Create",
+   "Configure and record",
+   "Workbook, log, extension choice"
+  ],
+  [
+   "Validate",
+   "Show the build",
+   "Sprint showcase and walkthrough"
+  ],
+  [
+   "Reflect",
+   "Sign off and learn",
+   "Decision trail and next backlog"
+  ]
+ ],
+ "rules": [
+  [
+   "Build is your intent",
+   "You are here to configure, implement and realise solutions, not just discuss them."
+  ],
+  [
+   "Solve the problem, not the ticket",
+   "Always trace the configuration back to the business problem it resolves."
+  ],
+  [
+   "Workshop like a consultant",
+   "Treat implementation workshops as the real arena: listen, clarify and translate needs into design."
+  ],
+  [
+   "Configure with discipline",
+   "Document every setting and decision. Clean implementations are repeatable implementations."
+  ],
+  [
+   "Test as you build",
+   "Do not wait for the end. Validate continuously as you realise the solution."
+  ],
+  [
+   "Own the Intermediate climb",
+   "This is an Intermediate-stage lab. Expect real complexity and rise to meet it."
+  ],
+  [
+   "Adapt across the 11 GICS sectors",
+   "The same solution must flex to fit different sectors. Practise contextual configuration."
+  ],
+  [
+   "Build for the mission",
+   "Every realised solution is a small act of architecting a better world. Build with that pride."
+  ]
+ ],
+ "dos": [
+  [
+   "Trace every configuration to the business problem",
+   "Configure without knowing why"
+  ],
+  [
+   "Document every setting and decision you make",
+   "Make undocumented changes"
+  ],
+  [
+   "Treat workshops as the real arena for listening",
+   "Dominate workshops instead of clarifying and translating needs"
+  ],
+  [
+   "Check continuously as you build",
+   "Wait until the end to validate"
+  ],
+  [
+   "Embrace real complexity at the Intermediate level",
+   "Expect implementation to be simple"
+  ],
+  [
+   "Adapt the solution to fit different sectors",
+   "Apply one configuration blindly across sectors"
+  ],
+  [
+   "Build clean, repeatable implementations",
+   "Take shortcuts that cannot be maintained"
+  ],
+  [
+   "Solve the underlying problem, not just the request",
+   "Solve the ticket while missing the real need"
+  ],
+  [
+   "Collaborate with business and technical teams",
+   "Build in isolation from stakeholders"
+  ],
+  [
+   "Take pride in delivering working change",
+   "Treat implementation as technical busywork"
+  ]
+ ],
+ "pen": {
+  "home": "Most of my nearly two decades went into implementation, configuring SuccessFactors, Employee Central Payroll and S/4HANA so that real people could do their work. This lab is where you learn that craft. Listen in the workshop, configure with discipline, and record why each setting exists.",
+  "sectors": "My MBA at Manipal, where I earned the Gold Medal, was a study in how businesses differ, and implementation keeps proving it. A configuration that suits a retailer's seasonal staff can break a hospital's shift rules. In each sector, write the variant down before you build it.",
+  "domains": "As founder and CEO of SuccessLabs Academy, I ask every builder for the same evidence: the setting, the value, the reason and the person who agreed. In a domain build, that record is what lets the next consultant trust your work."
+ },
+ "plays": [
+  {
+   "id": "IIL-P1",
+   "title": "Demo-and-delta workshop",
+   "when": "In the Explore phase, before anyone writes a requirement.",
+   "how": "Demonstrate the standard process in a working system first. Let the business experts react, and capture only the differences they can justify as business-critical.",
+   "output": "A list of delta requirements, each with a business reason",
+   "origin": "SAP Activate fit-to-standard approach"
+  },
+  {
+   "id": "IIL-P2",
+   "title": "Requirement-to-scope trace",
+   "when": "When requirements arrive as a long list with no link to processes.",
+   "how": "Attach each requirement to the standard scope item or solution process it belongs to. Requirements that attach to nothing are either new scope or a sign of misunderstanding.",
+   "output": "A traced requirement list with orphans flagged",
+   "origin": "SAP Cloud ALM requirement management with SAP Best Practices content"
+  },
+  {
+   "id": "IIL-P3",
+   "title": "Configuration workbook row",
+   "when": "Every time a setting is decided.",
+   "how": "Record the configuration object, parameter, value, key, country or sector variant, reason and the person who agreed, in one row. One decision per row, never a paragraph.",
+   "output": "A configuration workbook that someone else can rebuild from",
+   "origin": "SuccessLabs Build Workbook (SLA-20B-05)"
+  },
+  {
+   "id": "IIL-P4",
+   "title": "Change log by environment",
+   "when": "When nobody can say who changed a setting, where or why.",
+   "how": "Log each change with date, environment, object, old value, new value, reason and author. Check the log against what actually moved to the next environment.",
+   "output": "A configuration log per environment",
+   "origin": "SuccessLabs Build Workbook (SLA-20B-05)"
+  },
+  {
+   "id": "IIL-P5",
+   "title": "Extension ladder",
+   "when": "When the standard does not cover a requirement and someone suggests custom code.",
+   "how": "Climb one rung at a time: change the process, configure, key-user extension, developer extension on stack with released APIs, side-by-side on SAP BTP. Stop at the lowest rung that meets the need and record why higher rungs were needed.",
+   "output": "An extension decision per delta requirement",
+   "origin": "SAP extensibility model (key user, developer, side-by-side)"
+  },
+  {
+   "id": "IIL-P6",
+   "title": "Sprint build showcase",
+   "when": "At the end of every build sprint in the Realize phase.",
+   "how": "Show the business experts the working configuration in the system, not slides. Walk through real cases, take their feedback and adjust the backlog on the spot.",
+   "output": "Showcase notes and an updated build backlog",
+   "origin": "SAP Activate Realize phase and the Scrum sprint review"
+  },
+  {
+   "id": "IIL-P7",
+   "title": "Solution walkthrough sign-off",
+   "when": "When a process area is built and the business must confirm it.",
+   "how": "Walk the process owner through the built solution end to end with their own data. Record each point accepted, each point open and the date open points will close.",
+   "output": "A signed walkthrough record with open points and dates",
+   "origin": "SuccessLabs"
+  },
+  {
+   "id": "IIL-P8",
+   "title": "Delta triage",
+   "when": "When the list of differences from standard is growing faster than the team can build.",
+   "how": "Sort each delta into adopt standard, configure, extend or defer. Ask what happens to the business if the delta is not built, and move anything without a clear answer to adopt standard.",
+   "output": "A triaged delta list with a realise-phase backlog",
+   "origin": "SuccessLabs"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "How do you configure contractor management so that only qualified, approved contractors can be assigned to a job?",
+   "challenges": [
+    "Capture the qualification rules in a fit-to-standard session",
+    "Record contractor types and approval steps in the workbook",
+    "Choose the extension rung for a site-specific safety check"
+   ],
+   "sap": "Configure contingent workforce and qualification checks using SAP Fieldglass and S/4HANA maintenance settings, recorded in SAP Cloud ALM.",
+   "agnostic": "Build contractor eligibility rules in any workforce and maintenance system, one rule per workbook row.",
+   "artifact": "Contractor eligibility configuration workbook"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "What must be configured so that a batch cannot ship until it passes inspection?",
+   "challenges": [
+    "Demonstrate the standard quality release and capture deltas",
+    "Record inspection and batch settings with reasons",
+    "Show a blocked and a released batch in a sprint showcase"
+   ],
+   "sap": "Configure quality inspection and batch management in S/4HANA following the scope items in SAP Signavio Process Navigator.",
+   "agnostic": "Set inspection-to-release rules in any ERP and quality system and log each setting.",
+   "artifact": "Quality-release configuration log with a showcase record"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How do you configure shift patterns and plant calendars so production and workforce plans agree?",
+   "challenges": [
+    "Collect shift and holiday patterns for two plants",
+    "Record work schedule rules with plant variants",
+    "Walk the production planner through the built calendars"
+   ],
+   "sap": "Configure factory calendars in S/4HANA and work schedules in SAP SuccessFactors, recording both in one workbook.",
+   "agnostic": "Build shared plant and workforce calendars on any ERP and HR stack with variants logged.",
+   "artifact": "Plant and shift calendar workbook with variants"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do you configure hiring and scheduling so a retailer can add seasonal staff quickly and let them go cleanly?",
+   "challenges": [
+    "Run a fit-to-standard session for seasonal hiring",
+    "Record temporary contract types and end-date rules",
+    "Choose the extension rung for a store-specific request"
+   ],
+   "sap": "Configure seasonal employment in SAP SuccessFactors Employee Central and Recruiting, with requirements traced in SAP Cloud ALM.",
+   "agnostic": "Set up fixed-term hiring and automatic end dates in any HR suite.",
+   "artifact": "Seasonal-staffing configuration workbook"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you set up pricing and promotions so a trade deal flows correctly into every order?",
+   "challenges": [
+    "Demonstrate standard pricing and capture the deal types that differ",
+    "Record condition types and access sequences with reasons",
+    "Show three sample orders in a sprint showcase"
+   ],
+   "sap": "Configure pricing and condition records in S/4HANA sales, using the scope items in SAP Signavio Process Navigator as the starting point.",
+   "agnostic": "Configure price and promotion rules in any order system, one rule per workbook row.",
+   "artifact": "Pricing configuration workbook with sample-order showcase"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you configure workforce rules so rosters respect rest periods and clinical qualifications?",
+   "challenges": [
+    "Collect rest, overtime and qualification rules in a workshop",
+    "Record each rule with its legal or clinical reason",
+    "Walk a ward manager through the built rules"
+   ],
+   "sap": "Configure time and qualification rules in SAP SuccessFactors Employee Central and time management, traced in SAP Cloud ALM.",
+   "agnostic": "Build roster rules in any workforce system with each rule's reason recorded.",
+   "artifact": "Clinical workforce rule catalogue with sign-off"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "Which regulatory settings must be configured and evidenced before a financial system can go live?",
+   "challenges": [
+    "List the regulatory settings in scope and their sources",
+    "Record each setting with the regulation it serves",
+    "Run a walkthrough with compliance as the reviewer"
+   ],
+   "sap": "Configure finance and reporting settings in S/4HANA through SAP Central Business Configuration where it applies, with evidence in the workbook.",
+   "agnostic": "Keep a regulatory configuration register for any core system.",
+   "artifact": "Regulatory configuration register with compliance walkthrough"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you build one global template and roll it out to new countries without losing control of local changes?",
+   "challenges": [
+    "Separate global and local settings in the workbook",
+    "Log changes per country and environment",
+    "Triage local deltas into adopt, configure, extend or defer"
+   ],
+   "sap": "Use SAP Cloud ALM to manage a global template rollout and record country variants in the configuration workbook.",
+   "agnostic": "Design a template-and-localisation build for any enterprise suite.",
+   "artifact": "Global template with a country variant log"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do you configure subscription products and billing plans so a new bundle can be sold without code?",
+   "challenges": [
+    "Demonstrate standard subscription set-up and capture deltas",
+    "Record product, plan and charge settings",
+    "Show a new bundle created and billed in a showcase"
+   ],
+   "sap": "Configure subscription and billing settings for an SAP billing landscape, with requirements traced to scope items.",
+   "agnostic": "Set up bundles and charges in any subscription billing tool with a change log.",
+   "artifact": "Subscription bundle configuration and showcase record"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you configure meter reading schedules and billing rules for a new tariff?",
+   "challenges": [
+    "Capture tariff rules in a fit-to-standard session",
+    "Record schedule and rate settings with reasons",
+    "Walk the billing lead through a sample bill"
+   ],
+   "sap": "Configure meter reading units and rate settings in SAP S/4HANA Utilities and trace them in SAP Cloud ALM.",
+   "agnostic": "Build tariff and reading schedules in any utility billing system with each setting logged.",
+   "artifact": "Tariff configuration workbook with sample-bill walkthrough"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you configure lease types and condition rules so rent, service charges and indexation calculate correctly?",
+   "challenges": [
+    "Collect lease variants in a workshop",
+    "Record contract types and condition rules",
+    "Show three lease scenarios calculating in a showcase"
+   ],
+   "sap": "Configure real estate contract types and conditions in S/4HANA, using SAP Best Practices content where available.",
+   "agnostic": "Set up lease and condition rules in any property system, one rule per row.",
+   "artifact": "Lease configuration workbook with three tested scenarios"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you build Employee Central foundation data, rules and workflows so every setting can be traced to a requirement?",
+   "challenges": [
+    "Run a fit-to-standard session for a core HR process",
+    "Record foundation objects, business rules and workflows in the workbook",
+    "Decide how Cloud ALM Features will group the release"
+   ],
+   "sap": "Configure SAP SuccessFactors Employee Central and trace it in SAP Cloud ALM, using the lab's OmniVerse Energy Features example as a guide.",
+   "agnostic": "Build core HR set-up in any HR suite with a requirement link on every setting.",
+   "artifact": "Employee Central configuration workbook with a release plan"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you configure sales organisations and order types so the front office and back office agree?",
+   "challenges": [
+    "Demonstrate standard order types and capture deltas",
+    "Record sales organisation and order type settings",
+    "Choose the extension rung for a custom order field"
+   ],
+   "sap": "Configure S/4HANA sales settings and add a field through key-user extensibility rather than code.",
+   "agnostic": "Set up order types and sales structures in any CRM and ERP pair with a change log.",
+   "artifact": "Sales structure workbook with an extension decision"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you set up the finance organisation structure so that it is right the first time?",
+   "challenges": [
+    "Collect company codes, currencies and fiscal year needs",
+    "Record each organisational setting with its reason",
+    "Walk the controller through the structure before deployment"
+   ],
+   "sap": "Use SAP Central Business Configuration to scope, set the organisational structure and run product-specific configuration.",
+   "agnostic": "Design and record the finance organisation set-up for any ledger.",
+   "artifact": "Finance organisation workbook with controller sign-off"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you configure purchase approvals so the right person approves the right amount, every time?",
+   "challenges": [
+    "Capture approval thresholds and approvers in a workshop",
+    "Record approval rules with the policy each one serves",
+    "Show approvals for three order values in a showcase"
+   ],
+   "sap": "Configure flexible workflow for purchasing in S/4HANA and trace each rule in SAP Cloud ALM.",
+   "agnostic": "Set approval rules in any procurement system and log each threshold.",
+   "artifact": "Approval rule configuration with showcase evidence"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you configure a warehouse's structure so stock is put away and picked where the floor team expects?",
+   "challenges": [
+    "Walk the floor and capture the storage layout",
+    "Record storage types, bins and strategies",
+    "Show a put-away and pick in a sprint showcase"
+   ],
+   "sap": "Configure warehouse structure in SAP Extended Warehouse Management using Best Practices scope items.",
+   "agnostic": "Set up warehouse zones and strategies in any warehouse system with each setting logged.",
+   "artifact": "Warehouse structure workbook with showcase record"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How does a programme keep the realise-phase backlog honest as deltas pile up?",
+   "challenges": [
+    "Triage forty delta requirements into adopt, configure, extend or defer",
+    "Link each remaining item to a scope item in SAP Cloud ALM",
+    "Report the share of requirements met by standard"
+   ],
+   "sap": "Manage requirements, user stories and features in SAP Cloud ALM for implementation, aligned with SAP Activate.",
+   "agnostic": "Run a triaged realise-phase backlog in any delivery tool.",
+   "artifact": "Triaged realise-phase backlog with a standard-fit ratio"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a lead consultant run a workshop where the business feels heard but the standard still wins?",
+   "challenges": [
+    "Plan a fit-to-standard session with roles for lead and scribe",
+    "Practise saying no to a delta with a business reason",
+    "Write the sign-off message to a process owner"
+   ],
+   "sap": "Use the fit-to-standard workshop steps in SAP Learning to plan who leads, who documents and what is recorded in Cloud ALM.",
+   "agnostic": "Plan and lead a fit-to-standard workshop on any platform.",
+   "artifact": "Workshop facilitation plan with a sign-off message"
+  }
+ ],
+ "acts": [
+  {
+   "id": "IIL-A01",
+   "step": "Frame",
+   "title": "Problem behind the request",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Take one configuration request. Ask why up to five times until you reach the business problem. Write the problem and the measure that would show it is solved.",
+   "output": "A problem statement linked to the original request",
+   "prompt": "What business problem is this setting really meant to solve?"
+  },
+  {
+   "id": "IIL-A02",
+   "step": "Frame",
+   "title": "Scope item match",
+   "format": "Solo",
+   "time": "40 min",
+   "what": "Find the standard scope item or solution process that covers your problem. Read its process flow and note what it already does. List what your problem needs that the flow does not show.",
+   "output": "A scope item reference with a first list of gaps",
+   "prompt": "How much of this need does the standard already meet?"
+  },
+  {
+   "id": "IIL-A03",
+   "step": "Explore",
+   "title": "Fit-to-standard rehearsal",
+   "format": "Role play",
+   "time": "1 h",
+   "what": "Run a short fit-to-standard session with one person as lead, one as scribe and others as business experts. Demonstrate the standard flow and capture every reaction. The scribe records requirements only, not opinions.",
+   "output": "A workshop record with captured requirements",
+   "prompt": "Which request from the business could the standard already handle if they saw it differently?"
+  },
+  {
+   "id": "IIL-A04",
+   "step": "Explore",
+   "title": "Delta sort",
+   "format": "Group",
+   "time": "45 min",
+   "what": "Sort the captured requirements into adopt standard, configure, extend and defer. Give a business reason for every item outside adopt standard. Move items without a reason back.",
+   "output": "A triaged delta list",
+   "prompt": "Which delta would the business not miss if it were never built?"
+  },
+  {
+   "id": "IIL-A05",
+   "step": "Create",
+   "title": "Configuration workbook sprint",
+   "format": "Solo build",
+   "time": "1 h 30 min",
+   "what": "Configure one process area in a sandbox or on paper. Record each decision as one workbook row with object, value, reason and approver. Run a quick check after each setting.",
+   "output": "A filled configuration workbook section",
+   "prompt": "Could another consultant rebuild your configuration from the workbook alone?"
+  },
+  {
+   "id": "IIL-A06",
+   "step": "Create",
+   "title": "Extension ladder decision",
+   "format": "Pair",
+   "time": "40 min",
+   "what": "Take the hardest delta and climb the extension ladder with your partner. Stop at the lowest rung that works. Write why each higher rung was or was not needed.",
+   "output": "An extension decision note",
+   "prompt": "What is the lightest change that would meet this need?"
+  },
+  {
+   "id": "IIL-A07",
+   "step": "Validate",
+   "title": "Sprint showcase",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Show your build to people playing business experts using real cases in the system or a clickable walk. Take their feedback and update the backlog in front of them.",
+   "output": "Showcase notes and an updated backlog",
+   "prompt": "What did the experts notice in five minutes that you missed in a week?"
+  },
+  {
+   "id": "IIL-A08",
+   "step": "Validate",
+   "title": "Walkthrough sign-off",
+   "format": "Peer review",
+   "time": "40 min",
+   "what": "Walk a peer acting as process owner through the built area end to end. Record each point accepted and each point open with a closing date. Ask for a written sign-off.",
+   "output": "A walkthrough record with sign-off",
+   "prompt": "What would the process owner need to see before putting their name to this?"
+  },
+  {
+   "id": "IIL-A09",
+   "step": "Reflect",
+   "title": "Who changed that setting?",
+   "format": "Audit exercise",
+   "time": "30 min",
+   "what": "Pick three settings at random. Trace each one through your configuration log to its requirement, reason and approver. Note any setting you could not trace.",
+   "output": "A traceability check on three settings",
+   "prompt": "Which setting could you not explain, and what would that cost in a year?"
+  },
+  {
+   "id": "IIL-A10",
+   "step": "Reflect",
+   "title": "Builder's handover note",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "Write one requirement, one configuration decision and one validation step from this build. Add what the next consultant should know before touching it.",
+   "output": "A builder's handover note",
+   "prompt": "What do you wish the last consultant had written down for you?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "problem",
+   "name": "Problem trace",
+   "what": "Can each setting be traced to a business problem and requirement?",
+   "l1": "Settings with no stated reason",
+   "l3": "Requirements listed, links to settings partial",
+   "l5": "Every setting linked to a requirement, a reason and an approver"
+  },
+  {
+   "key": "standard",
+   "name": "Standard first",
+   "what": "Was the standard process shown and adopted wherever it fits?",
+   "l1": "Requirements gathered before the standard was seen",
+   "l3": "Standard shown, deltas accepted without challenge",
+   "l5": "Demo-and-delta used, every delta justified or returned to standard"
+  },
+  {
+   "key": "record",
+   "name": "Configuration record",
+   "what": "Is the configuration written down well enough for someone else to rebuild?",
+   "l1": "Settings live only in the system",
+   "l3": "Workbook started, gaps in reasons or variants",
+   "l5": "Complete workbook and change log by environment"
+  },
+  {
+   "key": "extension",
+   "name": "Extension restraint",
+   "what": "Were extensions chosen at the lowest rung that meets the need?",
+   "l1": "Custom code by default",
+   "l3": "Extensions used with partial reasoning",
+   "l5": "Each extension placed on the ladder with reasons recorded"
+  },
+  {
+   "key": "increment",
+   "name": "Demonstrable increment",
+   "what": "Is there a working build that the business has seen and accepted?",
+   "l1": "Only slides or documents",
+   "l3": "Working build shown, feedback not acted on",
+   "l5": "Showcased build, feedback in the backlog and a signed walkthrough"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "SAP Activate",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/erp/activate-methodology.html",
+   "kind": "Method",
+   "why": "The phased delivery method this lab's loop follows, from Discover to Run.",
+   "checked": "The page describes SAP Activate as an adoption framework with six phases: Discover, Prepare, Explore, Realize, Deploy and Run.",
+   "status": "verified"
+  },
+  {
+   "title": "Navigating SAP Best Practice processes via SAP Signavio Process Navigator",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/exploring-sap-cloud-erp/navigating-the-sap-best-practice-solution-processes-via-sap-signavio-process-navigator",
+   "kind": "Official product resource",
+   "why": "Where to find the standard process flows and test scripts you demonstrate in a fit-to-standard workshop.",
+   "checked": "The lesson describes Process Navigator as SAP's library of predefined business process content with flows and test scripts.",
+   "status": "verified"
+  },
+  {
+   "title": "Conducting Fit-to-Standard Workshops",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/conducting-fit-to-standard-workshops",
+   "kind": "Method",
+   "why": "SAP's own steps for running the workshop at the heart of this lab.",
+   "checked": "The lesson lists the workshop steps and says requirements are documented in SAP Cloud ALM under each scoped process.",
+   "status": "verified"
+  },
+  {
+   "title": "Extensibility options in SAP S/4HANA Cloud Public Edition",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/administrating-sap-s-4hana-cloud-public-edition/introducing-extensibility-options_f2a7854e-77d7-4ae7-8fdb-c6c9a770366d",
+   "kind": "Official product resource",
+   "why": "The three extension rungs above configuration on the extension ladder.",
+   "checked": "The lesson describes key user, developer and side-by-side extensibility and what each allows.",
+   "status": "verified"
+  },
+  {
+   "title": "Side-by-Side Extensibility in a Nutshell",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/expanding-sap-s-4hana-using-key-user-side-by-side-extensibility/side-by-side-extensibility-in-a-nutshell",
+   "kind": "Official product resource",
+   "why": "What the top rung of the extension ladder means and when it is worth the climb.",
+   "checked": "The lesson says side-by-side extensions run on SAP BTP and talk to S/4HANA through stable APIs and events.",
+   "status": "verified"
+  },
+  {
+   "title": "Introducing SAP Central Business Configuration",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/configuring-sap-s-4hana-cloud-public-edition-manufacturing-execution/introducing-sap-central-business-configuration",
+   "kind": "Official product resource",
+   "why": "How scope, organisational structure and product-specific configuration are set in SAP's cloud ERP.",
+   "checked": "The lesson describes four steps: scope, organisational structure, product-specific configuration and production system settings.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Cloud ALM for implementation",
+   "publisher": "SAP Support Portal",
+   "url": "https://support.sap.com/en/alm/sap-cloud-alm/implementation.html",
+   "kind": "Official product resource",
+   "why": "The tool used to hold requirements, user stories and build progress in this lab.",
+   "checked": "The page lists support for fit-to-standard workshops and project delivery aligned with SAP Activate.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP SuccessFactors Employee Central technical information",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/hcm/employee-central-hris/technical-information.html",
+   "kind": "Official product resource",
+   "why": "Entry point to implementation guides, in-app extensibility and integration content for Employee Central builds.",
+   "checked": "The page lists implementation guides, integration guides, in-app extensibility and SAP BTP options for Employee Central.",
+   "status": "verified"
+  },
+  {
+   "title": "The 2020 Scrum Guide",
+   "publisher": "Ken Schwaber and Jeff Sutherland",
+   "url": "https://www.scrumguides.org/scrum-guide.html",
+   "kind": "Framework",
+   "why": "The source for the sprint review and the idea of a usable increment behind the sprint showcase.",
+   "checked": "The page is the 2020 Scrum Guide and describes the Sprint Review as a working session and the Increment as usable.",
+   "status": "verified"
+  },
+  {
+   "title": "DORA software delivery performance metrics",
+   "publisher": "DORA (Google Cloud)",
+   "url": "https://dora.dev/guides/dora-metrics/",
+   "kind": "Research",
+   "why": "Measures of how fast and how safely changes reach production, useful for judging a build team.",
+   "checked": "The page lists five metrics across throughput and instability and says DORA is a programme run by Google Cloud.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Implementation Intelligence Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/05-Build/README.md",
+   "what": "Lab README: intent, loop and activity contract"
+  },
+  {
+   "title": "Cloud ALM Features for an Employee Central implementation",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/05-Build/examples/cloud-alm-features-ec-omniverse.md",
+   "what": "Worked example (OmniVerse Energy): when to use Features versus requirements and user stories"
+  },
+  {
+   "title": "Build Workbook, online edition (SLA-20B-05)",
+   "url": "https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-05-build-workbook/",
+   "what": "Book 05: 53 labs implementing SAP Enable Now across the SAP Activate phases"
+  },
+  {
+   "title": "Build Workbook plan",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/05-build-workbook.md",
+   "what": "The lab's book outline: workbook method, templates and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Sector ERP fit-gap hot spots",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Data migration and mock loads",
+   "Migration Modernization Lab"
+  ],
+  [
+   "Test strategy, SIT and UAT",
+   "Quality Assurance Lab"
+  ],
+  [
+   "Project charter, RAID and steering",
+   "Project Performance Lab"
+  ],
+  [
+   "Clean-core strategy and target architecture",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Interface mapping and build",
+   "Integration Intelligence Lab"
+  ],
+  [
+   "Implementing SAP Enable Now step by step",
+   "Build Workbook (Book 05), already built"
+  ]
+ ],
+ "glossary": [
+  [
+   "Fit-to-standard",
+   "A workshop method that shows the standard process first and captures only the differences that matter."
+  ],
+  [
+   "Delta requirement",
+   "A business need that the standard process does not meet as delivered."
+  ],
+  [
+   "Scope item",
+   "A packaged standard business process in SAP Best Practices, with its flow and test script."
+  ],
+  [
+   "Configuration workbook",
+   "A record of every setting: object, value, variant, reason and who agreed."
+  ],
+  [
+   "Configuration log",
+   "A dated record of changes to settings in each environment, with old and new values."
+  ],
+  [
+   "Key user extensibility",
+   "Adding fields, logic or screens to a cloud system with in-app tools and no traditional code."
+  ],
+  [
+   "Developer extensibility",
+   "Building extensions inside the system with code limited to released interfaces."
+  ],
+  [
+   "Side-by-side extension",
+   "An application built on a separate platform that connects to the core through stable APIs."
+  ],
+  [
+   "Increment",
+   "A usable, working piece of the solution produced in a sprint."
+  ],
+  [
+   "Solution walkthrough",
+   "A session where the process owner checks the built solution end to end and signs it off."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

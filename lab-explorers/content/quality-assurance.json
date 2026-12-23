@@ -1,0 +1,790 @@
+{
+ "n": "08",
+ "intent": "Validate",
+ "name": "Quality Assurance Lab",
+ "acr": "QAL",
+ "slug": "quality-assurance",
+ "folder": "08-Validate",
+ "notion": "https://app.notion.com/p/3cfce6de6089821391120190626a5a66",
+ "stage": "Intermediate",
+ "core": "Ensure systems function correctly and meet business expectations",
+ "outcome": "Think quality-first before go-live",
+ "typical": "Testing, defect management, UAT, SIT, regression testing",
+ "promise": "Expect. Test. Prove.",
+ "lead": "Learn to stand between a defect and a disaster. Rank what could go wrong, design tests around real business scenarios with the expected result written first, run them with evidence and decide go-live readiness on numbers, not on hope.",
+ "loop": [
+  [
+   "Frame",
+   "Name the risk",
+   "What failure would hurt most"
+  ],
+  [
+   "Explore",
+   "Find the scenarios",
+   "Requirements and exploration"
+  ],
+  [
+   "Create",
+   "Write the tests",
+   "Expected results first"
+  ],
+  [
+   "Validate",
+   "Run and triage",
+   "Defects with evidence"
+  ],
+  [
+   "Reflect",
+   "Test the tests",
+   "Gaps and escapes"
+  ]
+ ],
+ "rules": [
+  [
+   "Validate is your intent",
+   "Your job is to ensure systems function correctly and meet business expectations."
+  ],
+  [
+   "Quality-first, always",
+   "Think about quality from day one, not as a final checkbox before go-live."
+  ],
+  [
+   "Test the business, not just the button",
+   "Design UAT and SIT around real business scenarios, not isolated clicks."
+  ],
+  [
+   "Treat every defect as a lesson",
+   "Manage defects with discipline; each one reveals how to build better."
+  ],
+  [
+   "Regression is respect",
+   "Re-test what already worked. Protecting old value is as important as proving new value."
+  ],
+  [
+   "Step up to the Intermediate bar",
+   "This is an Intermediate-stage lab. Rigor and skepticism are your strengths."
+  ],
+  [
+   "Assure quality across the 11 GICS sectors",
+   "Acceptable risk differs by sector. Calibrate your testing to the stakes."
+  ],
+  [
+   "Quality guards the mission",
+   "Every defect you catch protects a real human experience. That is sacred work."
+  ]
+ ],
+ "dos": [
+  [
+   "Think about quality from day one",
+   "Treat quality as a last-minute checkbox"
+  ],
+  [
+   "Design tests around real business scenarios",
+   "Test isolated buttons without context"
+  ],
+  [
+   "Re-test what already worked (regression)",
+   "Assume old functionality still works after changes"
+  ],
+  [
+   "Treat each defect as a lesson",
+   "Hide or dismiss defects"
+  ],
+  [
+   "Manage defects with discipline and tracking",
+   "Fix issues without logging them"
+  ],
+  [
+   "Apply rigor and healthy skepticism",
+   "Assume a system works just because it looks fine"
+  ],
+  [
+   "Calibrate testing to the stakes of each sector",
+   "Apply identical risk tolerance across all sectors"
+  ],
+  [
+   "Run UAT and SIT against business expectations",
+   "Sign off without proper user acceptance testing"
+  ],
+  [
+   "Protect users by catching issues before go-live",
+   "Let preventable defects reach production"
+  ],
+  [
+   "Document test cases and results clearly",
+   "Rely on memory for what was tested"
+  ]
+ ],
+ "pen": {
+  "home": "My B.Tech at NIST trained me to check a result before I believe it. In this lab that habit becomes the Validate method: write the expected result first, then run the test, then decide. Quality is a decision backed by evidence, not a feeling on go-live day.",
+  "sectors": "Consulting at enterprise scale shows you that the same kind of defect costs very different amounts in different industries. Calibrate each test to what a failure would harm in that sector. A missed edge case in a clinical system is not the same as one in a retail promotion.",
+  "domains": "Payroll is one of the least forgiving domains I know, because one wrong result reaches every employee at once. Every domain has a moment like that, a run or a close or a shipment that cannot be quietly undone. Build your regression pack around those moments first."
+ },
+ "plays": [
+  {
+   "id": "QAL-P1",
+   "title": "Risk-based test scope matrix",
+   "when": "When there is more to test than time allows.",
+   "how": "Rate each business scenario by likelihood of failure and impact if it fails. High-high scenarios get the deepest testing and independent review; low-low may get a smoke test only.",
+   "output": "A scope matrix with test depth per scenario",
+   "origin": "ISTQB risk-based testing"
+  },
+  {
+   "id": "QAL-P2",
+   "title": "Entry and exit gate card",
+   "when": "Before any test cycle starts.",
+   "how": "Write what must be true to start the cycle (environment, data, build, scripts) and to finish it (pass rate, open defects by severity, critical scenarios covered). Agree it with the business before testing, not after.",
+   "output": "A signed gate card for SIT or UAT",
+   "origin": "ISTQB entry and exit criteria"
+  },
+  {
+   "id": "QAL-P3",
+   "title": "Expected result first",
+   "when": "Whenever a test case is written.",
+   "how": "Write the precondition, the data and the exact expected result before anyone runs the step. A test without a written expected result cannot fail, so it cannot prove anything.",
+   "output": "Test cases with expected results",
+   "origin": "SuccessLabs Validate Testbook"
+  },
+  {
+   "id": "QAL-P4",
+   "title": "Boundary and partition drill",
+   "when": "When an input has ranges or categories.",
+   "how": "Split inputs into classes that should behave the same, then test the edges of each class and one step either side. Most rule defects live at the edges.",
+   "output": "A compact test set covering every class and boundary",
+   "origin": "ISTQB black-box test techniques"
+  },
+  {
+   "id": "QAL-P5",
+   "title": "Pairwise combination set",
+   "when": "When many settings combine and full coverage is impossible.",
+   "how": "List the factors and their values, then generate a set where every pair of values appears at least once. Add the combinations the business fears most by hand.",
+   "output": "A pairwise test set with business-critical additions",
+   "origin": "NIST combinatorial testing research"
+  },
+  {
+   "id": "QAL-P6",
+   "title": "Traceability thread",
+   "when": "When someone asks whether a requirement was really tested.",
+   "how": "Link each requirement to its user story, its test cases, their results and any defects. A requirement with no thread is untested, whatever the status report says.",
+   "output": "A requirement-to-test traceability matrix",
+   "origin": "SuccessLabs Validate Testbook"
+  },
+  {
+   "id": "QAL-P7",
+   "title": "Defect triage huddle",
+   "when": "Daily during SIT and UAT.",
+   "how": "Review new defects in a short meeting: confirm reproduction, set severity by impact and priority by urgency, assign an owner and a retest date. Never let pressure lower a severity without new evidence.",
+   "output": "A triaged defect log",
+   "origin": "Test management practice"
+  },
+  {
+   "id": "QAL-P8",
+   "title": "Exploratory charter session",
+   "when": "When scripted tests feel too neat.",
+   "how": "Write a charter with a mission, an area and a timebox, then explore as a real user would and note what you tried and found. Turn strong findings into scripted regression tests.",
+   "output": "Session notes with defects and new test ideas",
+   "origin": "Exploratory testing practice (GOV.UK Service Manual)"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "Which tests prove a maintenance and safety process works before a plant trusts it?",
+   "challenges": [
+    "Derive scenarios for a permit-to-work approval, including negative cases",
+    "Set an exit criterion where safety steps may have zero open defects",
+    "Build test data for equipment in every lifecycle status"
+   ],
+   "sap": "Build test cases in SAP Cloud ALM for the maintenance processes and link each one to its requirement.",
+   "agnostic": "Any safety-related test set starts with negative cases and a zero-tolerance exit rule for safety steps.",
+   "artifact": "Permit-to-work test scenarios with exit criteria"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How do you prove that quality inspection and batch release behave correctly at every limit?",
+   "challenges": [
+    "Apply boundary value analysis to inspection tolerances",
+    "Design pairwise combinations of material, plant and inspection type",
+    "Write the expected result for a batch that fails one characteristic"
+   ],
+   "sap": "Prepare quality management test cases in SAP Cloud ALM and automate the repeatable ones with SAP Test Automation by Tricentis.",
+   "agnostic": "Any inspection test set uses boundary values for tolerances and pairwise sets for combinations.",
+   "artifact": "Boundary and pairwise test set for inspection"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "Which scenarios must pass before a production change reaches a line where a defect could hurt someone?",
+   "challenges": [
+    "Rank production scenarios with a likelihood and impact matrix",
+    "Write a SIT case for a machine stop status reaching the ERP",
+    "Set a quality gate that blocks release when one critical test fails"
+   ],
+   "sap": "Use SAP Cloud ALM test plans for production order scenarios, tagged by risk.",
+   "agnostic": "On any platform, risk ranking sets the depth: critical scenarios get full coverage and an independent reviewer.",
+   "artifact": "Risk-ranked production test scope matrix"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do you prove an online store will survive its biggest sale day?",
+   "challenges": [
+    "Define a load profile from last year's peak hour",
+    "Write performance acceptance criteria for checkout",
+    "Plan a full regression run after the last code freeze"
+   ],
+   "sap": "Look at how SAP Commerce Cloud releases are tested and where load tests sit beside functional test plans.",
+   "agnostic": "Any peak test needs a realistic load profile, a response-time criterion and a final regression run.",
+   "artifact": "Peak-day performance test plan"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you test pricing and promotions so the right price reaches every shelf and invoice?",
+   "challenges": [
+    "Build decision tables for promotion rules",
+    "Design test data for overlapping promotions",
+    "Plan UAT with category managers using a real promotion calendar"
+   ],
+   "sap": "Build pricing test cases in SAP Cloud ALM and assign business testers in UAT test plans.",
+   "agnostic": "Any pricing test uses decision tables and real calendar overlaps.",
+   "artifact": "Promotion decision table with UAT scenarios"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you test a regulated system so the evidence would satisfy an inspector?",
+   "challenges": [
+    "Scale testing to each system's impact using a risk-based GAMP 5 view",
+    "Write evidence rules: who signs, what is captured, how deviations are logged",
+    "Plan audit trail tests for changes to records"
+   ],
+   "sap": "Use SAP Cloud ALM test execution records as the base for traceable evidence in a validated SAP landscape.",
+   "agnostic": "Any validated system test links each requirement to a signed test with captured evidence and logged deviations.",
+   "artifact": "Risk-scaled validation test plan with evidence rules"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you prove a payment run and a statutory report are right before money or filings leave the company?",
+   "challenges": [
+    "Write end-to-end SIT scenarios from invoice to bank file",
+    "Design negative tests for blocked vendors and duplicate payments",
+    "Compare statutory report output with an independent calculation"
+   ],
+   "sap": "Use SAP Cloud ALM test plans for finance scenarios and SAP Test Automation by Tricentis for repeated payment runs.",
+   "agnostic": "Any payment test combines end-to-end SIT, negative cases and an independent oracle for reports.",
+   "artifact": "Invoice-to-bank SIT pack with negative cases"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "Which tests should be automated first, and at which layer, to keep releases fast and safe?",
+   "challenges": [
+    "Sort an existing suite into unit, service and UI layers",
+    "Pick ten regression tests to automate by business value and stability",
+    "Write a policy for flaky tests"
+   ],
+   "sap": "Study SAP Test Automation by Tricentis and its link with SAP Cloud ALM for regression of SAP releases.",
+   "agnostic": "Follow the test pyramid on any stack: many fast low-level tests and few end-to-end ones.",
+   "artifact": "Automation candidate list by pyramid layer"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do you test that a subscriber is rated and billed correctly through every plan change?",
+   "challenges": [
+    "Use state transition testing for upgrades and downgrades",
+    "Build test data for changes in the middle of a billing cycle",
+    "Calculate the expected bill before running each test"
+   ],
+   "sap": "Prepare subscription billing test cases in SAP Cloud ALM.",
+   "agnostic": "Any rating test uses state transitions and expected bills calculated in advance.",
+   "artifact": "Plan-change state transition tests with expected bills"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you prove the first bills after a release are accurate for every tariff?",
+   "challenges": [
+    "Partition customers into tariff equivalence classes",
+    "Design boundary tests for consumption bands",
+    "Set a billing accuracy exit criterion for UAT"
+   ],
+   "sap": "Use SAP Cloud ALM test plans for SAP S/4HANA Utilities billing scenarios.",
+   "agnostic": "Any billing test uses equivalence classes by tariff and boundary values by band.",
+   "artifact": "Tariff equivalence class test set"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you test lease accounting so every contract posts the right amounts over its whole life?",
+   "challenges": [
+    "Write test cases for lease start, modification and early end",
+    "Design test data for leases in three currencies",
+    "Plan regression after a change to the interest rate table"
+   ],
+   "sap": "Prepare lease scenarios as test cases in SAP Cloud ALM, linked to their requirements.",
+   "agnostic": "Any lease test follows the contract life cycle with expected postings for each event.",
+   "artifact": "Lease life-cycle test cases with expected postings"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you prove that a hire, a transfer and a pay change give the right result in every connected HR process?",
+   "challenges": [
+    "Write SIT scenarios that follow one employee from hire to first payslip",
+    "Design a payroll regression comparison with agreed tolerances",
+    "Plan UAT with HR administrators using masked real cases"
+   ],
+   "sap": "Use SAP Cloud ALM test plans for SuccessFactors and payroll scenarios.",
+   "agnostic": "Any HR test follows the employee through each process and compares pay results with a baseline.",
+   "artifact": "Hire-to-payslip SIT scenario set"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "Which customer journeys must pass end to end before a CX release goes live?",
+   "challenges": [
+    "Derive test scenarios from a lead-to-order journey",
+    "Write exploratory charters for the service agent screen",
+    "Set severity rules for customer-facing errors"
+   ],
+   "sap": "Use SAP Cloud ALM for SAP Sales Cloud and SAP Service Cloud test cases.",
+   "agnostic": "Any CX test mixes scripted journeys with timeboxed exploratory charters.",
+   "artifact": "Customer journey test scenarios with exploratory charters"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you test a financial close so every step produces numbers you can defend?",
+   "challenges": [
+    "Build a traceability matrix from close requirements to tests",
+    "Write negative tests for posting period controls",
+    "Design expected results for currency revaluation"
+   ],
+   "sap": "Link close requirements to test cases in SAP Cloud ALM for traceability.",
+   "agnostic": "Any close test traces each requirement to a test with an expected figure.",
+   "artifact": "Close requirement-to-test traceability matrix"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you prove approvals and invoice matching work for every buying route?",
+   "challenges": [
+    "Use decision tables for approval thresholds",
+    "Write tests for quantity and price variances in invoice matching",
+    "Plan UAT with requesters, buyers and accounts payable"
+   ],
+   "sap": "Prepare procure-to-pay test cases in SAP Cloud ALM, including SAP Ariba steps.",
+   "agnostic": "Any procure-to-pay test uses decision tables for approvals and variance cases for matching.",
+   "artifact": "Approval decision table and match variance tests"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you prove that a change to warehouse logic does not break picking, packing and shipping?",
+   "challenges": [
+    "Build a regression pack for the outbound process",
+    "Design test data for split deliveries and partial picks",
+    "Write entry criteria for warehouse UAT"
+   ],
+   "sap": "Use SAP Cloud ALM test plans for SAP Extended Warehouse Management scenarios.",
+   "agnostic": "Any warehouse test keeps an outbound regression pack and realistic split-delivery data.",
+   "artifact": "Outbound regression pack"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How does a programme decide when quality is good enough to go live?",
+   "challenges": [
+    "Write a test strategy for a multi-wave programme",
+    "Set entry and exit criteria for SIT and UAT",
+    "Design a daily test report a steering group can read in one minute"
+   ],
+   "sap": "Use SAP Cloud ALM test progress as the source for programme quality reporting.",
+   "agnostic": "Any programme defines quality gates in numbers: pass rate, open defects by severity and coverage of critical scenarios.",
+   "artifact": "Programme test strategy with quality gates"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a leader protect the time and honesty that testing needs when a deadline presses?",
+   "challenges": [
+    "Write a quality risk statement that names open risks plainly",
+    "Decide what a leader does when UAT finds a severe defect late",
+    "Write a rule that stops pressure from lowering defect severity"
+   ],
+   "sap": "Use defect and test status from SAP Cloud ALM as the shared facts in the quality conversation.",
+   "agnostic": "On any platform, a leader reads quality from agreed gates and refuses to change severity without evidence.",
+   "artifact": "Quality risk statement for sponsors"
+  }
+ ],
+ "activities": [
+  {
+   "id": "QAL-A01",
+   "step": "Frame",
+   "title": "Worst-day list",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "List the five failures that would hurt the business most if they reached users. For each, name who would be hurt and how you would know.",
+   "output": "Ranked worst-day list",
+   "prompt": "Which failure on your list would nobody notice until it was too late?"
+  },
+  {
+   "id": "QAL-A02",
+   "step": "Frame",
+   "title": "Gate card first",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Write entry and exit criteria for one test cycle with a partner who plays the business owner. Agree numbers, not adjectives.",
+   "output": "Signed entry and exit gate card",
+   "prompt": "What number would make you say no to go-live?"
+  },
+  {
+   "id": "QAL-A03",
+   "step": "Explore",
+   "title": "Requirement to scenario mining",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Read three requirements or user stories and derive business scenarios from each, including at least one negative scenario per requirement.",
+   "output": "Scenario list traced to requirements",
+   "prompt": "Which requirement turned out to be untestable as written?"
+  },
+  {
+   "id": "QAL-A04",
+   "step": "Explore",
+   "title": "Timeboxed exploration",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Write a charter with a mission and a timebox, then explore a demo system or sandbox as a real user would. One drives, one notes what was tried and found.",
+   "output": "Exploratory session notes",
+   "prompt": "What did exploring show you that no script would have?"
+  },
+  {
+   "id": "QAL-A05",
+   "step": "Create",
+   "title": "Write tests, expected results first",
+   "format": "Solo",
+   "time": "1 h",
+   "what": "Write five test cases with preconditions, data, steps and expected results. Use at least one boundary and one partition technique.",
+   "output": "Test case set",
+   "prompt": "Which expected result was hardest to write, and what does that say about the requirement?"
+  },
+  {
+   "id": "QAL-A06",
+   "step": "Create",
+   "title": "Regression pack builder",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Choose the tests that protect the business-critical moments in your domain and order them by value. Mark which ones are candidates for automation.",
+   "output": "Prioritised regression pack",
+   "prompt": "If you could run only ten tests after every change, which ten?"
+  },
+  {
+   "id": "QAL-A07",
+   "step": "Validate",
+   "title": "Execute and log",
+   "format": "Pair",
+   "time": "1 h",
+   "what": "Run your test cases on a sandbox or demo. Log every defect with steps to reproduce, expected and actual result, evidence and a proposed severity.",
+   "output": "Execution log and defect records",
+   "prompt": "Could someone else reproduce your defect from your log alone?"
+  },
+  {
+   "id": "QAL-A08",
+   "step": "Validate",
+   "title": "Triage huddle",
+   "format": "Group role-play",
+   "time": "30 min",
+   "what": "Hold a defect triage meeting with peers playing developer, business owner and test lead. Set severity, priority, owner and retest date for each defect.",
+   "output": "Triaged defect log",
+   "prompt": "Which severity did someone try to lower, and what evidence settled it?"
+  },
+  {
+   "id": "QAL-A09",
+   "step": "Reflect",
+   "title": "Missed-by-test review",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "Take one defect found late or after testing in a case you know or a published example. Write why your tests would or would not have caught it, and the test you would add.",
+   "output": "Test gap note",
+   "prompt": "What kind of defect does your current way of testing never find?"
+  },
+  {
+   "id": "QAL-A10",
+   "step": "Reflect",
+   "title": "Coverage honesty check",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "Swap traceability matrices with a peer. They mark every requirement with no passed test and every test with no requirement. Agree what to add or cut.",
+   "output": "Coverage gap list",
+   "prompt": "Where did your status report look greener than your evidence?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "business",
+   "name": "Business scenario focus",
+   "what": "Do the tests follow real business work?",
+   "l1": "Isolated clicks",
+   "l3": "Scenarios named, few end to end",
+   "l5": "End-to-end business scenarios with negative paths"
+  },
+  {
+   "key": "risk",
+   "name": "Risk calibration",
+   "what": "Is test depth set by risk and sector stakes?",
+   "l1": "Same depth everywhere",
+   "l3": "Risks named, depth not adjusted",
+   "l5": "Depth set by a likelihood and impact matrix fitted to the sector"
+  },
+  {
+   "key": "design",
+   "name": "Test design technique",
+   "what": "Are recognised techniques used to choose test cases?",
+   "l1": "Ad hoc cases",
+   "l3": "One technique used",
+   "l5": "Partitions, boundaries, decision tables or pairwise chosen to fit each input"
+  },
+  {
+   "key": "trace",
+   "name": "Evidence and traceability",
+   "what": "Can every result be traced and proven?",
+   "l1": "Results not recorded",
+   "l3": "Results recorded, links partial",
+   "l5": "Every requirement traced to tests, results and evidence"
+  },
+  {
+   "key": "defects",
+   "name": "Defect discipline",
+   "what": "Are defects logged, triaged and retested properly?",
+   "l1": "Defects mentioned informally",
+   "l3": "Logged with severity",
+   "l5": "Logged with reproduction, evidence, severity, priority, owner and retest result"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "ISTQB Glossary of Software Testing Terms",
+   "publisher": "ASTQB (US board of ISTQB)",
+   "url": "https://astqb.org/resources/glossary-of-software-testing-terms/",
+   "kind": "Standard",
+   "why": "The shared definitions behind the testing words used in this lab.",
+   "checked": "The page presents the ISTQB glossary of software testing terms with links to the online version.",
+   "status": "verified"
+  },
+  {
+   "title": "Certified Tester Foundation Level (CTFL) v4.0",
+   "publisher": "ISTQB",
+   "url": "https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0",
+   "kind": "Framework",
+   "why": "A body of knowledge for test techniques and test management; read it for the concepts, not as exam practice.",
+   "checked": "The page lists testing principles, test techniques, test management and defect handling as covered topics.",
+   "status": "verified"
+  },
+  {
+   "title": "ISO/IEC/IEEE 29119-1:2022 Software testing, Part 1: General concepts",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/81291.html",
+   "kind": "Standard",
+   "why": "The international standard series for software testing concepts and processes.",
+   "checked": "The page gives the title and an abstract describing general concepts on which the rest of the series builds.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Test Management in SAP Cloud ALM",
+   "publisher": "SAP Support Portal",
+   "url": "https://support.sap.com/en/alm/sap-cloud-alm/implementation/sap-cloud-alm-implementation-expert-portal/testmanagement.html",
+   "kind": "Official product resource",
+   "why": "Where SAP test cases, test plans, execution and defects are managed in many projects.",
+   "checked": "The page covers manual and automated test preparation, traceability to requirements, test plans, execution and defects.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Test Automation by Tricentis",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/technology-platform/test-automation.html",
+   "kind": "Official product resource",
+   "why": "The SAP-sold route to automating regression tests across SAP and non-SAP applications.",
+   "checked": "The page describes a cloud test automation platform that integrates with SAP Cloud ALM.",
+   "status": "verified"
+  },
+  {
+   "title": "The Practical Test Pyramid",
+   "publisher": "martinfowler.com (article by Ham Vocke)",
+   "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+   "kind": "Method",
+   "why": "Helps you decide at which layer each automated test belongs.",
+   "checked": "The article argues for many small fast tests, fewer broader ones and very few end-to-end tests.",
+   "status": "verified"
+  },
+  {
+   "title": "Automated Combinatorial Testing for Software",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/Projects/automated-combinatorial-testing-for-software",
+   "kind": "Research",
+   "why": "The research behind pairwise and combinatorial test sets.",
+   "checked": "The page describes combinatorial testing and the finding that most failures come from interactions of a few variables.",
+   "status": "verified"
+  },
+  {
+   "title": "Exploratory testing",
+   "publisher": "GOV.UK Service Manual",
+   "url": "https://www.gov.uk/service-manual/technology/exploratory-testing",
+   "kind": "Method",
+   "why": "Practical guidance for charters and timeboxed exploratory sessions.",
+   "checked": "The page explains unscripted testing with a charter per session and a timebox.",
+   "status": "verified"
+  },
+  {
+   "title": "What you need to know about the GAMP 5 Guide, 2nd Edition",
+   "publisher": "ISPE Pharmaceutical Engineering",
+   "url": "https://ispe.org/pharmaceutical-engineering/january-february-2023/what-you-need-know-about-gampr-5-guide-2nd-edition",
+   "kind": "Framework",
+   "why": "How regulated health and life-science systems scale testing to risk.",
+   "checked": "The article describes the second edition's risk-based approach that scales activities to system impact and complexity. The guide itself is a paid publication we did not open.",
+   "status": "partly-verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Quality Assurance Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/08-Validate",
+   "what": "The lab's scaffold in the SuperLabs repo, with the Validate loop and the reusable activity contract"
+  },
+  {
+   "title": "Validate Testbook plan (SLA-20B-08)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/08-validate-testbook.md",
+   "what": "The lab's book outline: test method, script template, traceability matrix, defect log and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Production incidents and root-cause analysis",
+   "Application Management Services Lab"
+  ],
+  [
+   "Certification exam practice, including ISTQB exams",
+   "Certification Command Lab"
+  ],
+  [
+   "Acceptance of prototypes and accelerators",
+   "Product Prototyping Lab"
+  ],
+  [
+   "Configuration decisions and build sprints",
+   "Implementation Intelligence Lab"
+  ],
+  [
+   "Migration loads and reconciliation",
+   "Migration Modernization Lab"
+  ],
+  [
+   "Programme status and steering reports",
+   "Project Performance Lab"
+  ],
+  [
+   "Proof-of-use tests for innovations",
+   "Research & Innovation explorer"
+  ]
+ ],
+ "glossary": [
+  [
+   "Test basis",
+   "The requirements, stories or documents a test is derived from."
+  ],
+  [
+   "Test oracle",
+   "The source you trust to say what the correct result should be."
+  ],
+  [
+   "Equivalence partition",
+   "A group of inputs the system should treat the same way, so one test can stand for the group."
+  ],
+  [
+   "Boundary value",
+   "A value at the edge of a partition, where rule defects most often hide."
+  ],
+  [
+   "SIT",
+   "System integration testing: proving connected systems work together on business scenarios."
+  ],
+  [
+   "UAT",
+   "User acceptance testing: business users confirming the system meets their real needs."
+  ],
+  [
+   "Regression test",
+   "A re-run of tests that passed before, to show a change broke nothing."
+  ],
+  [
+   "Entry criteria",
+   "Conditions that must be true before a test cycle may start."
+  ],
+  [
+   "Exit criteria",
+   "Conditions that must be true before a test cycle may be called finished."
+  ],
+  [
+   "Defect severity",
+   "How much harm a defect does, kept separate from how urgently it is fixed."
+  ]
+ ]
+}

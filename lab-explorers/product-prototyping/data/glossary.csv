@@ -1,0 +1,11 @@
+Term,Definition
+Accelerator,A reusable asset that cuts the time needed to solve a problem that keeps coming back.
+Productisation,"Turning know-how used once into an asset others can pick up, use and pay for or credit."
+Reuse candidate,A piece of repeated work that may be worth packaging.
+Core and variant,"The part of an asset that never changes, and the named parts that change per client or sector."
+Clickable prototype,"Linked screens that behave like the finished asset, built to test before building."
+Fidelity,"How close a prototype looks and behaves to the real thing, from paper sketch to clickable mock."
+Semantic version,"A MAJOR.MINOR.PATCH number that tells users whether an update breaks, adds or fixes."
+Release note,A short record of what changed in a version and who it affects.
+Licence,"The terms that say who may use, change and share an asset."
+Adoption funnel,The stages from knowing an asset exists to reusing and recommending it.

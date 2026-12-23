@@ -1,0 +1,43 @@
+# SuperLabs territory register (no-overlap map)
+
+Each lab explorer covers ONLY its own territory. If an idea fits two labs, it goes to the lab named as owner here,
+and the other lab may only point to it in "not_here". Machine check: tools/overlap.py.
+
+## Already built: sibling explorers (nothing below may repeat these)
+- Industry Intelligence explorer (SuperLabs 19 · Scan · GIL): sector scans and value chains, platform battle cards,
+  AI use-case canvases, ERP fit-gap hot spots by sector, 2027 industry events, signal logs, futures 2032 points of view,
+  thought-leadership publisher list, cross-sector themes.
+- Research & Innovation explorer (SuperLabs 20 · Innovate · RIL): innovations in use today with evidence, challenge
+  canvas, evidence hunt, architecture sketch of an innovation, proof-of-use test, research radar (universities, Big 4,
+  MBB, Gartner, IDC, Forrester, WEF, WIPO), innovation scorecard, 2027 innovation events.
+- Experts Connect explorer (SuperLabs 18 · Engage · ECL): expert communities, professional bodies, user groups,
+  mentoring programmes, AMA and fireside sessions, question banks, network maps, session playbooks for the 8 formats,
+  expert voices, practitioner events, giving back.
+- SAP Learn → Prove explorer: SAP learning journeys and the list of SAP certifications mapped to courses, and its
+  Yoodli practice guide for certification simulations.
+- Already in his repos (link, do not rebuild): 20-book plan (17-Document/plan-20-books), Book 04 Runbook (SAP Enable
+  Now operations), Book 05 Build Workbook (Activate implementation), 02-Flow BPMN process library, 07-Connect
+  Integration Suite pages, 10-Prove certificate classification, 11-Scale CV maker, 12-Influence HR tech market
+  intelligence and sales autopilot, 16-Share notes, reels, carousels and lead-magnet dashboards, 01-Discover product
+  tour catalogue and OmniVerse activity, 09-Support AMS-PR-001 incident standard, 05-Build Cloud ALM example.
+
+## The 17 territories
+| # | Lab | Owns | Must NOT cover (owner) |
+|---|---|---|---|
+| 01 | Product Discovery (PDL) | Seeing what products exist and what value they create: product tours and demo walkthroughs as a learner, ecosystem maps, jobs-to-be-done, personas, opportunity-solution trees, assumption maps, evidence levels, field interviews and observation, "3 insights + 1 transformation idea" notes, product-value one-pagers | process maps (02), capability maps and target architecture (03), demos given to win a deal (12), building a prototype (14), market or vendor scans by sector (GIL) |
+| 02 | Process Excellence (PEL) | End-to-end processes and flow: BPMN 2.0 modelling, value stream mapping, SIPOC, process frameworks (APQC PCF), process mining and conformance, handoff and wait-time analysis, process KPIs (cycle time, first-pass yield), variant analysis, swimlanes, process ownership | capabilities and operating model (03), configuration (05), automation tech trends (15), test scripts (08) |
+| 03 | Strategy & Architecture (SAL) | Capability maps and heat maps, operating model canvas, current to target architecture, TOGAF ADM, ArchiMate views, architecture principles, architecture decision records, transition states and roadmap, clean-core and application portfolio rationalisation, reference architectures | process modelling (02), integration patterns (07), project plans (13), innovation sketches (RIL) |
+| 04 | Operations Optimization (OOL) | Running live systems day to day, proactively: run calendars, scheduled jobs and batch chains, period-end runbooks, health checks, user and role administration routines, monitoring dashboards, capacity and housekeeping, backup and restore drills, business-continuity rehearsal, operational KPIs and SLOs | tickets, incidents, problems and SLAs (09), test cycles (08), cutover (06) |
+| 05 | Implementation Intelligence (IIL) | Realising a solution: SAP Activate and other delivery methods, fit-to-standard workshops, configuration decisions and workbook, configuration log, extensibility choices (key-user, side-by-side), sprint build and showcase, solution walkthrough sign-off, realise-phase backlog | sector fit-gap hot spots (GIL), data migration (06), test strategy (08), project governance (13) |
+| 06 | Migration Modernization (MEL) | Moving data and systems: transition paths (new, system conversion, selective), legacy landscape inventory, data quality profiling and cleansing, mapping and transformation rules, SAP Migration Cockpit, mock loads, reconciliation, cutover plan and rehearsal, hypercare entry, decommissioning and archiving | integration interfaces (07), test strategy (08), day-to-day operations (04) |
+| 07 | Integration Intelligence (IEL) | How systems talk: API design and catalogues, interface inventories, integration patterns (request-reply, publish-subscribe, event-driven), middleware and iPaaS, SAP Integration Suite and Business Accelerator Hub, mapping specifications, error handling and retries, idempotency, integration monitoring, API security basics | migration loads (06), process flows (02), architecture roadmaps (03) |
+| 08 | Quality Assurance (QAL) | Proving it works: test strategy and plan, risk-based testing, test case design techniques, SIT, UAT, regression packs, test automation, defect lifecycle and triage, entry and exit criteria, test data, ISTQB terms, quality gates | production incidents (09), certification exams (10), acceptance of prototypes (14) |
+| 09 | Application Management Services (AMS) | Supporting live systems reactively and improving them: incident, problem and change practice, ITIL 4, ticket triage and priority, SLAs and SLA reports, known errors, root-cause analysis, shift-left, vendor support channels (SAP for Me, SAP Notes, KBAs), improvement backlog, AMS contract scope | proactive run routines (04), testing (08), documentation systems in general (17) |
+| 10 | Certification Command (CCL) | Passing professional exams: exam blueprints and topic weights, revision plans, concept maps, retrieval practice and spaced repetition, mock exams and error logs, exam-day routine, scenario question practice, recertification habits | the list of SAP certifications and journeys (SAP explorer), Yoodli simulation guide (SAP explorer), career branding (11) |
+| 11 | Career Acceleration (SCALE) | Careers: career strategy and target roles, resume and CV, LinkedIn profile, interviews (behavioural STAR, case, technical), portfolio of evidence, job-market reading, offers and negotiation basics, 30-60-90 day plan in a new role | content creation and posting (16), exams (10), expert networking and mentoring (ECL) |
+| 12 | Presales Precision (PSL) | Influencing a buying decision: deal qualification, value hypothesis, discovery call with a prospect, scripted demo storyboard, proof-of-concept scoping, RFP and RFI responses, business case and ROI, objection handling, win themes, proposals, orals | battle cards and vendor scans (GIL), learning-oriented product tours (01), building the prototype (14) |
+| 13 | Project Performance (PML) | Leading delivery: project charter, WBS and schedule, RAID log, RACI, governance and steering, status reporting, earned value, stakeholder plan, change control for scope, agile ceremonies at programme level, PMBOK, PRINCE2, SAFe | test plans (08), cutover runbook content (06), presales proposals (12) |
+| 14 | Product Prototyping (PPL) | Turning reusable know-how into accelerators and frameworks: accelerator canvas, packaging and versioning, low-code and clickable prototypes of an asset, pricing and licensing basics for IP, adoption metrics for an asset, productisation roadmap | innovations in use (RIL), documentation craft (17), product discovery of existing products (01) |
+| 15 | Emerging Technologies (ETL) | Reading new technology for enterprise adoption: technology radar rings, technology readiness levels, hype-cycle style placement, responsible AI and AI risk frameworks, agent and automation sandboxes, cloud and edge patterns, adoption roadmaps, skills impact | sector AI use-case canvases (GIL), innovations in use (RIL), certification (10) |
+| 16 | Media & Content (MCL) | Building a public voice: content pillars, hooks, LinkedIn posts, carousels, short video, podcasts, repurposing, content calendar, analytics, credibility and disclosure, personal brand voice | resume and LinkedIn profile (11), documentation (17), expert AMAs (ECL) |
+| 17 | Knowledge Keystone (KKL) | Turning knowledge into reusable assets: knowledge capture (SECI), documentation types (Diátaxis), templates, playbooks, guides, mind maps, taxonomy and tagging, versioning and ownership, knowledge-base governance, docs-as-code | known errors and KBAs (09), accelerators as products (14), social content (16) |

@@ -1,0 +1,820 @@
+{
+ "lab": {
+  "n": "17",
+  "intent": "Document",
+  "name": "Knowledge Keystone Lab",
+  "acr": "KKL",
+  "slug": "knowledge-keystone",
+  "folder": "17-Document",
+  "notion": "https://app.notion.com/p/381ce6de60898297a5f1819b64471bd5",
+  "stage": "Intermediate",
+  "core": "Structure and preserve knowledge into reusable organizational assets",
+  "outcome": "Build reusable intellectual property",
+  "typical": "Templates, guides, playbooks, documentation, mindmaps",
+  "promise": "Capture. Structure. Reuse.",
+  "lead": "Turn what you know into knowledge assets that work without you in the room. Draw tacit know-how out of people, choose the right kind of document, structure it, tag it so it can be found, and give it an owner, a version and a review date."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Choose what must not be lost",
+   "One piece of knowledge, one reader"
+  ],
+  [
+   "Explore",
+   "Draw it out of people",
+   "Interviews, shadowing and mind maps"
+  ],
+  [
+   "Create",
+   "Write the asset",
+   "The right type and the right template"
+  ],
+  [
+   "Validate",
+   "Test with a first-time reader",
+   "Can they act without you?"
+  ],
+  [
+   "Reflect",
+   "Publish, tag and maintain",
+   "Owner, version and review date"
+  ]
+ ],
+ "rules": [
+  [
+   "Document is your intent",
+   "You structure and preserve knowledge into reusable organisational assets."
+  ],
+  [
+   "Capture while it's fresh",
+   "Document insights as you learn them. Memory fades; assets endure."
+  ],
+  [
+   "Structure for reuse",
+   "Build templates, guides and playbooks others can pick up and run with."
+  ],
+  [
+   "Make it findable",
+   "A document no one can locate is lost. Organise with care."
+  ],
+  [
+   "Think in mindmaps and systems",
+   "Connect knowledge visually so relationships become clear."
+  ],
+  [
+   "Grow at the Intermediate level",
+   "This is an Intermediate-stage lab. Turn experience into reusable intellectual property."
+  ],
+  [
+   "Document across the 11 GICS sectors",
+   "Capture sector-specific nuances so your assets serve broad contexts."
+  ],
+  [
+   "Preservation serves the mission",
+   "The knowledge you save becomes the head start someone else needs to build good."
+  ]
+ ],
+ "dos": [
+  [
+   "Capture insights while they're fresh",
+   "Rely on memory, because it fades"
+  ],
+  [
+   "Structure knowledge for easy reuse",
+   "Create documents no one can apply"
+  ],
+  [
+   "Make assets findable and organised",
+   "Bury knowledge where no one can locate it"
+  ],
+  [
+   "Use mindmaps to connect ideas visually",
+   "Keep knowledge as disconnected fragments"
+  ],
+  [
+   "Turn experience into reusable IP at the Intermediate level",
+   "Let valuable lessons disappear"
+  ],
+  [
+   "Capture sector-specific nuances",
+   "Ignore how the 11 GICS sectors differ"
+  ],
+  [
+   "Build playbooks and guides others can follow",
+   "Document only for yourself"
+  ],
+  [
+   "Keep assets updated as things change",
+   "Let documentation go stale"
+  ],
+  [
+   "Write clearly and simply",
+   "Bury insight in dense, unreadable text"
+  ],
+  [
+   "Treat documentation as a gift to the future",
+   "See documentation as a chore"
+  ]
+ ],
+ "pen": {
+  "home": "Every SAP HCM, SuccessFactors and Employee Central Payroll implementation I have worked on depended on what the team wrote down. This lab is where you turn what you know into templates, guides and playbooks that someone can follow without you in the room. The 20-book plan kept in this lab's folder is my own practice of the same discipline.",
+  "sectors": "Integration architecture taught me that a missing document can break a landscape as surely as a missing interface. In every GICS sector, capture the nuance a newcomer would get wrong, give it a tag and a home, and your knowledge base starts protecting the work.",
+  "domains": "Global payroll transformation runs on rules that differ by country and change every year. That is why this lab asks you to give every knowledge asset a version, a named owner and a review date, in every domain from Human Capital to Leadership and Identity."
+ },
+ "plays": [
+  {
+   "id": "KKL-P1",
+   "title": "SECI spiral session",
+   "when": "When know-how lives in people rather than in documents.",
+   "how": "Move knowledge through four steps: shadow the expert (socialise), write what you saw (externalise), merge it with existing documents (combine), then have someone practise from it (internalise). Repeat with what the practice reveals.",
+   "output": "A first written asset and a list of gaps found in practice",
+   "origin": "SECI model, Ikujiro Nonaka and Hirotaka Takeuchi"
+  },
+  {
+   "id": "KKL-P2",
+   "title": "Expert capture interview",
+   "when": "Before an expert moves on, or when one person answers every question.",
+   "how": "Ask a fixed set: what do you do first, what usually goes wrong, what do newcomers miss, how do you know it is done, show me. Record the exceptions word for word.",
+   "output": "An interview sheet with steps and exceptions",
+   "origin": "SuccessLabs Document Handbook"
+  },
+  {
+   "id": "KKL-P3",
+   "title": "Four-type sort",
+   "when": "When documents try to do everything at once.",
+   "how": "Classify each document as a tutorial, a how-to guide, a reference or an explanation. Split any document that mixes two types into separate pieces that link to each other.",
+   "output": "A document inventory sorted by type, with splits marked",
+   "origin": "Diátaxis documentation framework"
+  },
+  {
+   "id": "KKL-P4",
+   "title": "Mind map before the draft",
+   "when": "When the topic feels too big to start writing.",
+   "how": "Put the subject at the centre and draw every idea, decision and dependency as branches. The main branches become sections; loose ends become questions for the expert.",
+   "output": "A mind map that doubles as an outline",
+   "origin": "SuccessLabs"
+  },
+  {
+   "id": "KKL-P5",
+   "title": "Playbook skeleton",
+   "when": "When a situation recurs and people need to act the same way each time.",
+   "how": "Write five parts: the trigger, the roles, the steps, the decision points with their options, and the exit condition. Keep each step to one action.",
+   "output": "A playbook skeleton ready to fill",
+   "origin": "SuccessLabs Document Handbook"
+  },
+  {
+   "id": "KKL-P6",
+   "title": "Tag and taxonomy pass",
+   "when": "When people cannot find what already exists.",
+   "how": "Agree a small controlled vocabulary with facets such as sector, domain, document type and audience. Test the groupings with a quick card sort and tag every asset with core metadata: title, creator, subject, date.",
+   "output": "A taxonomy and a tagged asset list",
+   "origin": "Dublin Core metadata and card sorting practice"
+  },
+  {
+   "id": "KKL-P7",
+   "title": "Owner, version, review stamp",
+   "when": "Every time an asset is published or changed.",
+   "how": "Give each asset a named owner, a version, the date it was last reviewed and the date of its next review. Anything past its review date is flagged until someone confirms or retires it.",
+   "output": "A stamped asset and a review calendar",
+   "origin": "Knowledge management system practice (ISO 30401)"
+  },
+  {
+   "id": "KKL-P8",
+   "title": "Docs-as-code flow",
+   "when": "When documentation must change as fast as the work it describes.",
+   "how": "Write in plain-text markup kept under version control, review changes through pull requests, run automated checks such as broken links, and publish to a site on merge.",
+   "output": "A documentation repository with a review and publish flow",
+   "origin": "Write the Docs, Docs as Code"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "Which safety and operating know-how in an energy company lives only in experienced people's heads, and how would you capture it before it walks out the door?",
+   "challenges": [
+    "Interview a retiring operator with a capture sheet and turn the notes into a how-to guide",
+    "Sort a site's safety documents into the four documentation types",
+    "Give every safety procedure an owner, a version and a review date"
+   ],
+   "sap": "Link each captured procedure to its SAP S/4HANA maintenance task list by reference, so the guide and the system point to each other.",
+   "agnostic": "Hold procedures in any knowledge base or Git repository with the same owner and review stamp.",
+   "artifact": "Safety how-to guide with an owner, version and review stamp"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How do you preserve the reasoning behind a plant recipe or a mine plan so a new engineer can follow it?",
+   "challenges": [
+    "Mind map the decisions behind one recipe change",
+    "Write an explanation page on why the plant runs a step the way it does",
+    "Tag the page by site, material and process"
+   ],
+   "sap": "Name the SAP S/4HANA recipe and specification objects inside the explanation, without copying configuration.",
+   "agnostic": "The same tags and structure work in any document system.",
+   "artifact": "Recipe decision mind map with an explanation page"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How would you turn scattered maintenance notes into a manual set a new technician can actually use?",
+   "challenges": [
+    "Split one long manual into a tutorial, a how-to guide and a reference page",
+    "Test the how-to guide with a first-time reader and count their questions",
+    "Set a review cycle tied to equipment changes"
+   ],
+   "sap": "Point each manual page to the SAP S/4HANA equipment record or task list it supports.",
+   "agnostic": "Any document platform can carry the split and the review cycle.",
+   "artifact": "Maintenance manual set split by documentation type"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "What must every new store team know on day one, and how would you organise it as a library they can find their way around?",
+   "challenges": [
+    "Card sort store topics with five staff to design the library structure",
+    "Write a store-opening playbook skeleton",
+    "Name the owner who keeps the library current"
+   ],
+   "sap": "Name the SAP Commerce Cloud or SAP S/4HANA retail steps the playbook relies on, by reference only.",
+   "agnostic": "Run the card sort on paper or in any online tool.",
+   "artifact": "Store knowledge library structure from a card sort"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you keep brand standards and product specifications consistent across markets?",
+   "challenges": [
+    "Build a reference template for product specifications",
+    "Write a style checklist for brand documents",
+    "Version the template and log what changed"
+   ],
+   "sap": "Map the template's fields to SAP S/4HANA product master attributes so the document and the system agree.",
+   "agnostic": "Keep the template in any shared repository with version history.",
+   "artifact": "Product specification reference template with a change log"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you document a hospital procedure so it is accurate, current and easy to follow under pressure?",
+   "challenges": [
+    "Rewrite a dense procedure as numbered steps in plain language",
+    "Define who signs off the procedure and how often it is reviewed",
+    "Tag procedures by ward, role and risk level"
+   ],
+   "sap": "Link workforce-related procedures to SAP SuccessFactors Learning items, and keep clinical content in the hospital's own controlled system.",
+   "agnostic": "Any controlled document system with sign-off and review dates will do.",
+   "artifact": "Plain-language procedure with a sign-off and review rule"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you structure policies and control documents so an auditor and a new joiner can both find what they need?",
+   "challenges": [
+    "Separate one policy into an explanation page and a reference page",
+    "Build a metadata scheme: policy owner, effective date, next review",
+    "Mind map how five policies relate to each other"
+   ],
+   "sap": "Name the SAP S/4HANA authorisation and control concepts a policy depends on, by reference.",
+   "agnostic": "The same metadata scheme fits any policy library.",
+   "artifact": "Policy library metadata scheme"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you run technical documentation like code, so it is reviewed, versioned and published with the product?",
+   "challenges": [
+    "Move one guide into Markdown in a Git repository",
+    "Add a pull-request review step for documentation changes",
+    "Check three pages against a public style guide"
+   ],
+   "sap": "Keep SAP BTP project documentation next to the code in the same repository.",
+   "agnostic": "Any Git host and static site generator can run a docs-as-code flow.",
+   "artifact": "Docs-as-code repository with review rules"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How does a media or telecom company keep editorial and product knowledge findable as teams change?",
+   "challenges": [
+    "Design a taxonomy for an editorial knowledge base",
+    "Write a how-to guide for one recurring production task",
+    "Retire three outdated pages and record why"
+   ],
+   "sap": "Name the SAP Billing and Revenue Innovation Management steps that subscriber process guides rely on.",
+   "agnostic": "Any wiki with tags and an archive status can hold the taxonomy.",
+   "artifact": "Editorial knowledge base taxonomy with a retire log"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you capture field and network know-how so a utility keeps running when experienced crews retire?",
+   "challenges": [
+    "Shadow a field job and write down the steps nobody mentions",
+    "Turn the notes into a how-to guide with captioned photos",
+    "Set a review rule for when network standards change"
+   ],
+   "sap": "Name the SAP S/4HANA Utilities and asset objects inside the guide, by reference.",
+   "agnostic": "Any mobile-friendly knowledge base can carry the guides.",
+   "artifact": "Field job how-to guide from a shadowing session"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "What goes into a property handover file so the next owner or facility team can run the building?",
+   "challenges": [
+    "Build a handover file template with sections and owners",
+    "Mind map the documents a building needs and who holds each",
+    "Test the file with someone who has never seen the building"
+   ],
+   "sap": "Link handover documents to SAP S/4HANA real estate objects by reference.",
+   "agnostic": "Any document platform with folders and metadata can hold the file.",
+   "artifact": "Property handover file template"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you preserve HR process knowledge, such as country payroll rules, so the next consultant does not start from zero?",
+   "challenges": [
+    "Write a reference page for one country's payroll rules with sources",
+    "Interview an HR expert and write down the exceptions they handle from memory",
+    "Set a yearly review linked to legal changes"
+   ],
+   "sap": "Cite SAP Help documentation for SAP SuccessFactors Employee Central Payroll inside the reference page.",
+   "agnostic": "Any HR knowledge base can carry the same reference structure.",
+   "artifact": "Country payroll rules reference page with sources"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you keep sales and service know-how in one findable place instead of in many inboxes?",
+   "challenges": [
+    "Card sort twenty sales and service topics with four colleagues",
+    "Write a how-to guide for one recurring customer request",
+    "Tag every page by product, segment and stage"
+   ],
+   "sap": "Name the SAP Sales Cloud and SAP Service Cloud objects each page relates to.",
+   "agnostic": "Any wiki or document tool can hold the structure.",
+   "artifact": "Sales and service knowledge structure from a card sort"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you document finance decisions so the reasons survive a change of controller?",
+   "challenges": [
+    "Write a decision record for one accounting policy choice",
+    "Link the decision to the policy it changed",
+    "Set an owner and a review date for each decision"
+   ],
+   "sap": "Note the SAP S/4HANA configuration area each decision affects, by name only.",
+   "agnostic": "Decision records work in any repository.",
+   "artifact": "Finance decision record set"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you capture category knowledge so a new buyer can run a sourcing event with confidence?",
+   "challenges": [
+    "Write a category explanation page: what we buy, why, and the risks",
+    "Build a playbook skeleton for one type of sourcing event",
+    "Tag pages by category and region"
+   ],
+   "sap": "Link playbook steps to SAP Ariba sourcing stages by name.",
+   "agnostic": "Any knowledge base can host category pages.",
+   "artifact": "Category explanation page with a sourcing playbook skeleton"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you document warehouse and logistics know-how so a new site can learn from an established one?",
+   "challenges": [
+    "Write a tutorial for a new warehouse supervisor's first week",
+    "Compare two sites' guides and merge them into one",
+    "Retire the duplicate pages after the merge"
+   ],
+   "sap": "Name the SAP Extended Warehouse Management processes the tutorial covers.",
+   "agnostic": "Any document platform can host the merged guides.",
+   "artifact": "First-week tutorial for a warehouse supervisor"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How do you capture what a transformation programme learned so the next programme starts ahead?",
+   "challenges": [
+    "Run a SECI session with three programme members",
+    "Build a lessons library tagged by phase and theme",
+    "Assign owners to the ten most reused lessons"
+   ],
+   "sap": "Tag lessons with the SAP Activate phase they belong to, where one applies.",
+   "agnostic": "Any knowledge base with tags can host the lessons library.",
+   "artifact": "Tagged programme lessons library"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a leader turn personal know-how into a mind map or guide the team can use?",
+   "challenges": [
+    "Mind map your own decision habits",
+    "Write an explanation page on how you set priorities",
+    "Ask a team member to use it for a week and give feedback"
+   ],
+   "sap": "SAP SuccessFactors Learning can host the guide; the knowledge stays yours.",
+   "agnostic": "Any notes tool or wiki works.",
+   "artifact": "Leader's decision-habits mind map and guide"
+  }
+ ],
+ "acts": [
+  {
+   "id": "KKL-A01",
+   "step": "Frame",
+   "title": "Single-holder list",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "List the knowledge in your team that only one person holds. Rate each item for how much would break if that person left tomorrow. Pick the highest-risk item to document.",
+   "output": "Single-holder risk list with one item chosen",
+   "prompt": "If you left tomorrow, which question would your team not be able to answer?"
+  },
+  {
+   "id": "KKL-A02",
+   "step": "Frame",
+   "title": "Reader and purpose card",
+   "format": "Pair",
+   "time": "20 min",
+   "what": "Write who will read the asset, what they must be able to do after reading it, and which documentation type that implies. Your partner challenges the type.",
+   "output": "Reader, purpose and type card",
+   "prompt": "Is your reader trying to learn, to get a task done, to look something up or to understand why?"
+  },
+  {
+   "id": "KKL-A03",
+   "step": "Explore",
+   "title": "Capture interview",
+   "format": "Fieldwork",
+   "time": "1 h",
+   "what": "Interview the expert with the fixed capture questions and ask them to show, not tell. Record exceptions in their own words.",
+   "output": "Completed capture interview sheet",
+   "prompt": "What did the expert do that they never mentioned until you watched?"
+  },
+  {
+   "id": "KKL-A04",
+   "step": "Explore",
+   "title": "Knowledge mind map",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Map the topic from the interview: decisions, dependencies, exceptions and open questions as branches. Mark which branches already have documents somewhere.",
+   "output": "Mind map with existing documents linked",
+   "prompt": "Which branch has the most open questions, and who can close them?"
+  },
+  {
+   "id": "KKL-A05",
+   "step": "Create",
+   "title": "Draft in the right type",
+   "format": "Solo",
+   "time": "1 h",
+   "what": "Write the asset in the type chosen on your card, using the matching template. Keep one purpose per page and link to other types rather than mixing them in.",
+   "output": "First draft of the knowledge asset",
+   "prompt": "What did you move to another page so this one could do a single job?"
+  },
+  {
+   "id": "KKL-A06",
+   "step": "Create",
+   "title": "Tag and file",
+   "format": "Solo",
+   "time": "30 min",
+   "what": "Add metadata (title, creator, subject, date) and the agreed taxonomy tags. File the asset where your reader would look first, and link it from the related pages.",
+   "output": "Tagged and filed asset",
+   "prompt": "Where would a new joiner look for this first, and is it there?"
+  },
+  {
+   "id": "KKL-A07",
+   "step": "Validate",
+   "title": "First-time reader test",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Give the asset to someone who has never done the task. Watch them use it without help. Note every question and every place they guess.",
+   "output": "Reader test log with fixes",
+   "prompt": "Where did your reader guess, and what was missing on the page?"
+  },
+  {
+   "id": "KKL-A08",
+   "step": "Validate",
+   "title": "Plain-language pass",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "A peer marks long sentences, undefined terms, passive voice and inconsistent names against a public style guide. You rewrite the marked lines.",
+   "output": "Revised asset with a style checklist",
+   "prompt": "Which term did you assume everyone knew?"
+  },
+  {
+   "id": "KKL-A09",
+   "step": "Reflect",
+   "title": "Stamp and schedule",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "Give the asset an owner, a version and a next review date. Write the one event that should trigger an early review.",
+   "output": "Stamped asset with a review trigger",
+   "prompt": "What change in the world would make this page wrong, and who will notice first?"
+  },
+  {
+   "id": "KKL-A10",
+   "step": "Reflect",
+   "title": "Library health check",
+   "format": "Group discussion",
+   "time": "40 min",
+   "what": "Review a section of your knowledge base together. Find stale pages, duplicates and pages nobody links to. Agree what to update, merge or retire.",
+   "output": "Health check list with update, merge and retire decisions",
+   "prompt": "Which page would you be embarrassed for a new joiner to find, and why is it still there?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "standalone",
+   "name": "Usable without the author",
+   "what": "Can someone act on the asset without asking you?",
+   "l1": "Only the author can follow it",
+   "l3": "A reader succeeds with a few questions",
+   "l5": "A first-time reader succeeds alone"
+  },
+  {
+   "key": "type",
+   "name": "Right document type",
+   "what": "Does each page do one job: teach, guide, inform or explain?",
+   "l1": "One page mixes all four",
+   "l3": "Mostly one type with drift",
+   "l5": "Clear type per page with links between types"
+  },
+  {
+   "key": "find",
+   "name": "Findability",
+   "what": "Can the reader find the asset where they would look?",
+   "l1": "No tags, filed anywhere",
+   "l3": "Some tags, inconsistent placement",
+   "l5": "Agreed taxonomy, core metadata and links from related pages"
+  },
+  {
+   "key": "current",
+   "name": "Currency and ownership",
+   "what": "Is it clear who keeps the asset true, and when it was last checked?",
+   "l1": "No owner or date",
+   "l3": "An owner but no review date",
+   "l5": "Owner, version, review date and a review trigger"
+  },
+  {
+   "key": "plain",
+   "name": "Plain language",
+   "what": "Is it easy to read and act on?",
+   "l1": "Dense, undefined jargon",
+   "l3": "Readable with stiff patches",
+   "l5": "Short sentences, defined terms, consistent names"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "Diátaxis: start here",
+   "publisher": "Diátaxis (Daniele Procida)",
+   "url": "https://www.diataxis.fr/start-here/",
+   "kind": "Framework",
+   "why": "The four-type map behind this lab's sort: tutorials, how-to guides, reference and explanation.",
+   "checked": "The page names the four kinds of documentation and what each serves: learning, a goal, information and understanding.",
+   "status": "verified"
+  },
+  {
+   "title": "Docs as Code",
+   "publisher": "Write the Docs",
+   "url": "https://www.writethedocs.org/guide/docs-as-code/",
+   "kind": "Community",
+   "why": "The community's guide to writing documentation with the same tools and reviews as code.",
+   "checked": "The page defines docs as code as writing documentation with the same tools as code, naming version control, plain-text markup, code review and automated tests.",
+   "status": "verified"
+  },
+  {
+   "title": "Profile of Ikujiro Nonaka and the knowledge spiral",
+   "publisher": "strategy+business",
+   "url": "https://www.strategy-business.com/article/08407",
+   "kind": "Research",
+   "why": "A readable account of tacit and explicit knowledge and the SECI spiral used in the capture session.",
+   "checked": "The 2008 article by Sally Helgesen profiles Nonaka and describes socialisation, externalisation, combination and internalisation as a spiral of knowledge creation.",
+   "status": "verified"
+  },
+  {
+   "title": "ISO 30401 Knowledge management systems",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/68683.html",
+   "kind": "Standard",
+   "why": "The international requirements for running knowledge management as a managed system, not a side task.",
+   "checked": "The page lists ISO 30401:2018 as current, with two amendments, and notes it is expected to be replaced by a revised edition.",
+   "status": "verified"
+  },
+  {
+   "title": "Google developer documentation style guide",
+   "publisher": "Google",
+   "url": "https://developers.google.com/style",
+   "kind": "Standard",
+   "why": "A public style guide to check your pages against for clarity and consistency.",
+   "checked": "The page describes an editorial style guide for clear, consistent technical documentation aimed at developers and technical practitioners.",
+   "status": "verified"
+  },
+  {
+   "title": "DITA Version 1.1 overview",
+   "publisher": "OASIS",
+   "url": "https://docs.oasis-open.org/dita/v1.1/overview/overview.html",
+   "kind": "Standard",
+   "why": "An open standard for structured, reusable topics, useful when your knowledge base grows into modules.",
+   "checked": "The overview names concept, task, reference and glossary entry topic types within the DITA 1.1 OASIS standard.",
+   "status": "verified"
+  },
+  {
+   "title": "Plain language guide series",
+   "publisher": "Digital.gov (US GSA)",
+   "url": "https://digital.gov/guides/plain-language",
+   "kind": "Method",
+   "why": "Practical help for writing content that is clear and easy to act on.",
+   "checked": "The page defines plain language as content that is clear and easy to understand and says the guides are adapted from PlainLanguage.gov.",
+   "status": "verified"
+  },
+  {
+   "title": "Dublin Core Metadata Element Set",
+   "publisher": "DCMI",
+   "url": "https://www.dublincore.org/specifications/dublin-core/dces/",
+   "kind": "Standard",
+   "why": "Fifteen core properties such as title, creator, subject and date, a simple base for tagging knowledge assets.",
+   "checked": "The reference describes fifteen elements and notes it is a historical snapshot, pointing to DCMI Metadata Terms for current use.",
+   "status": "verified"
+  },
+  {
+   "title": "Card sorting definition",
+   "publisher": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/card-sorting-definition/",
+   "kind": "Research",
+   "why": "How to let readers group topics so your taxonomy matches the way they think.",
+   "checked": "The article explains that card sorting reveals how users categorise content, informing an information architecture that fits their expectations.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Document Handbook plan (SLA-20B-17)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/17-document-handbook.md",
+   "what": "The lab's book outline: document types, the handbook method, capture interview sheet and an industry lens"
+  },
+  {
+   "title": "SuperLabs 20-book plan",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/17-Document/plan-20-books",
+   "what": "One signature book per lab, each with the same six-section shape"
+  },
+  {
+   "title": "Book 04: Runbook",
+   "url": "https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-04-runbook/",
+   "what": "A full book built from the plan, on SAP Enable Now operations"
+  },
+  {
+   "title": "Book 05: Build Workbook",
+   "url": "https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-05-build-workbook/",
+   "what": "A full book built from the plan, on Activate implementation"
+  },
+  {
+   "title": "One builder, twenty specs",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/BUILD-APPROACH.md",
+   "what": "Why the books share one builder and one spec file each"
+  },
+  {
+   "title": "Book builder",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/17-Document/plan-20-books/builder",
+   "what": "The shared builder that turns each book spec into a page"
+  },
+  {
+   "title": "Carousel: How To Write An SOP",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/carousels-dashboard/pdf/day-17-how-to-write-an-sop.pdf",
+   "what": "Day 17 LinkedIn carousel built from the Document Handbook"
+  },
+  {
+   "title": "Document Handbook free edition",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/lead-magnets-desk/pdf/17.pdf",
+   "what": "The free lead-magnet PDF for this lab"
+  }
+ ],
+ "not_here": [
+  [
+   "Known errors, KBAs and support tickets",
+   "Application Management Services Lab"
+  ],
+  [
+   "Packaging knowledge as a sellable accelerator",
+   "Product Prototyping Lab"
+  ],
+  [
+   "Social posts, reels and public content",
+   "Media & Content Lab"
+  ],
+  [
+   "Architecture decision records",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Period-end runbooks for live systems",
+   "Operations Optimization Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Tacit knowledge",
+   "Know-how people carry from experience and rarely write down."
+  ],
+  [
+   "Explicit knowledge",
+   "Knowledge that has been written, drawn or recorded so others can use it."
+  ],
+  [
+   "SECI spiral",
+   "Four steps that turn tacit knowledge into shared, written and practised knowledge, and back again."
+  ],
+  [
+   "Documentation type",
+   "The single job a page does: teach, guide a task, give facts or explain why."
+  ],
+  [
+   "Playbook",
+   "A structured set of steps and decisions for a situation that keeps recurring."
+  ],
+  [
+   "Mind map",
+   "A diagram that branches from one central idea to show how ideas connect."
+  ],
+  [
+   "Taxonomy",
+   "An agreed set of categories and labels used to organise knowledge."
+  ],
+  [
+   "Metadata",
+   "Information about an asset, such as its title, creator, subject and date."
+  ],
+  [
+   "Content owner",
+   "The named person responsible for keeping an asset accurate."
+  ],
+  [
+   "Docs as code",
+   "Writing documentation with the same tools, reviews and versioning used for software."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

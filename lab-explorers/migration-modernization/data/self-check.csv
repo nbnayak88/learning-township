@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Inventory coverage,"Are all objects, sources and dependencies known?",Objects listed without sources or volumes,Main objects listed with sources,"Every object with source, volume, owner and dependency"
+Mapping clarity,Can someone else run the mapping without asking you?,Field list without rules,"Rules for most fields, gaps unowned","Every field has a rule, a default and an owner"
+Reconciliation proof,How strongly is it proven that nothing was lost or changed?,Record counts only,Counts and control sums,"Counts, sums and a field-level sample with every break explained"
+Cutover control,Is the move sequenced and reversible?,Task list without timing,Timed plan without rollback,"Timed plan with point of no return, rollback trigger and named authority"
+Data care,"Are sensitivity, masking and retention handled?",Not considered,Sensitive fields named,"Sensitivity tagged, masked in rehearsals and retention set for every record class"

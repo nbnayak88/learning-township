@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Evidence over hype,Do placements rest on evidence rather than announcements?,Vendor claims only,"Mixed sources, some evidence noted","Each placement backed by named, independent evidence"
+Readiness honesty,Is the readiness rating realistic and explained?,"No rating, or 'ready' by assertion",A rating without the evidence gap,A rating with evidence reached and evidence still needed
+Risk and responsibility,"Are harms, tiers and controls named with owners?",Risks not considered,Risks listed without controls,A tiered register with controls and owners
+Safe experimentation,Was the technology tried in a way that could not cause harm?,Tried on real data or systems,"Sandbox used, limits unwritten","Sandbox charter with synthetic data, limits and stop conditions"
+Skills impact,Does the work show how roles and skills change?,People not mentioned,General statement about upskilling,Role-level task shifts with learning steps

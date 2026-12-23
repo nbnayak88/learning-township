@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+End-to-end scope,Does the work cover the process from trigger to customer outcome?,One department or one screen only,"Most steps shown, start or end unclear","Trigger, every handoff and the customer outcome all shown"
+Notation discipline,Can someone outside the team read the diagram without help?,Boxes and arrows with no convention,"BPMN shapes used, lanes or gateways inconsistent","Clean BPMN 2.0 with lanes, gateways and events used correctly"
+Measured friction,"Are waits, handoffs and rework counted rather than guessed?",Friction described in adjectives,Some times recorded from memory,"Touch and wait times, handoffs and first-pass yield from real cases or logs"
+Customer outcome,Is it clear who receives the outcome and what good means to them?,No customer named,"Customer named, outcome vague",Customer and a measurable outcome named and used to judge the flow
+Owner and control,Does the redesign have an owner and a way to know it holds?,No owner or measure,"Owner named, no baseline","Owner, baseline and monthly KPI review all in place"

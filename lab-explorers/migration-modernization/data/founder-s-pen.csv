@@ -1,0 +1,4 @@
+Where,Note (draft for review)
+Overview,"My career was built in SAP HCM, SuccessFactors and Employee Central Payroll, where data that moves badly turns into a pay error a real person notices. That is why the Move intent starts with mapping and ends with reconciliation, never with the load button. Carry the old system's truth into the new one, then prove it."
+Sector labs,"My Postgraduate Diploma in Supply Chain Management at Symbiosis taught me to see any movement as a chain of checkpoints. Moving data through a bank, a hospital or a utility follows the same chain, but each sector sets its own checkpoint. Learn that rule before you load the first record."
+Domain labs,"Global payroll transformation on S/4HANA is a lesson in calendars: every domain has a moment when a move is safe and a moment when it is not. Finance closes, HR pays and warehouses ship on their own clocks. Plan the cutover around the domain's calendar, not the project's."

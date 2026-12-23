@@ -1,0 +1,807 @@
+{
+ "lab": {
+  "n": "03",
+  "intent": "Design",
+  "name": "Strategy & Architecture Lab",
+  "acr": "SAL",
+  "slug": "strategy-architecture",
+  "folder": "03-Design",
+  "notion": "https://app.notion.com/p/9c5ce6de608982f498b50168da00b313",
+  "stage": "Intermediate",
+  "core": "Learn how Enterprises design Capabilities, Operating models, and Future-state Architectures",
+  "outcome": "Develop architecture thinking mindset",
+  "typical": "Capability maps, architecture blueprints, strategy exercises",
+  "promise": "Design with intent.",
+  "lead": "Step out of user mode and become a designer of enterprise futures. Map what the business must be able to do, heat the map where it hurts, and draw a target architecture and roadmap in which every decision traces back to a business goal."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Name the strategic driver",
+   "Goal, constraint, principle"
+  ],
+  [
+   "Explore",
+   "Model the current state",
+   "Capabilities, applications, heat"
+  ],
+  [
+   "Create",
+   "Design the target state",
+   "Views, decisions, operating model"
+  ],
+  [
+   "Validate",
+   "Challenge the design",
+   "Principles and a review board"
+  ],
+  [
+   "Reflect",
+   "Plan the path",
+   "Transition states and design debt"
+  ]
+ ],
+ "rules": [
+  [
+   "Design, don't just describe",
+   "Your intent is to Design. Move from explaining systems to architecting how they should be."
+  ],
+  [
+   "Capabilities over functions",
+   "Think in business capabilities, what the enterprise must be able to do, not just org charts or modules."
+  ],
+  [
+   "Always sketch the future state",
+   "Architects hold a vision of to-be, not just as-is. Make the future visible through blueprints."
+  ],
+  [
+   "Connect strategy to structure",
+   "Every architecture decision must trace back to a business goal. No design without intent."
+  ],
+  [
+   "Embrace the intermediate climb",
+   "This is an Intermediate-stage lab. Expect ambiguity and treat it as the architect's natural habitat."
+  ],
+  [
+   "Build operating-model fluency",
+   "Understand how people, process and technology combine into a working model."
+  ],
+  [
+   "Design across the 11 GICS sectors",
+   "A great architecture pattern adapts across sectors. Practise translating your blueprints to each."
+  ],
+  [
+   "Architect for the world, not just the org",
+   "Hold the mission close: you design experiences that make the world measurably better."
+  ]
+ ],
+ "dos": [
+  [
+   "Think in business capabilities",
+   "Design around org charts or modules alone"
+  ],
+  [
+   "Always sketch a future state",
+   "Get stuck describing only the current state"
+  ],
+  [
+   "Trace every design decision to a business goal",
+   "Design without clear intent"
+  ],
+  [
+   "Embrace ambiguity as the architect's habitat",
+   "Expect every answer to be obvious"
+  ],
+  [
+   "Build operating-model fluency: people, process and technology",
+   "Treat technology as the whole solution"
+  ],
+  [
+   "Practise translating blueprints across sectors",
+   "Assume one architecture fits all 11 GICS sectors"
+  ],
+  [
+   "Use capability maps and blueprints to communicate",
+   "Rely on words when a diagram is clearer"
+  ],
+  [
+   "Move from describing systems to designing them",
+   "Stay in user mode instead of designer mode"
+  ],
+  [
+   "Iterate your designs as understanding deepens",
+   "Treat your first blueprint as final"
+  ],
+  [
+   "Hold the mission in view while designing",
+   "Design for the organisation while ignoring the world"
+  ]
+ ],
+ "pen": {
+  "home": "My doctorate in Strategic Management at SSBM Geneva produced the 9P4V framework, and it rests on one conviction: structure must follow intent. This lab asks you to design that way. Name the goal first, then draw the capabilities and the architecture that serve it.",
+  "sectors": "Working as an enterprise architect taught me that a good pattern travels, but never unchanged. A capability that is routine in a bank becomes regulated in a hospital and safety-critical in a utility. Redraw your blueprint for each sector and notice what had to bend.",
+  "domains": "S/4HANA, BTP and integration architecture taught me to keep the core clean and let change live at the edges. When you design a domain here, decide what belongs in the standard core and what deserves its own space, and write down why."
+ },
+ "plays": [
+  {
+   "id": "SAL-P1",
+   "title": "Capability map with heat",
+   "when": "When leaders argue about systems but cannot say which abilities the business is missing.",
+   "how": "List the level-1 and level-2 capabilities the enterprise needs, independent of teams and tools. Colour each one by maturity or strategic importance so the weak, important ones stand out.",
+   "output": "A two-level capability map with a heat overlay",
+   "origin": "TOGAF Series Guide on Business Capabilities, Business Architecture Guild practice"
+  },
+  {
+   "id": "SAL-P2",
+   "title": "Operating Model Canvas",
+   "when": "When a strategy exists but nobody has drawn how the organisation will deliver it.",
+   "how": "Put the beneficiary and value promise on the right, the value chain in the middle, and the enablers around it: people and skills, locations, information, technology, suppliers and the organisation model. Fill current and target versions side by side.",
+   "output": "Current and target operating model canvases",
+   "origin": "Andrew Campbell, Operating Model Canvas"
+  },
+  {
+   "id": "SAL-P3",
+   "title": "Architecture principles card",
+   "when": "Before the first design choice, so later choices have a rule to point to.",
+   "how": "Write five to seven principles. For each one give a short name, a statement, the reason it matters and what it implies for designers. Retire any principle nobody would ever break.",
+   "output": "A principles card with rationale and implications",
+   "origin": "TOGAF Standard, The Open Group"
+  },
+  {
+   "id": "SAL-P4",
+   "title": "Architecture decision record",
+   "when": "Whenever a significant design choice is made or reversed.",
+   "how": "Record the context, the options considered, the decision, and its consequences, good and bad, in one short document. Number it and keep it in a decision log beside the design.",
+   "output": "A numbered ADR in a decision log",
+   "origin": "Architecture decision record practice (ADR community)"
+  },
+  {
+   "id": "SAL-P5",
+   "title": "Layered ArchiMate view",
+   "when": "When business, application and technology people each describe a different picture.",
+   "how": "Draw one view with three layers: business capabilities and services on top, applications in the middle, technology below. Show only the relations that a named stakeholder needs to see.",
+   "output": "One stakeholder-specific layered view",
+   "origin": "ArchiMate 3.2 Specification, The Open Group"
+  },
+  {
+   "id": "SAL-P6",
+   "title": "TIME portfolio sort",
+   "when": "When the application landscape has grown faster than anyone has pruned it.",
+   "how": "Score each application on technical fit and functional fit. Place it in Tolerate, Invest, Migrate or Eliminate, then check each placement against the capability heat map.",
+   "output": "A TIME quadrant for the portfolio with five named actions",
+   "origin": "Gartner TIME model, as described by SAP LeanIX"
+  },
+  {
+   "id": "SAL-P7",
+   "title": "Transition plateaus",
+   "when": "When the target state is clear but the leap to it is too big for one step.",
+   "how": "Define two or three stable intermediate states between baseline and target. For each one list what is retired, what is introduced and which business goal it already serves.",
+   "output": "A roadmap of plateaus with value at each stop",
+   "origin": "TOGAF and ArchiMate implementation and migration concepts"
+  },
+  {
+   "id": "SAL-P8",
+   "title": "Core or edge placement",
+   "when": "When a new need could be met inside the ERP core or beside it.",
+   "how": "Ask whether the need is differentiating, how often it will change and whether standard processes cover it. Place it in the standard core, a governed extension or a separate application, and record the reason.",
+   "output": "A placement decision per capability with rationale",
+   "origin": "SAP clean core guiding principles"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "Which capabilities must an energy company strengthen to run assets and the grid as one platform, and where should each live?",
+   "challenges": [
+    "Build a capability map for asset and grid operations and heat it by maturity",
+    "Place asset data, work management and analytics as core or edge",
+    "Write an ADR on one shared asset register versus several"
+   ],
+   "sap": "Use the SAP Enterprise Architecture Framework reference content and SAP Architecture Center to place S/4HANA asset management, BTP and analytics in a target view.",
+   "agnostic": "Draw a three-layer target view for asset and grid platforms with ArchiMate on any tool.",
+   "artifact": "Asset and grid capability heat map with a placement decision"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "What target architecture lets a multi-site producer run plant systems locally while planning centrally?",
+   "challenges": [
+    "Map plant and enterprise capabilities on one page",
+    "Write principles for what stays at site level and what is shared",
+    "Draw two transition plateaus from site-by-site systems to a shared core"
+   ],
+   "sap": "Look at how SAP reference architectures separate S/4HANA, manufacturing execution and planning, and sketch the split for several plants.",
+   "agnostic": "Model site and enterprise layers in ArchiMate with the decision rules written as principles.",
+   "artifact": "Site-versus-centre principles card and target view"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "What must a manufacturer be able to do to run a connected factory, and which of those abilities are missing today?",
+   "challenges": [
+    "Heat-map manufacturing capabilities against a smart factory ambition",
+    "Draw an operating model canvas for a plant network",
+    "Sort the plant application portfolio with TIME"
+   ],
+   "sap": "Place SAP Digital Manufacturing and S/4HANA production capabilities on a target view using the SAP EA Framework methodology.",
+   "agnostic": "Build the capability map and TIME sort for any plant landscape and vendor mix.",
+   "artifact": "Smart-manufacturing capability heat map with TIME sort"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How should a retailer's architecture change so stock, orders and customers are shared across every channel?",
+   "challenges": [
+    "Map omnichannel capabilities and heat them by customer impact",
+    "Write an ADR for one central order capability versus one per channel",
+    "Draw a transition plateau that delivers click-and-collect first"
+   ],
+   "sap": "Use SAP reference architectures to sketch where commerce, order management and S/4HANA sit in an omnichannel target.",
+   "agnostic": "Model channel and shared capabilities in three layers for any commerce stack.",
+   "artifact": "Omnichannel target view with one ADR"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "What capabilities does a packaged-goods company need to sell direct to consumers without breaking its retail model?",
+   "challenges": [
+    "Draw current and target operating model canvases for a direct channel",
+    "Heat the capability map for direct-to-consumer readiness",
+    "Write principles that protect retail partners"
+   ],
+   "sap": "Use the SAP EA Framework to trace direct-channel capabilities to S/4HANA and customer experience solutions.",
+   "agnostic": "Build the operating model canvas and principles for any brand and channel mix.",
+   "artifact": "Direct-to-consumer operating model canvas pair"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "What target architecture lets patient data follow the patient across care settings while staying protected?",
+   "challenges": [
+    "Map care, administration and data capabilities and heat them by risk",
+    "Write principles for patient data ownership and access",
+    "Draw a layered view that separates clinical and enterprise systems"
+   ],
+   "sap": "Show where SAP sits for workforce, finance and supply in a hospital landscape, with clinical systems as non-SAP elements in the view.",
+   "agnostic": "Model a connected patient-data architecture in ArchiMate with clinical and enterprise layers.",
+   "artifact": "Connected-care target view with data principles"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How can a bank modernise its core in stages without stopping the services customers rely on?",
+   "challenges": [
+    "Heat a banking capability map by regulatory pressure and cost",
+    "Draw three transition plateaus from legacy core to target",
+    "Write an ADR for each plateau's biggest trade-off"
+   ],
+   "sap": "Use SAP Architecture Center reference architectures for finance and data to frame what surrounds a modernised core.",
+   "agnostic": "Plan core modernisation plateaus in ArchiMate with value delivered at each stop.",
+   "artifact": "Core-modernisation roadmap of plateaus"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "Which shared platform capabilities should a software company build once and offer to every product team?",
+   "challenges": [
+    "Map product and platform capabilities and mark the duplicates",
+    "Write principles for when a team may build its own",
+    "Sort internal tools with TIME"
+   ],
+   "sap": "Use SAP BTP reference architectures in the Architecture Center as an example of a shared platform layer.",
+   "agnostic": "Draw a platform capability map and TIME sort for any cloud provider.",
+   "artifact": "Platform capability map with build-once principles"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "What architecture lets a telecom launch a digital service in weeks rather than months?",
+   "challenges": [
+    "Heat-map product launch capabilities by speed",
+    "Draw an operating model canvas for a digital services unit",
+    "Place billing, catalogue and customer care as core or edge"
+   ],
+   "sap": "Trace product catalogue and billing capabilities to SAP solutions in a target view built with the SAP EA Framework.",
+   "agnostic": "Model a fast-launch architecture for any telecom stack in three layers.",
+   "artifact": "Fast-launch target view with core-or-edge placements"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "Which capabilities must change when every meter becomes smart, and in what order?",
+   "challenges": [
+    "Heat meter-to-cash capabilities for a smart-meter rollout",
+    "Draw two plateaus from manual reads to interval data",
+    "Write an ADR on where meter data is stored and analysed"
+   ],
+   "sap": "Place SAP S/4HANA Utilities and data platform options in a target view using SAP reference content.",
+   "agnostic": "Model meter data, billing and analytics layers for any utility platform.",
+   "artifact": "Smart-meter capability roadmap with one ADR"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "What target architecture lets a property owner see every building's cost, use and condition in one portfolio view?",
+   "challenges": [
+    "Map portfolio, lease, facility and sustainability capabilities",
+    "Sort the property application portfolio with TIME",
+    "Draw a layered view for an investment committee"
+   ],
+   "sap": "Place SAP real estate management in S/4HANA alongside building and sustainability data in a layered view.",
+   "agnostic": "Build a portfolio capability map and TIME sort for any property technology mix.",
+   "artifact": "Property portfolio capability map with TIME sort"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "Which HR capabilities should be global and standard, and which should stay local, in a target HR architecture?",
+   "challenges": [
+    "Build an HR capability map and heat it by global versus local need",
+    "Write an ADR on where payroll sits relative to core HR",
+    "Draw an HR operating model canvas for a shared services model"
+   ],
+   "sap": "Place SAP SuccessFactors, Employee Central Payroll and S/4HANA in a target HR view using SAP reference content.",
+   "agnostic": "Model global and local HR capabilities in ArchiMate for any HR suite.",
+   "artifact": "Global-local HR capability map with a payroll ADR"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "What front-office architecture keeps one customer record while sales, service and marketing change at different speeds?",
+   "challenges": [
+    "Heat customer capabilities by speed of change",
+    "Write principles for customer data ownership",
+    "Place each front-office capability as core or edge"
+   ],
+   "sap": "Use SAP reference architectures to sketch SAP Sales Cloud, Service Cloud and S/4HANA in one target view.",
+   "agnostic": "Model the front office in three layers with a single customer data capability for any CRM.",
+   "artifact": "Front-office target view with data principles"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "What finance target architecture gives one version of the numbers across many legal entities and systems?",
+   "challenges": [
+    "Map finance capabilities and heat them by close effort",
+    "Draw two plateaus toward a shared finance core",
+    "Write an ADR on group reporting placement"
+   ],
+   "sap": "Trace finance capabilities to S/4HANA and SAP Group Reporting in a target view built with the SAP EA Framework.",
+   "agnostic": "Model a multi-entity finance architecture in ArchiMate for any ledger landscape.",
+   "artifact": "Finance target view with a roadmap of plateaus"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "Should procurement run centre-led or local, and what architecture does each choice require?",
+   "challenges": [
+    "Draw centre-led and local operating model canvases",
+    "Heat procurement capabilities by spend coverage",
+    "Write an ADR on one buying channel versus several"
+   ],
+   "sap": "Place SAP Ariba and S/4HANA procurement capabilities in two candidate target views.",
+   "agnostic": "Compare two procurement operating models and their architectures for any suite.",
+   "artifact": "Two procurement operating models with one ADR"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "Which planning and visibility capabilities belong in a supply chain control tower, and which stay in execution systems?",
+   "challenges": [
+    "Map plan, source, make and deliver capabilities and heat them",
+    "Write principles for what the control tower may decide",
+    "Draw a layered view of planning above execution"
+   ],
+   "sap": "Place SAP Integrated Business Planning above S/4HANA execution in a layered view using SAP reference content.",
+   "agnostic": "Model planning and execution layers in ArchiMate for any supply chain stack.",
+   "artifact": "Control-tower capability map with decision principles"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How should an enterprise govern architecture so a transformation stays on its target while it adapts?",
+   "challenges": [
+    "Write the charter for an architecture review board",
+    "Set up a decision log and record three ADRs",
+    "Define the compliance check a project must pass before build"
+   ],
+   "sap": "Use the practices pillar of the SAP EA Framework to shape architecture governance for an SAP-led transformation.",
+   "agnostic": "Design a review board, decision log and compliance check for any transformation.",
+   "artifact": "Architecture governance pack: charter, decision log, compliance check"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "What does a leader need to decide personally in an architecture, and what can be delegated through principles?",
+   "challenges": [
+    "Sort ten design decisions into leader, board and team",
+    "Write principles that let teams decide without escalation",
+    "Present one target view to a non-technical executive in five minutes"
+   ],
+   "sap": "Use the SAP EA Framework's view of architecture roles to map who decides what in an SAP programme.",
+   "agnostic": "Build a decision-rights matrix for architecture choices in any organisation.",
+   "artifact": "Architecture decision-rights matrix"
+  }
+ ],
+ "acts": [
+  {
+   "id": "SAL-A01",
+   "step": "Frame",
+   "title": "Driver-to-goal chain",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "Write one business driver, the goal it creates and the measurable outcome that would show the goal is met. Draw them as a chain of three boxes. Every design later must point to one of these boxes.",
+   "output": "A driver, goal and outcome chain",
+   "prompt": "If this goal were met tomorrow, what number would change first?"
+  },
+  {
+   "id": "SAL-A02",
+   "step": "Frame",
+   "title": "Principles before pictures",
+   "format": "Pair",
+   "time": "40 min",
+   "what": "Draft five architecture principles for your scenario before drawing anything. Your partner tries to break each one with a real situation. Keep only principles that survive and still say something.",
+   "output": "A principles card of five",
+   "prompt": "Which of your principles would you actually be willing to defend in a budget meeting?"
+  },
+  {
+   "id": "SAL-A03",
+   "step": "Explore",
+   "title": "Level-one capability map",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "List what the enterprise must be able to do, without naming teams or systems. Group the abilities into eight to twelve level-one capabilities. Check that no two overlap.",
+   "output": "A level-one capability map",
+   "prompt": "Which capability did you nearly name after a department instead of an ability?"
+  },
+  {
+   "id": "SAL-A04",
+   "step": "Explore",
+   "title": "Heat the map",
+   "format": "Group",
+   "time": "45 min",
+   "what": "Score each capability on strategic importance and current maturity. Colour the map and lay the current applications over it. Circle the important, weak capabilities.",
+   "output": "A heated capability map with an application overlay",
+   "prompt": "Where does the business most need an ability it does not yet have?"
+  },
+  {
+   "id": "SAL-A05",
+   "step": "Create",
+   "title": "Operating model canvas pair",
+   "format": "Studio",
+   "time": "1 h 15 min",
+   "what": "Fill a current and a target Operating Model Canvas for your scenario. Change only what the driver demands. Mark every difference between the two.",
+   "output": "Current and target operating model canvases",
+   "prompt": "What would people do differently on a Monday morning under the target model?"
+  },
+  {
+   "id": "SAL-A06",
+   "step": "Create",
+   "title": "Three-layer target view",
+   "format": "Solo",
+   "time": "1 h",
+   "what": "Draw one target view with business, application and technology layers for a named stakeholder. Show only the elements and relations that stakeholder needs. Label each element with the capability it serves.",
+   "output": "A stakeholder-specific target architecture view",
+   "prompt": "Who is this view for, and what will they decide after seeing it?"
+  },
+  {
+   "id": "SAL-A07",
+   "step": "Validate",
+   "title": "Decision record clinic",
+   "format": "Peer review",
+   "time": "40 min",
+   "what": "Write ADRs for your two biggest design choices. A peer reads them cold and must state the decision, the rejected options and the main consequence. Rewrite anything they could not state.",
+   "output": "Two ADRs that a stranger can follow",
+   "prompt": "Which consequence of your decision were you hoping nobody would ask about?"
+  },
+  {
+   "id": "SAL-A08",
+   "step": "Validate",
+   "title": "Mock architecture review board",
+   "format": "Panel",
+   "time": "1 h",
+   "what": "Present your target view in ten minutes to a panel playing the review board. The panel tests it against your principles and the driver chain. Record every condition the board attaches.",
+   "output": "Board minutes with conditions and your responses",
+   "prompt": "Which principle did your own design come closest to breaking?"
+  },
+  {
+   "id": "SAL-A09",
+   "step": "Reflect",
+   "title": "Two plateaus to the target",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Define two stable transition states between today and your target. For each, list what is introduced, what is retired and which goal it already serves. Check each plateau could survive if funding stopped there.",
+   "output": "A roadmap of two plateaus",
+   "prompt": "If the programme stopped after the first plateau, would the business be better off?"
+  },
+  {
+   "id": "SAL-A10",
+   "step": "Reflect",
+   "title": "Design debt note",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "List the shortcuts and open questions you are leaving in your design. For each, say what it could cost later and when it must be revisited. Note one design habit you will change.",
+   "output": "A design debt register entry",
+   "prompt": "What did you leave out of the design that a future architect will have to fix?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "trace",
+   "name": "Goal traceability",
+   "what": "Can every element and decision be traced back to a business goal?",
+   "l1": "No goal stated",
+   "l3": "Goal stated, links to design are implied",
+   "l5": "Each capability, view and ADR points to a named goal and outcome"
+  },
+  {
+   "key": "capability",
+   "name": "Capability clarity",
+   "what": "Are capabilities described as abilities, independent of teams and tools?",
+   "l1": "Capabilities named after departments or systems",
+   "l3": "Mostly abilities with some overlap",
+   "l5": "Distinct, non-overlapping abilities with a clear heat rating"
+  },
+  {
+   "key": "layers",
+   "name": "Layer coherence",
+   "what": "Do business, application and technology layers connect sensibly for the stakeholder?",
+   "l1": "One layer only, or a tangle of everything",
+   "l3": "Layers shown, some relations missing",
+   "l5": "A focused view for a named stakeholder with consistent relations"
+  },
+  {
+   "key": "rationale",
+   "name": "Decision rationale",
+   "what": "Are significant choices recorded with options and consequences?",
+   "l1": "Decisions undocumented",
+   "l3": "Decisions listed without options",
+   "l5": "ADRs with context, options, decision and consequences, kept in a log"
+  },
+  {
+   "key": "path",
+   "name": "Transition realism",
+   "what": "Is there a credible path from today to the target?",
+   "l1": "Target only, no path",
+   "l3": "A roadmap of projects without stable states",
+   "l5": "Transition plateaus that each deliver value and could stand alone"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "The TOGAF Standard",
+   "publisher": "The Open Group",
+   "url": "https://www.opengroup.org/togaf",
+   "kind": "Framework",
+   "why": "The most widely used enterprise architecture method, with the Architecture Development Method at its centre.",
+   "checked": "The page describes the TOGAF Standard as an enterprise architecture methodology and framework, with the 10th Edition as current.",
+   "status": "verified"
+  },
+  {
+   "title": "ArchiMate 3.2 Specification",
+   "publisher": "The Open Group",
+   "url": "https://pubs.opengroup.org/architecture/archimate32-doc.singlepage",
+   "kind": "Standard",
+   "why": "The modelling language for layered architecture views used in the target-view play.",
+   "checked": "The document is the ArchiMate 3.2 Specification from The Open Group and names business, application and technology as core layers.",
+   "status": "verified"
+  },
+  {
+   "title": "TOGAF Series Guide: Business Capabilities",
+   "publisher": "The Open Group",
+   "url": "https://pubs.opengroup.org/togaf-standard/business-architecture/business-capabilities.html",
+   "kind": "Framework",
+   "why": "How to define capabilities, build a capability map and heat it.",
+   "checked": "The guide defines a business capability as an ability a business may possess and describes capability maps and heat maps.",
+   "status": "verified"
+  },
+  {
+   "title": "Outlining the SAP Enterprise Architecture Framework",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/sap-enterprise-architecture-framework-foundation-introduction/outlining-the-sap-enterprise-architecture-framework",
+   "kind": "Official product resource",
+   "why": "SAP's own architecture framework, built on TOGAF and other standards, with reference content for SAP landscapes.",
+   "checked": "The lesson describes the framework's pillars: methodology, reference architecture content, tooling, practices and services.",
+   "status": "verified"
+  },
+  {
+   "title": "SAP Architecture Center",
+   "publisher": "SAP",
+   "url": "https://architecture.learning.sap.com/docs/exploreallrefarch",
+   "kind": "Official product resource",
+   "why": "Published SAP reference architectures to compare against your own target views.",
+   "checked": "The page is the Architecture Center landing page with an Architecture Explorer across technology domains and cloud partners.",
+   "status": "verified"
+  },
+  {
+   "title": "The Operating Model Canvas",
+   "publisher": "Ashridge on Operating Models (Andrew Campbell)",
+   "url": "https://ashridgeonoperatingmodels.com/2014/03/01/the-operating-model-canvas/",
+   "kind": "Method",
+   "why": "The canvas used in this lab to show how strategy turns into a working organisation.",
+   "checked": "The 2014 post by Andrew Campbell introduces the canvas with the value promise, process steps and enablers.",
+   "status": "verified"
+  },
+  {
+   "title": "Architectural Decision Records",
+   "publisher": "ADR GitHub organisation",
+   "url": "https://adr.github.io",
+   "kind": "Method",
+   "why": "Templates and guidance for recording architecture decisions and keeping a decision log.",
+   "checked": "The site defines an ADR as a record of one architectural decision and its rationale, and a decision log as the set of ADRs.",
+   "status": "verified"
+  },
+  {
+   "title": "ISO/IEC/IEEE 42010:2022",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/74393.html",
+   "kind": "Standard",
+   "why": "The international standard for describing architectures through viewpoints and views.",
+   "checked": "The page lists the 2022 edition on architecture description for software, systems and enterprises, replacing the 2011 edition.",
+   "status": "verified"
+  },
+  {
+   "title": "ERP clean core strategy",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/erp/rise/methodology/clean-core.html",
+   "kind": "Official product resource",
+   "why": "SAP's guiding principles for keeping the ERP core standard, used in the core-or-edge play.",
+   "checked": "The page names five clean core principles: processes, extensibility, data, integrations and operations.",
+   "status": "verified"
+  },
+  {
+   "title": "Gartner TIME model",
+   "publisher": "SAP LeanIX",
+   "url": "https://www.leanix.net/en/wiki/ea/gartner-time-model",
+   "kind": "Method",
+   "why": "The four-way sort used to rationalise an application portfolio.",
+   "checked": "The page explains Tolerate, Invest, Migrate and Eliminate by technical and functional fit, credited to Gartner.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Strategy & Architecture Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/03-Design/README.md",
+   "what": "Lab README: intent, loop and activity contract (a foundation scaffold so far)"
+  },
+  {
+   "title": "Design Blueprint Book plan (SLA-20B-03)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/03-design-blueprint-book.md",
+   "what": "The lab's book outline: blueprint method, templates and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Process modelling and value streams",
+   "Process Excellence Lab"
+  ],
+  [
+   "Integration patterns and API design",
+   "Integration Intelligence Lab"
+  ],
+  [
+   "Key-user and side-by-side extension build",
+   "Implementation Intelligence Lab"
+  ],
+  [
+   "Project plans, RAID and steering",
+   "Project Performance Lab"
+  ],
+  [
+   "Technology radar and readiness levels",
+   "Emerging Technologies Lab"
+  ],
+  [
+   "Architecture sketches of innovations",
+   "Research & Innovation explorer"
+  ],
+  [
+   "Sector scans and platform battle cards",
+   "Industry Intelligence explorer"
+  ]
+ ],
+ "glossary": [
+  [
+   "Business capability",
+   "Something the enterprise must be able to do, described without reference to teams or tools."
+  ],
+  [
+   "Capability heat map",
+   "A capability map coloured to show maturity, importance or cost, so problem areas stand out."
+  ],
+  [
+   "Operating model",
+   "How people, process, information and technology combine to deliver an organisation's value promise."
+  ],
+  [
+   "Baseline architecture",
+   "A description of the architecture as it is today."
+  ],
+  [
+   "Target architecture",
+   "A description of the architecture the enterprise intends to reach."
+  ],
+  [
+   "Transition state",
+   "A stable, valuable intermediate architecture on the way from baseline to target, also called a plateau."
+  ],
+  [
+   "Architecture principle",
+   "A lasting rule, with reasons and implications, that guides design choices."
+  ],
+  [
+   "Architecture decision record",
+   "A short document capturing one design decision, the options and its consequences."
+  ],
+  [
+   "Viewpoint",
+   "A convention for building a view of an architecture for particular stakeholders and concerns."
+  ],
+  [
+   "Clean core",
+   "Keeping the ERP close to standard and moving custom change to governed extensions."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

@@ -1,0 +1,3 @@
+Asset,What it is,Asset link
+Quality Assurance Lab folder,"The lab's scaffold in the SuperLabs repo, with the Validate loop and the reusable activity contract",https://github.com/nbnayak88/SuperLabs/tree/main/08-Validate
+Validate Testbook plan (SLA-20B-08),"The lab's book outline: test method, script template, traceability matrix, defect log and an industry lens",https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/08-validate-testbook.md

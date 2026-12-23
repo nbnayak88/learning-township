@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Job clarity,Is the real job the product serves written clearly?,Describes features only,Names a job but mixes it with the product,A job statement that holds even without the product
+Person in view,Is a real user visible behind the findings?,No user named,A role is named with goals from guesswork,An evidence-tagged persona with a day in their work
+Ecosystem sight,Are the product's neighbours and flows visible?,Product shown alone,"Neighbours named, flows unclear",Every link labelled with what flows across it
+Evidence level,How much of the finding rests on behaviour rather than opinion?,Mostly claims from the demo,"A mix, with observations marked",Key findings backed by observed behaviour
+Possibility,Does the work name a transformation it could enable?,None named,A generic benefit,A specific possibility for a named sector and user

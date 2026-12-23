@@ -1,0 +1,11 @@
+Term,Definition
+BPMN,"Business Process Model and Notation, the OMG standard set of shapes for drawing processes."
+Swimlane,"A band in a process diagram that holds the steps done by one role, team or system."
+SIPOC,"A one-page summary of a process: suppliers, inputs, process steps, outputs and customers."
+Value stream map,"A diagram of every step from request to delivery, with touch and wait times."
+Cycle time,The elapsed time from a process's trigger to its outcome for one case.
+Touch time,"The time someone is actually working on a case, as opposed to the case waiting."
+First-pass yield,The share of cases that go through the process once without rework.
+Event log,"System records of which activity happened to which case and when, used in process mining."
+Process variant,One distinct path that cases take through a process.
+Conformance checking,Comparing real cases from an event log with the drawn process to find deviations.

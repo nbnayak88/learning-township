@@ -1,0 +1,805 @@
+{
+ "lab": {
+  "n": "15",
+  "intent": "Evolve",
+  "name": "Emerging Technologies Lab",
+  "acr": "ETL",
+  "slug": "emerging-technologies",
+  "folder": "15-Evolve",
+  "notion": "https://app.notion.com/p/93fce6de60898283952d81b881ec139d",
+  "stage": "Advanced",
+  "core": "Understand how emerging technologies impact enterprise transformation",
+  "outcome": "Stay future-ready and adaptable",
+  "typical": "AI use cases, automation, cloud, trend analysis",
+  "promise": "Read early. Adopt wisely.",
+  "lead": "Learn to judge a new technology before it reaches your client. Place it on a radar, rate how ready it is, weigh its risks against a responsible AI framework, try it in a safe sandbox and write an adoption roadmap that names the skills it will change."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Name the technology signal",
+   "One technology, one enterprise question"
+  ],
+  [
+   "Explore",
+   "Try it in a sandbox",
+   "Safe trials with synthetic data"
+  ],
+  [
+   "Create",
+   "Place it and plan it",
+   "Radar ring, readiness level, roadmap"
+  ],
+  [
+   "Validate",
+   "Weigh the risks",
+   "Responsible AI checks and controls"
+  ],
+  [
+   "Reflect",
+   "Update your radar",
+   "What moved, what you dropped"
+  ]
+ ],
+ "rules": [
+  [
+   "Evolve is your intent",
+   "You understand how emerging technologies impact enterprise transformation."
+  ],
+  [
+   "Be curious, not anxious",
+   "New technology is opportunity, not threat. Approach it with an explorer's mindset."
+  ],
+  [
+   "Find the real use case",
+   "Do not chase hype. Ask what genuine business problem a technology solves."
+  ],
+  [
+   "Watch the trends critically",
+   "Analyse emerging trends and separate signal from noise."
+  ],
+  [
+   "Experiment safely",
+   "Learn by trying. Prototype AI, automation and cloud ideas in low-risk ways."
+  ],
+  [
+   "Reach the Advanced level",
+   "This is an Advanced-stage lab. Synthesise fast-moving knowledge with judgement."
+  ],
+  [
+   "Evolve across the 11 GICS sectors",
+   "Emerging technology lands differently in each sector. Map the impact widely."
+  ],
+  [
+   "Evolution serves the mission",
+   "Wisely adopted, future technology makes the better world arrive sooner."
+  ]
+ ],
+ "dos": [
+  [
+   "Approach new tech with curiosity",
+   "Fear emerging technology"
+  ],
+  [
+   "Ask what real problem a technology solves",
+   "Chase hype without a use case"
+  ],
+  [
+   "Analyse trends critically",
+   "Accept every prediction at face value"
+  ],
+  [
+   "Experiment safely in low-risk ways",
+   "Deploy unproven tech into critical systems"
+  ],
+  [
+   "Synthesise fast-moving knowledge with judgement",
+   "Adopt tools without understanding them"
+  ],
+  [
+   "Map how emerging tech lands in each sector",
+   "Assume tech impacts all 11 GICS sectors equally"
+  ],
+  [
+   "Separate signal from noise",
+   "Get distracted by every shiny trend"
+  ],
+  [
+   "Stay continuously curious and updated",
+   "Let your knowledge go stale"
+  ],
+  [
+   "Consider the ethics and impact of new tech",
+   "Adopt technology without weighing consequences"
+  ],
+  [
+   "Steer emerging tech toward good",
+   "Use powerful tools carelessly"
+  ]
+ ],
+ "pen": {
+  "home": "My own path ran from SAP HCM and SuccessFactors to S/4HANA, BTP and integration architecture, and each of those arrived first as something new. This lab trains the judgement I value most in an architect: place a technology on a radar, rate how ready it really is, and decide what to try safely before anyone commits a budget.",
+  "sectors": "My doctoral research at SSBM Geneva produced the 9P4V framework, and it left me with a habit of asking how one idea behaves under different conditions. Do the same with every technology here: the same agent can sit in Trial for one sector and in Assess for another, and your radar should say why.",
+  "domains": "As an enterprise architect I treat a new capability as a risk to govern as much as a gain to capture. In each domain, write down who could be harmed, which control answers that harm and whose skills will shift, before you write down the benefit."
+ },
+ "plays": [
+  {
+   "id": "ETL-P1",
+   "title": "Four-ring technology radar",
+   "when": "When too many technologies compete for attention.",
+   "how": "Place each technology in one of four rings: Adopt, Trial, Assess or Caution. Write one line of evidence for the ring you chose and revisit the radar every quarter.",
+   "output": "A dated radar with a reason for every placement",
+   "origin": "Thoughtworks Technology Radar"
+  },
+  {
+   "id": "ETL-P2",
+   "title": "Readiness ladder",
+   "when": "When a vendor says a technology is ready.",
+   "how": "Rate the technology on a nine-level readiness scale, from principles observed to proven in real operation. Note the evidence for the level reached and the evidence needed for the next one.",
+   "output": "A readiness rating with an evidence gap",
+   "origin": "NASA Technology Readiness Levels, adapted for enterprise software"
+  },
+  {
+   "id": "ETL-P3",
+   "title": "Hype position check",
+   "when": "When excitement about a technology outruns results.",
+   "how": "Place the technology on the five-phase hype curve: trigger, peak, trough, slope or plateau. Ask what would have to happen for it to move one phase to the right.",
+   "output": "A hype position with the signal that would move it",
+   "origin": "Gartner Hype Cycle methodology"
+  },
+  {
+   "id": "ETL-P4",
+   "title": "Four-function AI risk register",
+   "when": "Before any AI system touches real people or data.",
+   "how": "Write at least one risk and one control under each of the four functions: Govern, Map, Measure and Manage. Name an owner for every control.",
+   "output": "An AI risk register with owners",
+   "origin": "NIST AI Risk Management Framework (AI RMF 1.0)"
+  },
+  {
+   "id": "ETL-P5",
+   "title": "Risk-tier triage",
+   "when": "When you need to know which rules apply to an AI system.",
+   "how": "Classify the system as unacceptable, high, transparency or minimal risk using the EU AI Act tiers. Write the duties that follow from the tier, such as telling users they are talking to AI.",
+   "output": "A tier decision with its duties",
+   "origin": "European Union AI Act (European Commission)"
+  },
+  {
+   "id": "ETL-P6",
+   "title": "Agent sandbox charter",
+   "when": "Before you let an AI agent use tools or data.",
+   "how": "Write what the agent may read, which tools it may call, what it may never do, when it must stop and where a human approves. Start with a fixed workflow and add autonomy only if it clearly improves results.",
+   "output": "A one-page sandbox charter",
+   "origin": "Anthropic, Building effective agents, and SuccessLabs"
+  },
+  {
+   "id": "ETL-P7",
+   "title": "Prompt card with test cases",
+   "when": "When a prompt will be reused by others.",
+   "how": "Write the prompt as role, context, task and format. Add five test inputs with the answer you expect and score each run, so changes to the prompt can be checked.",
+   "output": "A tested prompt card",
+   "origin": "SuccessLabs Evolve Promptbook"
+  },
+  {
+   "id": "ETL-P8",
+   "title": "Three-horizon adoption roadmap",
+   "when": "When leaders ask what to do about a technology this year.",
+   "how": "Put each technology in Horizon 1 (adopt now), Horizon 2 (trial within a year) or Horizon 3 (watch). Add a column for the roles and skills each move will change.",
+   "output": "A three-horizon roadmap with a skills column",
+   "origin": "SuccessLabs"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "Which technologies for remote asset operations, such as drones, digital twins or edge analytics, are ready for an energy company today, and which belong in Assess?",
+   "challenges": [
+    "Place drone inspection, digital twins and edge AI on a four-ring radar for one operator",
+    "Rate an edge analytics pilot on the readiness ladder and name the evidence for the next level",
+    "List the safety controls an agent would need before it could raise a work order on its own"
+   ],
+   "sap": "Read SAP Business AI and Joule announcements for asset management and rate each capability on readiness, separating released features from announced ones.",
+   "agnostic": "Rate any vendor's edge or twin offering with the same readiness ladder and evidence checklist.",
+   "artifact": "Energy operations technology radar with readiness ratings"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How ready are computer vision and sensor analytics for quality and safety in materials plants, and what risk tier would each fall into?",
+   "challenges": [
+    "Rate a vision-based defect detection pilot on the readiness ladder",
+    "Triage a worker-safety camera system against AI risk tiers",
+    "Write a sandbox charter for testing a material-property prediction model on synthetic data"
+   ],
+   "sap": "Review SAP Business AI quality and manufacturing features and mark which are released, in preview or only announced.",
+   "agnostic": "Apply the same tiering to any vision or analytics product, whatever the vendor.",
+   "artifact": "Readiness and risk-tier sheet for plant vision technologies"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "Can a generative assistant answer maintenance questions from manuals reliably enough for an industrial plant, and how would you prove it in a sandbox?",
+   "challenges": [
+    "Write ten test questions from a maintenance manual and score an assistant's answers",
+    "Place retrieval-based assistants, collaborative robots and digital twins on a plant radar",
+    "Map which technician tasks an assistant would augment and which stay manual"
+   ],
+   "sap": "Try Joule or SAP AI services in a trial or sandbox tenant with sample manuals, and log accuracy against your ten test questions.",
+   "agnostic": "Run the same ten-question test on any assistant or retrieval tool and compare scores.",
+   "artifact": "Maintenance assistant evaluation sheet with a skills-shift map"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "Which customer-service automation, from chat assistants to agentic returns handling, is ready for a retailer, and what transparency duties come with it?",
+   "challenges": [
+    "Triage a shopping chat assistant against the transparency tier and draft the line that tells shoppers they are talking to AI",
+    "Rate agentic returns handling on readiness with evidence",
+    "Plot three retail AI technologies on the hype curve and justify each position"
+   ],
+   "sap": "Compare Joule and SAP customer experience AI features by release status before you place them on your radar.",
+   "agnostic": "Hold any vendor's assistant to the same disclosure and readiness checks.",
+   "artifact": "Retail service automation radar with transparency notes"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How should a consumer staples company sequence demand-sensing AI, shelf robotics and generative packaging design over three years?",
+   "challenges": [
+    "Build a three-horizon adoption roadmap for the three technologies",
+    "Record what evidence would move shelf robotics from Assess to Trial",
+    "List the roles whose tasks change first and the skills they need"
+   ],
+   "sap": "Check SAP Integrated Business Planning and SAP Business AI release information to decide which horizon each capability belongs in.",
+   "agnostic": "Use the same horizon roadmap for any planning or robotics vendor.",
+   "artifact": "Three-horizon adoption roadmap for a staples brand"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "Which AI tools for hospital administration are mature enough to trial, and which risks must be governed before any patient data is touched?",
+   "challenges": [
+    "Build an AI risk register for a scheduling assistant under the four NIST functions",
+    "Write a sandbox charter that allows synthetic patient records only",
+    "Rate an administrative documentation assistant on readiness and note what evidence is missing"
+   ],
+   "sap": "Rate SAP Business AI features that touch hospital HR, scheduling and procurement, and keep clinical tools from other vendors in a separate column.",
+   "agnostic": "Apply the same risk register to any administrative AI tool, whoever supplies it.",
+   "artifact": "Hospital administration AI risk register"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How ready is generative document review for a bank, and which controls would a risk team expect before it reaches production?",
+   "challenges": [
+    "Score a document summarisation tool on twenty sample documents with a human check",
+    "Triage the tool against AI risk tiers and record the reasoning",
+    "Map controls to the Govern, Map, Measure and Manage functions"
+   ],
+   "sap": "Test document extraction features in SAP Business Technology Platform AI services on sample documents that contain no customer data.",
+   "agnostic": "Use the same twenty-document test and control map for any document AI product.",
+   "artifact": "Document review readiness test with a control map"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "Which AI coding and operations agents belong in Adopt, Trial or Assess for an IT team, and what guardrails keep them safe?",
+   "challenges": [
+    "Place three coding assistants and an operations agent on a four-ring radar",
+    "Write an agent sandbox charter with tool permissions and stop conditions",
+    "Compare review effort on ten AI-generated changes and ten human ones"
+   ],
+   "sap": "Try Joule for developers in SAP Build Code in a trial account and record where human review was still needed.",
+   "agnostic": "Run the same ten-change comparison on any coding assistant.",
+   "artifact": "Agent sandbox charter with a radar placement"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "Which generative media technologies are ready for a communications company, and which labelling duties apply to what they produce?",
+   "challenges": [
+    "Place synthetic voice, video generation and automatic captioning on the hype curve",
+    "Draft a labelling rule for AI-generated content based on transparency duties",
+    "Rate automatic captioning on readiness using error counts from a sample"
+   ],
+   "sap": "Note which SAP Business AI features touch subscriber service and billing, and keep media generation tools in a separate, non-SAP column.",
+   "agnostic": "Hold any generative media tool to the same labelling and readiness checks.",
+   "artifact": "Generative media hype position chart with a labelling rule"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How ready are grid-edge analytics, smart meter AI and autonomous inspection for a utility, and where should edge rather than cloud processing sit?",
+   "challenges": [
+    "Sketch a cloud and edge split for smart meter analytics and justify each side",
+    "Rate autonomous line inspection on the readiness ladder",
+    "List the reliability tests an outage-prediction model must pass in a sandbox"
+   ],
+   "sap": "Review SAP S/4HANA Utilities and SAP Business AI release information to separate shipped features from announced ones.",
+   "agnostic": "Use the same cloud and edge split on any analytics platform.",
+   "artifact": "Cloud and edge pattern sketch for smart meter analytics"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "Which smart-building technologies, from occupancy sensing to AI energy optimisation, are ready to adopt, and what privacy risks come with them?",
+   "challenges": [
+    "Place occupancy sensing, AI energy optimisation and building twins on a radar",
+    "Triage occupancy sensing for privacy risk and name one control",
+    "Build a two-year adoption roadmap for a mixed-use portfolio"
+   ],
+   "sap": "Check SAP real estate and sustainability features that use AI for release status before you place them.",
+   "agnostic": "Apply the same radar and privacy check to any property technology vendor.",
+   "artifact": "Smart-building radar with a privacy control"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "Which AI capabilities in HR technology are ready to trial today, and how would you govern their effect on fairness in hiring and pay?",
+   "challenges": [
+    "Rate AI-assisted job description writing, skills inference and interview scheduling on readiness",
+    "Triage an AI screening tool against the risk tiers and record why employment uses sit in the high-risk tier",
+    "Map which HR roles gain, lose or change tasks"
+   ],
+   "sap": "Review the AI features listed for SAP SuccessFactors and Joule in HR, and mark each as released, in beta or announced.",
+   "agnostic": "Hold any HR AI vendor to the same readiness and fairness checks.",
+   "artifact": "HR AI readiness and risk-tier sheet"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "Which agentic customer-experience technologies are ready to trial, and where must a human stay in the loop?",
+   "challenges": [
+    "Write a sandbox charter for a quote-drafting agent with a human approval step",
+    "Place AI lead scoring, service agents and voice bots on a four-ring radar",
+    "Define three evaluation tests a service agent must pass before Trial"
+   ],
+   "sap": "Where a trial exists, try the Joule agents described for SAP Sales Cloud and SAP Service Cloud, and log where human approval remains.",
+   "agnostic": "Use the same evaluation tests for any CRM vendor's agents.",
+   "artifact": "Customer experience agent sandbox charter"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How ready are AI reconciliation, anomaly detection and autonomous finance, and what evidence would a controller want first?",
+   "challenges": [
+    "Rate intelligent reconciliation on readiness with evidence from release notes",
+    "Build a risk register for an anomaly detection model",
+    "Place autonomous finance on the hype curve and justify the position"
+   ],
+   "sap": "Compare SAP Business AI finance features by release status in official SAP announcements.",
+   "agnostic": "Apply the readiness ladder to any finance automation vendor.",
+   "artifact": "Finance automation readiness ladder"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "Which procurement technologies, such as AI contract review or autonomous sourcing agents, are ready, and what controls protect supplier fairness?",
+   "challenges": [
+    "Triage AI contract review against the risk tiers",
+    "Write prompt cards with test cases for summarising supplier terms",
+    "Rate autonomous sourcing agents on readiness and list the missing evidence"
+   ],
+   "sap": "Check SAP Ariba and Joule procurement AI features for release status before rating them.",
+   "agnostic": "Use the same prompt cards and readiness ratings with any procurement suite.",
+   "artifact": "Procurement prompt cards with test results"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "Which supply chain technologies, from autonomous warehouses to AI planning agents, should a company trial now, and which should it watch?",
+   "challenges": [
+    "Place warehouse robotics, AI planning agents and vision-based counting on a radar",
+    "Sketch an edge processing pattern for a warehouse without reliable connectivity",
+    "Build a three-horizon roadmap with a skills column"
+   ],
+   "sap": "Review SAP Business AI features for SAP Integrated Business Planning and SAP Extended Warehouse Management, sorted by release status.",
+   "agnostic": "Apply the same radar and roadmap to any supply chain vendor.",
+   "artifact": "Supply chain technology radar with a skills column"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How should a transformation office decide which emerging technologies enter the programme, and which wait?",
+   "challenges": [
+    "Write the entry criteria a technology must meet before Trial",
+    "Run a radar review with a peer and record every ring change",
+    "Map how an AI rollout shifts skills across three teams"
+   ],
+   "sap": "Use SAP Business AI and Joule release information as inputs to the programme radar, rated by release status.",
+   "agnostic": "The same entry criteria work for any vendor or open-source technology.",
+   "artifact": "Technology entry criteria for a transformation programme"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a leader stay future-ready without chasing every trend, and what personal radar keeps them honest?",
+   "challenges": [
+    "Build a personal radar with six technologies and a reason for each ring",
+    "Write the three questions you will ask before approving any AI pilot",
+    "Map how your own role's tasks will shift over three years"
+   ],
+   "sap": "Follow official SAP Business AI updates for one quarter and record which ones changed your radar.",
+   "agnostic": "Use any trusted source list and review your radar every quarter.",
+   "artifact": "Leader's personal technology radar"
+  }
+ ],
+ "acts": [
+  {
+   "id": "ETL-A01",
+   "step": "Frame",
+   "title": "Claim source card",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "Pick one technology you heard about this month. Write the enterprise question it might answer and where the claim came from. Mark the source as vendor, analyst or practitioner.",
+   "output": "Claim card with a source type",
+   "prompt": "Who benefits if you believe this technology is ready, and what have they shown you?"
+  },
+  {
+   "id": "ETL-A02",
+   "step": "Frame",
+   "title": "Gut ring, evidence ring",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Place five technologies on a four-ring radar by instinct. Your partner asks for evidence for each placement. Move any technology you cannot support.",
+   "output": "Radar showing first and final placements",
+   "prompt": "Which technology moved the furthest once you had to show evidence?"
+  },
+  {
+   "id": "ETL-A03",
+   "step": "Explore",
+   "title": "One-hour sandbox",
+   "format": "Solo build",
+   "time": "1 h",
+   "what": "Try one technology in a free trial or sandbox using synthetic data only. Log what worked, what failed and what surprised you. Stop if it asks for real data.",
+   "output": "Sandbox log",
+   "prompt": "What did the technology do that no demo had shown you?"
+  },
+  {
+   "id": "ETL-A04",
+   "step": "Explore",
+   "title": "Prompt card trial",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Write one prompt card with role, context, task and format. Run it on five test inputs and score each answer against what you expected. Change one element and run it again.",
+   "output": "Prompt card with before and after scores",
+   "prompt": "Which part of the prompt made the biggest difference to the score?"
+  },
+  {
+   "id": "ETL-A05",
+   "step": "Create",
+   "title": "Readiness rating",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Rate one technology on the nine-level readiness ladder. List the evidence for the level reached and the evidence needed for the next level.",
+   "output": "Readiness rating with an evidence gap",
+   "prompt": "What single proof would move this technology up one level?"
+  },
+  {
+   "id": "ETL-A06",
+   "step": "Create",
+   "title": "Horizon roadmap draft",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Place four technologies across three horizons for one organisation. Add the roles and skills each move changes and one trigger that would bring a technology forward.",
+   "output": "Three-horizon roadmap with a skills column",
+   "prompt": "Which skill must people start learning now for Horizon 2 to work?"
+  },
+  {
+   "id": "ETL-A07",
+   "step": "Validate",
+   "title": "Risk register sprint",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "For one AI system, write a risk and a control under each of Govern, Map, Measure and Manage. Name an owner for every control.",
+   "output": "Four-function AI risk register",
+   "prompt": "Who could be harmed by this system who was never in the room when it was chosen?"
+  },
+  {
+   "id": "ETL-A08",
+   "step": "Validate",
+   "title": "Risk-tier challenge",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "Classify an AI system into a risk tier and list the duties that follow. A peer argues for a higher tier; settle the tier with reasons.",
+   "output": "Agreed risk tier with its duties",
+   "prompt": "What would have to change in the system for it to drop to a lower tier?"
+  },
+  {
+   "id": "ETL-A09",
+   "step": "Reflect",
+   "title": "Skills shift map",
+   "format": "Journal",
+   "time": "30 min",
+   "what": "Pick one role. Sort its tasks into augmented, automated, unchanged and new. Write one learning step for the person in that role.",
+   "output": "Skills shift map for one role",
+   "prompt": "Which task in your own role will change first, and what will you learn before it does?"
+  },
+  {
+   "id": "ETL-A10",
+   "step": "Reflect",
+   "title": "Quarterly radar review",
+   "format": "Group discussion",
+   "time": "40 min",
+   "what": "Compare this quarter's radar with the last one. Discuss every technology that changed ring and every one you dropped, and record why.",
+   "output": "Dated radar with a change log",
+   "prompt": "Which of your predictions from last quarter turned out wrong, and what did you learn about your sources?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "evidence",
+   "name": "Evidence over hype",
+   "what": "Do placements rest on evidence rather than announcements?",
+   "l1": "Vendor claims only",
+   "l3": "Mixed sources, some evidence noted",
+   "l5": "Each placement backed by named, independent evidence"
+  },
+  {
+   "key": "ready",
+   "name": "Readiness honesty",
+   "what": "Is the readiness rating realistic and explained?",
+   "l1": "No rating, or 'ready' by assertion",
+   "l3": "A rating without the evidence gap",
+   "l5": "A rating with evidence reached and evidence still needed"
+  },
+  {
+   "key": "risk",
+   "name": "Risk and responsibility",
+   "what": "Are harms, tiers and controls named with owners?",
+   "l1": "Risks not considered",
+   "l3": "Risks listed without controls",
+   "l5": "A tiered register with controls and owners"
+  },
+  {
+   "key": "safe",
+   "name": "Safe experimentation",
+   "what": "Was the technology tried in a way that could not cause harm?",
+   "l1": "Tried on real data or systems",
+   "l3": "Sandbox used, limits unwritten",
+   "l5": "Sandbox charter with synthetic data, limits and stop conditions"
+  },
+  {
+   "key": "people",
+   "name": "Skills impact",
+   "what": "Does the work show how roles and skills change?",
+   "l1": "People not mentioned",
+   "l3": "General statement about upskilling",
+   "l5": "Role-level task shifts with learning steps"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "Technology Radar FAQ",
+   "publisher": "Thoughtworks",
+   "url": "https://www.thoughtworks.com/en-gb/radar/faq",
+   "kind": "Method",
+   "why": "Explains the quadrants and rings behind the best-known public technology radar, the model for this lab's radar play.",
+   "checked": "The FAQ names four quadrants and four rings (Adopt, Trial, Assess and Caution) and says ring position matters more than quadrant.",
+   "status": "verified"
+  },
+  {
+   "title": "Technology Readiness Levels",
+   "publisher": "NASA Earth Science Technology Office",
+   "url": "https://esto.nasa.gov/trl",
+   "kind": "Framework",
+   "why": "The origin of the nine-level readiness scale you adapt to rate enterprise technologies.",
+   "checked": "The ESTO page describes nine readiness levels, each with a definition, hardware and software descriptions and exit criteria.",
+   "status": "verified"
+  },
+  {
+   "title": "AI Risk Management Framework",
+   "publisher": "NIST",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "kind": "Framework",
+   "why": "A voluntary framework for organising AI risks and controls, used in the four-function risk register.",
+   "checked": "The page describes AI RMF 1.0 as a set of guidelines for voluntary use, released by NIST in early 2023.",
+   "status": "verified"
+  },
+  {
+   "title": "OECD AI Principles",
+   "publisher": "OECD.AI",
+   "url": "https://oecd.ai/en/ai-principles",
+   "kind": "Standard",
+   "why": "Five values-based principles for trustworthy AI, a short checklist for any adoption decision.",
+   "checked": "The page says the principles were adopted in May 2019 and updated in May 2024, and lists five values-based principles and five recommendations.",
+   "status": "verified"
+  },
+  {
+   "title": "AI Act regulatory framework",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "kind": "Standard",
+   "why": "The risk tiers you use to triage an AI system and the duties each tier brings.",
+   "checked": "The page sets out four risk levels: unacceptable, high, transparency and minimal, with dates for when duties apply.",
+   "status": "verified"
+  },
+  {
+   "title": "ISO/IEC 42001 AI management systems",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/42001",
+   "kind": "Standard",
+   "why": "Shows what an organisation-wide management system for AI looks like once trials become adoption.",
+   "checked": "The page describes ISO/IEC 42001:2023 as requirements for establishing, running and improving an AI management system.",
+   "status": "verified"
+  },
+  {
+   "title": "Building effective agents",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/research/building-effective-agents",
+   "kind": "Research",
+   "why": "A practical distinction between fixed workflows and agents, and advice to add autonomy only when it pays off; the basis of the sandbox charter.",
+   "checked": "The article separates workflows on predefined code paths from agents that direct their own process, and recommends the simplest solution that works.",
+   "status": "verified"
+  },
+  {
+   "title": "Joule assistants and agents",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/sea/products/artificial-intelligence/ai-assistant.html",
+   "kind": "Official product resource",
+   "why": "SAP's own description of its AI assistant, the starting point for rating SAP Business AI capabilities by release status.",
+   "checked": "The page describes Joule assistants as using role and process context to coordinate AI agents and run business workflows; it gives no standalone definition of Joule, and release status must be checked feature by feature.",
+   "status": "partly-verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Evolve Promptbook plan (SLA-20B-15)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/15-evolve-promptbook.md",
+   "what": "The lab's book outline: prompt structure, agents and tools, evaluation, responsible use and an industry lens"
+  },
+  {
+   "title": "Emerging Technologies Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/15-Evolve",
+   "what": "The lab's scaffold README with the learning loop and the reusable activity contract"
+  },
+  {
+   "title": "Carousel: How To Write A Good AI Prompt",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/carousels-dashboard/pdf/day-15-how-to-write-a-good-ai-prompt.pdf",
+   "what": "Day 15 LinkedIn carousel built from the Promptbook"
+  },
+  {
+   "title": "Evolve Promptbook free edition",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/lead-magnets-desk/pdf/15.pdf",
+   "what": "The free lead-magnet PDF for this lab"
+  },
+  {
+   "title": "Reel: Same AI, same question, better answer",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/reels-dashboard/reels/day-30-evolve-promptbook-same-ai-same-question-better-answer.mp4",
+   "what": "Short video introducing the Evolve Promptbook"
+  },
+  {
+   "title": "Reel: How to write a good AI prompt",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/16-Share/reels-dashboard/reels/day-31-how-to-write-a-good-ai-prompt.mp4",
+   "what": "Short explainer video on the prompt card"
+  }
+ ],
+ "not_here": [
+  [
+   "AI use-case canvases by sector",
+   "Industry Intelligence explorer"
+  ],
+  [
+   "Innovations already in use and proof-of-use tests",
+   "Research & Innovation explorer"
+  ],
+  [
+   "Certification exams for new technologies",
+   "Certification Command Lab"
+  ],
+  [
+   "Packaging a tested idea as a reusable accelerator",
+   "Product Prototyping Lab"
+  ],
+  [
+   "Target architecture and landscape roadmaps",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Process mining and process KPIs",
+   "Process Excellence Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Technology radar",
+   "A chart that places technologies in rings by how strongly you recommend using them."
+  ],
+  [
+   "Ring",
+   "One band of a radar, such as Adopt, Trial, Assess or Caution."
+  ],
+  [
+   "Technology readiness level",
+   "A score from 1 to 9 for how mature a technology is, from idea to proven in use."
+  ],
+  [
+   "Hype cycle",
+   "A curve showing how expectations for a technology rise, fall and settle over time."
+  ],
+  [
+   "AI risk management",
+   "Finding, measuring and controlling the ways an AI system could cause harm."
+  ],
+  [
+   "Risk tier",
+   "A category of AI system that decides which legal or policy duties apply."
+  ],
+  [
+   "Sandbox",
+   "A safe, isolated place to try a technology with no real data or real consequences."
+  ],
+  [
+   "Agent",
+   "An AI system that decides its own steps and uses tools to complete a task."
+  ],
+  [
+   "Guardrail",
+   "A limit or check that stops an AI system from doing something it should not."
+  ],
+  [
+   "Edge computing",
+   "Processing data close to where it is produced instead of in a distant cloud."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

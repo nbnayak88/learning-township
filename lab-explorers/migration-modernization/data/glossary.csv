@@ -1,0 +1,11 @@
+Term,Definition
+Transition path,"The overall route from a legacy system to the new one, such as new implementation, system conversion or selective data transition."
+System conversion,"Turning an existing system into the new release in place, keeping its data and history."
+Selective data transition,"Moving chosen parts of the data and processes into a new system, between a full conversion and a fresh start."
+Migration object,"One business data type that is loaded as a unit, such as suppliers or open orders."
+Staging table,"A holding table where data waits, already shaped, before it is loaded into the target."
+Data profiling,Measuring the real condition of source data before you decide how to move it.
+Mock load,"A full practice load into a test target, used to find errors and measure timings."
+Reconciliation,"Comparing source and target to prove nothing was lost, added or changed."
+Point of no return,The moment in a cutover after which rolling back costs more than going forward.
+Decommissioning,"Switching off a legacy system once its needed history is moved, archived or retained."

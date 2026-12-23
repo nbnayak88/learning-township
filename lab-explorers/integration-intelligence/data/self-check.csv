@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Contract clarity,"Are both sides' inputs, outputs and expectations written down?",Payload only,"Payload and trigger, errors vague","A signed contract with trigger, payload, response, errors and volumes"
+Pattern fit,Does the chosen pattern match the need?,No pattern named,Pattern named without trade-offs,Named pattern with rejected alternatives and reasons
+Mapping completeness,Is every field and edge case accounted for?,Happy-path fields only,"Most fields, few edge rows","Every field plus empty, missing, repeated and special-character rows"
+Failure handling,What happens when things go wrong?,Not designed,Retries only,"Retries, dead-letter, idempotency and alerting all designed"
+Observability,Can someone see whether the flow is healthy?,No monitoring point,A monitoring view exists,"Named checkpoints, a traceable business key and owners who watch them"

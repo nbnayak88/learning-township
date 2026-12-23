@@ -1,0 +1,11 @@
+Term,Definition
+API,A defined doorway through which one system asks another for data or action.
+Interface contract,"The written agreement on what is sent, when, in what shape and what counts as an error."
+Middleware,"Software in the middle that routes, transforms and watches messages between systems."
+iPaaS,"Integration platform offered as a cloud service, such as SAP Integration Suite."
+Request-reply,A pattern where the caller waits for an answer before it carries on.
+Publish-subscribe,A pattern where one sender publishes a message and every interested receiver gets a copy.
+Idempotency,The property that sending the same message twice has the same effect as sending it once.
+Dead-letter queue,The place a message goes when it cannot be delivered after all retries.
+Message mapping,The rules that turn one system's message shape into another's.
+Correlation ID,An identifier carried through every hop so one business transaction can be traced.

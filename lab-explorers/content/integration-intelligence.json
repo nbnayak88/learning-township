@@ -1,0 +1,839 @@
+{
+ "n": "07",
+ "intent": "Connect",
+ "name": "Integration Intelligence Lab",
+ "acr": "IEL",
+ "slug": "integration-intelligence",
+ "folder": "07-Connect",
+ "notion": "https://app.notion.com/p/4efce6de6089831a93fa81ea9382ea8b",
+ "stage": "Intermediate",
+ "core": "Understand how enterprise systems communicate and exchange data",
+ "outcome": "Build integration awareness and system connectivity skills",
+ "typical": "APIs, middleware, interface mapping, integration monitoring",
+ "promise": "Contract. Connect. Observe.",
+ "lead": "Learn the language enterprise systems use to talk to each other. Treat every interface as a contract, choose the pattern that fits, design the mapping and the failure path, and watch the line so nothing fails in silence.",
+ "loop": [
+  [
+   "Frame",
+   "Name the conversation",
+   "Which systems, what data, how often"
+  ],
+  [
+   "Explore",
+   "Read the contract",
+   "APIs, patterns and catalogues"
+  ],
+  [
+   "Create",
+   "Design the flow",
+   "Mapping and failure paths"
+  ],
+  [
+   "Validate",
+   "Break it safely",
+   "Bad messages and security checks"
+  ],
+  [
+   "Reflect",
+   "Watch the line",
+   "Silent failures and versions"
+  ]
+ ],
+ "rules": [
+  [
+   "Connect is your intent",
+   "You are learning how enterprise systems communicate and exchange data."
+  ],
+  [
+   "Think in interfaces",
+   "Every connection is a contract. Understand inputs, outputs and expectations on both sides."
+  ],
+  [
+   "Trace the data journey",
+   "Follow data across APIs and middleware end to end. Know where it starts and where it lands."
+  ],
+  [
+   "Monitor the connections",
+   "Integrations fail silently. Build the habit of watching the flow between systems."
+  ],
+  [
+   "Map before you wire",
+   "Diagram interface mappings before building anything. Clarity prevents chaos."
+  ],
+  [
+   "Embrace the Intermediate level",
+   "This is an Intermediate-stage lab. Connectivity rewards careful, systematic thinkers."
+  ],
+  [
+   "Integrate across the 11 GICS sectors",
+   "Integration patterns shift by sector. Learn which connections matter where."
+  ],
+  [
+   "Connection serves the mission",
+   "Connected systems create seamless experiences, the heart of a better world."
+  ]
+ ],
+ "dos": [
+  [
+   "Think of every connection as a contract",
+   "Assume systems just connect"
+  ],
+  [
+   "Diagram interface mappings before building",
+   "Wire systems without a clear design"
+  ],
+  [
+   "Trace data end to end across APIs and middleware",
+   "Lose track of where data starts and lands"
+  ],
+  [
+   "Monitor integrations continuously",
+   "Ignore connections, because they fail silently"
+  ],
+  [
+   "Understand inputs and outputs on both sides",
+   "Focus on one system while ignoring its partner"
+  ],
+  [
+   "Apply systematic thinking at the Intermediate level",
+   "Treat integration as guesswork"
+  ],
+  [
+   "Learn which integration patterns suit each sector",
+   "Assume one pattern fits all 11 GICS sectors"
+  ],
+  [
+   "Test interfaces with realistic data",
+   "Validate integrations with only happy-path data"
+  ],
+  [
+   "Document every interface clearly",
+   "Leave undocumented connections behind"
+  ],
+  [
+   "See connection as connecting people, not just systems",
+   "Treat integration as purely technical plumbing"
+  ]
+ ],
+ "pen": {
+  "home": "Integration architecture runs through my work across SuccessFactors, S/4HANA and BTP, and it is where most project surprises hide. This lab teaches the Connect intent by treating every connection as a contract with two signatures. Read the contract before you trust the flow.",
+  "sectors": "My doctoral research at SSBM Geneva, the 9P4V framework, is about seeing many parts as one working whole. Integration is that idea in daily practice: a hospital, a grid or a bank only works when its systems agree on what a message means. Learn the sector's message standard before you design the interface.",
+  "domains": "As an enterprise architect I read a landscape by the lines between the boxes, not the boxes. In each domain, ask which line carries the most value and which one would fail most quietly. Master that line first."
+ },
+ "plays": [
+  {
+   "id": "IEL-P1",
+   "title": "Interface contract card",
+   "when": "Before any mapping or build starts.",
+   "how": "Write one card per interface: sender, receiver, trigger, payload, frequency, expected response and what counts as an error. Both owners sign it, so neither side can say they assumed something else.",
+   "output": "A signed interface contract card",
+   "origin": "SuccessLabs Connect Pattern Book"
+  },
+  {
+   "id": "IEL-P2",
+   "title": "Pattern picker",
+   "when": "When choosing how two systems should talk.",
+   "how": "Match the need to a named pattern: request-reply for an answer now, publish-subscribe for many listeners, event notification for a change, file transfer for bulk. Write why the other patterns lose.",
+   "output": "A chosen pattern with the trade-off written down",
+   "origin": "Enterprise Integration Patterns (Hohpe and Woolf)"
+  },
+  {
+   "id": "IEL-P3",
+   "title": "Interface catalogue with owners",
+   "when": "When nobody can say how many interfaces exist.",
+   "how": "List every interface with source, target, style, frequency, volume, business owner and technical owner. Colour the lines that carry money, pay or patient data.",
+   "output": "An interface catalogue sheet",
+   "origin": "SuccessLabs Connect Pattern Book"
+  },
+  {
+   "id": "IEL-P4",
+   "title": "Edge-row mapping specification",
+   "when": "While designing the message mapping.",
+   "how": "Map each target field from its source, then add rows for empty, missing, repeated and special-character values. Say exactly what the flow does in each case.",
+   "output": "A mapping spec with edge rows",
+   "origin": "SuccessLabs ConnectLab 07 practice"
+  },
+  {
+   "id": "IEL-P5",
+   "title": "Failure path design",
+   "when": "Before the first message is sent in a test system.",
+   "how": "Decide retry count and back-off, where a message goes when retries run out, how duplicates are recognised with an idempotency key and who is alerted. Draw the unhappy path as carefully as the happy one.",
+   "output": "A failure path diagram with retry, dead-letter and alert rules",
+   "origin": "Enterprise Integration Patterns and SuccessLabs"
+  },
+  {
+   "id": "IEL-P6",
+   "title": "Business key trace",
+   "when": "When someone asks where a record went.",
+   "how": "Pick one business key, such as an order or employee number, and follow it through every hop and monitoring view. Note each place it changes name or could stop without an error.",
+   "output": "A hop-by-hop trace with blind spots marked",
+   "origin": "SuccessLabs"
+  },
+  {
+   "id": "IEL-P7",
+   "title": "API security quick check",
+   "when": "Before an API is exposed outside its home system.",
+   "how": "Walk the API design through the OWASP API Security Top 10, starting with object-level authorization and unsafe use of third-party APIs. Record which risks are handled and which are open.",
+   "output": "An API security checklist with open risks",
+   "origin": "OWASP API Security Project"
+  },
+  {
+   "id": "IEL-P8",
+   "title": "Integration style decision with ISA-M",
+   "when": "At the start of a programme with many integrations.",
+   "how": "Use SAP's Integration Solution Advisory Methodology to name the integration styles in use, the technology for each and the decision criteria. New interfaces then follow the guideline instead of habit.",
+   "output": "An integration style table with decision criteria",
+   "origin": "SAP Integration Solution Advisory Methodology"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "How should remote sensor and field data reach maintenance and finance systems without flooding them?",
+   "challenges": [
+    "Choose between streaming every reading and sending only threshold events",
+    "Write the message contract for an equipment alarm event",
+    "Design what happens when a field gateway is offline for six hours"
+   ],
+   "sap": "Look at the event capabilities of SAP Integration Suite and at how an alarm could create a maintenance notification through an API listed on SAP Business Accelerator Hub.",
+   "agnostic": "On any stack, filter at the edge, publish events with a clear contract and buffer for offline periods.",
+   "artifact": "Equipment alarm event contract with offline buffering rule"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How do lab instruments and quality systems pass results to the ERP so a batch can be released?",
+   "challenges": [
+    "Map a lab result message to an inspection result",
+    "Decide whether batch release waits for a reply or listens for an event",
+    "Handle a result that arrives for a batch that does not exist yet"
+   ],
+   "sap": "Study inspection-related APIs on SAP Business Accelerator Hub and how Cloud Integration could transform an instrument file.",
+   "agnostic": "Any lab-to-ERP flow needs a key that matches results to batches and a parking rule for unmatched messages.",
+   "artifact": "Lab result mapping spec with unmatched-message rule"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How should machines, shop-floor systems and the ERP exchange orders and confirmations without double counting?",
+   "challenges": [
+    "Design an idempotent production confirmation message",
+    "Pick request-reply or publish-subscribe for order release to the shop floor",
+    "Plan store-and-forward for when the ERP cannot be reached"
+   ],
+   "sap": "Look at how SAP Digital Manufacturing exchanges orders and confirmations with SAP S/4HANA and where Integration Suite sits between them.",
+   "agnostic": "Any shop-floor integration needs idempotent confirmations, store-and-forward and one owner per message type.",
+   "artifact": "Order release and confirmation interface pair"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do storefront, order management and inventory stay in step during a flash sale?",
+   "challenges": [
+    "Design an available-to-sell event that survives bursts",
+    "Choose a retry and back-off rule for payment confirmations",
+    "Map an online order to the ERP sales order with every field accounted for"
+   ],
+   "sap": "Study SAP Commerce Cloud integration with SAP S/4HANA through Integration Suite and the related APIs on Business Accelerator Hub.",
+   "agnostic": "On any stack, decouple storefront and back end with events and make order creation idempotent.",
+   "artifact": "Order-to-ERP mapping spec with retry policy"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do retailers' electronic orders and invoices reach a consumer goods company's ERP reliably?",
+   "challenges": [
+    "Map an EDI purchase order to a sales order",
+    "Design the acknowledgement and rejection messages back to the retailer",
+    "Build an onboarding checklist for a new trading partner"
+   ],
+   "sap": "Look at the B2B and trading partner capabilities of SAP Integration Suite for EDI flows.",
+   "agnostic": "Any B2B flow needs a partner profile, a format mapping and functional acknowledgements.",
+   "artifact": "Trading partner onboarding checklist"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do clinical and administrative systems exchange patient-related data through a shared standard?",
+   "challenges": [
+    "Read an HL7 FHIR resource and list only the fields an ERP truly needs",
+    "Decide which patient data must never cross into the ERP",
+    "Design an interface for ward supply usage into procurement"
+   ],
+   "sap": "Study how SAP Integration Suite could sit between a FHIR-based clinical system and SAP S/4HANA supply processes.",
+   "agnostic": "On any platform, exchange FHIR resources, send the minimum data and log every access.",
+   "artifact": "FHIR-to-ERP field minimisation map"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do payment messages travel between an ERP, a bank and a clearing network in a shared format?",
+   "challenges": [
+    "Map a payment run to an ISO 20022 credit transfer message",
+    "Design the handling of a bank rejection status report",
+    "List the transport and signing checks a bank connection must pass"
+   ],
+   "sap": "Look at bank connectivity through SAP Integration Suite and the payment format options in SAP S/4HANA.",
+   "agnostic": "Any payment integration uses an agreed ISO 20022 message, a secured channel and status reports flowing back.",
+   "artifact": "Payment message map with rejection handling"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How should a platform publish APIs that partners can safely build on?",
+   "challenges": [
+    "Write an OpenAPI description for one partner endpoint",
+    "Check the design against the OWASP API Security Top 10",
+    "Design versioning so an older partner client keeps working"
+   ],
+   "sap": "Study API Management in SAP Integration Suite for policies, keys and a developer portal.",
+   "agnostic": "On any platform, describe APIs in OpenAPI, authorise every object access and version without breaking clients.",
+   "artifact": "Partner API contract with security checklist"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do order, provisioning and billing systems hand off a new subscription in seconds?",
+   "challenges": [
+    "Design the order-to-activate event chain",
+    "Decide which steps are synchronous and which can wait",
+    "Plan the compensating step when activation fails after billing starts"
+   ],
+   "sap": "Look at event-driven integration between SAP S/4HANA billing and external provisioning through Integration Suite.",
+   "agnostic": "Any telecom order chain needs a clear event sequence, a compensating step and a correlation ID across systems.",
+   "artifact": "Order-to-activate event chain with compensating step"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do meter readings flow from a head-end system to billing without gaps or duplicates?",
+   "challenges": [
+    "Compare a file-based and an event-based reading interface",
+    "Write the duplicate-reading detection rule",
+    "Design a completeness check for missing reads per route"
+   ],
+   "sap": "Study how meter data management systems connect to SAP S/4HANA Utilities through Integration Suite.",
+   "agnostic": "Any meter flow needs a reading key, duplicate detection and a per-route completeness check.",
+   "artifact": "Meter reading interface spec with completeness check"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do building sensors, workplace booking and the lease system share one view of a space?",
+   "challenges": [
+    "Agree one space identifier across three systems",
+    "Design a booking event that updates occupancy",
+    "Map a lease change message to the accounting system"
+   ],
+   "sap": "Look for real estate APIs on SAP Business Accelerator Hub and how Integration Suite could join them with a booking tool.",
+   "agnostic": "On any stack, start from a shared identifier and publish changes as events.",
+   "artifact": "Shared space identifier and event map"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "Which employee data must flow from the HR system of record to payroll, identity and finance, and in what order?",
+   "challenges": [
+    "Trace one hire from Employee Central to SAP S/4HANA through Cloud Integration",
+    "Design the cost centre dependency so an employee never points to a missing cost centre",
+    "List the monitoring checkpoints for employee replication"
+   ],
+   "sap": "Use the lab's SuccessFactors integration page and the Employee Central to S/4HANA replication plan in the 07-Connect folder.",
+   "agnostic": "Any HR integration replicates master data from one source, respects dependencies and confirms each replication.",
+   "artifact": "Employee replication trace with dependency rule"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do leads, quotes and orders pass between CX applications and the ERP in a lead-to-cash flow?",
+   "challenges": [
+    "Separate the lead-to-cash, quote-to-cash and order-to-cash boundaries",
+    "Choose the mechanism for each handoff using latency and volume",
+    "Write an idempotency rule for quote replication"
+   ],
+   "sap": "Use the lab's 20-topic SAP Integration Suite for CX hub and its lead-to-cash diagrams.",
+   "agnostic": "Any CX integration names the system of record per object and the mechanism per handoff.",
+   "artifact": "Lead-to-cash handoff table with mechanism per step"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do banks, tax engines and subsidiaries feed the finance system with trustworthy data?",
+   "challenges": [
+    "Map a bank statement import into the ERP",
+    "Design a tax calculation call with a timeout fallback",
+    "Define the daily completeness report that proves no message was lost"
+   ],
+   "sap": "Use the lab's SAP S/4HANA Finance integration page and finance APIs on Business Accelerator Hub.",
+   "agnostic": "Any finance integration needs a control total per batch, a timeout rule and a daily completeness report.",
+   "artifact": "Finance interface control-total design"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do purchase orders, confirmations and invoices move between a buyer and its suppliers' network?",
+   "challenges": [
+    "Map a purchase order to a supplier network message",
+    "Design the handling of a partial order confirmation",
+    "Decide which errors go back to the supplier and which stay internal"
+   ],
+   "sap": "Use the lab's Procurement and Spend integration page and the SAP Business Network integration content.",
+   "agnostic": "Any procure-to-pay integration needs status messages in both directions and a clear owner for each error type.",
+   "artifact": "Purchase order message pair with error routing"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do planning, warehouse and transport systems exchange orders and status so goods move on time?",
+   "challenges": [
+    "Design a shipment status event for customers and planners",
+    "Map a delivery from the ERP to a warehouse system",
+    "Set an alert rule for outbound deliveries stuck between systems"
+   ],
+   "sap": "Use the lab's Supply Chain integration page for SAP S/4HANA, EWM and TM flows.",
+   "agnostic": "Any logistics integration needs status events with a shared order key and alerts for stuck messages.",
+   "artifact": "Delivery status event and stuck-message alert rule"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How does a programme set its integration rules before it builds the first flow?",
+   "challenges": [
+    "Fill an integration style table for a landscape with ISA-M",
+    "Build an interface catalogue with owners for twenty flows",
+    "Set naming and versioning guidelines for integration artifacts"
+   ],
+   "sap": "Use the lab's Business Transformation Management integration page and SAP's ISA-M approach.",
+   "agnostic": "Any programme writes integration guidelines, keeps an interface catalogue and gives each line an owner.",
+   "artifact": "Integration guideline with style table"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a leader make sure no interface is left without an owner?",
+   "challenges": [
+    "Name a business owner and a technical owner for each critical interface",
+    "Write a one-page interface ownership charter",
+    "Explain an integration failure to a sponsor in business words"
+   ],
+   "sap": "Use SAP Integration Suite monitoring as the shared view that both owners look at.",
+   "agnostic": "On any platform, ownership is real when every interface has two named owners and one shared monitoring view.",
+   "artifact": "Interface ownership charter"
+  }
+ ],
+ "activities": [
+  {
+   "id": "IEL-A01",
+   "step": "Frame",
+   "title": "Two systems, one conversation",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Pick two real systems. Write what crosses between them, who sends it, what triggers it and what reply is expected. Your partner plays the other system and challenges every assumption.",
+   "output": "A first interface contract card",
+   "prompt": "What does the receiving system believe that the sender never promised?"
+  },
+  {
+   "id": "IEL-A02",
+   "step": "Frame",
+   "title": "Interface census",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "List every interface you can find in one landscape with source, target, style, frequency and owner. Mark the ones nobody could name an owner for.",
+   "output": "An interface catalogue draft",
+   "prompt": "Which line in your landscape has no owner, and what would break if it stopped?"
+  },
+  {
+   "id": "IEL-A03",
+   "step": "Explore",
+   "title": "Business Accelerator Hub safari",
+   "format": "Solo with sandbox",
+   "time": "45 min",
+   "what": "Browse SAP Business Accelerator Hub, pick one API in your domain and read its specification. Try a sandbox call if you have an SAP ID, and never paste keys into shared notes.",
+   "output": "API reading notes with one sample request and response",
+   "prompt": "What did the API specification tell you that a slide never would?"
+  },
+  {
+   "id": "IEL-A04",
+   "step": "Explore",
+   "title": "Pattern match-up",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Take five integration scenarios from your sector and match each to a named pattern from the Enterprise Integration Patterns catalogue. Defend one choice to the group.",
+   "output": "Scenario-to-pattern table",
+   "prompt": "Which scenario looked like request-reply but was really an event?"
+  },
+  {
+   "id": "IEL-A05",
+   "step": "Create",
+   "title": "Mapping spec with edge rows",
+   "format": "Solo",
+   "time": "1 h",
+   "what": "Write a field mapping for one message, then add rows for empty, missing, repeated and special-character values. State the outcome for each edge row.",
+   "output": "Mapping specification",
+   "prompt": "Which edge row would have reached production unnoticed?"
+  },
+  {
+   "id": "IEL-A06",
+   "step": "Create",
+   "title": "Design the unhappy path",
+   "format": "Studio",
+   "time": "1 h",
+   "what": "Draw the failure path for your interface: retries, back-off, dead-letter destination, duplicate detection and who gets alerted. Give it as much space as the happy path.",
+   "output": "Failure path diagram",
+   "prompt": "Where does a message go when everything has failed, and who knows it is there?"
+  },
+  {
+   "id": "IEL-A07",
+   "step": "Validate",
+   "title": "Bad message drill",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Send empty, duplicate, out-of-order and oversized messages through a simulated flow, such as the ConnectLab 07 browser simulators. Record what the flow did and what it should have done.",
+   "output": "Bad message log",
+   "prompt": "Which bad message did your design quietly accept?"
+  },
+  {
+   "id": "IEL-A08",
+   "step": "Validate",
+   "title": "Security contract check",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "A peer walks your API or interface design through the OWASP API Security Top 10. Mark each risk as handled, open or not relevant, with a reason.",
+   "output": "API security checklist",
+   "prompt": "Who could read data through your interface that should not?"
+  },
+  {
+   "id": "IEL-A09",
+   "step": "Reflect",
+   "title": "Silent failure hunt",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "List every way your interface could stop without an error message. Write the monitoring checkpoint that would catch each one.",
+   "output": "Silent failure list with checkpoints",
+   "prompt": "How long would it take anyone to notice if this flow stopped tonight?"
+  },
+  {
+   "id": "IEL-A10",
+   "step": "Reflect",
+   "title": "Version day",
+   "format": "Group discussion",
+   "time": "30 min",
+   "what": "Imagine the partner system releases a new version that renames two fields. Decide how your interface survives: versioned contract, tolerant reader or coordinated change.",
+   "output": "Version survival note",
+   "prompt": "What promise did your interface make that the partner never agreed to keep?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "contract",
+   "name": "Contract clarity",
+   "what": "Are both sides' inputs, outputs and expectations written down?",
+   "l1": "Payload only",
+   "l3": "Payload and trigger, errors vague",
+   "l5": "A signed contract with trigger, payload, response, errors and volumes"
+  },
+  {
+   "key": "pattern",
+   "name": "Pattern fit",
+   "what": "Does the chosen pattern match the need?",
+   "l1": "No pattern named",
+   "l3": "Pattern named without trade-offs",
+   "l5": "Named pattern with rejected alternatives and reasons"
+  },
+  {
+   "key": "mapping",
+   "name": "Mapping completeness",
+   "what": "Is every field and edge case accounted for?",
+   "l1": "Happy-path fields only",
+   "l3": "Most fields, few edge rows",
+   "l5": "Every field plus empty, missing, repeated and special-character rows"
+  },
+  {
+   "key": "failure",
+   "name": "Failure handling",
+   "what": "What happens when things go wrong?",
+   "l1": "Not designed",
+   "l3": "Retries only",
+   "l5": "Retries, dead-letter, idempotency and alerting all designed"
+  },
+  {
+   "key": "observe",
+   "name": "Observability",
+   "what": "Can someone see whether the flow is healthy?",
+   "l1": "No monitoring point",
+   "l3": "A monitoring view exists",
+   "l5": "Named checkpoints, a traceable business key and owners who watch them"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "What is SAP Integration Suite?",
+   "publisher": "SAP",
+   "url": "https://www.sap.com/products/technology-platform/integration-suite/what-is-sap-integration-suite.html",
+   "kind": "Official product resource",
+   "why": "The map of SAP's integration platform capabilities you use across this lab.",
+   "checked": "The page presents the suite as an iPaaS with connectors, API management, B2B, event-driven architecture and Business Accelerator Hub.",
+   "status": "verified"
+  },
+  {
+   "title": "Illustrating the SAP Business Accelerator Hub",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/exploring-sap-business-technology-platform/illustrating-the-sap-business-accelerator-hub_c913055d-dbfb-4b85-84c9-508eb7468236",
+   "kind": "Official product resource",
+   "why": "How to find and try SAP APIs before you design an interface around them.",
+   "checked": "The lesson describes sandbox APIs for SAP products that developers can test with sample data using an API key.",
+   "status": "verified"
+  },
+  {
+   "title": "Describing the SAP Integration Solution Advisory Methodology (ISA-M)",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/learning-journeys/developing-with-sap-integration-suite/describing-the-sap-integration-solution-advisory-methodology-isa-m-_c512a424-4a3f-4514-952e-faafe0443781",
+   "kind": "Method",
+   "why": "The method behind the integration style decision play.",
+   "checked": "The lesson describes ISA-M as a template for defining integration strategy, styles, patterns and decision criteria.",
+   "status": "verified"
+  },
+  {
+   "title": "Messaging Patterns overview",
+   "publisher": "Enterprise Integration Patterns (Gregor Hohpe and Bobby Woolf)",
+   "url": "https://enterpriseintegrationpatterns.com/eaipatterns.html",
+   "kind": "Framework",
+   "why": "The shared vocabulary for naming integration patterns on any platform.",
+   "checked": "The page presents a catalogue of 65 technology-independent patterns in seven categories.",
+   "status": "verified"
+  },
+  {
+   "title": "OpenAPI Specification v3.1.1",
+   "publisher": "OpenAPI Initiative",
+   "url": "https://spec.openapis.org/oas/v3.1.1",
+   "kind": "Standard",
+   "why": "The format for writing an HTTP API contract that people and tools can both read.",
+   "checked": "The specification defines a language-agnostic interface description for HTTP APIs, version 3.1.1 dated October 2024.",
+   "status": "verified"
+  },
+  {
+   "title": "AsyncAPI Specification",
+   "publisher": "AsyncAPI Initiative",
+   "url": "https://www.asyncapi.com/docs/reference/specification/latest",
+   "kind": "Standard",
+   "why": "The event and message counterpart of OpenAPI, for contracts of event-driven interfaces.",
+   "checked": "The page describes AsyncAPI as a protocol-agnostic way to describe message-driven APIs; version 3.1.0 was shown.",
+   "status": "verified"
+  },
+  {
+   "title": "CloudEvents",
+   "publisher": "Cloud Native Computing Foundation",
+   "url": "https://cloudevents.io/",
+   "kind": "Standard",
+   "why": "A common way to describe event metadata so events can cross platforms.",
+   "checked": "The site describes a specification for describing event data in a common way, overseen by the CNCF.",
+   "status": "verified"
+  },
+  {
+   "title": "OWASP API Security Project",
+   "publisher": "OWASP Foundation",
+   "url": "https://owasp.org/www-project-api-security/",
+   "kind": "Framework",
+   "why": "The checklist behind the API security quick check.",
+   "checked": "The page describes the project and its API Security Top 10 2023 list of major API risks.",
+   "status": "verified"
+  },
+  {
+   "title": "FHIR Overview",
+   "publisher": "HL7 International",
+   "url": "https://www.hl7.org/fhir/overview.html",
+   "kind": "Standard",
+   "why": "The health data exchange standard for the Health Care sector questions.",
+   "checked": "The page introduces FHIR as a standard for healthcare data exchange built from resources.",
+   "status": "verified"
+  },
+  {
+   "title": "About ISO 20022",
+   "publisher": "ISO 20022 Registration Authority",
+   "url": "https://www.iso20022.org/about-iso-20022",
+   "kind": "Standard",
+   "why": "The financial messaging standard behind payment interfaces in the Financials sector.",
+   "checked": "The page describes a multi-part standard from ISO TC68 with a modelling method, a business glossary and schema rules.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "ConnectLab 07 portal",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/",
+   "what": "The lab's GitHub Pages entry point with links to every integration page"
+  },
+  {
+   "title": "SAP Integration Suite for CX learning hub",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-cx/",
+   "what": "20 topics, three browser simulations, architecture diagrams and a workbook"
+  },
+  {
+   "title": "CX hands-on workbook",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/07-Connect/sap-integration-suite-cx/workbook.md",
+   "what": "Practice exercises for the CX integration topics"
+  },
+  {
+   "title": "SAP SuccessFactors integration page",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-successfactors/",
+   "what": "Integration Suite learning page for HR flows"
+  },
+  {
+   "title": "SAP S/4HANA Finance integration page",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-finance/",
+   "what": "Integration Suite learning page for finance flows"
+  },
+  {
+   "title": "Procurement and Spend integration page",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-procurement/",
+   "what": "Integration Suite learning page for procurement flows"
+  },
+  {
+   "title": "Supply Chain integration page",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/sap-integration-suite-supply-chain/",
+   "what": "Integration Suite learning page for supply chain flows"
+  },
+  {
+   "title": "Business Transformation Management integration page",
+   "url": "https://nbnayak88.github.io/SuperLabs/07-Connect/business-transformation-management/",
+   "what": "Integration learning page for transformation programmes"
+  },
+  {
+   "title": "Employee Central to SAP S/4HANA replication plan",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/07-Connect/examples/sap-successfactors-s4hana-2025/learning-implementation-plan.md",
+   "what": "A Sprint Lab plan for employee replication through Cloud Integration with cost-centre dependencies"
+  },
+  {
+   "title": "Connect Pattern Book plan (SLA-20B-07)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/07-connect-pattern-book.md",
+   "what": "The lab's book outline: pattern method, interface catalogue, readiness checklist and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "One-time data loads and cutover",
+   "Migration Modernization Lab"
+  ],
+  [
+   "End-to-end process models",
+   "Process Excellence Lab"
+  ],
+  [
+   "Architecture roadmaps and capability maps",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Test strategy and SIT planning",
+   "Quality Assurance Lab"
+  ],
+  [
+   "Incident handling when an interface fails in production",
+   "Application Management Services Lab"
+  ],
+  [
+   "New integration technology and agent sandboxes",
+   "Emerging Technologies Lab"
+  ],
+  [
+   "Platform battle cards by sector",
+   "Industry Intelligence explorer"
+  ]
+ ],
+ "glossary": [
+  [
+   "API",
+   "A defined doorway through which one system asks another for data or action."
+  ],
+  [
+   "Interface contract",
+   "The written agreement on what is sent, when, in what shape and what counts as an error."
+  ],
+  [
+   "Middleware",
+   "Software in the middle that routes, transforms and watches messages between systems."
+  ],
+  [
+   "iPaaS",
+   "Integration platform offered as a cloud service, such as SAP Integration Suite."
+  ],
+  [
+   "Request-reply",
+   "A pattern where the caller waits for an answer before it carries on."
+  ],
+  [
+   "Publish-subscribe",
+   "A pattern where one sender publishes a message and every interested receiver gets a copy."
+  ],
+  [
+   "Idempotency",
+   "The property that sending the same message twice has the same effect as sending it once."
+  ],
+  [
+   "Dead-letter queue",
+   "The place a message goes when it cannot be delivered after all retries."
+  ],
+  [
+   "Message mapping",
+   "The rules that turn one system's message shape into another's."
+  ],
+  [
+   "Correlation ID",
+   "An identifier carried through every hop so one business transaction can be traced."
+  ]
+ ]
+}

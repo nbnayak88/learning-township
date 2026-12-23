@@ -1,0 +1,11 @@
+Term,Definition
+Fit-to-standard,A workshop method that shows the standard process first and captures only the differences that matter.
+Delta requirement,A business need that the standard process does not meet as delivered.
+Scope item,"A packaged standard business process in SAP Best Practices, with its flow and test script."
+Configuration workbook,"A record of every setting: object, value, variant, reason and who agreed."
+Configuration log,"A dated record of changes to settings in each environment, with old and new values."
+Key user extensibility,"Adding fields, logic or screens to a cloud system with in-app tools and no traditional code."
+Developer extensibility,Building extensions inside the system with code limited to released interfaces.
+Side-by-side extension,An application built on a separate platform that connects to the core through stable APIs.
+Increment,"A usable, working piece of the solution produced in a sprint."
+Solution walkthrough,A session where the process owner checks the built solution end to end and signs it off.

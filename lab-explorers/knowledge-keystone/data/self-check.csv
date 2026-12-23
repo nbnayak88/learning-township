@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Usable without the author,Can someone act on the asset without asking you?,Only the author can follow it,A reader succeeds with a few questions,A first-time reader succeeds alone
+Right document type,"Does each page do one job: teach, guide, inform or explain?",One page mixes all four,Mostly one type with drift,Clear type per page with links between types
+Findability,Can the reader find the asset where they would look?,"No tags, filed anywhere","Some tags, inconsistent placement","Agreed taxonomy, core metadata and links from related pages"
+Currency and ownership,"Is it clear who keeps the asset true, and when it was last checked?",No owner or date,An owner but no review date,"Owner, version, review date and a review trigger"
+Plain language,Is it easy to read and act on?,"Dense, undefined jargon",Readable with stiff patches,"Short sentences, defined terms, consistent names"

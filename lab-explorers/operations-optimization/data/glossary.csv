@@ -1,0 +1,11 @@
+Term,Definition
+Runbook,"Written, tested steps for an operational task, with checks, escalation and rollback."
+Run calendar,"A schedule of recurring operational tasks by day, week, month and period-end."
+Job chain,A set of scheduled jobs where each waits for the output of the one before.
+Housekeeping,"Routine clean-up of logs, old data and temporary files that keeps a system fast."
+Golden signals,"Latency, traffic, errors and saturation: four measures of a service's health."
+Service level indicator,"A measure of service, often good events divided by all events."
+Service level objective,"The target value for an indicator over a period, set below 100 percent."
+Error budget,"The amount of unreliability an objective allows, used to balance change and stability."
+Toil,"Manual, repetitive operational work that a machine could do and that leaves nothing lasting."
+Recovery point objective,"The most data, measured in time, the business accepts losing when a system is restored."

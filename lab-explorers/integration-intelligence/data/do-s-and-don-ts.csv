@@ -1,0 +1,11 @@
+Do,Don't
+Think of every connection as a contract,Assume systems just connect
+Diagram interface mappings before building,Wire systems without a clear design
+Trace data end to end across APIs and middleware,Lose track of where data starts and lands
+Monitor integrations continuously,"Ignore connections, because they fail silently"
+Understand inputs and outputs on both sides,Focus on one system while ignoring its partner
+Apply systematic thinking at the Intermediate level,Treat integration as guesswork
+Learn which integration patterns suit each sector,Assume one pattern fits all 11 GICS sectors
+Test interfaces with realistic data,Validate integrations with only happy-path data
+Document every interface clearly,Leave undocumented connections behind
+"See connection as connecting people, not just systems",Treat integration as purely technical plumbing

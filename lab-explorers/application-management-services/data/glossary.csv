@@ -1,0 +1,11 @@
+Term,Definition
+Incident,An unplanned interruption or loss of quality in a service that a user notices.
+Service request,"A user's ask for something standard, such as access or information, that is not a failure."
+Problem,"The cause, or possible cause, behind one or more incidents."
+Known error,"A problem whose cause is understood and recorded, usually with a workaround."
+Workaround,A way to reduce or avoid an incident's impact until the cause is fixed.
+Priority,"How urgently a ticket is handled, set from business impact and deadline."
+SLA,"Service level agreement: the agreed targets for response and resolution, by priority."
+Shift-left,"Moving the ability to solve a ticket to an earlier, cheaper level, down to self-help."
+Knowledge Base Article (KBA),"An SAP support article that explains a symptom, cause and solution without code changes."
+SAP Note,An SAP support document that often carries a code correction for a known issue.

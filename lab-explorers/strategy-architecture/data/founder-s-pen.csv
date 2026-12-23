@@ -1,0 +1,4 @@
+Where,Note (draft for review)
+Overview,"My doctorate in Strategic Management at SSBM Geneva produced the 9P4V framework, and it rests on one conviction: structure must follow intent. This lab asks you to design that way. Name the goal first, then draw the capabilities and the architecture that serve it."
+Sector labs,"Working as an enterprise architect taught me that a good pattern travels, but never unchanged. A capability that is routine in a bank becomes regulated in a hospital and safety-critical in a utility. Redraw your blueprint for each sector and notice what had to bend."
+Domain labs,"S/4HANA, BTP and integration architecture taught me to keep the core clean and let change live at the edges. When you design a domain here, decide what belongs in the standard core and what deserves its own space, and write down why."

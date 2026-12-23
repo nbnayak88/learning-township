@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Routine coverage,"Are the recurring tasks for the service known, scheduled and owned?",Tasks known only to individuals,"Calendar drafted, some tasks without owners",Every routine on the calendar with an owner and a completion check
+Health signal,Can someone tell healthy from unhealthy at a glance?,No agreed signals,Signals chosen without healthy bands,"A few signals with bands, tied to an agreed objective"
+Runbook usability,Can a newcomer follow the runbook without help?,Notes for the author only,"Steps written, checks or rollback missing","Tested by a newcomer, with checks, escalation and rollback"
+Recovery readiness,Has restoring the service been rehearsed against business expectations?,Never rehearsed,"Backups confirmed, restore untested",Restore timed in a drill and compared with agreed objectives
+Toil reduction,Is repetitive manual work being measured and reduced?,Not measured,"Toil listed, no action",Toil measured and one task already simplified or removed

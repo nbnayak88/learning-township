@@ -1,0 +1,11 @@
+Do,Don't
+Trace every configuration to the business problem,Configure without knowing why
+Document every setting and decision you make,Make undocumented changes
+Treat workshops as the real arena for listening,Dominate workshops instead of clarifying and translating needs
+Check continuously as you build,Wait until the end to validate
+Embrace real complexity at the Intermediate level,Expect implementation to be simple
+Adapt the solution to fit different sectors,Apply one configuration blindly across sectors
+"Build clean, repeatable implementations",Take shortcuts that cannot be maintained
+"Solve the underlying problem, not just the request",Solve the ticket while missing the real need
+Collaborate with business and technical teams,Build in isolation from stakeholders
+Take pride in delivering working change,Treat implementation as technical busywork

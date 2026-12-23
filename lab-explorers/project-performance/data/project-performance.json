@@ -1,0 +1,790 @@
+{
+ "lab": {
+  "n": "13",
+  "intent": "Lead",
+  "name": "Project Performance Lab",
+  "acr": "PML",
+  "slug": "project-performance",
+  "folder": "13-Lead",
+  "notion": "https://app.notion.com/p/40fce6de6089823f9d7101603e65c23c",
+  "stage": "Advanced",
+  "core": "Coordinate people, timelines, risks, and execution toward business outcomes",
+  "outcome": "Build leadership and delivery capability",
+  "typical": "Planning, governance, stakeholder management, project tracking",
+  "promise": "Many hands, one outcome.",
+  "lead": "Lead delivery from charter to close. Set up governance that decides quickly, plan with a work breakdown and schedule people trust, keep the RAID log honest, measure progress with earned value, and write status reports that tell a sponsor what to decide."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Charter the outcome",
+   "Why, scope and who decides"
+  ],
+  [
+   "Explore",
+   "Read the delivery terrain",
+   "Stakeholders, risks and constraints"
+  ],
+  [
+   "Create",
+   "Build the plan and governance",
+   "WBS, schedule, RACI and cadence"
+  ],
+  [
+   "Validate",
+   "Track and correct",
+   "Earned value, RAID and steering"
+  ],
+  [
+   "Reflect",
+   "Close and learn",
+   "Benefits, lessons and next leadership step"
+  ]
+ ],
+ "rules": [
+  [
+   "Lead is your intent",
+   "You coordinate people, timelines, risks and execution toward business outcomes."
+  ],
+  [
+   "Outcomes over activity",
+   "Lead toward results, not just busy schedules. Always know the goal."
+  ],
+  [
+   "Govern with clarity",
+   "Establish governance, roles and decisions early. Ambiguity is the enemy of delivery."
+  ],
+  [
+   "Manage risk before it manages you",
+   "Anticipate, log and mitigate risks continuously."
+  ],
+  [
+   "Serve your stakeholders",
+   "Leadership is service. Communicate, align and remove blockers for your team."
+  ],
+  [
+   "Step into the Advanced level",
+   "This is an Advanced-stage lab. Own complexity, pressure and accountability."
+  ],
+  [
+   "Deliver across the 11 GICS sectors",
+   "Delivery realities differ by sector. Adapt your leadership to context."
+  ],
+  [
+   "Leadership serves the mission",
+   "When you deliver, the better world stops being a plan and becomes a place."
+  ]
+ ],
+ "dos": [
+  [
+   "Lead toward outcomes, not just activity",
+   "Confuse being busy with making progress"
+  ],
+  [
+   "Establish governance and roles early",
+   "Let ambiguity stall delivery"
+  ],
+  [
+   "Anticipate and mitigate risks continuously",
+   "Wait for risks to become crises"
+  ],
+  [
+   "Serve your team by removing blockers",
+   "Lead by command alone"
+  ],
+  [
+   "Own complexity and accountability at the Advanced level",
+   "Avoid responsibility when things get hard"
+  ],
+  [
+   "Adapt leadership to each sector's realities",
+   "Apply identical delivery methods across all sectors"
+  ],
+  [
+   "Communicate and align stakeholders constantly",
+   "Leave stakeholders guessing"
+  ],
+  [
+   "Track progress against clear goals",
+   "Manage without visibility into status"
+  ],
+  [
+   "Make decisions with clarity",
+   "Let indecision drift the project"
+  ],
+  [
+   "See delivery as making the mission real",
+   "Treat project management as mere scheduling"
+  ]
+ ],
+ "pen": {
+  "home": "Across SAP HCM, S/4HANA, BTP and integration work, the hardest part of delivery has rarely been the configuration; it has been keeping many people moving toward one outcome. Nearly two decades in consulting have taught me that projects strain at the seams between teams. This lab teaches you to lead at those seams.",
+  "sectors": "Global payroll transformation runs on fixed dates set by law and by pay cycles, and that discipline shapes how I read any schedule. A capital project in Energy and a regulatory change in Financials run on different clocks. Lead with the sector's clock in view, not a generic plan.",
+  "domains": "My Postgraduate Diploma in Supply Chain Management from Symbiosis left me with a planner's reflex: every dependency is a risk until someone owns it. Whether you lead an HR, finance or procurement programme, write each dependency down, name its owner and review it weekly. That is leadership made visible."
+ },
+ "plays": [
+  {
+   "id": "PML-P1",
+   "title": "One-page charter",
+   "when": "Before any planning starts, and whenever the sponsor changes.",
+   "how": "Write the business outcome, the measures of success, scope in and out, key milestones, the sponsor and the decision rights on one page. Get the sponsor to sign it, then refer to it in every steering meeting.",
+   "output": "A signed one-page project charter",
+   "origin": "SuccessLabs Lead Playbook (project charter)"
+  },
+  {
+   "id": "PML-P2",
+   "title": "Deliverable-based WBS",
+   "when": "When the team lists activities but cannot say what will be handed over.",
+   "how": "Break the scope into deliverables, then into work packages small enough to estimate and own. Check that the lower levels add up to the whole scope, nothing more and nothing less.",
+   "output": "A work breakdown structure with an owner per work package",
+   "origin": "PMI practice (100 percent rule)"
+  },
+  {
+   "id": "PML-P3",
+   "title": "RAID review rhythm",
+   "when": "Every week, at the same time, from kick-off to close.",
+   "how": "Walk risks, assumptions, issues and dependencies in a fixed order. Every entry needs an owner, a due date and a next action, and anything stale for two weeks is escalated or closed.",
+   "output": "A living RAID log with owners and dates",
+   "origin": "SuccessLabs Lead Playbook (RAID log)"
+  },
+  {
+   "id": "PML-P4",
+   "title": "One-accountable RACI",
+   "when": "When decisions bounce between people or nobody owns a task.",
+   "how": "List the key deliverables and decisions down the side and the roles across the top. Mark responsible, accountable, consulted and informed, with exactly one accountable per row.",
+   "output": "A RACI matrix the team has agreed",
+   "origin": "Responsibility assignment practice (see the Atlassian RACI guide)"
+  },
+  {
+   "id": "PML-P5",
+   "title": "Earned value health check",
+   "when": "At each reporting cycle on a project with a baseline schedule and budget.",
+   "how": "Compare planned value, earned value and actual cost to get cost and schedule performance indices. Read the trend over several periods rather than a single number, and forecast the cost at completion.",
+   "output": "A CPI and SPI trend with a forecast at completion",
+   "origin": "Earned value management (GAO Cost Estimating and Assessment Guide)"
+  },
+  {
+   "id": "PML-P6",
+   "title": "Decision-ready status report",
+   "when": "Before every steering committee or sponsor update.",
+   "how": "Show status with its trend, the three things that changed, the top risks and the decisions you need, each with options and a recommendation. Leave out anything that asks nothing of the reader.",
+   "output": "A one-page status report with decisions requested",
+   "origin": "SuccessLabs Lead Playbook (weekly status report and scorecard)"
+  },
+  {
+   "id": "PML-P7",
+   "title": "Scope change gate",
+   "when": "When a new request arrives after the baseline is agreed.",
+   "how": "Log the request, assess its effect on time, cost, quality and benefits, and take it to the agreed change authority. Nothing enters the plan until it is approved and re-baselined.",
+   "output": "A change log with impact assessments and decisions",
+   "origin": "PRINCE2 change control practice"
+  },
+  {
+   "id": "PML-P8",
+   "title": "Late project recovery",
+   "when": "When forecasts show the project will miss a committed date.",
+   "how": "Re-forecast from the critical path, list the options (cut scope, add capacity, move the date, change the approach) with their trade-offs, and take one recommendation to the sponsor. Communicate the new plan to everyone the same day.",
+   "output": "A recovery plan with a sponsor decision",
+   "origin": "SuccessLabs Lead Playbook (recover a late project)"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "How do you lead a long-cycle Energy programme where safety, permits and weather can move every date?",
+   "challenges": [
+    "Write a charter for a multi-year asset programme with safety as the first success measure",
+    "Build a RAID log that treats permits and weather windows as named dependencies",
+    "Run a steering simulation where a safety stop delays a critical milestone"
+   ],
+   "sap": "Use SAP S/4HANA project system or SAP Commercial Project Management for plan and cost tracking, and SAP Cloud ALM for the implementation stream's status.",
+   "agnostic": "On any portfolio tool, keep safety holds and permit dates visible on the critical path.",
+   "artifact": "Energy programme charter with a dependency-rich RAID log"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How do you lead a plant expansion where production must keep running while the project works around it?",
+   "challenges": [
+    "Map stakeholders across plant operations, engineering and finance by power and interest",
+    "Build a schedule that protects production windows",
+    "Write a status report for a week when the shutdown overran"
+   ],
+   "sap": "Track work packages and costs in SAP S/4HANA project system alongside plant maintenance orders for the shutdown.",
+   "agnostic": "On any planning tool, show the project and the running plant on one calendar.",
+   "artifact": "Plant expansion schedule with protected production windows"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How do you keep a capital project honest about cost and schedule when many contractors report progress?",
+   "challenges": [
+    "Set up earned value measurement for three contractor work packages",
+    "Read a CPI and SPI trend and decide whether to escalate",
+    "Write a change request for a design change that adds four weeks"
+   ],
+   "sap": "Use SAP S/4HANA project system for budgets, actuals and progress, and compare it with contractor reports.",
+   "agnostic": "On any project control tool, use the same earned value rules for every contractor.",
+   "artifact": "Capital project earned value dashboard"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How do you lead delivery against a peak-season deadline that will not move?",
+   "challenges": [
+    "Build a backward schedule from the peak-season freeze date",
+    "Run a pre-mortem on what could miss the freeze",
+    "Agree scope trade-offs with the sponsor before the freeze, not after"
+   ],
+   "sap": "Track the release plan for an SAP Commerce Cloud or SAP S/4HANA retail initiative in SAP Cloud ALM against the freeze date.",
+   "agnostic": "On any platform, treat the freeze date as fixed and let scope flex.",
+   "artifact": "Peak-season backward schedule with a scope trade-off log"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How do you lead a multi-site rollout across factories and distribution centres with different local leaders?",
+   "challenges": [
+    "Write a RACI that separates central and site decisions",
+    "Design a wave plan with go and no-go criteria per site",
+    "Plan the stakeholder communication rhythm across time zones"
+   ],
+   "sap": "Use SAP Cloud ALM to track the template and each site's rollout wave on one board.",
+   "agnostic": "On any platform, run one central plan with site-level owners and gates.",
+   "artifact": "Multi-site rollout wave plan with a RACI"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you lead a hospital system rollout when clinical staff cannot stop caring for patients to attend your meetings?",
+   "challenges": [
+    "Map clinical stakeholders and plan short, shift-friendly touchpoints",
+    "Add patient-safety risks to the RAID log with clinical owners",
+    "Write a steering paper asking for a decision on a go-live date during winter pressure"
+   ],
+   "sap": "Plan the SAP SuccessFactors or SAP S/4HANA workstreams in SAP Cloud ALM and report clinical readiness beside technical readiness.",
+   "agnostic": "On any platform, plan around clinical rotas, not around the project calendar.",
+   "artifact": "Clinical stakeholder plan with safety risks in the RAID log"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How do you lead a regulatory change with a deadline set by a regulator and no room for scope creep?",
+   "challenges": [
+    "Write a charter that ties every scope item to a regulatory requirement",
+    "Set up a change gate that refuses non-regulatory requests",
+    "Prepare a status report for a board risk committee"
+   ],
+   "sap": "Track regulatory work packages and evidence milestones in SAP Cloud ALM, linked to SAP S/4HANA Finance changes.",
+   "agnostic": "On any platform, trace every deliverable back to the rule that requires it.",
+   "artifact": "Regulatory change charter with a traceability column"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How do you lead product delivery with several agile teams that must land one release together?",
+   "challenges": [
+    "Facilitate a programme-level planning event and capture team objectives",
+    "Build a dependency board across teams and review it weekly",
+    "Report progress to a sponsor without hiding behind velocity"
+   ],
+   "sap": "Use SAP Cloud ALM or the team's agile tool to show cross-team dependencies for an SAP BTP product release.",
+   "agnostic": "On any stack, make dependencies between teams visible before they become blockers.",
+   "artifact": "Programme planning board with team objectives and dependencies"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How do you lead a network or platform programme where many vendors deliver parts of one service?",
+   "challenges": [
+    "Write a governance model with a single integrated plan across vendors",
+    "Build a vendor-level RACI for handoffs",
+    "Run a pre-mortem on the riskiest vendor dependency"
+   ],
+   "sap": "Track vendor milestones and acceptance in SAP Cloud ALM, with costs in SAP S/4HANA project system.",
+   "agnostic": "On any platform, keep one integrated plan that every vendor reports into.",
+   "artifact": "Multi-vendor governance model with an integrated plan"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How do you lead a regulated asset programme where funding comes in tranches tied to approvals?",
+   "challenges": [
+    "Plan phases around funding approval gates",
+    "Report benefits realised so far to secure the next tranche",
+    "Add regulatory decisions to the RAID log as dependencies"
+   ],
+   "sap": "Use SAP S/4HANA project system and investment management to track budgets by approved tranche.",
+   "agnostic": "On any platform, tie each phase to the approval that funds it.",
+   "artifact": "Tranche-gated phase plan with a benefits report"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you lead construction delivery where design, contractors and tenants all move the dates?",
+   "challenges": [
+    "Build a WBS from design to handover with tenant fit-out as a work package",
+    "Track contractor progress with earned value",
+    "Write a change request for a tenant-driven layout change"
+   ],
+   "sap": "Track construction budgets and commitments in SAP S/4HANA project system linked to real estate management for the asset.",
+   "agnostic": "On any platform, keep tenant changes inside formal change control.",
+   "artifact": "Construction WBS with a tenant change log"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you lead an HR or payroll programme where pay dates are fixed and every employee is a stakeholder?",
+   "challenges": [
+    "Build a plan anchored on payroll calendar dates that cannot move",
+    "Map works councils, HR leads and payroll vendors as stakeholders with clear engagement steps",
+    "Write a steering paper on a go-live decision for a payroll country"
+   ],
+   "sap": "Track SAP SuccessFactors and Employee Central Payroll workstreams in SAP Cloud ALM, with steering views filtered by release and workstream.",
+   "agnostic": "On any HR platform, protect pay dates as fixed milestones in the plan.",
+   "artifact": "HR programme plan anchored on payroll dates"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "How do you lead a customer programme where sales, service and marketing each have their own priorities?",
+   "challenges": [
+    "Write a charter with one shared customer outcome",
+    "Build a RACI across sales, service and marketing leads",
+    "Report progress in terms of the customer outcome, not features delivered"
+   ],
+   "sap": "Track SAP Sales Cloud and SAP Service Cloud workstreams in SAP Cloud ALM against the shared outcome.",
+   "agnostic": "On any CRM platform, give three functions one outcome to report against.",
+   "artifact": "Cross-functional customer programme charter"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How do you lead a finance programme around month-end and year-end windows that cannot be disturbed?",
+   "challenges": [
+    "Mark close windows as blackout periods in the schedule",
+    "Add year-end as a named risk with a mitigation plan",
+    "Write a status report for a CFO who wants numbers, not adjectives"
+   ],
+   "sap": "Plan SAP S/4HANA Finance workstreams in SAP Cloud ALM with blackout periods visible to every team.",
+   "agnostic": "On any finance platform, plan around the close calendar first.",
+   "artifact": "Finance programme schedule with blackout windows"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How do you lead a procurement programme where suppliers outside your organisation must change how they work?",
+   "challenges": [
+    "Map supplier stakeholders by influence and readiness",
+    "Plan supplier onboarding waves with go and no-go criteria",
+    "Track supplier readiness as a dependency in the RAID log"
+   ],
+   "sap": "Track SAP Ariba supplier enablement waves alongside SAP S/4HANA procurement workstreams in SAP Cloud ALM.",
+   "agnostic": "On any platform, treat supplier readiness as a deliverable with an owner.",
+   "artifact": "Supplier onboarding wave plan"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How do you lead a supply chain programme where one warehouse delay ripples into every customer order?",
+   "challenges": [
+    "Find the critical path across warehouse, transport and planning workstreams",
+    "Run a recovery play for a warehouse go-live that is slipping",
+    "Agree escalation thresholds with operations leaders"
+   ],
+   "sap": "Track SAP Extended Warehouse Management and SAP Transportation Management workstreams on one plan in SAP Cloud ALM.",
+   "agnostic": "On any platform, make cross-workstream dependencies the first item in every review.",
+   "artifact": "Supply chain critical path with escalation thresholds"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How do you lead a transformation portfolio so that benefits, not projects, are what gets tracked?",
+   "challenges": [
+    "Write a benefits map from each project to the business outcome it serves",
+    "Set up a portfolio steering cadence with stop, continue and start decisions",
+    "Report benefits realised against the business case quarterly"
+   ],
+   "sap": "Use SAP Signavio for process baselines and SAP Cloud ALM for project status, and report both to one portfolio board.",
+   "agnostic": "On any platform, judge the portfolio by benefits realised, not projects closed.",
+   "artifact": "Portfolio benefits map with a steering cadence"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How do you lead people under delivery pressure without losing their trust or your own steadiness?",
+   "challenges": [
+    "Run a blocker-removal stand-up where your only job is to unblock",
+    "Prepare a hard conversation with a sponsor about a slipping date",
+    "Keep a leadership journal of one delivery goal, one risk and one stakeholder action each week"
+   ],
+   "sap": "Use SAP SuccessFactors goals and continuous feedback, where available, to keep project roles and recognition visible to the team.",
+   "agnostic": "On any platform or none, show your team that you serve them first.",
+   "artifact": "Weekly leadership journal with a sponsor conversation plan"
+  }
+ ],
+ "acts": [
+  {
+   "id": "PML-A01",
+   "step": "Frame",
+   "title": "Charter in one page",
+   "format": "Solo sprint",
+   "time": "45 min",
+   "what": "Write the outcome, success measures, scope in and out, milestones, sponsor and decision rights for a real or case project. Cut it to one page. Read it to a peer who must restate the outcome in one sentence.",
+   "output": "One-page charter",
+   "prompt": "If the project delivered everything on time but missed this outcome, would anyone call it a success?"
+  },
+  {
+   "id": "PML-A02",
+   "step": "Frame",
+   "title": "Governance and decision rights",
+   "format": "Pair",
+   "time": "40 min",
+   "what": "Design the steering committee, its members, its cadence and what it decides. Set escalation thresholds for time, cost and scope so the team knows when a decision must go up.",
+   "output": "Governance model with escalation thresholds",
+   "prompt": "Which decision is most likely to get stuck, and who will unstick it?"
+  },
+  {
+   "id": "PML-A03",
+   "step": "Explore",
+   "title": "Stakeholder map and plan",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Place every stakeholder on a power and interest grid. For each quadrant, write how often you will engage them, through what channel and what you need from them.",
+   "output": "Stakeholder map with an engagement plan",
+   "prompt": "Who has high power and low interest today, and what would wake them up?"
+  },
+  {
+   "id": "PML-A04",
+   "step": "Explore",
+   "title": "Risk pre-mortem",
+   "format": "Group",
+   "time": "40 min",
+   "what": "Imagine the project has failed a year from now. Each person writes the reasons in silence, then the group clusters them. Turn the top clusters into RAID entries with owners.",
+   "output": "Seeded RAID log from the pre-mortem",
+   "prompt": "What failure did nobody want to say out loud until the exercise allowed it?"
+  },
+  {
+   "id": "PML-A05",
+   "step": "Create",
+   "title": "WBS and schedule build",
+   "format": "Studio",
+   "time": "1.5 h",
+   "what": "Break the scope into deliverables and work packages, estimate them, sequence them and find the critical path. Mark the milestones from the charter and check the dates hold.",
+   "output": "WBS and schedule with the critical path marked",
+   "prompt": "Which single task, if late, moves the end date?"
+  },
+  {
+   "id": "PML-A06",
+   "step": "Create",
+   "title": "RACI matrix",
+   "format": "Solo",
+   "time": "30 min",
+   "what": "List key deliverables and decisions down the side and roles across the top. Mark responsible, accountable, consulted and informed, with one accountable per row. Then ask each role to confirm their column.",
+   "output": "Agreed RACI matrix",
+   "prompt": "Where did you find two people who each thought they were accountable?"
+  },
+  {
+   "id": "PML-A07",
+   "step": "Validate",
+   "title": "Earned value health check",
+   "format": "Solo with data",
+   "time": "45 min",
+   "what": "From a case data set, compute planned value, earned value and actual cost for three periods. Plot CPI and SPI, forecast cost at completion and write what you would tell the sponsor.",
+   "output": "Earned value trend with a sponsor message",
+   "prompt": "What does the trend say that a single green, amber or red status would hide?"
+  },
+  {
+   "id": "PML-A08",
+   "step": "Validate",
+   "title": "Steering committee simulation",
+   "format": "Panel",
+   "time": "1 h",
+   "what": "Present a one-page status report to a panel playing sponsor, finance and business owner. Ask for one decision with options and a recommendation. The panel pushes back as a real steering committee would.",
+   "output": "Decision record and panel feedback",
+   "prompt": "Did you leave the room with a decision, or only with sympathy?"
+  },
+  {
+   "id": "PML-A09",
+   "step": "Reflect",
+   "title": "Lessons learned retrospective",
+   "format": "Group discussion",
+   "time": "40 min",
+   "what": "Walk the project timeline and mark what helped, what hurt and what surprised. Turn the top three into changes for the next project's charter, governance or RAID routine.",
+   "output": "Three lessons with a change each",
+   "prompt": "Which lesson have you learned before and not yet acted on?"
+  },
+  {
+   "id": "PML-A10",
+   "step": "Reflect",
+   "title": "Benefits check and leadership journal",
+   "format": "Journal",
+   "time": "20 min",
+   "what": "Compare the benefits delivered so far with the charter's measures. Then write one delivery goal, one risk and one stakeholder action for the coming week.",
+   "output": "Benefits check note and journal entry",
+   "prompt": "What did your team need from you this week that you did not give?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "outcome",
+   "name": "Outcome line of sight",
+   "what": "Can every plan item be traced to the business outcome?",
+   "l1": "Activities with no stated outcome",
+   "l3": "Outcome stated, not linked to the plan",
+   "l5": "Charter measures linked to deliverables and reported each cycle"
+  },
+  {
+   "key": "governance",
+   "name": "Governance clarity",
+   "what": "Is it clear who decides what, and when?",
+   "l1": "No decision rights defined",
+   "l3": "Steering exists, thresholds unclear",
+   "l5": "Decision rights, cadence and escalation thresholds agreed and used"
+  },
+  {
+   "key": "control",
+   "name": "Plan and control",
+   "what": "Is progress measured against a baseline rather than by feel?",
+   "l1": "Status by opinion",
+   "l3": "Schedule tracked, cost not linked",
+   "l5": "Baseline with earned value trend and forecast at completion"
+  },
+  {
+   "key": "risk",
+   "name": "Risk discipline",
+   "what": "Are risks and dependencies owned and acted on?",
+   "l1": "Risks listed once at kick-off",
+   "l3": "RAID log kept, owners missing",
+   "l5": "Weekly RAID review with owners, dates and escalations"
+  },
+  {
+   "key": "people",
+   "name": "Stakeholder alignment",
+   "what": "Are the right people engaged in the right way?",
+   "l1": "Stakeholders informed only at go-live",
+   "l3": "Regular updates without tailoring",
+   "l5": "Mapped stakeholders with tailored engagement and visible support"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "About the PMBOK Guide",
+   "publisher": "Project Management Institute",
+   "url": "https://www.pmi.org/standards/pmbok/about",
+   "kind": "Standard",
+   "why": "The reference body of principles and performance domains that frames this lab.",
+   "checked": "The page describes the eighth edition, published November 2025, with six principles, seven performance domains and reintroduced non-prescriptive process guidance.",
+   "status": "verified"
+  },
+  {
+   "title": "PRINCE2 Project Management Foundation (Version 7)",
+   "publisher": "PeopleCert",
+   "url": "https://www.peoplecert.org/jp/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-foundation-3579",
+   "kind": "Framework",
+   "why": "A structured method for controlled projects, from principles to change control.",
+   "checked": "The page describes PRINCE2 7's seven principles, seven practices, seven processes and its added people element. We read the page served under PeopleCert's Japan path, in English.",
+   "status": "verified"
+  },
+  {
+   "title": "PI Planning",
+   "publisher": "Scaled Agile, Inc. (SAFe)",
+   "url": "https://framework.scaledagile.com/pi-planning/",
+   "kind": "Framework",
+   "why": "How programme-level planning aligns many agile teams on one set of objectives.",
+   "checked": "The page defines PI Planning as a cadence-based event for the whole Agile Release Train whose outputs are committed PI objectives and an ART planning board.",
+   "status": "verified"
+  },
+  {
+   "title": "GAO Cost Estimating and Assessment Guide (GAO-09-3SP)",
+   "publisher": "U.S. Government Accountability Office",
+   "url": "https://www.gao.gov/assets/a77186.html",
+   "kind": "Standard",
+   "why": "Public best practice on earned value management for planning, execution and updating.",
+   "checked": "The document is the 2009 GAO guide on capital programme costs and devotes chapters to earned value management. We read the first 100,000 characters.",
+   "status": "verified"
+  },
+  {
+   "title": "Government Functional Standard GovS 002: Project Delivery",
+   "publisher": "UK Government Project Delivery and Cabinet Office",
+   "url": "https://www.gov.uk/government/publications/project-delivery-functional-standard",
+   "kind": "Standard",
+   "why": "A public standard for governance, roles, planning and control across portfolios, programmes and projects.",
+   "checked": "The page publishes version 2.1 of the standard (September 2025), which sets expectations for directing and managing government portfolios, programmes and projects.",
+   "status": "verified"
+  },
+  {
+   "title": "RACI chart",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/work-management/project-management/raci-chart",
+   "kind": "Method",
+   "why": "A clear guide to the four roles behind the one-accountable RACI play.",
+   "checked": "The page defines a RACI chart as a responsibility assignment matrix and explains the responsible, accountable, consulted and informed roles.",
+   "status": "verified"
+  },
+  {
+   "title": "APM Body of Knowledge 7th edition",
+   "publisher": "Association for Project Management",
+   "url": "https://apm.org.uk/news/apm-body-of-knowledge-7th-edition-hits-the-bookshelves",
+   "kind": "Standard",
+   "why": "A second body of knowledge, with linear and iterative lifecycles and the people side of delivery.",
+   "checked": "The page announces the 7th edition, with 12 sections, 80 topics and new material on the case for change and people in delivery.",
+   "status": "verified"
+  },
+  {
+   "title": "What You Should Know about Megaprojects and Why: An Overview",
+   "publisher": "Bent Flyvbjerg, Project Management Journal (arXiv preprint)",
+   "url": "https://arxiv.org/pdf/1409.0003",
+   "kind": "Research",
+   "why": "Evidence on why large projects overrun, to make your risk and schedule thinking realistic.",
+   "checked": "The paper sets out the iron law of megaprojects, over budget, over time, over and over again, with evidence across countries and sectors.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "Project Performance Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/13-Lead/README.md",
+   "what": "The lab's scaffold, loop and reusable activity contract"
+  },
+  {
+   "title": "Lead Playbook plan (SLA-20B-13)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/13-lead-playbook.md",
+   "what": "The lab's book outline: plays for kick-off, recovery, scope change and go-live, with charter, RAID and status templates"
+  },
+  {
+   "title": "SAP Cloud ALM features example (OmniVerse Energy)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/05-Build/examples/cloud-alm-features-ec-omniverse.md",
+   "what": "Owned by Implementation Intelligence; shows release and workstream filters used for steering committee readiness views"
+  }
+ ],
+ "not_here": [
+  [
+   "Test strategy, UAT plans and quality gates",
+   "Quality Assurance Lab"
+  ],
+  [
+   "Cutover runbook content and rehearsals",
+   "Migration Modernization Lab"
+  ],
+  [
+   "Proposals, bids and deal business cases",
+   "Presales Precision Lab"
+  ],
+  [
+   "Configuration sprints and fit-to-standard workshops",
+   "Implementation Intelligence Lab"
+  ],
+  [
+   "Architecture roadmaps and transition states",
+   "Strategy & Architecture Lab"
+  ],
+  [
+   "Running the system after go-live",
+   "Operations Optimization Lab"
+  ]
+ ],
+ "glossary": [
+  [
+   "Project charter",
+   "A short document that authorises a project and states its outcome, scope, sponsor and decision rights."
+  ],
+  [
+   "Work breakdown structure",
+   "A hierarchy that splits the whole scope into deliverables and work packages someone can own."
+  ],
+  [
+   "Critical path",
+   "The longest chain of dependent tasks, which sets the earliest possible finish date."
+  ],
+  [
+   "Baseline",
+   "The approved version of scope, schedule and budget that progress is measured against."
+  ],
+  [
+   "RAID log",
+   "A single register of risks, assumptions, issues and dependencies, each with an owner and a date."
+  ],
+  [
+   "RACI",
+   "A matrix showing who is responsible, accountable, consulted and informed for each task or decision."
+  ],
+  [
+   "Steering committee",
+   "The senior group that sets direction, resolves escalations and makes the project's big decisions."
+  ],
+  [
+   "Earned value",
+   "The budgeted worth of the work actually completed, used to measure cost and schedule performance."
+  ],
+  [
+   "Change control",
+   "The agreed way to assess, approve or reject changes to a baselined project."
+  ],
+  [
+   "Program increment",
+   "In SAFe, a fixed timebox in which several agile teams plan and deliver together."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

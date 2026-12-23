@@ -1,0 +1,4 @@
+Where,Note (draft for review)
+Overview,"My B.Tech at NIST trained me to check a result before I believe it. In this lab that habit becomes the Validate method: write the expected result first, then run the test, then decide. Quality is a decision backed by evidence, not a feeling on go-live day."
+Sector labs,Consulting at enterprise scale shows you that the same kind of defect costs very different amounts in different industries. Calibrate each test to what a failure would harm in that sector. A missed edge case in a clinical system is not the same as one in a retail promotion.
+Domain labs,"Payroll is one of the least forgiving domains I know, because one wrong result reaches every employee at once. Every domain has a moment like that, a run or a close or a shipment that cannot be quietly undone. Build your regression pack around those moments first."

@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Business scenario focus,Do the tests follow real business work?,Isolated clicks,"Scenarios named, few end to end",End-to-end business scenarios with negative paths
+Risk calibration,Is test depth set by risk and sector stakes?,Same depth everywhere,"Risks named, depth not adjusted",Depth set by a likelihood and impact matrix fitted to the sector
+Test design technique,Are recognised techniques used to choose test cases?,Ad hoc cases,One technique used,"Partitions, boundaries, decision tables or pairwise chosen to fit each input"
+Evidence and traceability,Can every result be traced and proven?,Results not recorded,"Results recorded, links partial","Every requirement traced to tests, results and evidence"
+Defect discipline,"Are defects logged, triaged and retested properly?",Defects mentioned informally,Logged with severity,"Logged with reproduction, evidence, severity, priority, owner and retest result"

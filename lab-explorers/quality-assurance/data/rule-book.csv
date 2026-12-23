@@ -1,0 +1,9 @@
+No.,Rule,What it means for you
+1,Validate is your intent,Your job is to ensure systems function correctly and meet business expectations.
+2,"Quality-first, always","Think about quality from day one, not as a final checkbox before go-live."
+3,"Test the business, not just the button","Design UAT and SIT around real business scenarios, not isolated clicks."
+4,Treat every defect as a lesson,Manage defects with discipline; each one reveals how to build better.
+5,Regression is respect,Re-test what already worked. Protecting old value is as important as proving new value.
+6,Step up to the Intermediate bar,This is an Intermediate-stage lab. Rigor and skepticism are your strengths.
+7,Assure quality across the 11 GICS sectors,Acceptable risk differs by sector. Calibrate your testing to the stakes.
+8,Quality guards the mission,Every defect you catch protects a real human experience. That is sacred work.

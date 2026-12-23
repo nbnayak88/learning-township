@@ -1,0 +1,799 @@
+{
+ "lab": {
+  "n": "09",
+  "intent": "Support",
+  "name": "Application Management Services Lab",
+  "acr": "AMS",
+  "slug": "application-management-services",
+  "folder": "09-Support",
+  "notion": "https://app.notion.com/p/b2fce6de6089821c9aab814b67169123",
+  "stage": "Intermediate",
+  "core": "Sustain, optimize, and continuously improve live enterprise systems",
+  "outcome": "Develop long-term system ownership mindset",
+  "typical": "Ticket handling, issue resolution, monitoring, optimization",
+  "promise": "Own. Resolve. Improve.",
+  "lead": "Learn what happens after go-live, when real users raise real tickets. Size each incident by verified business impact, search before you escalate, fix the root and not the symptom, and turn every repeat into an improvement the business can see."
+ },
+ "loop": [
+  [
+   "Frame",
+   "Size the impact",
+   "Evidence before priority"
+  ],
+  [
+   "Explore",
+   "Search before you ask",
+   "Notes, KBAs and ticket trends"
+  ],
+  [
+   "Create",
+   "Resolve and record",
+   "Cases and known errors"
+  ],
+  [
+   "Validate",
+   "Prove the service",
+   "Priority and SLA checks"
+  ],
+  [
+   "Reflect",
+   "Remove the repeat",
+   "Reviews and the improvement backlog"
+  ]
+ ],
+ "rules": [
+  [
+   "Support is your intent",
+   "You sustain, optimize and continuously improve live enterprise systems."
+  ],
+  [
+   "Own it like it's yours",
+   "Develop a long-term ownership mindset. Live systems deserve a guardian, not a visitor."
+  ],
+  [
+   "Resolve the root, not the symptom",
+   "Handle tickets by finding the underlying cause, so the issue never returns."
+  ],
+  [
+   "Monitor proactively",
+   "Don't wait for failures. Watch the system and prevent problems before users feel them."
+  ],
+  [
+   "Optimize continuously",
+   "Every stable system can run better. Pursue small improvements relentlessly."
+  ],
+  [
+   "Grow at the Intermediate level",
+   "This is an Intermediate-stage lab. Patience and ownership define your maturity here."
+  ],
+  [
+   "Support across the 11 GICS sectors",
+   "Service expectations differ by sector. Tune your support to each context."
+  ],
+  [
+   "Stewardship serves the mission",
+   "Sustained systems sustain better experiences. Your care keeps the mission alive."
+  ]
+ ],
+ "dos": [
+  [
+   "Own live systems like they're yours",
+   "Treat support as a temporary visit"
+  ],
+  [
+   "Resolve the root cause of issues",
+   "Just patch symptoms that will recur"
+  ],
+  [
+   "Monitor proactively to prevent failures",
+   "Wait for users to report problems"
+  ],
+  [
+   "Pursue continuous, incremental improvement",
+   "Assume a stable system can't get better"
+  ],
+  [
+   "Handle tickets with discipline and care",
+   "Close tickets without truly resolving them"
+  ],
+  [
+   "Grow patience and ownership at the Intermediate level",
+   "Expect quick wins, because stewardship is long-term"
+  ],
+  [
+   "Tune support to each sector's expectations",
+   "Apply identical service levels across all sectors"
+  ],
+  [
+   "Document resolutions for future reference",
+   "Solve the same problem twice from scratch"
+  ],
+  [
+   "Communicate clearly with users during issues",
+   "Leave users in the dark while fixing"
+  ],
+  [
+   "See sustained systems as sustained care",
+   "View AMS as low-value maintenance"
+  ]
+ ],
+ "pen": {
+  "home": "Nearly two decades in enterprise systems have shown me that go-live is the day the real users arrive. This lab is about the Support intent: owning a live system, answering its incidents with evidence and removing their causes. A ticket closed with a root cause is worth ten closed with a workaround.",
+  "sectors": "My MBA Gold Medal from Manipal came with a habit of tying every action to business value. In support, that means priority comes from verified business impact in that sector, never from the loudest email. A bank at month-end and a utility in its billing run need different urgency rules.",
+  "domains": "SuccessLabs Academy exists for Architecting Experiences for a Better World, and in support that mission looks like stewardship. In each domain, find the incident that keeps coming back and treat it as an improvement waiting to be made. A backlog of causes removed is the best record of care a support team can show."
+ },
+ "plays": [
+  {
+   "id": "AMS-P1",
+   "title": "What-Why-How impact chain",
+   "when": "For every incident before a priority is requested.",
+   "how": "Walk the chain from AMS-PR-001: what fails, why, how it can be reproduced or mitigated, which process is hit, the measured impact, the real deadline and the workaround. Only then write the priority.",
+   "output": "A business impact statement in the standard template",
+   "origin": "SuccessLabs AMS-PR-001"
+  },
+  {
+   "id": "AMS-P2",
+   "title": "Priority calibration against vendor definitions",
+   "when": "When a team argues about P1 or P2.",
+   "how": "Lay the evidence beside the vendor's published priority definitions, such as those in SAP Note 67739. Downgrade any claim that rests on inconvenience or a designed product limitation.",
+   "output": "A priority decision with the definition it meets",
+   "origin": "SAP incident priority definitions and AMS-PR-001"
+  },
+  {
+   "id": "AMS-P3",
+   "title": "Two-step ticket classification",
+   "when": "As the first act on every new ticket.",
+   "how": "First classify the record as incident, service request, problem or change. Then classify the cause as defect, configuration, data, authorization or designed limitation, because each routes to a different fix.",
+   "output": "A classified ticket with its routing",
+   "origin": "ITIL 4 practices and AMS-PR-001"
+  },
+  {
+   "id": "AMS-P4",
+   "title": "Five whys to a known error",
+   "when": "When the same incident appears a third time.",
+   "how": "Ask why the failure happened, then why that cause existed, until you reach something the team can change. Record the cause and its workaround as a known error so the next analyst does not start again.",
+   "output": "A problem record and a known error entry",
+   "origin": "Problem management practice"
+  },
+  {
+   "id": "AMS-P5",
+   "title": "Blameless incident review",
+   "when": "After any high-priority incident is resolved.",
+   "how": "Gather the timeline, the decisions and the information people had at each moment. Look for causes in systems and processes, never in people, and agree preventive actions with owners.",
+   "output": "A review note with preventive actions",
+   "origin": "Google SRE postmortem culture"
+  },
+  {
+   "id": "AMS-P6",
+   "title": "Shift-left ladder",
+   "when": "When skilled analysts keep solving simple tickets.",
+   "how": "Find the ticket types that reach level 2 or 3 but could be solved earlier. Write the knowledge article or self-help step that moves each one down a level.",
+   "output": "A list of ticket types moved left with their articles",
+   "origin": "ITIL shift-left practice and KCS"
+  },
+  {
+   "id": "AMS-P7",
+   "title": "Vendor case pack",
+   "when": "Before opening a case with the software vendor.",
+   "how": "Assemble reproduction steps, exact error text, screenshots with private data removed, the SAP Notes and KBAs already checked and the business impact statement. A complete pack avoids days of questions.",
+   "output": "A ready-to-submit vendor case",
+   "origin": "SuccessLabs AMS-PR-001"
+  },
+  {
+   "id": "AMS-P8",
+   "title": "Monthly service review",
+   "when": "Once a month with the business owner.",
+   "how": "Show ticket volume, SLA compliance by priority, top recurring causes and the improvement items closed. Agree the next two improvements from the trend, not from opinion.",
+   "output": "A service review pack with an updated improvement backlog",
+   "origin": "SuccessLabs Support Deskbook"
+  }
+ ],
+ "focus": [
+  {
+   "code": "ENE",
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "name": "Energy",
+   "question": "When a field maintenance app fails on a night shift, how do you decide priority and who acts first?",
+   "challenges": [
+    "Write a business impact statement for a mobile work order outage",
+    "Classify five field tickets as incident, request, problem or change",
+    "Draw the escalation path from service desk to vendor for the field app"
+   ],
+   "sap": "Raise a case in SAP for Me with reproduction steps and the KBAs already checked for an SAP Field Service Management incident.",
+   "agnostic": "Any field incident needs an impact statement, a clear tier path and a vendor case with evidence.",
+   "artifact": "Field incident impact statement and escalation path"
+  },
+  {
+   "code": "MAT",
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "name": "Materials",
+   "question": "How should support respond when batch release is blocked by a system error at the end of a shift?",
+   "challenges": [
+    "Decide with evidence whether the blocked release is a P1 or a P2",
+    "Find a safe workaround and write down its risk",
+    "Open a problem record when the block repeats"
+   ],
+   "sap": "Search SAP Notes and KBAs for the quality management error before opening a case in SAP for Me.",
+   "agnostic": "Any blocked-release incident needs a tested workaround, an evidence-based priority and a problem record if it repeats.",
+   "artifact": "Blocked-release incident record with workaround risk"
+  },
+  {
+   "code": "IND",
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "name": "Industrials",
+   "question": "How does support keep a plant producing when an ERP-side error stops production confirmations?",
+   "challenges": [
+    "Write the first-response steps for a plant-stopping incident",
+    "Run five whys on a recurring confirmation failure",
+    "Publish a known error with its workaround for the next shift"
+   ],
+   "sap": "Use SAP Notes, KBAs and an SAP for Me case for the confirmation error.",
+   "agnostic": "Any plant-impacting incident needs a first-response script, a root cause and a known error the next shift can use.",
+   "artifact": "Plant incident first-response script"
+  },
+  {
+   "code": "CDI",
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "name": "Consumer Discretionary",
+   "question": "How should support rank checkout and order incidents during a big sale?",
+   "challenges": [
+    "Agree a temporary priority rule for the sale weekend",
+    "Write a customer-facing status message for delayed orders",
+    "Turn three similar tickets into one improvement backlog item"
+   ],
+   "sap": "Check SAP Commerce Cloud KBAs and raise a case through SAP for Me with the business impact stated.",
+   "agnostic": "Any retail support team agrees peak priority rules in advance and turns repeats into backlog items.",
+   "artifact": "Peak-weekend priority rule card"
+  },
+  {
+   "code": "CST",
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "name": "Consumer Staples",
+   "question": "How does a support team prepare for a seasonal order peak?",
+   "challenges": [
+    "Forecast ticket volume from last season's trend",
+    "Write self-help articles for the three most common how-to requests",
+    "Agree peak SLA targets with the business"
+   ],
+   "sap": "Use SAP KBAs as a base for self-help articles on common order issues.",
+   "agnostic": "Any seasonal support plan uses ticket history, self-help for repeats and agreed peak SLAs.",
+   "artifact": "Seasonal support plan with self-help articles"
+  },
+  {
+   "code": "HLT",
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "name": "Health Care",
+   "question": "How do you support systems that hospital shifts rely on around the clock?",
+   "challenges": [
+    "Define what counts as a P1 for a ward-facing system",
+    "Write a handover note between support shifts",
+    "Plan updates to ward managers during an outage"
+   ],
+   "sap": "Use SAP for Me cases and SAP priority definitions for the hospital's SAP-side systems.",
+   "agnostic": "Any shift-critical support model defines P1 by patient-facing impact and hands over between shifts in writing.",
+   "artifact": "Support shift handover template with P1 definition"
+  },
+  {
+   "code": "FIN",
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "name": "Financials",
+   "question": "How should support handle incidents that threaten the month-end close deadline?",
+   "challenges": [
+    "Write a business impact statement that names the close deadline",
+    "Decide when a workaround is acceptable for postings",
+    "Review last month's close tickets for root causes"
+   ],
+   "sap": "Follow AMS-PR-001 to raise an SAP case for a close-blocking error, with KBAs checked first.",
+   "agnostic": "Any month-end support plan ties priority to the close calendar and reviews close tickets every month.",
+   "artifact": "Close-deadline impact statement"
+  },
+  {
+   "code": "ITC",
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "name": "Information Technology",
+   "question": "How does support separate product defects from configuration, data and user errors?",
+   "challenges": [
+    "Classify twenty tickets by defect, configuration, data, authorization or limitation",
+    "Write a known error article for a product limitation",
+    "Design an SLA report by cause category"
+   ],
+   "sap": "Use the AMS-PR-001 classification for SAP BTP application tickets.",
+   "agnostic": "Any support team classifies before it fixes and records product limitations as known errors.",
+   "artifact": "Ticket cause classification sheet"
+  },
+  {
+   "code": "COM",
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "name": "Communication Services",
+   "question": "How does support protect customers when a self-service app or billing screen fails?",
+   "challenges": [
+    "Map ticket priority to the number of customers affected",
+    "Write a status update for a partial outage",
+    "Run a blameless review after a customer-facing incident"
+   ],
+   "sap": "Raise SAP Service Cloud or billing incidents through SAP for Me with customer impact counted.",
+   "agnostic": "Any customer-facing support model sizes impact by affected customers and reviews incidents without blame.",
+   "artifact": "Customer-impact priority matrix"
+  },
+  {
+   "code": "UTL",
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "name": "Utilities",
+   "question": "How should support respond when a billing run produces exceptions that stop bills going out?",
+   "challenges": [
+    "Triage billing exceptions into data, configuration and defect",
+    "Set a priority tied to the billing cycle deadline",
+    "Raise a problem record for a recurring exception type"
+   ],
+   "sap": "Search KBAs for SAP S/4HANA Utilities billing exceptions before raising an SAP for Me case.",
+   "agnostic": "Any billing support triages exceptions by cause and links priority to the cycle deadline.",
+   "artifact": "Billing exception triage guide"
+  },
+  {
+   "code": "RES",
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "name": "Real Estate",
+   "question": "How do you support a property team when lease postings or service charges look wrong?",
+   "challenges": [
+    "Reproduce a lease posting issue with exact steps and evidence",
+    "Decide whether the issue is configuration or designed behaviour",
+    "Write a closure note that tells the user what to do next time"
+   ],
+   "sap": "Check SAP documentation and KBAs for real estate management behaviour before raising a case.",
+   "agnostic": "Any support case proves reproduction, separates configuration from design and closes with a clear user note.",
+   "artifact": "Reproduction evidence pack"
+  },
+  {
+   "code": "HCM",
+   "kind": "Domain",
+   "n": "12",
+   "day": "Workforce Monday",
+   "name": "Human Capital",
+   "question": "How do you support HR and payroll users when an issue threatens a pay date?",
+   "challenges": [
+    "Write a priority case for a payroll-blocking error with the pay date as deadline",
+    "Separate a SuccessFactors product limitation from a configuration error",
+    "Turn a resolved case into an anonymised knowledge article"
+   ],
+   "sap": "Apply AMS-PR-001, check KBAs and raise an SAP for Me case for SuccessFactors or Employee Central Payroll.",
+   "agnostic": "Any HR support model ties priority to pay dates and publishes anonymised resolutions.",
+   "artifact": "Payroll-blocking incident case using AMS-PR-001"
+  },
+  {
+   "code": "CX",
+   "kind": "Domain",
+   "n": "13",
+   "day": "Revenue Tuesday",
+   "name": "Customer Experience and Revenue",
+   "question": "Which CX incidents deserve the highest priority, and how do you prove it?",
+   "challenges": [
+    "Rank five CX incidents by revenue at risk",
+    "Write the user update for a lead routing failure",
+    "Open a problem record for duplicate customer creation"
+   ],
+   "sap": "Raise SAP Sales Cloud or SAP Service Cloud cases in SAP for Me with measured business impact.",
+   "agnostic": "Any CX support team ranks incidents by revenue and customer impact and tracks repeats as problems.",
+   "artifact": "Revenue-at-risk incident ranking"
+  },
+  {
+   "code": "FNC",
+   "kind": "Domain",
+   "n": "14",
+   "day": "Finance Wednesday",
+   "name": "Finance",
+   "question": "How does finance support keep a monthly record of what broke, why and what was fixed?",
+   "challenges": [
+    "Build a monthly service review for finance tickets",
+    "Calculate SLA compliance by priority",
+    "Pick two improvement items from the trend"
+   ],
+   "sap": "Use SAP for Me case history together with internal tickets as the data for the review.",
+   "agnostic": "Any service review shows volume, SLA compliance, top causes and agreed improvements.",
+   "artifact": "Monthly finance service review"
+  },
+  {
+   "code": "PRC",
+   "kind": "Domain",
+   "n": "15",
+   "day": "Procurement Thursday",
+   "name": "Procurement",
+   "question": "How does support handle supplier-facing incidents when orders or invoices stop flowing?",
+   "challenges": [
+    "Decide who owns a supplier network error: buyer, supplier or support",
+    "Write the update to affected suppliers",
+    "Log a change request for a recurring fix"
+   ],
+   "sap": "Check SAP Ariba and SAP Business Network KBAs before raising a case.",
+   "agnostic": "Any supplier-facing support model names the owner of each error type and moves repeat fixes into change.",
+   "artifact": "Supplier incident ownership matrix"
+  },
+  {
+   "code": "SCM",
+   "kind": "Domain",
+   "n": "16",
+   "day": "Supply Chain Friday",
+   "name": "Supply Chain",
+   "question": "How should support respond when warehouse transactions fail close to a shipping cut-off?",
+   "challenges": [
+    "Write an escalation matrix for warehouse incidents",
+    "Decide when to use a manual workaround and how to record it",
+    "Review a month of warehouse tickets for shift-left chances"
+   ],
+   "sap": "Use SAP Notes and KBAs for SAP Extended Warehouse Management errors, and an SAP for Me case for defects.",
+   "agnostic": "Any warehouse support plan has an escalation matrix tied to shipping cut-offs.",
+   "artifact": "Warehouse escalation matrix"
+  },
+  {
+   "code": "BTM",
+   "kind": "Domain",
+   "n": "17",
+   "day": "Transformation Saturday",
+   "name": "Business Transformation",
+   "question": "How do you define the scope and service levels of an AMS contract for a transformed landscape?",
+   "challenges": [
+    "Draft an AMS scope listing services in and out",
+    "Define a priority model and SLA targets per priority",
+    "Write the acceptance criteria for the handover from hypercare to AMS"
+   ],
+   "sap": "Use the lab's 09-Support service catalogue roadmap as the frame for SAP services in scope.",
+   "agnostic": "Any AMS contract states scope, priority model, SLAs, exclusions and handover terms.",
+   "artifact": "AMS scope and SLA schedule"
+  },
+  {
+   "code": "LIT",
+   "kind": "Domain",
+   "n": "18",
+   "day": "Source Sunday",
+   "name": "Leadership and Identity",
+   "question": "How does a support lead build an ownership culture rather than a ticket-closing culture?",
+   "challenges": [
+    "Write team rules that reward root-cause fixes",
+    "Run a blameless review and record the lessons",
+    "Present the improvement backlog to the business as value delivered"
+   ],
+   "sap": "Use SAP for Me case history and internal support measures as shared facts in team reviews.",
+   "agnostic": "Any support lead measures repeats removed and knowledge reused, not only tickets closed.",
+   "artifact": "Root-cause recognition scorecard"
+  }
+ ],
+ "acts": [
+  {
+   "id": "AMS-A01",
+   "step": "Frame",
+   "title": "Impact before priority",
+   "format": "Solo warm-up",
+   "time": "30 min",
+   "what": "Take one ticket and fill the AMS-PR-001 business impact template. Write the priority only after the impact, deadline and workaround are filled.",
+   "output": "Business impact statement",
+   "prompt": "Would your priority survive if the vendor asked for evidence?"
+  },
+  {
+   "id": "AMS-A02",
+   "step": "Frame",
+   "title": "Classify the ticket",
+   "format": "Pair",
+   "time": "30 min",
+   "what": "Classify ten sample tickets twice: incident, request, problem or change, then defect, configuration, data, authorization or limitation. Compare with your partner and resolve every disagreement.",
+   "output": "Classified ticket list",
+   "prompt": "Which ticket looked like a defect but was a designed limitation?"
+  },
+  {
+   "id": "AMS-A03",
+   "step": "Explore",
+   "title": "KBA search sprint",
+   "format": "Solo",
+   "time": "30 min",
+   "what": "Take an error message and search SAP Notes and Knowledge Base Articles for it. Record each match, whether it applies to your release and why.",
+   "output": "Search log with applicability notes",
+   "prompt": "What did the knowledge base already know that your team did not?"
+  },
+  {
+   "id": "AMS-A04",
+   "step": "Explore",
+   "title": "Ticket trend dig",
+   "format": "Studio",
+   "time": "45 min",
+   "what": "Open a sample ticket export and group tickets by cause and component. Find the three categories that cause most of the volume.",
+   "output": "Ticket trend chart with top three causes",
+   "prompt": "Which ticket is your team solving again and again?"
+  },
+  {
+   "id": "AMS-A05",
+   "step": "Create",
+   "title": "Build a vendor case pack",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Assemble reproduction steps, exact error text, cleaned screenshots, the Notes and KBAs checked and the impact statement into one case. Remove every customer name, user ID and tenant address.",
+   "output": "Ready-to-submit vendor case",
+   "prompt": "What question would the vendor ask first, and have you already answered it?"
+  },
+  {
+   "id": "AMS-A06",
+   "step": "Create",
+   "title": "Write a known error article",
+   "format": "Solo",
+   "time": "45 min",
+   "what": "Write the cause, the symptoms a user sees, the workaround and its risk, and the link to the problem record. Keep it short enough to use on shift.",
+   "output": "Known error article",
+   "prompt": "Could a new analyst use your article at three in the morning?"
+  },
+  {
+   "id": "AMS-A07",
+   "step": "Validate",
+   "title": "Priority challenge panel",
+   "format": "Peer review",
+   "time": "30 min",
+   "what": "Present your incident and claimed priority to peers who play the vendor. They test every claim against the evidence and the published priority definitions.",
+   "output": "Priority decision with challenges recorded",
+   "prompt": "Which part of your impact claim was a guess?"
+  },
+  {
+   "id": "AMS-A08",
+   "step": "Validate",
+   "title": "SLA clock check",
+   "format": "Pair",
+   "time": "45 min",
+   "what": "Compute SLA compliance from sample ticket timestamps. Apply the clock rules, such as pausing while waiting on the customer, and compare with the reported figure.",
+   "output": "SLA calculation with differences explained",
+   "prompt": "Where could an SLA report look better than the service really was?"
+  },
+  {
+   "id": "AMS-A09",
+   "step": "Reflect",
+   "title": "Blameless review circle",
+   "format": "Group discussion",
+   "time": "45 min",
+   "what": "Rebuild the timeline of a published or sample incident. Discuss what each person knew at each moment and agree system-level preventive actions with owners.",
+   "output": "Review note with preventive actions",
+   "prompt": "What made the wrong decision look right at the time?"
+  },
+  {
+   "id": "AMS-A10",
+   "step": "Reflect",
+   "title": "Pick the next two improvements",
+   "format": "Group discussion",
+   "time": "30 min",
+   "what": "From the trend and the problem records, choose the two improvements that would remove the most repeat tickets. Write each as a backlog item with owner and expected effect.",
+   "output": "Updated improvement backlog",
+   "prompt": "Which repeat ticket will you never see again if this works?"
+  }
+ ],
+ "rubric": [
+  {
+   "key": "impact",
+   "name": "Business impact evidence",
+   "what": "Is the priority backed by verified impact?",
+   "l1": "Priority stated with no evidence",
+   "l3": "Impact described in general words",
+   "l5": "Process, measured impact, real deadline and workaround all evidenced"
+  },
+  {
+   "key": "classify",
+   "name": "Classification accuracy",
+   "what": "Is the ticket correctly typed and its cause correctly placed?",
+   "l1": "Not classified",
+   "l3": "Record type right, cause unclear",
+   "l5": "Record type and cause both right, with routing that follows"
+  },
+  {
+   "key": "root",
+   "name": "Root cause depth",
+   "what": "Does the fix reach the cause?",
+   "l1": "Symptom fixed only",
+   "l3": "Cause named, not confirmed",
+   "l5": "Cause confirmed, recorded as a known error and prevented"
+  },
+  {
+   "key": "reuse",
+   "name": "Knowledge reuse",
+   "what": "Will the next analyst benefit?",
+   "l1": "Nothing recorded",
+   "l3": "Resolution noted in the ticket",
+   "l5": "Article or known error written, anonymised and linked"
+  },
+  {
+   "key": "service",
+   "name": "Service transparency",
+   "what": "Can users and owners see what is happening?",
+   "l1": "Users not updated",
+   "l3": "Updates sent irregularly",
+   "l5": "Timely user updates and an SLA view that matches the evidence"
+  }
+ ],
+ "shelf": [
+  {
+   "title": "ITIL 4",
+   "publisher": "PeopleCert",
+   "url": "https://comm.peoplecert.org/Peoplecert/Home/Candidates/products/ITIL-4",
+   "kind": "Framework",
+   "why": "The service management framework behind the incident, problem and change practices in this lab.",
+   "checked": "The page describes ITIL 4 as the evolution of the framework, a flexible model for building and running technology-based services. It does not set out the practices in detail.",
+   "status": "partly-verified"
+  },
+  {
+   "title": "ISO/IEC 20000-1:2018 Service management system requirements",
+   "publisher": "ISO",
+   "url": "https://www.iso.org/standard/70636.html",
+   "kind": "Standard",
+   "why": "The international standard an AMS provider can be audited against.",
+   "checked": "The abstract describes requirements to establish, run and continually improve a service management system.",
+   "status": "verified"
+  },
+  {
+   "title": "Introducing SAP for Me",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/courses/getting-started-with-support-from-sap-support-accreditation/introducing-sap-for-me",
+   "kind": "Official product resource",
+   "why": "The portal where SAP cases are logged and support content is searched.",
+   "checked": "The lesson describes SAP for Me as a central portal for products, support and services, with case logging through Get Support.",
+   "status": "verified"
+  },
+  {
+   "title": "Managing cases in SAP for Me",
+   "publisher": "SAP Support Portal",
+   "url": "https://support.sap.com/content/s4m/help/support/cases/manage.html",
+   "kind": "Official product resource",
+   "why": "How to follow, reply to and close SAP cases once they are open.",
+   "checked": "The help page covers the case list, replying and closing, and automatic closure after 21 days without change in certain statuses.",
+   "status": "verified"
+  },
+  {
+   "title": "Using the knowledge base for self-service and case prevention",
+   "publisher": "SAP Learning",
+   "url": "https://learning.sap.com/learning-journeys/getting-started-with-support-from-sap-support-accreditation/using-the-knowledge-base-for-self-service-and-case-prevention_c0185aa6-7e5e-4308-bb9b-1d969452ca14",
+   "kind": "Official product resource",
+   "why": "Explains the difference between SAP Notes and KBAs before your search sprint.",
+   "checked": "The lesson says SAP Notes often carry code corrections while KBAs carry richer explanations without code.",
+   "status": "verified"
+  },
+  {
+   "title": "Incidents priorities at SAP",
+   "publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/additional-blog-posts-by-sap/incidents-priorities-at-sap/ba-p/13216856",
+   "kind": "Official product resource",
+   "why": "The published priority definitions used in the priority calibration play.",
+   "checked": "The post describes very high, high, medium and low priorities as given in SAP Note 67739, copied as of March 2018; check the current note in SAP for Me.",
+   "status": "partly-verified"
+  },
+  {
+   "title": "KCS Principles and Core Concepts",
+   "publisher": "Consortium for Service Innovation",
+   "url": "https://library.serviceinnovation.org/KCS/Principles_and_Core_Concepts",
+   "kind": "Method",
+   "why": "The method for capturing knowledge while you solve tickets, behind the shift-left ladder.",
+   "checked": "The page describes KCS as a methodology that builds knowledge use and creation into everyday work, with four principles.",
+   "status": "verified"
+  },
+  {
+   "title": "Problem management",
+   "publisher": "Atlassian",
+   "url": "https://www.atlassian.com/itsm/problem-management",
+   "kind": "Method",
+   "why": "A clear explanation of why restoring service is not the same as removing the cause.",
+   "checked": "The page defines a problem as the cause of one or more incidents and separates problem from incident management.",
+   "status": "verified"
+  },
+  {
+   "title": "Postmortem Culture: Learning from Failure",
+   "publisher": "Google SRE book",
+   "url": "https://sre.google/sre-book/postmortem-culture/",
+   "kind": "Method",
+   "why": "The source of the blameless incident review.",
+   "checked": "The chapter describes blameless postmortems that look for system causes and preventive actions.",
+   "status": "verified"
+  }
+ ],
+ "assets": [
+  {
+   "title": "AMS-PR-001 Business-Impact-Driven SAP Incident Management",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/09-Support/standards/AMS-PR-001-Business-Impact-Driven-SAP-Incident-Management.md",
+   "what": "The lab's published standard: What-Why-How assessment, priority qualification and the impact template"
+  },
+  {
+   "title": "Application Management Services Lab folder",
+   "url": "https://github.com/nbnayak88/SuperLabs/tree/main/09-Support",
+   "what": "The lab's folder with its planned enterprise service catalogue across seven domains"
+  },
+  {
+   "title": "Support Deskbook plan (SLA-20B-09)",
+   "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/09-support-deskbook.md",
+   "what": "The lab's book outline: deskbook method, escalation matrix, hypercare handover template and an industry lens"
+  }
+ ],
+ "not_here": [
+  [
+   "Proactive run routines, jobs and health checks",
+   "Operations Optimization Lab"
+  ],
+  [
+   "Testing fixes before they are released",
+   "Quality Assurance Lab"
+  ],
+  [
+   "Documentation systems and knowledge-base governance in general",
+   "Knowledge Keystone Lab"
+  ],
+  [
+   "Cutover and hypercare entry",
+   "Migration Modernization Lab"
+  ],
+  [
+   "Interface design and error-handling patterns",
+   "Integration Intelligence Lab"
+  ],
+  [
+   "Expert communities and user groups",
+   "Experts Connect explorer"
+  ]
+ ],
+ "glossary": [
+  [
+   "Incident",
+   "An unplanned interruption or loss of quality in a service that a user notices."
+  ],
+  [
+   "Service request",
+   "A user's ask for something standard, such as access or information, that is not a failure."
+  ],
+  [
+   "Problem",
+   "The cause, or possible cause, behind one or more incidents."
+  ],
+  [
+   "Known error",
+   "A problem whose cause is understood and recorded, usually with a workaround."
+  ],
+  [
+   "Workaround",
+   "A way to reduce or avoid an incident's impact until the cause is fixed."
+  ],
+  [
+   "Priority",
+   "How urgently a ticket is handled, set from business impact and deadline."
+  ],
+  [
+   "SLA",
+   "Service level agreement: the agreed targets for response and resolution, by priority."
+  ],
+  [
+   "Shift-left",
+   "Moving the ability to solve a ticket to an earlier, cheaper level, down to self-help."
+  ],
+  [
+   "Knowledge Base Article (KBA)",
+   "An SAP support article that explains a symptom, cause and solution without code changes."
+  ],
+  [
+   "SAP Note",
+   "An SAP support document that often carries a code correction for a known issue."
+  ]
+ ],
+ "draft": true,
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "checked": "December 2026"
+}

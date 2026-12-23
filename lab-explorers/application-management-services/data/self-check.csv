@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Business impact evidence,Is the priority backed by verified impact?,Priority stated with no evidence,Impact described in general words,"Process, measured impact, real deadline and workaround all evidenced"
+Classification accuracy,Is the ticket correctly typed and its cause correctly placed?,Not classified,"Record type right, cause unclear","Record type and cause both right, with routing that follows"
+Root cause depth,Does the fix reach the cause?,Symptom fixed only,"Cause named, not confirmed","Cause confirmed, recorded as a known error and prevented"
+Knowledge reuse,Will the next analyst benefit?,Nothing recorded,Resolution noted in the ticket,"Article or known error written, anonymised and linked"
+Service transparency,Can users and owners see what is happening?,Users not updated,Updates sent irregularly,Timely user updates and an SLA view that matches the evidence

@@ -1,0 +1,11 @@
+Term,Definition
+Technology radar,A chart that places technologies in rings by how strongly you recommend using them.
+Ring,"One band of a radar, such as Adopt, Trial, Assess or Caution."
+Technology readiness level,"A score from 1 to 9 for how mature a technology is, from idea to proven in use."
+Hype cycle,"A curve showing how expectations for a technology rise, fall and settle over time."
+AI risk management,"Finding, measuring and controlling the ways an AI system could cause harm."
+Risk tier,A category of AI system that decides which legal or policy duties apply.
+Sandbox,"A safe, isolated place to try a technology with no real data or real consequences."
+Agent,An AI system that decides its own steps and uses tools to complete a task.
+Guardrail,A limit or check that stops an AI system from doing something it should not.
+Edge computing,Processing data close to where it is produced instead of in a distant cloud.

@@ -1,0 +1,5 @@
+Asset,What it is,Asset link
+Operations Optimization Lab folder,"Lab README: intent, loop and activity contract (a foundation scaffold so far)",https://github.com/nbnayak88/SuperLabs/blob/main/04-Run/README.md
+"Runbook, online edition (SLA-20B-04)","Book 04: 32 labs on operating a digital adoption platform, with SAP Enable Now as the worked example",https://nbnayak88.github.io/SuperLabs/17-Document/plan-20-books/book-04-runbook/
+Runbook plan,"The lab's book outline: Runbook method, templates and an industry lens",https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/04-runbook.md
+Continuous Quality Check service order walkthrough,Verified navigation in SAP for Me to the Service Order Overview for a CQC request,https://github.com/nbnayak88/SuperLabs/blob/main/17-Assure/sap-cloud-alm/cqc-service-order.html

@@ -1,0 +1,6 @@
+Lens,What it checks,Score 1,Score 3,Score 5
+Goal traceability,Can every element and decision be traced back to a business goal?,No goal stated,"Goal stated, links to design are implied","Each capability, view and ADR points to a named goal and outcome"
+Capability clarity,"Are capabilities described as abilities, independent of teams and tools?",Capabilities named after departments or systems,Mostly abilities with some overlap,"Distinct, non-overlapping abilities with a clear heat rating"
+Layer coherence,"Do business, application and technology layers connect sensibly for the stakeholder?","One layer only, or a tangle of everything","Layers shown, some relations missing",A focused view for a named stakeholder with consistent relations
+Decision rationale,Are significant choices recorded with options and consequences?,Decisions undocumented,Decisions listed without options,"ADRs with context, options, decision and consequences, kept in a log"
+Transition realism,Is there a credible path from today to the target?,"Target only, no path",A roadmap of projects without stable states,Transition plateaus that each deliver value and could stand alone
