@@ -57,14 +57,13 @@ PAGE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <meta name="description" content="All links for the 20 SuccessLabs SuperLabs in one table: lab site, lab explorer, LIME12 dashboard page and GitHub folder.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
 <style>__CSS____EXTRA__.shell{grid-template-columns:minmax(0,1fr)}#left,#right{display:none}main{max-width:1240px;margin:0 auto;width:100%}
-.lt-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--soft);background:rgba(11,11,11,.72);margin-top:14px}
-table.lt{border-collapse:collapse;width:100%;min-width:900px;font-size:14px;color:#fff}
-body.light .lt-wrap{background:#fff}body.light table.lt{color:#0B0B0B}
+.lt-wrap{overflow-x:auto;border-radius:16px;margin-top:14px}
+table.lt{border-collapse:collapse;width:100%;min-width:900px;font-size:14px;background:#fff;color:#0B0B0B}
 table.lt th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:12px;background:var(--grad);color:#0B0B0B;position:sticky;top:0}
-table.lt td{padding:10px 12px;border-top:1px solid var(--soft);vertical-align:top}
+table.lt td{padding:10px 12px;font-size:14px;color:#0B0B0B;vertical-align:top}
 table.lt tr:hover td{background:color-mix(in srgb,var(--p1) 10%,transparent)}
-table.lt a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-table.lt .n{font-weight:700;opacity:.8}table.lt small{display:block;opacity:.75;font-size:12px}
+table.lt a{color:var(--deep);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+table.lt .n{font-weight:700}table.lt small{display:block;color:#4a4a4a;font-size:12px}
 .lt-note{font-size:13px;opacity:.85;margin-top:12px}</style></head><body><a class="skip" href="#main">Skip to content</a>
 <div class="bg"><div class="shard s1"></div><div class="shard s2"></div><div class="gridl"></div></div>
 <header><a class="brand" href="./" aria-label="Super20 hub" style="text-decoration:none;color:inherit"><img src="__LOGO__" alt="SuccessLabs Academy" width="48" height="48"><div><b>Super20</b><small>All lab links</small></div></a>
