@@ -14,6 +14,7 @@ Edit `content/<slug>.json` (schema in `SCHEMA.md`), then:
 
     python3 lab-explorers/tools/overlap.py
     python3 lab-explorers/tools/build.py
+    python3 lab-explorers/tools/build_links.py   # all 20 lab links: links.html and LINKS.md
 
 Sources on each shelf were found by search and read in December 2026. Founder's-pen notes are drafts until approved (`PEN_DRAFT` in `tools/build.py`). SAP and other product names are lenses with examples, not endorsements or claims of partnership.
 
