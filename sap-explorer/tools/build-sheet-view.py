@@ -119,7 +119,7 @@ function show(name,push){
  const q=$('input',{type:'search',placeholder:'Search this sheet…','aria-label':'Search '+name});q.value=o.q;
  q.addEventListener('input',()=>{o.q=q.value;o.page=0;draw()});tools.append(q);
  s.head.forEach((h,i)=>{if(s.links.includes(i))return;const vals=[...new Set(s.rows.map(r=>r[i]).filter(Boolean))];
-  if(vals.length<2||vals.length>16||vals.some(v=>v.length>40))return;
+  if(vals.length<2||vals.length>16||vals.some(v=>v.length>40||num(v)||v.includes(', '))||/name/i.test(h))return;
   const sel=$('select',{'aria-label':'Filter by '+h});sel.append($('option',{value:'',text:h+': all'}));vals.sort().forEach(v=>sel.append($('option',{value:v,text:v})));
   sel.value=o.f[i]||'';sel.addEventListener('change',()=>{sel.value?o.f[i]=sel.value:delete o.f[i];o.page=0;draw()});tools.append(sel)});
  const cnt=$('span',{class:'count','aria-live':'polite'});tools.append(cnt);
