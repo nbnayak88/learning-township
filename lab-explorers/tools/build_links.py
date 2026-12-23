@@ -57,8 +57,9 @@ PAGE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <meta name="description" content="All links for the 20 SuccessLabs SuperLabs in one table: lab site, lab explorer, LIME12 dashboard page and GitHub folder.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
 <style>__CSS____EXTRA__.shell{grid-template-columns:minmax(0,1fr)}#left,#right{display:none}main{max-width:1240px;margin:0 auto;width:100%}
-.lt-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--soft);background:var(--chip-bg);margin-top:14px}
-table.lt{border-collapse:collapse;width:100%;min-width:900px;font-size:14px;color:var(--ink)}
+.lt-wrap{overflow-x:auto;border-radius:16px;border:1px solid var(--soft);background:rgba(11,11,11,.72);margin-top:14px}
+table.lt{border-collapse:collapse;width:100%;min-width:900px;font-size:14px;color:#fff}
+body.light .lt-wrap{background:#fff}body.light table.lt{color:#0B0B0B}
 table.lt th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:12px;background:var(--grad);color:#0B0B0B;position:sticky;top:0}
 table.lt td{padding:10px 12px;border-top:1px solid var(--soft);vertical-align:top}
 table.lt tr:hover td{background:color-mix(in srgb,var(--p1) 10%,transparent)}
