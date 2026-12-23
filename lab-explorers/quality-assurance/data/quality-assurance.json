@@ -707,6 +707,11 @@
  ],
  "assets": [
   {
+   "title": "LIME12 lab dashboards",
+   "url": "https://nbnayak88.github.io/learning-township/lime12/",
+   "what": "Open this lab inside any of the 12 architecture streams and 7 enterprise domains, with its sprint tasks and status"
+  },
+  {
    "title": "Quality Assurance Lab folder",
    "url": "https://github.com/nbnayak88/SuperLabs/tree/main/08-Validate",
    "what": "The lab's scaffold in the SuperLabs repo, with the Validate loop and the reusable activity contract"

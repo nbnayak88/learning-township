@@ -698,6 +698,11 @@
  ],
  "assets": [
   {
+   "title": "LIME12 lab dashboards",
+   "url": "https://nbnayak88.github.io/learning-township/lime12/",
+   "what": "Open this lab inside any of the 12 architecture streams and 7 enterprise domains, with its sprint tasks and status"
+  },
+  {
    "title": "Evolve Promptbook plan (SLA-20B-15)",
    "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/15-evolve-promptbook.md",
    "what": "The lab's book outline: prompt structure, agents and tools, evaluation, responsible use and an industry lens"

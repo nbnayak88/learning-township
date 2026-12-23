@@ -707,6 +707,11 @@
  ],
  "assets": [
   {
+   "title": "LIME12 lab dashboards",
+   "url": "https://nbnayak88.github.io/learning-township/lime12/",
+   "what": "Open this lab inside any of the 12 architecture streams and 7 enterprise domains, with its sprint tasks and status"
+  },
+  {
    "title": "Document Handbook plan (SLA-20B-17)",
    "url": "https://github.com/nbnayak88/SuperLabs/blob/main/17-Document/plan-20-books/books/17-document-handbook.md",
    "what": "The lab's book outline: document types, the handbook method, capture interview sheet and an industry lens"

@@ -698,6 +698,11 @@
  ],
  "assets": [
   {
+   "title": "LIME12 lab dashboards",
+   "url": "https://nbnayak88.github.io/learning-township/lime12/",
+   "what": "Open this lab inside any of the 12 architecture streams and 7 enterprise domains, with its sprint tasks and status"
+  },
+  {
    "title": "SCALE lab folder",
    "url": "https://github.com/nbnayak88/SuperLabs/blob/main/11-Scale/README.md",
    "what": "The lab's scaffold, loop and activity list"

@@ -3,7 +3,7 @@
 Each lab explorer covers ONLY its own territory. If an idea fits two labs, it goes to the lab named as owner here,
 and the other lab may only point to it in "not_here". Machine check: tools/overlap.py.
 
-## Already built: sibling explorers (nothing below may repeat these)
+## Super20 labs 18 to 20, built earlier as their own explorers, and the SAP explorer (nothing below may repeat these)
 - Industry Intelligence explorer (SuperLabs 19 · Scan · GIL): sector scans and value chains, platform battle cards,
   AI use-case canvases, ERP fit-gap hot spots by sector, 2027 industry events, signal logs, futures 2032 points of view,
   thought-leadership publisher list, cross-sector themes.

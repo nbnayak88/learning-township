@@ -28,11 +28,16 @@ SAI = '<script src="https://nbnayak88.github.io/learning-township/assets/success
 
 LABS = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((HERE / "content").glob("*.json"))]
 LABS.sort(key=lambda d: d["n"])
-SIBLINGS = [
- ("18", "Engage", "Experts Connect", "Expert communities, AMAs, mentoring and session playbooks", "../experts-connect/"),
- ("19", "Scan", "Industry Intelligence Lab", "Sector scans, battle cards, AI use cases and 2027 events", "../industry-intelligence/"),
- ("20", "Innovate", "Research & Innovation Lab", "Innovations in use, research radar and innovation events", "../research-innovation/"),
+OTHERS = [  # Super20 labs 18 to 20, built earlier as their own explorers (kept at their live paths)
+ {"n": "18", "intent": "Engage", "name": "Experts Connect", "acr": "ECL", "url": "../experts-connect/", "stage": "Beginner",
+  "promise": "Ask. Listen. Apply.", "core": "Enable interaction with experts and real-world practitioners"},
+ {"n": "19", "intent": "Scan", "name": "Industry Intelligence Lab", "acr": "GIL", "url": "../industry-intelligence/", "stage": "Advanced",
+  "promise": "Scan. Sense. Connect. Lead.", "core": "Scan and Understand how industries influence processes, systems, and architecture decisions"},
+ {"n": "20", "intent": "Innovate", "name": "Research & Innovation Lab", "acr": "RIL", "url": "../research-innovation/", "stage": "Advanced",
+  "promise": "Research that reaches people.", "core": "Encourage critical thinking, exploration, and new solution development"},
 ]
+LIME12 = {"title": "LIME12 lab dashboards", "url": "https://nbnayak88.github.io/learning-township/lime12/",
+          "what": "Open this lab inside any of the 12 architecture streams and 7 enterprise domains, with its sprint tasks and status"}
 EVID = {"verified": "Verified on source", "partly-verified": "Partly verified"}
 
 EXTRA_CSS = """
@@ -85,7 +90,7 @@ HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <style>__CSS____EXTRA__</style></head><body data-dom="ALL"><a class="skip" href="#main">Skip to content</a>
 <div class="bg"><div class="shard s1"></div><div class="shard s2"></div><div class="gridl"></div></div>
 <header><button class="brand" id="home" aria-label="Home"><img src="__LOGO__" alt="SuccessLabs Academy" width="48" height="48"><div><b>__SHORT__</b><small>__TAG__</small></div></button>
-<nav id="pills" aria-label="Lab kind"></nav><input class="hin" id="q" type="search" placeholder="Search plays, activities, labs, sources…" aria-label="Search"><a class="hbtn" href="../" title="All SuperLabs explorers" aria-label="All lab explorers"><i aria-hidden="true">◎</i><b>All labs</b></a><a class="hbtn" href="sheets.html" title="View the workbook online" aria-label="View sheets online"><i aria-hidden="true">▦</i><b>Sheets</b></a><a class="hbtn" href="data/__SLUG__.xlsx" download="__SLUG__.xlsx" title="Download the whole explorer as one Excel workbook" aria-label="Download Excel"><i aria-hidden="true">⬇</i><b>Excel</b></a><button class="hbtn" id="pal" aria-label="Choose page colours" aria-expanded="false" aria-controls="palp"><i></i><b>Colours</b></button><button class="hbtn" id="theme" aria-label="Toggle light or dark">◐</button></header>
+<nav id="pills" aria-label="Lab kind"></nav><input class="hin" id="q" type="search" placeholder="Search plays, activities, labs, sources…" aria-label="Search"><a class="hbtn" href="../" title="All 20 Super20 lab explorers" aria-label="All Super20 lab explorers"><i aria-hidden="true">◎</i><b>Super20</b></a><a class="hbtn" href="../../lime12/" title="This lab in your LIME12 dashboards" aria-label="LIME12 dashboards"><i aria-hidden="true">▣</i><b>LIME12</b></a><a class="hbtn" href="sheets.html" title="View the workbook online" aria-label="View sheets online"><i aria-hidden="true">▦</i><b>Sheets</b></a><a class="hbtn" href="data/__SLUG__.xlsx" download="__SLUG__.xlsx" title="Download the whole explorer as one Excel workbook" aria-label="Download Excel"><i aria-hidden="true">⬇</i><b>Excel</b></a><button class="hbtn" id="pal" aria-label="Choose page colours" aria-expanded="false" aria-controls="palp"><i></i><b>Colours</b></button><button class="hbtn" id="theme" aria-label="Toggle light or dark">◐</button></header>
 <div class="palp" id="palp" role="dialog" aria-label="Page colours" hidden></div>
 <div class="shell"><aside id="left"></aside><main id="main"></main><aside id="right" class="fl"></aside></div>
 <script id="d" type="application/json">__DATA__</script>
@@ -178,12 +183,12 @@ function vAssets(){const m=$('#main');m.append(...hero('Already in this lab','Bu
  m.append(el('h2',{},'Not in this explorer'),el('div',{class:'sc'},el('table',{},el('thead',{},el('tr',{},el('th',{},'Topic'),el('th',{},'Where it lives'))),el('tbody',{},D.not_here.map(([t,w])=>el('tr',{},el('td',{},t),el('td',{},w)))))))}
 function vGloss(){const m=$('#main'),G=D.glossary.filter(hit);m.append(...hero('Glossary','The words of this lab','Plain definitions, in our own words.',[[D.glossary.length,'terms']]));m.append(el('div',{class:'gl'},G.map(([t,d])=>el('div',{},el('b',{},t),d))))}
 function vPen(){const m=$('#main');m.append(...hero('From the founder\\'s pen','Why this lab matters','Three short notes from Dr. Niladri Bihari Nayak.',[[3,'notes']]));m.append(el('h2',{},'The lab'),pen(D.pen.home),el('h2',{},'Sector labs'),pen(D.pen.sectors),el('h2',{},'Domain labs'),pen(D.pen.domains))}
-function vMethod(){const m=$('#main');m.append(...hero('How we built this','One lab, its own territory','Where the content comes from, and how we kept it from repeating any other SuperLab.',[[D.shelf.length,'sources read'],[16,'other labs checked']]));
+function vMethod(){const m=$('#main');m.append(...hero('How we built this','One lab, its own territory','Where the content comes from, and how we kept it from repeating any other SuperLab.',[[D.shelf.length,'sources read'],[19,'other labs checked']]));
  m.append(el('div',{class:'list'},el('ul',{},[
   'The rule book, do\\'s and don\\'ts, core intention, outcome, stage and typical activities come from this lab\\'s page in the Multi Intent Learning (MIL) Lab in Notion.',
   'Sector questions start from the industry lens of this lab\\'s book in the SuccessLabs 20-book plan, and go further in our own words.',
   'Every source on the shelf was found by search and then opened and read in '+D.checked+'. Verified means the page confirmed what the card says. Partly verified means one detail rests on something we could not read.',
-  'No-overlap check: each lab owns a territory in the SuperLabs register. Plays, activities, artifacts, challenges, glossary terms, self-check lenses, founder\\'s-pen sentences and source links were compared across all 17 labs and the Industry Intelligence, Research & Innovation, Experts Connect and SAP Learn → Prove explorers. Exact repeats: none.',
+  'No-overlap check: each lab owns a territory in the SuperLabs register. Plays, activities, artifacts, challenges, glossary terms, self-check lenses, founder\\'s-pen sentences and source links were compared across all 20 Super20 labs (including Experts Connect, Industry Intelligence and Research & Innovation) and the SAP Learn → Prove explorer. Exact repeats: none.',
   'SAP and other product names are lenses with examples, not endorsements or claims of partnership.',
   'Founder\\'s-pen notes are drafts until Dr. Niladri Bihari Nayak approves the wording.'].map(t=>el('li',{},t)))),
   el('p',{style:'margin-top:12px'},el('a',{class:'sl',href:D.lab.notion,target:'_blank',rel:'noopener'},'Lab page in Notion ↗'),' ',el('a',{class:'sl',href:'https://github.com/nbnayak88/SuperLabs/tree/main/'+D.lab.folder,target:'_blank',rel:'noopener'},'Lab folder on GitHub ↗')))}
@@ -227,7 +232,7 @@ def tables(d):
      "Do's and don'ts": (["Do", "Don't"], [list(x) for x in d["dos"]]),
      "Reference shelf": (["Source", "Publisher", "Kind", "Why open it", "What we checked", "Evidence status", "Source link"],
         [[s["title"], s["publisher"], s["kind"], s["why"], s["checked"], EVID[s["status"]], s["url"]] for s in d["shelf"]]),
-     "Already in this lab": (["Asset", "What it is", "Asset link"], [[a["title"], a["what"], a["url"]] for a in d["assets"]]),
+     "Already in this lab": (["Asset", "What it is", "Asset link"], [[a["title"], a["what"], a["url"]] for a in [LIME12] + d["assets"]]),
      "Not in this explorer": (["Topic", "Where it lives"], [list(x) for x in d["not_here"]]),
      "Glossary": (["Term", "Definition"], [list(x) for x in d["glossary"]]),
      "Founder's pen": (["Where", "Note (draft for review)" if PEN_DRAFT else "Note"],
@@ -246,7 +251,7 @@ def build(d):
      ("What this is", "The lab explorer: rule book, eight signature plays, ten activities, 11 sector and 7 domain labs, a self-check and a reference shelf."),
      ("Built", date.today().strftime("%d %b %Y")),
      ("Sources", f"{len(d['shelf'])} sources, each opened and read in {CHECKED}. {sum(s['status']=='verified' for s in d['shelf'])} verified on the source page."),
-     ("No overlap", "Checked against the other 16 SuperLabs explorers and the Industry Intelligence, Research & Innovation, Experts Connect and SAP Learn → Prove explorers."),
+     ("No overlap", "Checked against the other 19 Super20 lab explorers and the SAP Learn → Prove explorer."),
      ("Platforms", "SAP and other product names are lenses with examples, not endorsements or claims of partnership."),
      ("SuccessLabs Academy", "Architecting Experiences for a Better World · Learn · Architect · Transform · Lead"),
     ]
@@ -256,7 +261,7 @@ def build(d):
             w = csv.writer(fh); w.writerow(head); w.writerows(rows)
     payload = {"lab": {k: d[k] for k in ("n", "intent", "name", "acr", "slug", "folder", "notion", "stage", "core", "outcome", "typical", "promise", "lead")},
                "loop": d["loop"], "rules": d["rules"], "dos": d["dos"], "pen": d["pen"], "plays": d["plays"], "focus": d["focus"],
-               "acts": d["activities"], "rubric": d["rubric"], "shelf": d["shelf"], "assets": d["assets"], "not_here": d["not_here"],
+               "acts": d["activities"], "rubric": d["rubric"], "shelf": d["shelf"], "assets": [LIME12] + d["assets"], "not_here": d["not_here"],
                "glossary": d["glossary"], "draft": PEN_DRAFT, "evid": EVID, "checked": CHECKED}
     (data / f"{d['slug']}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -325,13 +330,13 @@ def build(d):
 
 
 HUB = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SuperLabs Lab Explorers · SuccessLabs Academy</title>
+<title>Super20 Lab Explorers · SuccessLabs Academy</title>
 <meta name="claude:search" content="A hub of learning lab explorers, one per lab, each with its own rule book, techniques, activities, sector and domain labs and checked sources. Laid out as a grid of large gradient cards that open each lab's explorer.">
 <meta name="description" content="Explorers for the SuccessLabs SuperLabs: each lab with its own rule book, signature plays, activities, 11 sector and 7 domain labs, self-check and checked sources, with no overlap between labs.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap" rel="stylesheet">
 <style>__CSS____EXTRA__.shell{grid-template-columns:minmax(0,1fr)}#left,#right{display:none}main{max-width:1240px;margin:0 auto;width:100%}</style></head><body><a class="skip" href="#main">Skip to content</a>
 <div class="bg"><div class="shard s1"></div><div class="shard s2"></div><div class="gridl"></div></div>
-<header><a class="brand" href="./" aria-label="SuperLabs explorers home" style="text-decoration:none;color:inherit"><img src="__LOGO__" alt="SuccessLabs Academy" width="48" height="48"><div><b>SuperLabs</b><small>Lab explorers · 20 labs</small></div></a>
+<header><a class="brand" href="./" aria-label="SuperLabs explorers home" style="text-decoration:none;color:inherit"><img src="__LOGO__" alt="SuccessLabs Academy" width="48" height="48"><div><b>Super20</b><small>SuperLabs · 20 lab explorers</small></div></a>
 <nav id="pills" aria-label="Maturity stage"></nav><input class="hin" id="q" type="search" placeholder="Search labs…" aria-label="Search labs"><button class="hbtn" id="pal" aria-label="Choose page colours" aria-expanded="false" aria-controls="palp"><i></i><b>Colours</b></button><button class="hbtn" id="theme" aria-label="Toggle light or dark">◐</button></header>
 <div class="palp" id="palp" role="dialog" aria-label="Page colours" hidden></div>
 <div class="shell"><aside id="left"></aside><main id="main"></main><aside id="right"></aside></div>
@@ -344,12 +349,12 @@ const mixK=n=>`color-mix(in srgb,var(--p1) ${n}%,#0B0B0B)`;
 let stage='ALL';
 function render(){const p=$('#pills');p.replaceChildren();['ALL','Beginner','Intermediate','Advanced'].forEach(s=>{const b=el('button',{class:'pill'+(stage===s?' on':'')},s==='ALL'?'All stages':s);b.onclick=()=>{stage=s;render()};p.append(b)});
  const m=$('#main'),Q=$('#q').value.trim().toLowerCase();m.replaceChildren();
- m.append(el('span',{class:'badge'},'SuccessLabs Academy · SuperLabs'),el('h1',{},'Twenty labs. One territory each.'),el('p',{class:'lead'},'Every SuperLab has its own explorer: its rule book, eight signature plays, ten activities you can run one at a time with a thinking timer, 11 sector and 7 domain labs, a self-check and sources we opened and read. No activity, artifact or source repeats from one lab to another.'),
-  el('div',{class:'tiles'},[[D.labs.length,'lab explorers here'],[D.labs.length*8,'signature plays'],[D.labs.length*10,'activities'],[D.labs.reduce((s,l)=>s+l.shelf,0),'sources checked'],[D.sib.length,'sibling explorers']].map(([n,l])=>el('div',{class:'tile'},el('b',{},String(n)),el('span',{},l)))));
+ m.append(el('span',{class:'badge'},'SuccessLabs Academy · Super20'),el('h1',{},'Twenty labs. One territory each.'),el('p',{class:'lead'},'Every one of the 20 SuperLabs has its own explorer: its rule book, eight signature plays, ten activities you can run one at a time with a thinking timer, 11 sector and 7 domain labs, a self-check and sources we opened and read. No activity, artifact or source repeats from one lab to another.'),
+  el('div',{class:'tiles'},[[D.labs.length,'lab explorers'],[11,'sector labs in each'],[7,'domain labs in each'],[3,'maturity stages']].map(([n,l])=>el('div',{class:'tile'},el('b',{},String(n)),el('span',{},l)))));
  const L=D.labs.filter(l=>(stage==='ALL'||l.stage===stage)&&(!Q||JSON.stringify(l).toLowerCase().includes(Q)));
- m.append(el('h2',{},'Lab explorers'));const g=el('div',{class:'dgrid'});L.forEach((l,i)=>g.append(el('a',{class:'dcard',href:l.slug+'/',style:`text-decoration:none;--c1:${mixK(i*5%40)};--c2:${mixK(40+i*3%40)}`},el('small',{},'SuperLabs '+l.n+' · '+l.intent+' · '+l.stage),el('h3',{},l.name+' ('+l.acr+')'),el('p',{style:'font-weight:700'},l.promise),el('p',{},l.core))));m.append(L.length?g:el('div',{class:'empty'},'No labs match.'));
- m.append(el('h2',{},'Sibling explorers'));const s=el('div',{class:'dgrid'});D.sib.forEach(([n,i,nm,w,u])=>s.append(u?el('a',{class:'dcard',href:u,style:'text-decoration:none'},el('small',{},'SuperLabs '+n+' · '+i),el('h3',{},nm),el('p',{},w)):el('div',{class:'dcard'},el('small',{},'SuperLabs '+n+' · '+i),el('h3',{},nm),el('p',{},w))));m.append(s);
- m.append(el('h2',{},'How we kept the labs apart'),el('div',{class:'list'},el('p',{},'Each lab owns a territory in the SuperLabs register. Before publishing, a check compared plays, activities, artifacts, challenges, glossary terms, self-check lenses, founder\\'s-pen sentences and source links across all labs and the sibling explorers. Where two labs touch the same idea, one lab owns it and the other points to it under “Not in this explorer”.')))}
+ m.append(el('h2',{},'Lab explorers'));const g=el('div',{class:'dgrid'});L.forEach((l,i)=>g.append(el('a',{class:'dcard',href:l.url,style:`text-decoration:none;--c1:${mixK(i*5%40)};--c2:${mixK(40+i*3%40)}`},el('small',{},'SuperLabs '+l.n+' · '+l.intent+' · '+l.stage),el('h3',{},l.name+' ('+l.acr+')'),el('p',{style:'font-weight:700'},l.promise),el('p',{},l.core))));m.append(L.length?g:el('div',{class:'empty'},'No labs match.'));
+ m.append(el('h2',{},'Also in LIME12'),el('div',{class:'list'},el('p',{},'Every lab also lives inside your LIME12 dashboards, in each of the 12 architecture streams and 7 enterprise domains. ',el('a',{href:'../lime12/'},'Open LIME12 ↗'))));
+ m.append(el('h2',{},'How we kept the labs apart'),el('div',{class:'list'},el('p',{},'Each lab owns a territory in the SuperLabs register. Before publishing, a check compared plays, activities, artifacts, challenges, glossary terms, self-check lenses, founder\\'s-pen sentences and source links across all 20 labs. Where two labs touch the same idea, one lab owns it and the other points to it under “Not in this explorer”.')))}
 $('#q').addEventListener('input',render);$('#theme').onclick=()=>document.body.classList.toggle('light');render();
 __CL__
 __PAL__</script>__SAI__
@@ -360,7 +365,8 @@ __PAL__</script>__SAI__
 if __name__ == "__main__":
     sizes = {d["acr"]: build(d) for d in LABS}
     hub = {"labs": [{"n": d["n"], "intent": d["intent"], "name": d["name"], "acr": d["acr"], "slug": d["slug"], "stage": d["stage"],
-                     "promise": d["promise"], "core": d["core"], "shelf": len(d["shelf"])} for d in LABS], "sib": SIBLINGS}
+                     "promise": d["promise"], "core": d["core"], "shelf": len(d["shelf"]), "url": d["slug"] + "/"} for d in LABS] + OTHERS}
+    hub["labs"].sort(key=lambda l: l["n"])
     hj = json.dumps(hub, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (HERE / "index.html").write_text(HUB.replace("__CSS__", CSS).replace("__EXTRA__", EXTRA_CSS).replace("__LOGO__", LOGO).replace("__SAI__", SAI)
                                      .replace("__CL__", CLJS).replace("__PAL__", PALJS).replace("__DATA__", hj), encoding="utf-8")
