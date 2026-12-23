@@ -1,0 +1,476 @@
+{
+ "program": "Sprint",
+ "title": "Yoodli AI operating guide for SAP certification practice",
+ "subtitle": "Scenario-based, exam-style simulation practice for the SuccessLabs certification lab",
+ "code": "SLA-SP-CERT-YDL-01",
+ "version": "2026.12",
+ "duration": "3 hours per practice cycle",
+ "summary": "SAP is moving its certifications to practical, open-book exams. Many now include a scenario-based assessment, where you talk through a business scenario with an AI avatar that runs on Yoodli. This guide gives the certification lab one repeatable way to practise for that: read the exam's rules, set up a working station, turn SAP's exam objectives into scenario cards, rehearse in timed roleplays, score yourself on SAP's 1 to 5 scale, and run exam day calmly. Every SAP and Yoodli rule in it was checked on their own help pages on 23 Dec 2026, and the last unit lists what could not be confirmed. Yoodli practice builds clarity, structure and correct SAP terms under time pressure. It cannot teach the product itself, and practice scores never count toward certification.",
+ "outcomes": [
+  "Explain how SAP's system-based and scenario-based practical exams work, and which one your certification uses.",
+  "Set up a browser, microphone, network and language so the AI roleplay runs first time.",
+  "Turn a certification's official exam objectives into scenario cards with a stakeholder, a problem and likely follow-up questions.",
+  "Rehearse timed, exam-style roleplays in SAP Learning Hub AI roleplay or in your own Yoodli Builder roleplay.",
+  "Score each answer against each exam objective on SAP's 1 (Insufficient) to 5 (Excellent) scale and plan the next attempt.",
+  "Follow an exam-day runbook, including retakes, the video fallback and support cases."
+ ],
+ "agenda": [
+  ["1", "Know the exam you are practising for", "25 min"],
+  ["2", "Set up the practice station", "20 min"],
+  ["3", "Build scenario cards from SAP guidance", "45 min"],
+  ["4", "Run and score the simulation", "60 min"],
+  ["5", "Exam day and recovery", "20 min"],
+  ["6", "Sources and open questions", "10 min"]
+ ],
+ "prerequisites": [
+  "An SAP Universal ID set up on SAP Learning.",
+  "The SAP Learning page of the certification you are preparing for.",
+  "For SAP's own AI roleplay practice: an SAP Learning Hub customer, partner or internal edition. The event, student and SAP Enterprise Support editions do not include it.",
+  "Optional: your own Yoodli account, if you want to build custom roleplays. This guide does not create one for you."
+ ],
+ "bring": [
+  "A laptop with Chrome, Edge, Firefox or Safari.",
+  "A headset or a working microphone. A camera is optional.",
+  "A quiet room and a stable internet connection.",
+  "Your notes from the certification's learning journey and any hands-on exercises."
+ ],
+ "blocked": [],
+ "units": [
+  {
+   "title": "Know the exam you are practising for",
+   "labs": [
+    {
+     "title": "Read your exam's format and rules",
+     "time": "25 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "scenario": "Before any practice, every candidate in the lab confirms which kind of practical exam their certification uses. SAP says you cannot choose the type, and some certifications combine hands-on exercises with a roleplay.",
+     "goal": "state your exam's type, time, attempts and scoring rules from SAP's own pages.",
+     "steps": [
+      "Open SAP Learning, go to Browse Certifications and select your certification.",
+      "Read the overview on the right and note whether it is system-based, scenario-based or both.",
+      "Write down the exam objectives or topic areas SAP lists. These become your scenario cards in Unit 3.",
+      "Note the time available and your remaining attempts. The exam page shows both before you start.",
+      "Compare what you found with Table 1 and mark any rule that differs for your exam.",
+      "Record the date you checked. SAP is still rolling out this format, so rules change."
+     ],
+     "tables": [
+      {
+       "caption": "Table 1: SAP practical exam rules, checked on SAP Learning help pages on 23 Dec 2026",
+       "head": ["Topic", "What SAP says"],
+       "rows": [
+        ["Exam types", "System-based tasks in SAP systems, and scenario-based roleplay with an AI avatar. Some certifications use both."],
+        ["Open book", "Non-proctored and open book. SAP Help Portal, SAP Learning, SAP Community and, where it applies, SAP Joule for Consultants may be used."],
+        ["Time", "Typically 2 to 3 hours per assessment, varying by role. The countdown starts at Start the Certification Exam."],
+        ["Pausing", "Pausing freezes the AI roleplay but not the exam countdown."],
+        ["Completion", "AI-guided virtual interview (SAP recommends it), or a recorded video for an SAP evaluator."],
+        ["Scoring", "The AI reads the meaning of answers, not keywords. Each exam objective is scored 1 (Insufficient) to 5 (Excellent) on criteria set by SAP experts."],
+        ["Pass mark", "Learners must reach a predefined score in the time given. SAP does not publish the number."],
+        ["Retakes", "Retake at once if time remains (one attempt). Up to 4 attempts in 12 months, 24 hours apart. After 4 fails, wait one year."],
+        ["Languages", "Scenario-based assessments run in 22 languages. System-based ones are in English for now."],
+        ["Rollout", "Most roles move to practical exams during 2026, and proctored multiple-choice exams are being retired."]
+       ]
+      }
+     ],
+     "hint": "If your certification has hands-on exercises as well as a roleplay, finish the exercises first. The roleplay then asks you to explain what you built.",
+     "checkpoint": [
+      "I know whether my exam is system-based, scenario-based or both",
+      "I have the list of exam objectives",
+      "I noted the date I checked the rules"
+     ],
+     "solution": {
+      "intro": "A completed record for one certification is shown below. The first two rows come from SAP's public pages. The last three come from one exam's own task instructions, so check your own before relying on them.",
+      "tables": [
+       {
+        "caption": "Table 2: Sample exam record for SAP Certified - Joule Studio Developer (C_JSD)",
+        "head": ["Field", "Entry"],
+        "rows": [
+         ["Type", "Both: hands-on exercises, then an AI roleplay"],
+         ["Open book", "Yes, with SAP documentation and AI support"],
+         ["Window", "24 hours from enrolment (from the exam's task instructions)"],
+         ["Language", "English in the tools and in the roleplay (from the task instructions)"],
+         ["Network", "At least 10 Mbps down and 15 Mbps up (from the task instructions)"]
+        ]
+       }
+      ],
+      "why": "Knowing the type and the rules first stops you practising the wrong thing and stops the clock surprising you on the day.",
+      "discussion": "Which rule in Table 1 would change how you plan your exam day most?"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Set up the practice station",
+   "labs": [
+    {
+     "title": "Run the pre-flight check",
+     "time": "20 min",
+     "level": "Foundation",
+     "team": "Pairs",
+     "scenario": "Most failed roleplay sessions in community reports come from the set-up, not the answers: a blocked network, the wrong language or a microphone the browser cannot use. One person runs the check while the partner watches and ticks.",
+     "goal": "get a short practice roleplay to start, hear you and give feedback in the right language.",
+     "steps": [
+      "Use Chrome, Edge, Firefox or Safari, and close other tabs that use the microphone.",
+      "Open a practice roleplay and allow microphone access. Camera access is your choice.",
+      "Check the language menu at the bottom left of the video preview and set the language you will take the exam in.",
+      "Speak two sentences and confirm the AI answers in that language.",
+      "If the page will not load on a company network, try another network, then ask IT to allow the two domains in Table 3.",
+      "Note anything that failed, with a screenshot, for a support case."
+     ],
+     "tables": [
+      {
+       "caption": "Table 3: Station settings, from SAP Learning help pages",
+       "head": ["Item", "Setting"],
+       "rows": [
+        ["Browser", "Chrome, Edge, Firefox or Safari"],
+        ["Microphone", "Required. Allow it when the browser asks."],
+        ["Camera", "Optional"],
+        ["Network allowlist", "*.yoodli.ai and storage.googleapis.com"],
+        ["Wrong language fix", "Restart the browser fully, put your exam language first in browser settings, clear the cache"],
+        ["Room", "Quiet, with a stable connection"]
+       ]
+      }
+     ],
+     "caution": "Company firewalls and security proxies can block the roleplay. Test on the exact laptop and network you will use on exam day.",
+     "checkpoint": [
+      "The AI hears me and answers",
+      "Feedback appears in my exam language",
+      "I know which network I will use on the day"
+     ],
+     "reflection": false,
+     "solution": {
+      "intro": "A good pre-flight check ends with all three checkpoints ticked and a note of the network that worked.",
+      "steps": [
+       "Microphone allowed and tested with a two-sentence answer.",
+       "Language set in the preview menu and confirmed in the AI's reply.",
+       "Network tested; if blocked, IT asked to allow *.yoodli.ai and storage.googleapis.com.",
+       "Failures saved with screenshots for an SAP support case."
+      ],
+      "why": "The exam countdown does not stop for set-up problems, so every minute saved here is a minute for your answers."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Build scenario cards from SAP guidance",
+   "labs": [
+    {
+     "title": "Turn exam objectives into scenario cards",
+     "time": "25 min",
+     "level": "Practitioner",
+     "team": "Individual",
+     "scenario": "SAP scores each exam objective separately, so practice should too. A scenario card puts one or two objectives into a believable business conversation with a stakeholder who asks follow-up questions.",
+     "goal": "write three scenario cards that together cover every exam objective of your certification.",
+     "steps": [
+      "Take the exam objectives you listed in Lab 1.",
+      "Group them into three conversations a consultant or architect would really have.",
+      "For each card, choose a stakeholder, such as a CFO, a project lead or an IT security lead.",
+      "Write the business problem in two sentences, using an invented company.",
+      "List four follow-up questions the stakeholder is likely to ask, including one hard objection.",
+      "Name the SAP terms and the process steps a strong answer must use.",
+      "Check that every objective appears on at least one card."
+     ],
+     "tables": [
+      {
+       "caption": "Table 4: Scenario card template",
+       "head": ["Field", "What to write"],
+       "rows": [
+        ["Objective(s)", "The SAP exam objective, in SAP's words"],
+        ["Stakeholder", "Role, what they care about, how they talk"],
+        ["Situation", "Invented company, problem, deadline"],
+        ["Must cover", "SAP terms, process steps, limits of the product"],
+        ["Follow-ups", "Four questions, one of them a hard objection"],
+        ["Time box", "How long you have to answer"]
+       ]
+      }
+     ],
+     "hint": "Use only public SAP material and your own invented companies. Do not copy live exam tasks into any practice tool.",
+     "checkpoint": [
+      "Three cards written",
+      "Every exam objective appears on a card",
+      "Each card has one hard objection"
+     ],
+     "solution": {
+      "intro": "Three sample cards are shown below. The companies are invented. Swap in the objectives from your own certification page.",
+      "tables": [
+       {
+        "caption": "Table 5: Sample scenario cards (invented companies)",
+        "head": ["Certification", "Stakeholder and situation", "Hard objection"],
+        "rows": [
+         ["Joule Studio Developer (C_JSD)", "Finance lead at Lakeshore Grid Co. wants an agent that flags late month-end tasks", "How do we know it will not change data without approval?"],
+         ["SAP SuccessFactors Employee Central", "HR director at Meridian Health Group is moving 9,000 staff from spreadsheets to Employee Central", "Why not keep our old position rules exactly as they are?"],
+         ["Solution Architect - SAP Business AI Platform", "CIO at Harbour Freight Lines wants AI help for field engineers working offline", "What happens to customer data and who is accountable for AI answers?"]
+        ]
+       }
+      ],
+      "why": "Each card targets named objectives, so your self-score in Lab 5 maps straight onto SAP's per-objective scoring.",
+      "discussion": "Which objective was hardest to turn into a conversation, and why?"
+     }
+    },
+    {
+     "title": "Build a custom roleplay in Yoodli Builder",
+     "time": "20 min",
+     "level": "Practitioner",
+     "team": "Individual",
+     "scenario": "SAP Learning Hub's AI roleplay gives you SAP's own scenarios. If you also want to rehearse your own scenario cards, Yoodli's Builder lets members on its Free, Pro and Advanced plans create custom roleplays. This lab is optional and uses your own Yoodli account if you have one.",
+     "goal": "turn one scenario card into a working Yoodli roleplay and preview it.",
+     "steps": [
+      "In Yoodli, open Member Overview and then Builder.",
+      "Select Create New and paste a prompt built from your scenario card.",
+      "Select Create with AI to generate the roleplay.",
+      "In Context, write the situation as you statements, and add a public SAP help page link if useful.",
+      "Set the persona's name, voice, tone and demeanour to match your stakeholder.",
+      "Set who ends the call and an AI-driven time limit.",
+      "Preview the roleplay and adjust the context until the follow-ups feel realistic."
+     ],
+     "tables": [
+      {
+       "caption": "Table 6: Yoodli Builder features by plan, from Yoodli's help center",
+       "head": ["Feature", "Available to"],
+       "rows": [
+        ["Builder, prompt, context, context via public link", "Free, Pro and Advanced members, unless an admin turned it off"],
+        ["Persona name, voice, tone, demeanour, avatar", "Members using the Builder"],
+        ["Persona background and behaviours", "Enterprise only"],
+        ["Goals (scored criteria) and pre-read files", "Enterprise only"],
+        ["Question banks (5 per organisation, 20 questions each)", "Organisations"],
+        ["AI-driven time limit with a 2 to 3 minute warning", "Roleplay settings"]
+       ]
+      }
+     ],
+     "caution": "Keep client names, real data and live exam content out of any practice tool. Context links must be public pages with no sign-in.",
+     "checkpoint": [
+      "The roleplay opens with my stakeholder",
+      "The AI asks at least one of my follow-up questions",
+      "The time limit warns me before it ends"
+     ],
+     "reflection": false,
+     "solution": {
+      "intro": "A sample prompt for the C_JSD card in Table 5 is shown below. Everything in it is invented.",
+      "steps": [
+       "You are Priya, finance lead at Lakeshore Grid Co., an invented utility.",
+       "You are meeting a Joule Studio developer who built an agent to flag late month-end closing tasks.",
+       "You care about control: nothing may change financial data without approval.",
+       "Ask how the agent decides a task is urgent, how it was tested, and what happens at the rule boundaries.",
+       "Push back once, firmly, on read-only safeguards. End the call after 10 minutes with a one-line verdict."
+      ],
+      "why": "A short, concrete prompt with one firm objection produces the kind of pressure the exam roleplay creates, without copying exam content."
+     }
+    }
+   ]
+  },
+  {
+   "title": "Run and score the simulation",
+   "labs": [
+    {
+     "title": "Run a timed exam-style roleplay",
+     "time": "30 min",
+     "level": "Practitioner",
+     "team": "Pairs",
+     "scenario": "Now rehearse one scenario card under exam conditions: one take, a running clock, open-book notes allowed, no restarting when an answer goes wrong. The partner is the observer and notes which objectives were covered.",
+     "goal": "answer a full roleplay with a clear structure and correct SAP terms within the time box.",
+     "steps": [
+      "Start a countdown for the card's time box and open the roleplay.",
+      "Open each answer with your recommendation in one sentence.",
+      "Give the reason, then name the SAP feature or process step that delivers it.",
+      "State one limit or risk and how you would handle it.",
+      "Close with the next step and check the stakeholder is satisfied.",
+      "Answer the hard objection calmly, with evidence such as a test result.",
+      "Save the session's feedback and the observer's notes."
+     ],
+     "tables": [
+      {
+       "caption": "Table 7: Answer frame for each turn",
+       "head": ["Part", "Say", "Length"],
+       "rows": [
+        ["Recommend", "What you advise or what you built", "1 sentence"],
+        ["Reason", "Why it solves their problem", "1 to 2 sentences"],
+        ["SAP how", "The feature, setting or process step", "1 to 2 sentences"],
+        ["Limit", "One risk or boundary and its control", "1 sentence"],
+        ["Next", "What happens next, and a check-in question", "1 sentence"]
+       ]
+      }
+     ],
+     "hint": "Speak to the business problem first and the product second. SAP's practice scoring rewards relevance to the scenario, not a feature list.",
+     "checkpoint": [
+      "I finished inside the time box",
+      "Every answer opened with a recommendation",
+      "I answered the hard objection with evidence"
+     ],
+     "solution": {
+      "intro": "A strong answer to the objection on the C_JSD card might run like this.",
+      "steps": [
+       "Recommend: the agent is read-only, so it can flag and explain but never post or change data.",
+       "Reason: your controllers keep every approval, and the agent only speeds up finding late tasks.",
+       "SAP how: name the specific actions you allowed and blocked in Joule Studio, and show the test run.",
+       "Limit: it relies on due dates being correct, so we added a check for missing dates.",
+       "Next: we review a week of flags together before go-live. Does that meet your control needs?"
+      ],
+      "why": "The frame covers accuracy, completeness and efficiency, the three things SAP says the AI assesses, in under a minute."
+     }
+    },
+    {
+     "title": "Score yourself on SAP's 1 to 5 scale",
+     "time": "30 min",
+     "level": "Practitioner",
+     "team": "Pairs",
+     "scenario": "SAP scores each exam objective from 1 to 5. The lab copies that, so you can see which objective needs another round before the real attempt.",
+     "goal": "score each objective, choose the weakest one and plan the next practice round.",
+     "steps": [
+      "List the objectives on the card you just rehearsed.",
+      "For each, read the AI feedback and the observer's notes.",
+      "Score each objective 1 to 5 using the five practice criteria in Table 8.",
+      "Mark any objective scored 3 or lower as a target.",
+      "Write one change for the next take, such as a missing SAP term or a weak objection answer.",
+      "Repeat the roleplay with the change, then rescore."
+     ],
+     "tables": [
+      {
+       "caption": "Table 8: Self-score guide, built on SAP Learning's practice criteria",
+       "head": ["Criterion", "5 (Excellent)", "1 (Insufficient)"],
+       "rows": [
+        ["Clarity", "Recommendation first, easy to follow", "Rambling, no clear point"],
+        ["Relevance", "Every answer tied to the stakeholder's problem", "Generic product talk"],
+        ["Completeness", "All parts of the question answered", "Key parts missed"],
+        ["Terminology", "Correct SAP terms used naturally", "Wrong or invented terms"],
+        ["Process", "Follows SAP's expected process steps", "Skips or reorders steps"]
+       ]
+      }
+     ],
+     "figures": [
+      {
+       "caption": "Figure 1: Sample self-scores by objective after two takes (illustrative, invented)",
+       "bars": [["Agent design", 4], ["Rule boundaries", 2.5], ["Read-only controls", 3.5], ["Testing evidence", 3], ["Executive summary", 4.5]]
+      }
+     ],
+     "hint": "Practice scores are for learning only. SAP states they never count toward certification.",
+     "checkpoint": [
+      "Every objective has a score",
+      "I picked one target objective",
+      "I rescored after a second take"
+     ],
+     "solution": {
+      "intro": "In Figure 1, rule boundaries is the weakest objective. A good plan for the next round looks like this.",
+      "steps": [
+       "Target: rule boundaries, scored 2.5.",
+       "Cause: the boundary values were described loosely, not stated exactly.",
+       "Change: state each threshold and what happens at, just below and just above it.",
+       "Retake: run the same card again and rescore only that objective."
+      ],
+      "why": "Fixing the lowest objective first raises your total fastest, because each objective is scored on its own.",
+      "discussion": "Do your AI feedback and your partner's notes agree? Where they differ, which do you trust and why?"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Exam day and recovery",
+   "labs": [
+    {
+     "title": "Follow the exam-day runbook",
+     "time": "20 min",
+     "level": "Advanced",
+     "team": "Individual",
+     "scenario": "On the day, follow the same order every time. This runbook uses only steps SAP documents.",
+     "goal": "start, finish and submit the roleplay without losing time, and know what to do if it fails.",
+     "steps": [
+      "Repeat the Lab 2 pre-flight check on the exam laptop and network.",
+      "Open the certification page, select Go to Certification Exam and check the time and attempts shown.",
+      "Select Start the Certification Exam only when you are ready, since the countdown starts then.",
+      "Allow the microphone, accept cookies, choose camera on or off and select Start.",
+      "Answer with the frame from Lab 5. Pausing the roleplay does not stop the clock.",
+      "When finished, select Save and view analysis. If you passed, submit.",
+      "If you did not pass and time remains, decide whether to retake now, as Table 9 shows."
+     ],
+     "tables": [
+      {
+       "caption": "Table 9: What to do if something goes wrong, from SAP Learning help pages",
+       "head": ["Situation", "What SAP offers"],
+       "rows": [
+        ["Not passed, time left", "Retake straight away. It counts as one attempt."],
+        ["Roleplay keeps failing", "Switch to the human reviewer option, record a video and upload it."],
+        ["Technical fault blocks you", "Open a case with category Scenario Based Assessment, steps and screenshots. A new attempt may be granted."],
+        ["Video submitted", "SAP experts score it. SAP's pages give both 10 and up to 20 business days."],
+        ["Four fails in 12 months", "Wait one year from the last attempt."]
+       ]
+      }
+     ],
+     "caution": "A retake uses an attempt. Before retaking, check your weakest objective in the analysis and fix that one thing.",
+     "checkpoint": [
+      "I know when the countdown starts",
+      "I know where Save and view analysis is",
+      "I know how to switch to the video option"
+     ],
+     "reflection": false
+    }
+   ]
+  },
+  {
+   "title": "Sources and open questions",
+   "labs": [
+    {
+     "title": "Check the sources and the open questions",
+     "time": "10 min",
+     "level": "Foundation",
+     "team": "Individual",
+     "scenario": "SAP and Yoodli update these pages often. Coaches recheck them before each cohort and update this guide.",
+     "goal": "know where each rule comes from and which points are not yet confirmed.",
+     "steps": [
+      "Open each source in Table 10 and check the date of your visit.",
+      "Read Table 11 and note any open question that matters for your exam.",
+      "Ask SAP support about anything in Table 11 that could change your plan."
+     ],
+     "tables": [
+      {
+       "caption": "Table 10: Sources, checked 23 Dec 2026",
+       "head": ["Source", "Address"],
+       "rows": [
+        ["SAP practical exam essentials", "learning.sap.com/helpcenter/certification-support/exam-essentials"],
+        ["SAP practical exams FAQ", "learning.sap.com/helpcenter/certification-support/certification-practical-exam"],
+        ["SAP scenario-based assessment FAQ", "learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"],
+        ["SAP practical exam preparation", "learning.sap.com/helpcenter/certification-support/practical-exam-preparation"],
+        ["SAP AI roleplay learning FAQ", "learning.sap.com/helpcenter/learninghub-subscription/ai-roleplay"],
+        ["Yoodli and SAP training", "yoodli.ai/blog/how-yoodli-is-supporting-saps-next-generation-of-ai-ready-training"],
+        ["Yoodli Builder", "support.yoodli.ai/en/articles/11565137"],
+        ["Yoodli customizing practice", "support.yoodli.ai/en/articles/9628260"]
+       ]
+      },
+      {
+       "caption": "Table 11: Points that could not be confirmed",
+       "head": ["Question", "Status"],
+       "rows": [
+        ["Pass mark", "SAP says a predefined score is needed but does not publish it."],
+        ["Number of questions and time per answer", "Not stated by SAP or Yoodli."],
+        ["Human review time", "SAP pages say 10 and up to 20 business days."],
+        ["AI tools during the roleplay itself", "Exams are open book; SAP does not say how this applies while speaking."],
+        ["Yoodli feedback screens inside SAP", "Which Yoodli reports SAP shows is not documented."],
+        ["Bandwidth minimum", "Only seen in one exam's task instructions, not on public pages."]
+       ]
+      }
+     ],
+     "reflection": false
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  ["Practical exam", "SAP's performance-based, open-book certification exam, replacing proctored multiple choice."],
+  ["System-based assessment", "Hands-on tasks done in an SAP system, checked automatically or by scripts."],
+  ["Scenario-based assessment", "A roleplay with an AI avatar, or a recorded video, about a business scenario."],
+  ["AI roleplay", "A guided conversation simulation on SAP Learning, run on Yoodli."],
+  ["Exam objective", "A skill SAP scores separately, from 1 (Insufficient) to 5 (Excellent)."],
+  ["Scenario card", "The lab's one-page plan for a practice conversation."],
+  ["Yoodli Builder", "Yoodli's tool for creating your own roleplays."],
+  ["SAP Universal ID", "The single SAP sign-in that the AI roleplay also uses."],
+  ["Stay Certified", "SAP's yearly renewal, which offers AI roleplay assessments for selected certifications."]
+ ],
+ "next7": [
+  "Complete Labs 1 and 2 for your own certification.",
+  "Write your three scenario cards and rehearse each one once.",
+  "Score every objective and pick your weakest."
+ ],
+ "next30": [
+  "Rehearse until every objective scores 4 or more twice in a row.",
+  "Book a quiet slot and a tested network for exam day.",
+  "After the exam, share your top three lessons with the next lab cohort."
+ ]
+}
