@@ -1,0 +1,756 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SuccessLabs Academy//Industry Intelligence Lab 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Industry Intelligence Lab · 2027 events
+BEGIN:VEVENT
+UID:EV001-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Consumer Discretionary\, Information Technology · Global showcase for consumer tech\, autos and connected devices shaping product roadmaps. Check dates on the official site before booking.
+URL:https://www.ces.tech/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV002-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:New York\, United States
+DESCRIPTION:Consumer Discretionary · The anchor annual retail event for strategy\, store and commerce leaders. Check dates on the official site before booking.
+URL:https://nrfbigshow.nrf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV003-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:World Economic Forum Annual Meeting 2027
+LOCATION:Davos-Klosters\, Switzerland
+DESCRIPTION:Cross-sector · Sets the global economic and leadership agenda that shapes boardroom priorities across all industries. Check dates on the official site before booking.
+URL:https://www.weforum.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV004-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270122
+SUMMARY:World of Concrete 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Materials · Biggest annual show for concrete and masonry construction materials and equipment Check dates on the official site before booking.
+URL:https://worldofconcrete.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV005-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270128
+SUMMARY:IMTEX 2027
+LOCATION:Bengaluru\, India
+DESCRIPTION:Industrials · India's flagship machine tool and manufacturing technology exhibition. Check dates on the official site before booking.
+URL:https://www.imtex.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV006-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:World Health Expo (WHX) Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Health Care · Formerly Arab Health\; the Middle East's biggest healthcare trade show for providers\, suppliers and regulators. Check dates on the official site before booking.
+URL:https://www.worldhealthexpo.com/events/healthcare/dubai/en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV007-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:India Energy Week 2027
+LOCATION:Kolkata\, India
+DESCRIPTION:Energy · India's main government-backed energy show\; first edition in eastern India\, key for Indian PSU and investor contacts Check dates on the official site before booking.
+URL:https://www.indiaenergyweek.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV008-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cityscape Global 2027
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Real Estate · Largest Middle East real estate show\, tied to Saudi giga-projects and housing programmes. Check dates on the official site before booking.
+URL:https://cityscapeglobal.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV009-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270210
+SUMMARY:Bharat Mobility Global Expo 2027
+LOCATION:New Delhi\, India
+DESCRIPTION:Consumer Discretionary · India's biggest mobility and auto show across vehicles\, components and EVs. Check dates on the official site before booking.
+URL:https://www.bharat-mobility.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV010-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:Mining Indaba 2027
+LOCATION:Cape Town\, South Africa
+DESCRIPTION:Materials · Key investment and policy forum for African mining and critical minerals Check dates on the official site before booking.
+URL:https://www.miningindaba.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV012-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DTECH 2027 (DISTRIBUTECH)
+LOCATION:Atlanta\, United States
+DESCRIPTION:Utilities · Leading North American show for grid\, distribution and utility technology buyers Check dates on the official site before booking.
+URL:https://www.distributech.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV013-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC Barcelona 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Communication Services · Telecom's flagship event\; operators\, vendors and regulators set the connectivity agenda here. Check dates on the official site before booking.
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV014-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270311
+SUMMARY:PDAC 2027 Convention
+LOCATION:Toronto\, Canada
+DESCRIPTION:Materials · World's leading mineral exploration and mining finance convention Check dates on the official site before booking.
+URL:https://pdac.ca/convention-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:EV015-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:CERAWeek 2027
+LOCATION:Houston\, United States
+DESCRIPTION:Energy · Flagship CEO and policy gathering shaping oil\, gas\, power and transition strategy for the year Check dates on the official site before booking.
+URL:https://www.ceraweek.com/en
+END:VEVENT
+BEGIN:VEVENT
+UID:EV016-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Consumer Staples · Largest annual F&B sourcing show\, key for Middle East\, Africa and Asia trade. Check dates on the official site before booking.
+URL:https://www.gulfood.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV017-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027
+LOCATION:San Jose\, United States
+DESCRIPTION:Cross-sector · Main showcase for AI computing roadmaps that every industry's AI ambitions build on. Check dates on the official site before booking.
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV018-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:ITB Berlin 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Consumer Discretionary · World's leading travel trade show for tourism\, airlines and hospitality. Check dates on the official site before booking.
+URL:https://www.itb.com/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV019-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:LogiMAT 2027
+LOCATION:Stuttgart\, Germany
+DESCRIPTION:Industrials · Europe's leading intralogistics show for warehousing\, material flow and fulfilment. Check dates on the official site before booking.
+URL:https://www.logimat-messe.de/en
+END:VEVENT
+BEGIN:VEVENT
+UID:EV020-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:MIPIM 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Real Estate · Global property investment marketplace\; investors\, cities and developers make capital decisions here. Check dates on the official site before booking.
+URL:https://www.mipim.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV021-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270325
+SUMMARY:Shoptalk Spring 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Consumer Discretionary · Major retail and e-commerce leadership conference with heavy brand and retailer attendance. Check dates on the official site before booking.
+URL:https://spring.shoptalk.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV023-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270408
+SUMMARY:NAB Show 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Communication Services · Largest media and broadcast technology show in the Americas\; covers production to distribution. Check dates on the official site before booking.
+URL:https://nabshow.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV024-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HANNOVER MESSE 2027
+LOCATION:Hannover\, Germany
+DESCRIPTION:Industrials · Flagship global fair for industrial automation\, energy and digital manufacturing strategy. Check dates on the official site before booking.
+URL:https://www.hannovermesse.de/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV025-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS27 Global Health Conference & Exhibition
+LOCATION:Chicago\, United States
+DESCRIPTION:Health Care · Largest health IT gathering\; hospital CIOs\, EHR vendors and policymakers set the digital health agenda here. Check dates on the official site before booking.
+URL:https://www.himssconference.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV026-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270411
+SUMMARY:The Energy Singularity Summit 2027 (continuation of India Smart Utility Week)
+LOCATION:New Delhi\, India
+DESCRIPTION:Utilities · India's main smart grid and utility gathering\, now under a new name\; access to discoms and regulators Check dates on the official site before booking.
+URL:https://www.isuw.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV027-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:ProMat 2027
+LOCATION:Chicago\, United States
+DESCRIPTION:Industrials · Largest North American material handling and supply chain show of the odd-year cycle. Check dates on the official site before booking.
+URL:https://www.promatshow.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV028-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:FHA-Food & Beverage 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Consumer Staples · Asia's key food and beverage trade event for regional sourcing and distribution. Check dates on the official site before booking.
+URL:https://www.foodnhotelasia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV029-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:Arabian Travel Market (ATM) 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Consumer Discretionary · Leading Middle East travel and hospitality marketplace\, strong Gulf tourism focus. Check dates on the official site before booking.
+URL:https://www.wtm.com/atm/en-gb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV030-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:OTC 2027 (co-located with URTeC)
+LOCATION:Houston\, United States
+DESCRIPTION:Energy · Main technical meeting for offshore and\, from 2027\, unconventional upstream operators and service firms Check dates on the official site before booking.
+URL:https://2027.otcnet.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV031-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:ServiceNow Knowledge 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Cross-sector · Key event for enterprise workflow\, IT service and HR service delivery leaders in every sector. Check dates on the official site before booking.
+URL:https://www.servicenow.com/knowledge
+END:VEVENT
+BEGIN:VEVENT
+UID:EV032-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Automate 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Industrials · North America's main robotics\, vision and motion control event. Check dates on the official site before booking.
+URL:https://automate.org/events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV033-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Enlit Africa 2027
+LOCATION:Cape Town\, South Africa
+DESCRIPTION:Utilities · Main African power\, energy and water utilities meeting\, strong on utility reform and generation Check dates on the official site before booking.
+URL:https://www.enlit-africa.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV034-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Middle East Energy 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Utilities · Long-running Gulf power and electrical show\, moving to a larger venue in 2027 Check dates on the official site before booking.
+URL:https://www.middleeast-energy.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV035-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:SAP Sapphire 2027 (Orlando\; also Barcelona)
+LOCATION:Orlando\, United States
+DESCRIPTION:Cross-sector · SAP's flagship customer event\; product roadmap and customer stories across all industries. Check dates on the official site before booking.
+URL:https://www.sap.com/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV036-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:World Utilities Congress 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Utilities · Global utility leaders' congress covering power\, water and desalination in the Gulf Check dates on the official site before booking.
+URL:https://www.worldutilitiescongress.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV037-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027
+LOCATION:Taipei\, Taiwan
+DESCRIPTION:Information Technology · Asia's flagship hardware and semiconductor show\; where the AI server and PC supply chain meets. Check dates on the official site before booking.
+URL:https://www.computextaipei.com.tw/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV038-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:BIO International Convention 2027
+LOCATION:Philadelphia\, United States
+DESCRIPTION:Health Care · Global biotech and pharma partnering hub\; licensing\, investment and policy deals shape pipelines. Check dates on the official site before booking.
+URL:https://convention.bio.org
+END:VEVENT
+BEGIN:VEVENT
+UID:EV039-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:REITweek 2027 Investor Conference
+LOCATION:New York\, United States
+DESCRIPTION:Real Estate · Main meeting point for listed REIT management teams and institutional investors. Check dates on the official site before booking.
+URL:https://www.reit.com/events/reitweek
+END:VEVENT
+BEGIN:VEVENT
+UID:EV040-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Money20/20 Europe 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Financials · Europe's largest fintech show\; strong on open finance\, regulation and cross-border payments. Check dates on the official site before booking.
+URL:https://europe.money2020.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV041-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:The Consumer Goods Forum Global Summit 2027
+LOCATION:San Francisco\, United States
+DESCRIPTION:Consumer Staples · CEO-level gathering of global manufacturers and retailers on industry priorities. Check dates on the official site before booking.
+URL:https://www.theconsumergoodsforum.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV042-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:The smarter E Europe 2027 (incl. Intersolar Europe\, ees Europe)
+LOCATION:Munich\, Germany
+DESCRIPTION:Utilities · Europe's largest alliance of shows for solar\, storage\, grids and e-mobility Check dates on the official site before booking.
+URL:https://www.thesmartere.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV043-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:ACHEMA 2027
+LOCATION:Frankfurt am Main\, Germany
+DESCRIPTION:Materials · Triennial global show for chemical\, process and pharma engineering\; only edition until 2030 Check dates on the official site before booking.
+URL:https://www.achema.de/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV044-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:Paris Air Show 2027 (56th edition)
+LOCATION:Paris-Le Bourget\, France
+DESCRIPTION:Industrials · Biggest aerospace and defence meeting point\; major order and supply-chain announcements. Check dates on the official site before booking.
+URL:https://www.siae.fr/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV045-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Cannes Lions 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Communication Services · Global festival for advertising\, media and creative industries\; where brand and agency spend is shaped. Check dates on the official site before booking.
+URL:https://canneslions.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV046-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:GIFA\, METEC\, THERMPROCESS and NEWCAST 2027 (The Bright World of Metals)
+LOCATION:Dusseldorf\, Germany
+DESCRIPTION:Materials · Four-yearly flagship for steel\, metallurgy and foundry\; key for decarbonising metals Check dates on the official site before booking.
+URL:https://www.metec.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV048-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270728
+SUMMARY:Summer Fancy Food Show 2027
+LOCATION:New York\, United States
+DESCRIPTION:Consumer Staples · North America's largest specialty food and beverage trade show. Check dates on the official site before booking.
+URL:https://www.specialtyfood.com/fancy-food-shows/summer/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV049-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:Global Fintech Fest 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Financials · India's flagship fintech event\; showcases UPI\, digital public infrastructure and RBI policy direction. Check dates on the official site before booking.
+URL:https://www.globalfintechfest.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV050-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270908
+SUMMARY:HIMSS27 APAC Conference & Exhibition
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Health Care · Main Asia-Pacific forum for health system digital transformation\, with strong ASEAN and India participation. Check dates on the official site before booking.
+URL:https://www.himss.org/events-overview/apac-conference-and-exhibition/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:EV051-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA MOBILITY 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Consumer Discretionary · Leading European auto and mobility show for OEMs\, suppliers and mobility services. Check dates on the official site before booking.
+URL:https://www.iaa-mobility.com/en
+END:VEVENT
+BEGIN:VEVENT
+UID:EV052-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270914
+SUMMARY:IBC2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Communication Services · Europe's main media technology show for broadcasters\, streamers and content operations teams. Check dates on the official site before booking.
+URL:https://show.ibc.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV053-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:Groceryshop 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Consumer Staples · Main US grocery and CPG leadership conference on retail and brand partnerships. Check dates on the official site before booking.
+URL:https://groceryshop.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV054-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270918
+SUMMARY:Gastech 2027
+LOCATION:Houston\, United States
+DESCRIPTION:Energy · Largest gathering for LNG\, natural gas\, hydrogen and low-carbon value chains Check dates on the official site before booking.
+URL:https://gastechevent.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV055-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270924
+SUMMARY:Sibos 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Financials · Swift's annual gathering of global transaction banks\, market infrastructures and regulators. Check dates on the official site before booking.
+URL:https://www.sibos.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV056-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Dreamforce 2027
+LOCATION:San Francisco\, United States
+DESCRIPTION:Cross-sector · Largest CRM and customer-experience event\; covers sales\, service and marketing for all industries. Check dates on the official site before booking.
+URL:https://www.salesforce.com/dreamforce/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV057-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:ITC Vegas 2027 (InsureTech Connect)
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Financials · Largest insurance innovation event\; carriers\, brokers and insurtechs meet to plan transformation. Check dates on the official site before booking.
+URL:https://www.itcvegas.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV058-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270930
+SUMMARY:PACK EXPO Las Vegas 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Materials · Major North American show for packaging materials\, machinery and processing Check dates on the official site before booking.
+URL:https://www.packexpolasvegas.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV059-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Workday Rising 2027
+LOCATION:San Diego\, United States
+DESCRIPTION:Cross-sector · Main gathering for HR and finance cloud customers\; shows HCM and financials product direction. Check dates on the official site before booking.
+URL:https://rising.workday.com/us.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV060-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:EXPO REAL 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Real Estate · Europe's largest property and investment trade fair\, covering commercial\, logistics and urban development. Check dates on the official site before booking.
+URL:https://exporeal.net/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV061-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:Anuga 2027
+LOCATION:Cologne\, Germany
+DESCRIPTION:Consumer Staples · Biennial global food and beverage fair alternating with SIAL\; major buyer event. Check dates on the official site before booking.
+URL:https://www.anuga.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV062-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271014
+SUMMARY:ACHEMA Middle East 2027
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Materials · First Gulf edition of ACHEMA\; gateway to Saudi chemical and process industry growth Check dates on the official site before booking.
+URL:https://achema-middle-east.ksa.messefrankfurt.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV063-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271021
+SUMMARY:HLTH USA 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Health Care · Brings payers\, providers\, pharma and startups together on health care business model change. Check dates on the official site before booking.
+URL:https://hlth.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV064-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Orlando)
+LOCATION:Orlando\, United States
+DESCRIPTION:Cross-sector · Leading CIO event\; where strategic technology trends and IT budget priorities are set. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/na/symposium-us
+END:VEVENT
+BEGIN:VEVENT
+UID:EV065-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Oracle AI World 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Cross-sector · Oracle's flagship event covering cloud infrastructure and Fusion applications for all industries. Check dates on the official site before booking.
+URL:https://www.oracle.com/ai-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV066-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271021
+SUMMARY:ULI Fall Meeting 2027
+LOCATION:Philadelphia\, United States
+DESCRIPTION:Real Estate · Leading land use and development forum for developers\, investors and public sector leaders. Check dates on the official site before booking.
+URL:https://fall.uli.org
+END:VEVENT
+BEGIN:VEVENT
+UID:EV067-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Money20/20 USA 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Financials · Flagship payments and fintech event where banks\, networks and fintechs set partnership agendas. Check dates on the official site before booking.
+URL:https://us.money2020.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV068-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
+SUMMARY:CREtech New York 2027
+LOCATION:New York\, United States
+DESCRIPTION:Real Estate · Largest commercial real estate technology event\; owners and operators evaluate proptech vendors. Check dates on the official site before booking.
+URL:https://cretech.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV070-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Energy · World's largest energy exhibition by footfall\; core Middle East meeting point for NOCs and suppliers Check dates on the official site before booking.
+URL:https://www.adipec.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV071-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:SAP TechEd 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Cross-sector · SAP's technical event for architects and developers\; deep dives on platform and integration. Check dates on the official site before booking.
+URL:https://www.sap.com/events.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV072-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Information Technology · Large startup and investor gathering\; good read on where software and AI venture money is going. Check dates on the official site before booking.
+URL:https://websummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV073-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Financials · Major Asian policy-meets-industry fintech forum led by a central bank regulator. Check dates on the official site before booking.
+URL:https://fintechfestival.sg
+END:VEVENT
+BEGIN:VEVENT
+UID:EV074-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:Dubai Airshow 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Industrials · Key Middle East aerospace and defence show with large airline and defence deals. Check dates on the official site before booking.
+URL:https://www.dubaiairshow.aero/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV075-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:MEDICA 2027
+LOCATION:Düsseldorf\, Germany
+DESCRIPTION:Health Care · World's largest medtech trade fair\; device makers\, distributors and hospital buyers meet here. Check dates on the official site before booking.
+URL:https://www.medica-tradefair.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV076-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Enlit Europe 2027
+LOCATION:Paris\, France
+DESCRIPTION:Utilities · Europe's main utility and energy transition event for grid operators\, suppliers and regulators Check dates on the official site before booking.
+URL:https://www.enlit.world/enlit-europe/about
+END:VEVENT
+BEGIN:VEVENT
+UID:EV077-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Bengaluru Tech Summit 2027 (30th edition)
+LOCATION:Bengaluru\, India
+DESCRIPTION:Information Technology · India's largest state-run tech summit\, linking policy\, startups and global IT firms in Bengaluru. Check dates on the official site before booking.
+URL:https://www.bengalurutechsummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV078-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271126
+SUMMARY:Big 5 Global 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Real Estate · Largest construction show in Middle East\, Africa and South Asia\; key for builders and developers. Check dates on the official site before booking.
+URL:https://www.big5global.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV080-2027@industry-intelligence.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:GITEX GLOBAL 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Information Technology · Middle East's biggest tech and startup show\; key for Gulf government and enterprise IT buyers. Check dates on the official site before booking.
+URL:https://www.gitex.com/
+END:VEVENT
+END:VCALENDAR

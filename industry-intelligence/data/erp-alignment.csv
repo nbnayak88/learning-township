@@ -1,0 +1,100 @@
+Sector,Lens,Platform family or capability,Examples
+Energy,SAP lens,"SAP S/4HANA for oil and gas (joint venture accounting, production and revenue accounting)",
+Energy,SAP lens,Hydrocarbon product management and secondary distribution,
+Energy,SAP lens,SAP Asset Performance Management and Enterprise Asset Management,
+Energy,SAP lens,SAP EHS and SAP Sustainability Footprint Management,
+Energy,SAP lens,SAP Business AI and Joule across finance and maintenance,
+Materials,SAP lens,"SAP for chemicals (batch, recipe, dangerous goods)",
+Materials,SAP lens,SAP for mining and SAP for mill products (variant and characteristics),
+Materials,SAP lens,SAP EHS and SAP product compliance,
+Materials,SAP lens,SAP Integrated Business Planning,
+Materials,SAP lens,SAP Responsible Design and Production for packaging rules,
+Industrials,SAP lens,SAP for industrial manufacturing and SAP for aerospace and defense,
+Industrials,SAP lens,SAP Digital Manufacturing and SAP EWM,
+Industrials,SAP lens,SAP Field Service Management and S/4HANA Service,
+Industrials,SAP lens,SAP Transportation Management,
+Industrials,SAP lens,SAP Business Network for suppliers and logistics,
+Consumer Discretionary,SAP lens,SAP S/4HANA for retail and fashion,
+Consumer Discretionary,SAP lens,SAP for automotive,
+Consumer Discretionary,SAP lens,SAP Commerce Cloud and SAP Customer Data Platform,
+Consumer Discretionary,SAP lens,SAP Customer Activity Repository and unified demand forecast,
+Consumer Discretionary,SAP lens,SAP Business AI for merchandising and service,
+Consumer Staples,SAP lens,SAP for consumer products,
+Consumer Staples,SAP lens,SAP Integrated Business Planning,
+Consumer Staples,SAP lens,Trade promotion management on SAP,
+Consumer Staples,SAP lens,SAP S/4HANA catch weight and batch management,
+Consumer Staples,SAP lens,SAP Responsible Design and Production,
+Health Care,SAP lens,"SAP for life sciences (GxP, batch release)",
+Health Care,SAP lens,SAP Advanced Track and Trace for pharmaceuticals,
+Health Care,SAP lens,"SAP for healthcare finance, logistics and HR",
+Health Care,SAP lens,Plan the move from SAP Patient Management (IS-H); check SAP's current support dates,
+Health Care,SAP lens,SAP Ariba for hospital procurement,
+Financials,SAP lens,SAP S/4HANA Finance for group close and treasury,
+Financials,SAP lens,Banking and insurance products now with SAP Fioneer,
+Financials,SAP lens,SAP GRC and SAP Business Technology Platform,
+Financials,SAP lens,SAP SuccessFactors for regulated workforce,
+Financials,SAP lens,SAP Business Data Cloud for finance data,
+Information Technology,SAP lens,SAP for high tech,
+Information Technology,SAP lens,SAP billing and revenue innovation (subscription and usage),
+Information Technology,SAP lens,SAP S/4HANA revenue accounting,
+Information Technology,SAP lens,SAP Business Technology Platform and Joule agents,
+Information Technology,SAP lens,SAP S/4HANA Service,
+Communication Services,SAP lens,SAP for telecommunications,
+Communication Services,SAP lens,SAP billing and revenue innovation (convergent charging and invoicing),
+Communication Services,SAP lens,SAP for media (rights and royalties),
+Communication Services,SAP lens,SAP Customer Experience,
+Communication Services,SAP lens,SAP Business AI for service,
+Utilities,SAP lens,"SAP S/4HANA Utilities (meter-to-cash, device management)",
+Utilities,SAP lens,SAP Enterprise Asset Management and SAP Asset Performance Management,
+Utilities,SAP lens,SAP Field Service Management,
+Utilities,SAP lens,SAP cloud solutions for utilities customer engagement,
+Utilities,SAP lens,SAP Sustainability Footprint Management,
+Real Estate,SAP lens,SAP Real Estate Management (RE-FX),
+Real Estate,SAP lens,SAP S/4HANA lease accounting,
+Real Estate,SAP lens,SAP Enterprise Asset Management for facilities,
+Real Estate,SAP lens,SAP cloud real estate solutions,
+Real Estate,SAP lens,SAP Sustainability Footprint Management,
+Energy,Other platforms,Cloud ERP suites,"Oracle Fusion Cloud ERP, Microsoft Dynamics 365"
+Energy,Other platforms,Asset and field service,"IFS Cloud, IBM Maximo"
+Energy,Other platforms,Upstream accounting specialists,"Quorum, P2 Energy Solutions"
+Energy,Other platforms,Process and OT data,"AVEVA, AspenTech, Cognite"
+Materials,Other platforms,Cloud ERP suites,"Oracle Fusion Cloud (process manufacturing), Microsoft Dynamics 365"
+Materials,Other platforms,Industry ERP,"Infor CloudSuite Process Manufacturing, IFS Cloud"
+Materials,Other platforms,Process operations,"AVEVA, AspenTech"
+Materials,Other platforms,Mine planning,"Dassault GEOVIA, Hexagon"
+Industrials,Other platforms,Cloud ERP suites,"Oracle Fusion Cloud SCM, Microsoft Dynamics 365 SCM"
+Industrials,Other platforms,Mid-market manufacturing ERP,"Infor CloudSuite Industrial, Epicor Kinetic"
+Industrials,Other platforms,"Asset, MRO and field service",IFS Cloud
+Industrials,Other platforms,MES and PLM,"Siemens Opcenter and Teamcenter, PTC"
+Consumer Discretionary,Other platforms,Cloud ERP and retail suites,"Oracle Retail, Microsoft Dynamics 365 Commerce"
+Consumer Discretionary,Other platforms,Commerce and CX,"Salesforce Commerce Cloud, Shopify"
+Consumer Discretionary,Other platforms,Fashion ERP,Infor CloudSuite Fashion
+Consumer Discretionary,Other platforms,Supply chain planning and execution,"Blue Yonder, Manhattan Associates"
+Consumer Staples,Other platforms,Cloud ERP suites,"Oracle Fusion Cloud SCM, Microsoft Dynamics 365"
+Consumer Staples,Other platforms,Food and beverage ERP,Infor CloudSuite Food & Beverage
+Consumer Staples,Other platforms,Planning platforms,"Kinaxis, o9 Solutions"
+Consumer Staples,Other platforms,Retail execution and CX,Salesforce Consumer Goods Cloud
+Health Care,Other platforms,Electronic health records,"Epic, Oracle Health"
+Health Care,Other platforms,"Finance, HR and supply","Workday, Oracle Fusion Cloud, Infor CloudSuite Healthcare"
+Health Care,Other platforms,Life sciences platforms,Veeva Vault
+Health Care,Other platforms,Clinical trial systems,Medidata
+Financials,Other platforms,Core banking,"Temenos, FIS, Finastra, Oracle FLEXCUBE"
+Financials,Other platforms,Insurance core,"Guidewire, Duck Creek"
+Financials,Other platforms,Finance and HR,"Workday, Oracle Fusion Cloud ERP"
+Financials,Other platforms,CRM and lending,"Salesforce Financial Services Cloud, nCino"
+Information Technology,Other platforms,Cloud ERP,"Oracle NetSuite, Workday Financials, Microsoft Dynamics 365"
+Information Technology,Other platforms,Revenue and billing,"Salesforce Revenue Cloud, Zuora"
+Information Technology,Other platforms,IT and service management,ServiceNow
+Information Technology,Other platforms,Product lifecycle,"Siemens, PTC"
+Communication Services,Other platforms,Telecom BSS/OSS,"Amdocs, Netcracker, Oracle Communications"
+Communication Services,Other platforms,CX platforms,"Salesforce Communications Cloud, ServiceNow"
+Communication Services,Other platforms,Finance and HR,"Oracle Fusion Cloud ERP, Workday"
+Communication Services,Other platforms,Media operations,Rights management specialists
+Utilities,Other platforms,Customer and billing,"Oracle Utilities, Gentrack, Itineris"
+Utilities,Other platforms,Asset and work management,"IFS Cloud, IBM Maximo"
+Utilities,Other platforms,Grid software,"GE Vernova, Hitachi Energy, Siemens"
+Utilities,Other platforms,Finance and HR,"Workday, Microsoft Dynamics 365"
+Real Estate,Other platforms,Property management,"Yardi, MRI Software"
+Real Estate,Other platforms,Workplace and IWMS,"Planon, Eptura"
+Real Estate,Other platforms,Construction,"Procore, Oracle Primavera"
+Real Estate,Other platforms,Finance,"Microsoft Dynamics 365, Oracle Fusion Cloud ERP"

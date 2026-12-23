@@ -1,0 +1,56 @@
+Sector,AI use case,Value area,Maturity
+Energy,Predictive maintenance on rotating equipment,Reliability,Scaling
+Energy,Subsurface interpretation with AI models,Exploration,Scaling
+Energy,Emissions detection from sensors and satellite,Sustainability,Scaling
+Energy,Agentic assistants for permit-to-work and HSE,Safety,Emerging
+Energy,Trading and demand forecasting,Commercial,Now
+Materials,Process optimisation and soft sensors,Operations,Scaling
+Materials,Ore-body and grade modelling,Mining,Scaling
+Materials,Generative chemistry and formulation,R&D,Emerging
+Materials,Product compliance and SDS assistants,Compliance,Now
+Materials,Price and demand forecasting,Commercial,Now
+Industrials,Visual quality inspection,Quality,Now
+Industrials,Predictive maintenance and service,After-market,Scaling
+Industrials,Generative design and engineering copilots,Engineering,Emerging
+Industrials,Agentic procurement and supplier risk,Supply chain,Emerging
+Industrials,Route and fleet optimisation,Logistics,Now
+Consumer Discretionary,Demand forecasting and allocation,Planning,Now
+Consumer Discretionary,Personalisation and product search,Commerce,Now
+Consumer Discretionary,Generative product content and imagery,Marketing,Scaling
+Consumer Discretionary,Agent-led shopping and service,Customer service,Emerging
+Consumer Discretionary,Dynamic pricing and markdown,Merchandising,Scaling
+Consumer Staples,Demand sensing with external signals,Planning,Now
+Consumer Staples,Trade promotion optimisation,Revenue growth,Scaling
+Consumer Staples,Shelf and store image recognition,Retail execution,Scaling
+Consumer Staples,Recipe and formulation copilots,R&D,Emerging
+Consumer Staples,Food safety and quality alerts,Quality,Now
+Health Care,Ambient clinical documentation,Care delivery,Scaling
+Health Care,Medical imaging support,Diagnostics,Scaling
+Health Care,Drug discovery and trial design,R&D,Emerging
+Health Care,Revenue cycle and coding automation,Finance,Now
+Health Care,Supply and theatre scheduling,Operations,Now
+Financials,Fraud and financial crime detection,Risk,Now
+Financials,Credit decisioning,Lending,Scaling
+Financials,Claims triage and automation,Insurance,Scaling
+Financials,Advisor and service copilots,Customer,Scaling
+Financials,Regulatory reporting assistants,Compliance,Emerging
+Information Technology,Coding and testing copilots,Engineering,Now
+Information Technology,AI-run IT operations,Operations,Scaling
+Information Technology,Agentic customer support,Service,Scaling
+Information Technology,Chip design optimisation,Semiconductors,Emerging
+Information Technology,Sales and renewal prediction,Revenue,Now
+Communication Services,Network planning and self-healing,Network,Scaling
+Communication Services,Churn prediction and next best offer,Customer,Now
+Communication Services,Generative content and dubbing,Production,Scaling
+Communication Services,Ad targeting with first-party data,Advertising,Now
+Communication Services,Customer service agents,Service,Scaling
+Utilities,Load and renewable output forecasting,Grid,Now
+Utilities,Asset health and vegetation risk,Assets,Scaling
+Utilities,Meter data anomaly and theft detection,Revenue,Scaling
+Utilities,Field crew scheduling,Operations,Now
+Utilities,Customer service agents,Service,Emerging
+Real Estate,Building energy optimisation,Operations,Scaling
+Real Estate,Lease abstraction from documents,Leasing,Now
+Real Estate,Valuation and market forecasting,Investment,Scaling
+Real Estate,Tenant service agents,Experience,Emerging
+Real Estate,Predictive maintenance for building systems,Facilities,Scaling
