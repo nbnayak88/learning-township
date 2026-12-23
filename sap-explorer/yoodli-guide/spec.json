@@ -229,7 +229,7 @@
       "Feedback appears in my exam language",
       "I know which network I will use on the day"
      ],
-     "reflection": false,
+     "reflection": true,
      "solution": {
       "intro": "A good pre-flight check ends with all three checkpoints ticked and a note of the network that worked.",
       "steps": [
@@ -389,7 +389,7 @@
       "The AI asks at least one of my follow-up questions",
       "The time limit warns me before it ends"
      ],
-     "reflection": false,
+     "reflection": true,
      "solution": {
       "intro": "A sample prompt for the C_JSD card in Table 5 is shown below. Everything in it is invented.",
       "steps": [
