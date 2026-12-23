@@ -1,0 +1,4657 @@
+{
+ "lab": {
+  "n": "18",
+  "intent": "Engage",
+  "name": "Experts Connect",
+  "acr": "ECL",
+  "tagline": "SuperLabs 18 · Ask · Listen · Apply"
+ },
+ "pen": "I studied at a government school in Odisha. Almost everything I have built since, from SAP HCM and payroll projects to enterprise architecture and SuccessLabs Academy, grew from people who were willing to answer a question. This lab is about learning to ask that question well, and then passing the answer on.",
+ "draft": true,
+ "rules": [
+  [
+   "Engage is your intent",
+   "You come here to learn from experts and real-world practitioners."
+  ],
+  [
+   "Come with real questions",
+   "Bring a question from your work or study, not a general wish to network."
+  ],
+  [
+   "Listen more than you speak",
+   "The expert's story is the lesson. Take notes before you take the floor."
+  ],
+  [
+   "Honor experience humbly",
+   "Respect the years behind an answer, even when you would do it differently."
+  ],
+  [
+   "Capture and apply",
+   "Write down one insight and use it within a week."
+  ],
+  [
+   "Begin where you are",
+   "You do not need to be advanced to ask a good question."
+  ],
+  [
+   "Connect across the 11 GICS sectors",
+   "Seek practitioners outside your own sector; patterns travel."
+  ],
+  [
+   "Connection serves the mission",
+   "Every connection should leave someone better off, including the expert."
+  ]
+ ],
+ "bar": [
+  [
+   "Open to learners",
+   "An individual can join, attend or take part today, free or paid, without a private invitation."
+  ],
+  [
+   "Run by a named organisation",
+   "A professional body, association, user group or programme with its own public page."
+  ],
+  [
+   "Active now",
+   "Its own page shows current members, chapters, forums, events or programmes."
+  ],
+  [
+   "Real expert access",
+   "Members reach practitioners through chapters, forums, mentoring, working groups or events."
+  ],
+  [
+   "Gives back",
+   "It shares knowledge beyond its members: standards, open content, mentoring or public events."
+  ]
+ ],
+ "scores": [
+  [
+   "openness",
+   "Openness",
+   "How easy it is for an individual learner to join or take part."
+  ],
+  [
+   "depth",
+   "Depth of expertise",
+   "How deep the practitioner and expert knowledge in the community is."
+  ],
+  [
+   "activity",
+   "Activity",
+   "How live it is: chapters, forums, events and programmes running now."
+  ],
+  [
+   "reach",
+   "Reach",
+   "How far it spans regions, sectors and levels of experience."
+  ],
+  [
+   "value",
+   "Learner value",
+   "How much a learner gains for the time and money they put in."
+  ]
+ ],
+ "acts": [
+  [
+   "FRAME",
+   "Question bank",
+   "Solo prep",
+   "45 min",
+   "Write five real questions from your work or study for this lab. Mark the one you most need answered and why.",
+   "A question bank with one priority question"
+  ],
+  [
+   "EXPLORE",
+   "Network map",
+   "Research sprint",
+   "1.5 h",
+   "Map three communities and three kinds of practitioner in this lab who could answer your priority question. Score each community on the five lenses.",
+   "A scored network map"
+  ],
+  [
+   "CREATE",
+   "Run an expert session",
+   "Live session",
+   "2 h",
+   "Plan and run a 30-minute AMA, fireside or mentor circle with a practitioner or a peer group. Use the session playbook that fits.",
+   "A run sheet and session notes"
+  ],
+  [
+   "VALIDATE",
+   "Apply one insight",
+   "Field test",
+   "1 week",
+   "Use one insight from the session in real work or a case study. Ask a peer or the expert whether you applied it well.",
+   "An applied-insight note with feedback"
+  ],
+  [
+   "REFLECT",
+   "Give back",
+   "Journal and share",
+   "45 min",
+   "Write half a page on what you learned and who helped. Share one takeaway publicly and thank the people involved.",
+   "A reflection and one public takeaway"
+  ]
+ ],
+ "plays": [
+  {
+   "fmt": "Webinar",
+   "session": "Expert AMA",
+   "time": "60 min",
+   "size": "Open, any size",
+   "roles": "Host, expert, question moderator",
+   "steps": [
+    "Collect questions in advance and group them by theme",
+    "Open with a 5-minute story from the expert",
+    "Run three rounds of questions, live ones first",
+    "Close with one action each attendee will take"
+   ],
+   "output": "Recording, question log and a one-page answer digest"
+  },
+  {
+   "fmt": "MasterClass",
+   "session": "Fireside chat",
+   "time": "75 min",
+   "size": "Up to 200",
+   "roles": "Interviewer, expert, note-taker",
+   "steps": [
+    "Agree three themes with the expert beforehand",
+    "Ask about decisions and trade-offs, not titles",
+    "Keep 20 minutes for audience questions",
+    "Share a takeaway card within a day"
+   ],
+   "output": "Takeaway card with three lessons"
+  },
+  {
+   "fmt": "Workshop",
+   "session": "Expert clinic",
+   "time": "2 h",
+   "size": "12 to 30",
+   "roles": "Facilitator, two or three experts, table hosts",
+   "steps": [
+    "Learners bring a real problem written on one page",
+    "Experts rotate between tables every 25 minutes",
+    "Each table writes the advice it heard",
+    "Tables share the strongest piece of advice"
+   ],
+   "output": "Advice sheets for each problem"
+  },
+  {
+   "fmt": "Bootcamp",
+   "session": "Mentor circle",
+   "time": "3 days, 45 min a day",
+   "size": "6 to 8 per circle",
+   "roles": "Mentor, circle lead, learners",
+   "steps": [
+    "Day 1: each learner states a goal and a blocker",
+    "Day 2: the mentor shares how they handled a similar blocker",
+    "Day 3: each learner presents a next step",
+    "Circle agrees how it will keep in touch"
+   ],
+   "output": "A goal and next-step card per learner"
+  },
+  {
+   "fmt": "Hackathon",
+   "session": "Expert judges and office hours",
+   "time": "1 to 2 days",
+   "size": "Teams of 3 to 5",
+   "roles": "Organiser, office-hour experts, judges",
+   "steps": [
+    "Publish expert office-hour slots before the start",
+    "Teams book at least one slot",
+    "Judges score against criteria shared in advance",
+    "Each team gets written feedback from one expert"
+   ],
+   "output": "Scored entries with expert feedback"
+  },
+  {
+   "fmt": "Challenge",
+   "session": "Reverse mentoring",
+   "time": "2 weeks",
+   "size": "Pairs",
+   "roles": "Senior practitioner, junior learner, coordinator",
+   "steps": [
+    "Pair a senior practitioner with a learner from another background",
+    "The learner teaches one new skill or view",
+    "The senior shares one hard-won lesson in return",
+    "Both write what changed for them"
+   ],
+   "output": "Two short reflections per pair"
+  },
+  {
+   "fmt": "Sprint",
+   "session": "Peer clinic",
+   "time": "90 min",
+   "size": "5 to 8",
+   "roles": "Case owner, timekeeper, peers",
+   "steps": [
+    "The case owner explains a live problem in 5 minutes",
+    "Peers ask clarifying questions only",
+    "Peers suggest options while the owner listens",
+    "The owner picks one option and a deadline"
+   ],
+   "output": "Chosen option with an owner and a date"
+  },
+  {
+   "fmt": "SuperClass",
+   "session": "Expert panel",
+   "time": "90 min",
+   "size": "Open, any size",
+   "roles": "Moderator, three practitioners from different sectors",
+   "steps": [
+    "Choose one question that matters in every sector",
+    "Each panellist answers from their own sector",
+    "The moderator draws out where they agree and differ",
+    "The audience votes on the most useful answer"
+   ],
+   "output": "A cross-sector pattern note"
+  }
+ ],
+ "labs": [
+  {
+   "kind": "Sector",
+   "n": "01",
+   "gics": "10",
+   "code": "ENE",
+   "name": "Energy",
+   "question": "Who has already run the energy transition on the ground, and what would they tell you before you start?",
+   "frontiers": [
+    "Reservoir, drilling and production engineers",
+    "Energy economists and policy analysts",
+    "Plant operations and HSE leaders",
+    "SAP or ERP leads in oil, gas and renewables"
+   ],
+   "moves": [
+    "What made the last asset-management change stick on site?",
+    "Which data do field teams trust, and why?",
+    "Where does safety culture show up in system design?"
+   ],
+   "pen": "My consulting work has taken me into large enterprises where one decision affects thousands of workers. In energy, the people closest to the field know the risks first. Start your questions there."
+  },
+  {
+   "kind": "Sector",
+   "n": "02",
+   "gics": "15",
+   "code": "MAT",
+   "name": "Materials",
+   "question": "Which materials, mining and chemicals practitioners can show you how a plant really runs?",
+   "frontiers": [
+    "Metallurgists and materials scientists",
+    "Mining and mineral process engineers",
+    "Chemical plant managers",
+    "Sustainability and product-compliance leads"
+   ],
+   "moves": [
+    "Which quality problem took the longest to solve, and how?",
+    "How do you share lessons between plants?",
+    "What would you check first in a new ERP rollout?"
+   ],
+   "pen": "I trained as an engineer before I moved into SAP and architecture. Materials people think in processes and tolerances. Ask them how a small change on the line reaches the balance sheet."
+  },
+  {
+   "kind": "Sector",
+   "n": "03",
+   "gics": "20",
+   "code": "IND",
+   "name": "Industrials",
+   "question": "Who can teach you how manufacturing, automation and logistics experts keep complex operations running?",
+   "frontiers": [
+    "Automation and controls engineers",
+    "Plant and maintenance managers",
+    "Materials and inventory managers",
+    "Industrial SAP user group members"
+   ],
+   "moves": [
+    "How do shop-floor and enterprise systems talk to each other in your plant?",
+    "Which maintenance metric do you watch daily?",
+    "What did your last digital project teach you about people?"
+   ],
+   "pen": "A postgraduate diploma in supply chain management taught me that industrial work runs on many quiet handoffs. Ask the people at each handoff what they wish the next person knew."
+  },
+  {
+   "kind": "Sector",
+   "n": "04",
+   "gics": "25",
+   "code": "CDI",
+   "name": "Consumer Discretionary",
+   "question": "Which retail, automotive and hospitality practitioners can show you what customers really do?",
+   "frontiers": [
+    "Store and e-commerce operations leads",
+    "Automotive engineers",
+    "Hotel and hospitality technology managers",
+    "Retail SAP and merchandising specialists"
+   ],
+   "moves": [
+    "Which customer behaviour surprised you most last year?",
+    "How fast can a store change reach every channel?",
+    "What do you measure that customers never see?"
+   ],
+   "pen": "Our mission is architecting experiences for a better world. In consumer businesses the experience is the product. Ask the people who serve customers every day what a good one looks like."
+  },
+  {
+   "kind": "Sector",
+   "n": "05",
+   "gics": "30",
+   "code": "CST",
+   "name": "Consumer Staples",
+   "question": "Who keeps food and everyday goods safe, traceable and affordable, and how can you learn from them?",
+   "frontiers": [
+    "Food scientists and technologists",
+    "Quality and food-safety managers",
+    "Barcode and traceability specialists",
+    "Consumer products SAP practitioners"
+   ],
+   "moves": [
+    "How do you trace a batch when something goes wrong?",
+    "Which standard changed your work the most?",
+    "Where does demand planning still depend on judgement?"
+   ],
+   "pen": "Growing up in Odisha, I saw how much families depend on everyday goods arriving safely and at a fair price. The experts behind that are worth seeking out."
+  },
+  {
+   "kind": "Sector",
+   "n": "06",
+   "gics": "35",
+   "code": "HLT",
+   "name": "Health Care",
+   "question": "Which clinicians, health informatics and life sciences experts can help you build safer systems of care?",
+   "frontiers": [
+    "Health informatics and digital health leads",
+    "Interoperability and data-standards experts",
+    "Regulatory and clinical development professionals",
+    "Pharma manufacturing and quality practitioners"
+   ],
+   "moves": [
+    "Where does data get lost between care settings?",
+    "How do you validate a system for regulators?",
+    "What would you tell an architect new to health care?"
+   ],
+   "pen": "In health care, a system that works on paper can still fail a patient. Seek out practitioners who have seen both, and listen before you design."
+  },
+  {
+   "kind": "Sector",
+   "n": "07",
+   "gics": "40",
+   "code": "FIN",
+   "name": "Financials",
+   "question": "Who can show you how banks, insurers and investors manage risk and trust in practice?",
+   "frontiers": [
+    "Risk managers and actuaries",
+    "Investment and banking professionals",
+    "Open-source fintech contributors",
+    "Banking and insurance SAP practitioners"
+   ],
+   "moves": [
+    "Which risk did your models miss, and what changed after?",
+    "How do you balance speed and control?",
+    "Where is the next skills gap in your team?"
+   ],
+   "pen": "Payroll taught me that every number on a payslip carries someone's trust. Financial experts carry that trust at scale. Ask them how they protect it."
+  },
+  {
+   "kind": "Sector",
+   "n": "08",
+   "gics": "45",
+   "code": "ITE",
+   "name": "Information Technology",
+   "question": "Which engineers, architects and governance experts can help you build technology people can rely on?",
+   "frontiers": [
+    "Enterprise and solution architects",
+    "Cloud-native and open-source contributors",
+    "IT audit, security and governance professionals",
+    "SAP Community members and SAP Champions"
+   ],
+   "moves": [
+    "Which architecture decision would you reverse today?",
+    "How do you keep governance light but real?",
+    "What is the best question a junior engineer ever asked you?"
+   ],
+   "pen": "Enterprise architecture is my daily work. The best architects I know are generous with answers. Find them in communities and ask about the decisions they would make differently."
+  },
+  {
+   "kind": "Sector",
+   "n": "09",
+   "gics": "50",
+   "code": "COM",
+   "name": "Communication Services",
+   "question": "Who builds the networks, platforms and media that connect us, and what can they teach about scale?",
+   "frontiers": [
+    "Telecom network and operations engineers",
+    "Internet governance and policy experts",
+    "Digital media and platform leads",
+    "Telecommunications SAP practitioners"
+   ],
+   "moves": [
+    "What breaks first when a platform grows fast?",
+    "How do you plan for people who are not yet online?",
+    "Which open standard made your work easier?"
+   ],
+   "pen": "Connection is the heart of this lab. The people who run our networks know what it takes to connect millions. Ask them how they think about the next person to come online."
+  },
+  {
+   "kind": "Sector",
+   "n": "10",
+   "gics": "55",
+   "code": "UTL",
+   "name": "Utilities",
+   "question": "Which power, water and grid experts can show you how essential services stay reliable?",
+   "frontiers": [
+    "Power-system and grid engineers",
+    "Energy managers and efficiency engineers",
+    "Open-source grid software contributors",
+    "Utilities SAP practitioners"
+   ],
+   "moves": [
+    "How do you plan for a failure you have never seen?",
+    "Where does meter data change decisions?",
+    "What should every new utilities architect learn first?"
+   ],
+   "pen": "Utilities touch every home, which makes their practitioners some of the most practical teachers I know of. Ask them what reliability means on the worst day of the year."
+  },
+  {
+   "kind": "Sector",
+   "n": "11",
+   "gics": "60",
+   "code": "RES",
+   "name": "Real Estate",
+   "question": "Who designs, builds and manages the places we live and work, and how can you learn from them?",
+   "frontiers": [
+    "Surveyors and valuers",
+    "Urban planners and developers",
+    "Facility managers",
+    "Green building and data-standards experts"
+   ],
+   "moves": [
+    "What makes a building easy to run for twenty years?",
+    "Which data do you wish owners kept?",
+    "How do green standards change early design?"
+   ],
+   "pen": "I work from Gurugram, a city that has grown fast around its people. Real estate experts can tell you what that growth asks of planners, builders and the systems behind them."
+  },
+  {
+   "kind": "Domain",
+   "n": "D1",
+   "code": "HCM",
+   "name": "Human Capital Management",
+   "day": "HCM Monday",
+   "desc": "Meet HR, reward and people-technology practitioners who shape how work and careers are run.",
+   "signals": [
+    "HR business partners and HR leaders",
+    "Reward and payroll specialists",
+    "SuccessFactors and HR technology practitioners"
+   ],
+   "experiences": [
+    "Join one HR community chapter meeting",
+    "Ask a payroll expert how they test a pay change",
+    "Shadow an HR technology user group session"
+   ],
+   "moves": [
+    "Which people process would you redesign first?",
+    "How do you measure whether a change helped employees?",
+    "What do new HR consultants usually miss?"
+   ],
+   "pen": "My career started in SAP HCM and SuccessFactors, and I later worked as an HR business partner in a transformation team. HR practitioners helped me at every step. This lab is where you find yours."
+  },
+  {
+   "kind": "Domain",
+   "n": "D2",
+   "code": "CXR",
+   "name": "Customer Experience and Revenue",
+   "day": "Revenue Tuesday",
+   "desc": "Meet customer experience, sales and customer success practitioners who turn relationships into growth.",
+   "signals": [
+    "Customer experience leaders",
+    "Revenue and sales operations practitioners",
+    "Customer success managers"
+   ],
+   "experiences": [
+    "Attend a free revenue community session",
+    "Ask a CX leader how they choose one metric",
+    "Join a customer success chapter meetup"
+   ],
+   "moves": [
+    "Which customer signal do you trust most?",
+    "How do sales and service share what they learn?",
+    "What would you build first for a new CX team?"
+   ],
+   "pen": "Every learner who joins SuccessLabs is a relationship before they are a customer. CX experts understand that better than anyone. Ask them how they listen at scale."
+  },
+  {
+   "kind": "Domain",
+   "n": "D3",
+   "code": "FNC",
+   "name": "Finance",
+   "day": "Finance Wednesday",
+   "desc": "Meet accountants, controllers and finance transformation experts who keep enterprises honest and solvent.",
+   "signals": [
+    "Chartered and management accountants",
+    "Controllers and finance business partners",
+    "SAP finance practitioners"
+   ],
+   "experiences": [
+    "Attend one professional body CPD webinar",
+    "Ask a controller how month-end really runs",
+    "Post one finance question in an open forum"
+   ],
+   "moves": [
+    "Which control would you never remove?",
+    "How do you explain numbers to non-finance leaders?",
+    "Where is finance automation most useful today?"
+   ],
+   "pen": "Payroll and finance meet on every payday. I learned more from finance colleagues reconciling one stubborn number than from many manuals. Ask them for that story."
+  },
+  {
+   "kind": "Domain",
+   "n": "D4",
+   "code": "PRC",
+   "name": "Procurement",
+   "day": "Procurement Thursday",
+   "desc": "Meet buyers, category managers and supply market experts who decide what an enterprise spends and with whom.",
+   "signals": [
+    "Category managers and buyers",
+    "Supplier relationship and risk leads",
+    "Spend management and Ariba practitioners"
+   ],
+   "experiences": [
+    "Join a procurement network discussion",
+    "Ask a category manager how they run a sourcing event",
+    "Attend a local materials management chapter"
+   ],
+   "moves": [
+    "How do you judge a supplier beyond price?",
+    "What makes a contract easy to manage later?",
+    "Which procurement skill is most in demand?"
+   ],
+   "pen": "I have spent time on vendor reviews and requests for information as an enterprise architect. The best procurement experts ask sharper questions than any template. Learn their questions."
+  },
+  {
+   "kind": "Domain",
+   "n": "D5",
+   "code": "SCM",
+   "name": "Supply Chain",
+   "day": "Supply Chain Friday",
+   "desc": "Meet planners, logistics leaders and supply chain experts who move goods from source to customer.",
+   "signals": [
+    "Demand and supply planners",
+    "Logistics and transport managers",
+    "Supply chain SAP practitioners"
+   ],
+   "experiences": [
+    "Attend a supply chain association chapter event",
+    "Ask a planner how they handle a forecast miss",
+    "Join a women in supply chain leadership session"
+   ],
+   "moves": [
+    "Where does your plan meet reality first?",
+    "How do you share risk with suppliers?",
+    "Which certification helped your career most?"
+   ],
+   "pen": "My diploma in supply chain management showed me how many people stand between a factory and a family. Each one is an expert in their link. Ask them about it."
+  },
+  {
+   "kind": "Domain",
+   "n": "D6",
+   "code": "BTM",
+   "name": "Business Transformation",
+   "day": "Transformation Saturday",
+   "desc": "Meet architects, business analysts, project and change leaders who turn strategy into working change.",
+   "signals": [
+    "Enterprise architects",
+    "Business analysts and project managers",
+    "Change management practitioners",
+    "SAP user group members"
+   ],
+   "experiences": [
+    "Join an architecture forum call",
+    "Ask a change lead how they handled resistance",
+    "Attend an SAP user group chapter in your region"
+   ],
+   "moves": [
+    "What made your last transformation succeed or stall?",
+    "How do you keep architecture and change in step?",
+    "Which framework do you actually use?"
+   ],
+   "pen": "My doctorate in strategic management and my work in transformation taught me that change is a team sport. Find the architects, analysts and change leads who have done it, and learn their playbooks."
+  },
+  {
+   "kind": "Domain",
+   "n": "D7",
+   "code": "LDR",
+   "name": "Leadership",
+   "day": "Source Sunday",
+   "desc": "Meet mentors, senior leaders and peer circles who help you lead with purpose and grow others.",
+   "signals": [
+    "Mentors on open mentoring platforms",
+    "Chiefs of staff and senior operators",
+    "Peer circles and leadership associations"
+   ],
+   "experiences": [
+    "Book one free mentoring call",
+    "Start or join a peer circle",
+    "Ask a leader how they choose what not to do"
+   ],
+   "moves": [
+    "Who helped you most early in your career, and how?",
+    "How do you give feedback that lands?",
+    "What would you tell your first-year self?"
+   ],
+   "pen": "I founded SuccessLabs Academy because I believe no one becomes great alone. Leaders who mentor others multiply that belief. Seek them out, and one day become one."
+  }
+ ],
+ "cases": [
+  {
+   "lab": "ENE",
+   "title": "SPE membership (Society of Petroleum Engineers)",
+   "host": "Society of Petroleum Engineers (SPE)",
+   "kind": "Professional body",
+   "join": "Paid annual membership: professional USD 25-150 a year by country of residence plus a one-time entrance fee; students USD 5-25 a year.",
+   "expert_access": "Local sections and chapters, technical and career-stage communities, mentorship programmes as a volunteer route, and special pricing at SPE events.",
+   "what_you_get": "JPT and discounted technical papers, training resources, awards eligibility, and a global peer network in oil, gas and energy engineering.",
+   "reach": "Global: 132,000+ industry professionals in 146 countries, as the page states.",
+   "sap_lens": "An SAP Oil, Gas and Energy consultant can use SPE sections to learn upstream operations language (wells, production, reservoirs) that sits behind SAP S/4HANA for Oil and Gas processes.",
+   "agnostic_lens": "Vendor-neutral engineering body; pairs well with the Energy Institute for downstream and energy-transition topics.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Join the Global Community Driving Industry Innovation",
+   "source_publisher": "Society of Petroleum Engineers",
+   "url": "https://spe.org/join/",
+   "checked": "Page confirmed fee bands, 132,000+ members in 146 countries, local sections and mentorship volunteering; it does not name eMentoring or OnePetro.",
+   "status": "verified",
+   "labs": [
+    "ENE"
+   ],
+   "id": "EC001",
+   "total": 24,
+   "sap": false
+  },
+  {
+   "lab": "ENE",
+   "title": "Energy Institute individual membership",
+   "host": "Energy Institute (EI)",
+   "kind": "Professional body",
+   "join": "Free student membership; paid grades from Associate (GBP 83 or 124 a year) to Member (GBP 192 a year plus GBP 55 application) and Fellow (GBP 229 a year).",
+   "expert_access": "Local branches, the Young Professionals Network, an online LinkedIn community, EI Connect mentoring (as mentee or mentor) and discounted EI events such as International Energy Week.",
+   "what_you_get": "New Energy World magazine, an eLibrary of more than four million resources, the mycareerpath tool and routes to professional recognition.",
+   "reach": "Global community of more than 20,000 energy professionals, as the page states.",
+   "sap_lens": "SAP energy and utilities practitioners can use EI branches and mentoring to understand energy-transition and downstream operations that drive SAP industry requirements.",
+   "agnostic_lens": "Vendor-neutral chartered body spanning oil, gas, renewables and energy management; sibling to SPE and IAEE.",
+   "scores": {
+    "openness": 5,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Individual membership | Energy Institute",
+   "source_publisher": "Energy Institute",
+   "url": "https://www.energyinst.org/membership-and-careers/membership/membership-tabs-v2/individual-membership",
+   "checked": "Page confirmed grades and GBP fees, free student membership, 20,000+ members, branches, EI Connect mentoring and knowledge service.",
+   "status": "verified",
+   "labs": [
+    "ENE"
+   ],
+   "id": "EC002",
+   "total": 24,
+   "sap": false
+  },
+  {
+   "lab": "ENE",
+   "title": "IAEE membership",
+   "host": "International Association for Energy Economics (IAEE)",
+   "kind": "Professional body",
+   "join": "Paid annual membership priced by World Bank income tier: individual USD 60-145, student USD 30-75; members may join directly or through local affiliates.",
+   "expert_access": "IAEE-sponsored conferences worldwide, regional affiliates, and an archive of podcasts and webinars.",
+   "what_you_get": "The Energy Journal and Economics of Energy and Environmental Policy, conference proceedings, and student scholarships and awards.",
+   "reach": "Global, with 14 regional affiliates listed on the page.",
+   "sap_lens": "Useful for SAP finance or analytics practitioners in energy who model pricing, tariffs and energy-transition scenarios in SAP planning tools.",
+   "agnostic_lens": "Vendor-neutral economics and policy community; complements engineering bodies such as SPE and the Energy Institute.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Become a Member | IAEE",
+   "source_publisher": "International Association for Energy Economics",
+   "url": "https://www.iaee.org/en/membership/",
+   "checked": "Page confirmed tiered dues, journals, conferences, affiliates and the webinar archive; no total member count is given.",
+   "status": "verified",
+   "labs": [
+    "ENE"
+   ],
+   "id": "EC003",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "ENE",
+   "title": "SPG India membership",
+   "host": "Society of Petroleum Geophysicists, India (SPG India)",
+   "kind": "Professional body",
+   "join": "Student membership free; annual INR 1,000 (USD 50 international) and life INR 6,000 (USD 80 international); corporate membership comes with conference sponsorship.",
+   "expert_access": "Regional and student chapters, a Biennial International Conference with member discounts, and seminars and field visits run by student chapters.",
+   "what_you_get": "GEOHORIZONS technical magazine, abstracts and newsletter, career symposium and sponsorship programmes for higher studies and internships.",
+   "reach": "India, with regional and student chapters; head office in Dehradun.",
+   "sap_lens": "An SAP consultant serving Indian upstream companies can use SPG India events to learn exploration terminology and meet geoscience users of SAP-run enterprises.",
+   "agnostic_lens": "India-based, vendor-neutral geoscience body; sibling to SPE India sections for engineering topics.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 3,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "SPG India | Society of Petroleum Geophysicists (Types of Memberships)",
+   "source_publisher": "Society of Petroleum Geophysicists, India",
+   "url": "https://spgindia.org/types-of-memberships",
+   "checked": "Page confirmed membership types and fees and the conference and chapters; the site shows parts under construction and gives no chapter list or member count.",
+   "status": "partly-verified",
+   "labs": [
+    "ENE"
+   ],
+   "id": "EC004",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "ENE",
+   "title": "ASUG Oil, Gas, and Energy Community",
+   "host": "ASUG (Americas' SAP Users' Group)",
+   "kind": "User group",
+   "join": "Log in to join the group as an ASUG member; ASUG membership is organisation-based (employees of member organisations get access) and the pages state no price.",
+   "expert_access": "Monthly virtual Community Conversations, regular educational webcasts with SAP experts and partners, local chapter meetings and a private LinkedIn group.",
+   "what_you_get": "Peer practice on energy transition, sustainability and regulation in SAP landscapes, a resource center, and a channel to influence SAP products.",
+   "reach": "Americas-based SAP user community with chapters and conferences.",
+   "sap_lens": "This is the SAP-side home for oil, gas and energy practitioners; pair it with the SAP Community Oil, Gas, and Energy topic for open Q&A.",
+   "agnostic_lens": "Balance it with vendor-neutral bodies such as SPE or the Energy Institute for industry depth outside SAP.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 4,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "Oil, Gas and Energy Community",
+   "source_publisher": "ASUG",
+   "url": "https://www.asug.com/groups/oil-gas-and-energy-community",
+   "checked": "Page confirmed the activities and that you log in to join; it does not state eligibility or cost.",
+   "status": "partly-verified",
+   "labs": [
+    "ENE"
+   ],
+   "id": "EC005",
+   "total": 17,
+   "sap": true
+  },
+  {
+   "lab": "MAT",
+   "title": "IOM3 membership",
+   "host": "Institute of Materials, Minerals and Mining (IOM3)",
+   "kind": "Professional body",
+   "join": "Paid membership by grade; IOM3's fees page lists a GBP 20 one-off student package, Associate from GBP 81 and Member GBP 217 a year.",
+   "expert_access": "Affiliated local societies, technical interest communities, IOM3 events that count towards CPD, and mentors for members working towards professional qualifications.",
+   "what_you_get": "Materials World magazine, free access to nearly 100 peer-reviewed journals, and support towards CEng, CSci and CEnv registration.",
+   "reach": "UK-based with affiliated societies outside the UK, as the page states.",
+   "sap_lens": "SAP mill products and mining consultants can use IOM3 communities to learn materials and minerals processes behind SAP batch, quality and plant maintenance designs.",
+   "agnostic_lens": "Vendor-neutral chartered body covering materials, minerals and mining; offers add-on access to ASM International and TMS benefits.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 5
+   },
+   "source_title": "IOM3 | Membership benefits",
+   "source_publisher": "Institute of Materials, Minerals and Mining",
+   "url": "https://www.iom3.org/membership/why-join-iom3/membership-benefits.html",
+   "checked": "Benefits page confirmed local societies, technical communities, mentoring and journals; fees were read on IOM3's own membership-fees page.",
+   "status": "verified",
+   "labs": [
+    "MAT"
+   ],
+   "id": "EC006",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "MAT",
+   "title": "Royal Society of Chemistry membership",
+   "host": "Royal Society of Chemistry (RSC)",
+   "kind": "Professional body",
+   "join": "Membership categories and fees are not shown on the benefits page; see site.",
+   "expert_access": "Local sections, more than 70 scientific networks and interest groups, mentoring as mentee or mentor, and discounted conferences and workshops.",
+   "what_you_get": "Chemistry World access, confidential one-to-one career consultations, online career tools and a CPD tracker.",
+   "reach": "Global community of chemical scientists, as the page describes.",
+   "sap_lens": "SAP chemicals practitioners can use RSC interest groups to learn process chemistry, safety and regulation that shape SAP EHS and recipe management.",
+   "agnostic_lens": "Vendor-neutral chemistry body; sibling to IOM3 for materials science.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Royal Society of Chemistry membership benefits",
+   "source_publisher": "Royal Society of Chemistry",
+   "url": "https://www.rsc.org/membership/benefits",
+   "checked": "Page confirmed local sections, 70+ networks, mentoring, events and career support; it states no fees or member count.",
+   "status": "verified",
+   "labs": [
+    "MAT"
+   ],
+   "id": "EC007",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "MAT",
+   "title": "SME membership",
+   "host": "Society for Mining, Metallurgy & Exploration (SME)",
+   "kind": "Professional body",
+   "join": "Paid membership; see site (the join page offers membership through the end of 2027 but lists no price).",
+   "expert_access": "Seven technical divisions, committees including the Young Leaders Committee, live and recorded webinars, section conferences and the MINEXCHANGE annual conference.",
+   "what_you_get": "Technical content and webinars, the OneMine digital library, and chances to speak at events and join committees.",
+   "reach": "Global, as the page describes connecting with industry leaders worldwide.",
+   "sap_lens": "SAP mining practitioners can use SME divisions to learn mine-to-mill operations that shape SAP asset, production and EHS processes.",
+   "agnostic_lens": "Vendor-neutral mining society; sibling to IOM3 and the Indian Institute of Metals.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Advance Your Career in Mining - Society for Mining, Metallurgy & Exploration",
+   "source_publisher": "Society for Mining, Metallurgy & Exploration",
+   "url": "https://smenet.org/join",
+   "checked": "Page confirmed divisions, webinars, events and OneMine; it states no price, member count or mentoring programme.",
+   "status": "partly-verified",
+   "labs": [
+    "MAT"
+   ],
+   "id": "EC008",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "MAT",
+   "title": "IIM membership and chapters",
+   "host": "The Indian Institute of Metals (IIM)",
+   "kind": "Professional body",
+   "join": "Lifetime (Patron, Donor, Life, Professional) and annual (Donor, Student) membership categories; fees are not stated on the page.",
+   "expert_access": "Regular and student affiliate chapters across India, National Metallurgists Day events, short-term courses and the Annual Technical Meeting.",
+   "what_you_get": "Access to India's metallurgy community, IIM publications and Metal News, awards and AMIIM examinations.",
+   "reach": "India; the home page cites more than 10,000 members (a 1999 figure) and about 32 chapters in a Foundation Day report.",
+   "sap_lens": "SAP consultants at Indian steel and metals firms can use IIM chapters to learn plant metallurgy that drives SAP PP-PI, QM and batch designs.",
+   "agnostic_lens": "Vendor-neutral Indian professional body; pairs with IOM3 and SME for a global view.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "Become a Member (IIM India | The Indian Institute of Metals)",
+   "source_publisher": "The Indian Institute of Metals",
+   "url": "https://www.iim-india.net/become-a-member",
+   "checked": "Join page confirmed categories and lifetime validity but no fees; the IIM home page gave chapter activity and an old member count.",
+   "status": "partly-verified",
+   "labs": [
+    "MAT"
+   ],
+   "id": "EC009",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "MAT",
+   "title": "ASUG Chemicals Community",
+   "host": "ASUG (Americas' SAP Users' Group)",
+   "kind": "User group",
+   "join": "Log in to join the group as an ASUG member; ASUG membership is organisation-based (employees of member organisations get access) and the pages state no price.",
+   "expert_access": "Monthly virtual Community Conversations, educational webcasts with SAP experts and partners, local chapter meetings and a private LinkedIn group.",
+   "what_you_get": "Best practice on SAP in chemicals covering sustainability, regulatory compliance and supply chain resilience, plus a community resource center.",
+   "reach": "Americas-based SAP user community with chapters and conferences.",
+   "sap_lens": "This is the SAP-side industry community for chemicals; use it to compare how peers run SAP for process industries.",
+   "agnostic_lens": "Balance it with the Royal Society of Chemistry or IOM3 for vendor-neutral science and engineering depth.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 4,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "The Chemicals Community",
+   "source_publisher": "ASUG",
+   "url": "https://www.asug.com/groups/chemicals-community",
+   "checked": "Page confirmed the activities and that you log in to join; it does not state cost.",
+   "status": "partly-verified",
+   "labs": [
+    "MAT"
+   ],
+   "id": "EC010",
+   "total": 17,
+   "sap": true
+  },
+  {
+   "lab": "IND",
+   "title": "ISA membership",
+   "host": "International Society of Automation (ISA)",
+   "kind": "Professional body",
+   "join": "Paid membership: professional USD 170 a year, student USD 15; reduced dues of USD 85 apply for listed countries including India from 1 October 2026.",
+   "expert_access": "Geographic sections, the ISA Mentor Program, member discounts on conferences, and access to standards developed by experts from more than 40 countries.",
+   "what_you_get": "Access to over 150 industry standards and ISA Pub Hub technical content, plus networking in automation and OT cybersecurity.",
+   "reach": "Global; standards experts from more than 40 countries.",
+   "sap_lens": "SAP digital manufacturing and IoT practitioners can use ISA standards and sections to understand the shop-floor and OT layer that SAP integrates with.",
+   "agnostic_lens": "Vendor-neutral automation and standards body; sibling to IET for broader engineering.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "ISA Membership | Member Benefits and How to Join",
+   "source_publisher": "International Society of Automation",
+   "url": "https://www.isa.org/join",
+   "checked": "Page confirmed dues, reduced dues for India, sections, mentor programme and standards access; it names no Indian sections.",
+   "status": "verified",
+   "labs": [
+    "IND"
+   ],
+   "id": "EC011",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "IND",
+   "title": "IET membership (India)",
+   "host": "The Institution of Engineering and Technology (IET)",
+   "kind": "Professional body",
+   "join": "Paid annual membership in India: student INR 3,555, Associate or Member INR 10,150, Fellow INR 12,950; new graduates get a INR 1,300 first-year rate.",
+   "expert_access": "A global community of engineering and technology specialists, discounted events and courses, and a route to professional registration.",
+   "what_you_get": "Free IET Virtual Library access, 25% off IET books and Digital Library, and Career Manager for CPD.",
+   "reach": "Global, with India-specific fees and offers.",
+   "sap_lens": "SAP manufacturing and asset-management consultants can use IET communities to learn engineering practice behind SAP PM, EAM and digital manufacturing.",
+   "agnostic_lens": "Vendor-neutral chartered engineering body; sibling to ISA for automation and ASCM for supply chain.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership Fees - India",
+   "source_publisher": "The Institution of Engineering and Technology",
+   "url": "https://www.theiet.org/membership/become-a-member/fees/membership-fees-in-india",
+   "checked": "Fees page confirmed INR fees by grade; IET India's benefits page confirmed the library, events and community benefits.",
+   "status": "verified",
+   "labs": [
+    "IND"
+   ],
+   "id": "EC012",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "IND",
+   "title": "DSAG working groups",
+   "host": "DSAG (Deutschsprachige SAP-Anwendergruppe e.V.)",
+   "kind": "User group",
+   "join": "Company membership for SAP user companies, with a free six-month trial; members then register on DSAGNet and join working groups.",
+   "expert_access": "More than 200 working, topic and project groups where members set the agenda, plus DSAG-Technologietage and theme days.",
+   "what_you_get": "Direct peer exchange on SAP topics and a collective voice towards SAP for German-speaking user companies.",
+   "reach": "Germany, Austria and Switzerland; members from over 4,200 companies, as the DSAG home page states.",
+   "sap_lens": "This is the SAP-side user group for DACH manufacturers; working groups are the place to compare SAP practice with peers.",
+   "agnostic_lens": "Pair it with vendor-neutral bodies such as IET or ISA for engineering depth outside SAP.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 5,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "Netzwerk | Deutschsprachige SAP Anwendergruppe e.V.",
+   "source_publisher": "DSAG",
+   "url": "https://dsag.de/netzwerk/",
+   "checked": "Network page confirmed 200+ bodies, company membership with a six-month free trial and DSAGNet sign-up; the home page gave the 4,200-company figure.",
+   "status": "verified",
+   "labs": [
+    "IND"
+   ],
+   "id": "EC013",
+   "total": 19,
+   "sap": true
+  },
+  {
+   "lab": "CDI",
+   "title": "NRF retailer membership",
+   "host": "National Retail Federation (NRF)",
+   "kind": "Industry association",
+   "join": "Membership for retailers, with separate routes for industry partners and universities; the page states no price.",
+   "expert_access": "Councils and committees for sharing ideas and best practice, benchmarking surveys, and year-round NRF events.",
+   "what_you_get": "Research reports, a collaborative peer network and a voice in retail policy advocacy.",
+   "reach": "United States-based retail association, as the page describes.",
+   "sap_lens": "SAP retail and CX practitioners can use NRF research and events to track omnichannel and store trends that shape SAP for Retail roadmaps.",
+   "agnostic_lens": "Vendor-neutral retail association; pairs with the Retailers Association of India for the Indian market.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 5,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "NRF Retailer Membership | NRF",
+   "source_publisher": "National Retail Federation",
+   "url": "https://nrf.com/membership/nrf-retailer-membership",
+   "checked": "Page confirmed councils, research, events and advocacy; it gives no price or detailed eligibility rules.",
+   "status": "partly-verified",
+   "labs": [
+    "CDI"
+   ],
+   "id": "EC014",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "CDI",
+   "title": "SAEINDIA membership",
+   "host": "SAEINDIA",
+   "kind": "Professional body",
+   "join": "Paid membership: students INR 472 a year; professionals INR 1,298 (under 28 and faculty) or INR 1,652 a year; 10-year industry membership INR 11,800.",
+   "expert_access": "Four regional sections (Bangalore, Southern, Northern and Eastern, Western), collegiate clubs, design competitions and networking with industry leaders.",
+   "what_you_get": "Online magazines and newsletter, competition experience and an automotive and mobility engineering network.",
+   "reach": "India, through four sections and collegiate clubs.",
+   "sap_lens": "SAP automotive practitioners can use SAEINDIA sections to understand vehicle engineering and supplier processes that SAP for Automotive supports.",
+   "agnostic_lens": "Vendor-neutral mobility engineering body in India.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 4,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "Eligibility & Fees - SAEINDIA",
+   "source_publisher": "SAEINDIA",
+   "url": "https://saeindia.org/eligibility-fees",
+   "checked": "Page confirmed INR fees, sections and collegiate clubs; it does not describe professional benefits in detail.",
+   "status": "verified",
+   "labs": [
+    "CDI"
+   ],
+   "id": "EC015",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "CDI",
+   "title": "HFTP membership",
+   "host": "Hospitality Financial and Technology Professionals (HFTP)",
+   "kind": "Professional body",
+   "join": "Membership for hospitality organisations, individual roles, academics and students; prices are not stated on the page.",
+   "expert_access": "Chapters, HFTP Connect online community, mentorship and volunteer roles, advisory councils, and the HITEC conference.",
+   "what_you_get": "HFTP Academy credentials (CHAE, CHTP), USALI resources, a research center, whitepapers and a job board.",
+   "reach": "Global: North America, Europe, Asia, Australia, India and the Caribbean listed as regions.",
+   "sap_lens": "SAP finance and CX practitioners serving hotels can use HFTP to learn hospitality accounting (USALI) and property technology that SAP must fit around.",
+   "agnostic_lens": "Vendor-neutral hospitality finance and technology body.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Interested in Membership",
+   "source_publisher": "Hospitality Financial and Technology Professionals",
+   "url": "https://www.hftp.org/hospitality_association/interested_in_membership/",
+   "checked": "Page confirmed regions, chapters, HFTP Connect, mentorship, certifications and HITEC; it lists no prices and names no India chapter.",
+   "status": "verified",
+   "labs": [
+    "CDI"
+   ],
+   "id": "EC016",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "CDI",
+   "title": "SAP for Retail Discussions",
+   "host": "SAP Community (SAP SE)",
+   "kind": "Practitioner community",
+   "join": "Open online forum on SAP Community; the board page does not describe sign-up or cost.",
+   "expert_access": "Q&A threads where practitioners answer SAP for Retail questions, with accepted solutions marked as resolved.",
+   "what_you_get": "Real problem-and-answer threads on POS data, assortments, merchandise hierarchies and deposits in SAP Retail.",
+   "reach": "Global online community.",
+   "sap_lens": "The SAP-side forum for retail: search past threads before asking, and answer questions to build visible expertise.",
+   "agnostic_lens": "Pair it with NRF or RAI for retail business context beyond SAP.",
+   "scores": {
+    "openness": 5,
+    "depth": 3,
+    "activity": 3,
+    "reach": 5,
+    "value": 3
+   },
+   "source_title": "SAP for Retail Discussions",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-for-retail-discussions/bd-p/retailforum-board",
+   "checked": "Page confirmed the board's purpose and recent threads; it shows no post dates or joining details.",
+   "status": "partly-verified",
+   "labs": [
+    "CDI"
+   ],
+   "id": "EC017",
+   "total": 19,
+   "sap": true
+  },
+  {
+   "lab": "CDI",
+   "title": "RAI member services",
+   "host": "Retailers Association of India (RAI)",
+   "kind": "Industry association",
+   "join": "Membership for retail businesses; types and fees are not stated on the page.",
+   "expert_access": "Complimentary passes to Member Networking Meets and Regional Summits, and subsidised entry to events such as the World Retail Congress and NRF.",
+   "what_you_get": "Trade and legislation updates, a daily retail newsletter, government-funded skill programmes through RASCI, and policy advocacy.",
+   "reach": "India; networking meets in Mumbai, Delhi, Chennai, Bangalore and other cities.",
+   "sap_lens": "SAP retail consultants in India can use RAI meets to hear retailer priorities that feed SAP S/4HANA for Retail and CX projects.",
+   "agnostic_lens": "Vendor-neutral Indian retail body; sibling to NRF for a global lens.",
+   "scores": {
+    "openness": 2,
+    "depth": 3,
+    "activity": 4,
+    "reach": 2,
+    "value": 3
+   },
+   "source_title": "Member Services & Benefits",
+   "source_publisher": "Retailers Association of India",
+   "url": "https://rai-web.rls.net.in/member-services-benefits.php",
+   "checked": "Page confirmed events, newsletter, RASCI training and advocacy; it gives no membership types, fees or member count.",
+   "status": "partly-verified",
+   "labs": [
+    "CDI"
+   ],
+   "id": "EC018",
+   "total": 14,
+   "sap": false
+  },
+  {
+   "lab": "CST",
+   "title": "IFT membership",
+   "host": "Institute of Food Technologists (IFT)",
+   "kind": "Professional body",
+   "join": "Paid membership: Networking and Engagement USD 126, Premier USD 265, student USD 50, emeritus USD 25; section dues extra where they apply.",
+   "expert_access": "Local sections, Member Connect, and IFT FIRST events within a global food-science community.",
+   "what_you_get": "IFT resources, research and community access, with recent-graduate rates for early-career members.",
+   "reach": "Global community, as the page describes.",
+   "sap_lens": "SAP consumer products and food practitioners can use IFT sections to learn food science and safety that drive SAP recipe, quality and batch traceability designs.",
+   "agnostic_lens": "Vendor-neutral food science body; siblings are IFST (UK) and AFST(I) (India).",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership Types",
+   "source_publisher": "Institute of Food Technologists",
+   "url": "https://ift.org/membership/membership-types",
+   "checked": "Page confirmed membership types and USD prices and section dues; it does not detail mentoring, divisions or member count.",
+   "status": "verified",
+   "labs": [
+    "CST"
+   ],
+   "id": "EC019",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "CST",
+   "title": "IFST membership",
+   "host": "Institute of Food Science and Technology (IFST)",
+   "kind": "Professional body",
+   "join": "Paid annual membership: student and early career GBP 27, Associate GBP 118, Member GBP 165, Fellow GBP 180.",
+   "expert_access": "The site lists regional branches, special interest groups, a mentorship programme and events, though this page does not describe them.",
+   "what_you_get": "Graded recognition from Associate to Fellow and routes to professional registration.",
+   "reach": "UK-based professional body.",
+   "sap_lens": "SAP practitioners in food manufacturing can use IFST groups to understand food safety and quality rules behind SAP QM and EHS processes.",
+   "agnostic_lens": "Vendor-neutral food science body; sibling to IFT and AFST(I).",
+   "scores": {
+    "openness": 5,
+    "depth": 5,
+    "activity": 3,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "Eligibility & Costs | Institute of Food Science and Technology",
+   "source_publisher": "Institute of Food Science and Technology",
+   "url": "https://www.ifst.org/node/9203",
+   "checked": "Page confirmed grades, fees and eligibility; branches, interest groups and mentoring appear only as site navigation, not described on the page.",
+   "status": "partly-verified",
+   "labs": [
+    "CST"
+   ],
+   "id": "EC020",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "CST",
+   "title": "AFST(I) membership and chapters",
+   "host": "Association of Food Scientists and Technologists (India)",
+   "kind": "Professional body",
+   "join": "Open to food professionals in academic, industrial and related work; fees are not stated on the page.",
+   "expert_access": "46 chapters with local committees, lectures and seminars, the annual ICFoST conference and the five-yearly IFCoN.",
+   "what_you_get": "Journal of Food Science and Technology online access, Indian Food Industry Mag, and awards and fellowships.",
+   "reach": "India-based, about 5,000 members and 46 chapters; head office at CSIR-CFTRI, Mysuru.",
+   "sap_lens": "SAP consultants serving Indian food and FMCG firms can use AFST(I) chapters to meet food technologists who own quality and product specifications.",
+   "agnostic_lens": "Vendor-neutral Indian food science body; sibling to IFT and IFST.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "About Us - Afsti",
+   "source_publisher": "Association of Food Scientists and Technologists (India)",
+   "url": "https://afsti.org/about-us",
+   "checked": "Page confirmed 1957 founding, about 5,000 members, 46 chapters, conferences and journals; it gives no fees.",
+   "status": "verified",
+   "labs": [
+    "CST"
+   ],
+   "id": "EC021",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "CST",
+   "title": "GS1 India industry engagement",
+   "host": "GS1 India",
+   "kind": "Standards body",
+   "join": "Businesses subscribe for GS1 barcodes with a one-time registration fee and annual fees; eligible micro-manufacturers can claim 80% MSME reimbursement up to INR 50,650.",
+   "expert_access": "National Industry Forums for Retail (NIFR) and Healthcare (NIFH), trade committees with industry associations, and education and training.",
+   "what_you_get": "Hands-on knowledge of GS1 identification standards (GTINs, barcodes, QR codes) and traceability initiatives such as farm-to-fork with FSSAI.",
+   "reach": "India, across retail, healthcare, transport and logistics.",
+   "sap_lens": "SAP consumer goods and retail consultants can use GS1 forums to get product master data (GTIN, labels) right in SAP MDG and EWM.",
+   "agnostic_lens": "Vendor-neutral standards body; part of the global GS1 system of standards used by any ERP.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "GS1 India Engagement with Industry | Supply Chain Safety",
+   "source_publisher": "GS1 India",
+   "url": "https://gs1india.org/how-we-engage-with-industry",
+   "checked": "Page confirmed the industry forums, trade committees, sector initiatives and subscription fee model; it describes no formal membership programme.",
+   "status": "verified",
+   "labs": [
+    "CST"
+   ],
+   "id": "EC022",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "CST",
+   "title": "SAP for Consumer Products Blogs",
+   "host": "SAP Community (SAP SE)",
+   "kind": "Practitioner community",
+   "join": "Open online blog board on SAP Community; the page invites readers to share a blog post but does not describe sign-up or cost.",
+   "expert_access": "Blog posts by practitioners and SAP on consumer products topics, with comments, plus pointers to the SAP Customer Engagement Initiative.",
+   "what_you_get": "Practical tips and cases on SAP in consumer products, such as SAP QM for food safety audits.",
+   "reach": "Global online community.",
+   "sap_lens": "The SAP-side board for consumer products: read cases, then publish your own blog post to show expertise.",
+   "agnostic_lens": "Pair it with IFT, IFST or GS1 for vendor-neutral food and product-data practice.",
+   "scores": {
+    "openness": 5,
+    "depth": 3,
+    "activity": 2,
+    "reach": 5,
+    "value": 3
+   },
+   "source_title": "SAP for Consumer Products Blogs",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-for-consumer-products-blogs/bg-p/consumer-productsblog-board",
+   "checked": "Page confirmed the board's purpose and post headlines; no post dates were visible, so current activity could not be confirmed.",
+   "status": "partly-verified",
+   "labs": [
+    "CST"
+   ],
+   "id": "EC023",
+   "total": 18,
+   "sap": true
+  },
+  {
+   "lab": "HLT",
+   "title": "HIMSS individual membership",
+   "host": "HIMSS",
+   "kind": "Professional body",
+   "join": "Free Digital Membership (newsletters and HIMSSTV); paid individual and student memberships, student USD 49; individual price not stated on the page.",
+   "expert_access": "Chapters, communities such as Nursing Informatics, Executive and Emerging Healthcare Leaders, members-only event pricing, and chances to host webinars.",
+   "what_you_get": "Exclusive learning, a network of digital-health peers, and professional development.",
+   "reach": "Global; the page calls it the world's largest community in digital health.",
+   "sap_lens": "SAP healthcare and HR practitioners can use HIMSS communities to understand clinical systems and interoperability that SAP back-office platforms must connect to.",
+   "agnostic_lens": "Vendor-neutral digital health body; pairs with HL7 International for standards.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Individual Membership for Health Professionals | HIMSS",
+   "source_publisher": "HIMSS",
+   "url": "https://www.himss.org/membership-types/individual",
+   "checked": "Page confirmed free digital membership, the USD 49 student price, chapters and communities; it gives no individual price or India details.",
+   "status": "verified",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EC024",
+   "total": 24,
+   "sap": false
+  },
+  {
+   "lab": "HLT",
+   "title": "DIA membership",
+   "host": "DIA (Drug Information Association)",
+   "kind": "Professional body",
+   "join": "Paid membership: standard USD 325 a year, two-year USD 585, student USD 55; employer-sponsored Enterprise Associate Membership also offered.",
+   "expert_access": "Member-only online communities, the DIA Community Mentoring Program, complimentary webinars and discounted global meetings.",
+   "what_you_get": "Free professional development courses, continuing education credits and a career center.",
+   "reach": "Global; professionals from 75+ countries have engaged with DIA, as the page states.",
+   "sap_lens": "SAP life sciences practitioners can use DIA communities to learn regulatory and clinical processes behind SAP GxP, quality and serialization work.",
+   "agnostic_lens": "Vendor-neutral life sciences body; sibling to ISPE for manufacturing and engineering.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "DIA - Membership / Join DIA",
+   "source_publisher": "DIA",
+   "url": "https://diaglobal.org/en/membership",
+   "checked": "Page confirmed prices, communities, mentoring, webinars and the 75+ countries figure; it gives no member count.",
+   "status": "verified",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EC025",
+   "total": 24,
+   "sap": false
+  },
+  {
+   "lab": "HLT",
+   "title": "HL7 International membership",
+   "host": "HL7 International",
+   "kind": "Standards body",
+   "join": "Paid membership; see site (the page invites you to join but lists no prices or tiers).",
+   "expert_access": "Voting on standards, members-only webinars, discounted events including Working Group Meetings, and networking with industry leaders.",
+   "what_you_get": "Discounts on education, training and HL7 certification, including FHIR, and a say in healthcare interoperability standards.",
+   "reach": "More than 1,600 members from over 50 countries, including more than 500 corporate members.",
+   "sap_lens": "SAP practitioners integrating patient or clinical data can use HL7 and FHIR resources to design interfaces between SAP and clinical systems.",
+   "agnostic_lens": "Vendor-neutral standards body; the FHIR standard is used across all health IT vendors.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Learn About HL7 International",
+   "source_publisher": "HL7 International",
+   "url": "https://info.hl7.org/learn-more",
+   "checked": "Page confirmed member benefits and the 1,600+ members from 50+ countries; it gives no prices and does not describe work groups.",
+   "status": "verified",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EC026",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "HLT",
+   "title": "ISPE Communities of Practice (ISPE Engage)",
+   "host": "ISPE (International Society for Pharmaceutical Engineering)",
+   "kind": "Practitioner community",
+   "join": "Communities of Practice are a free benefit of ISPE membership; non-members join ISPE first.",
+   "expert_access": "23 technical Communities of Practice (including GAMP, Pharma 4.0, AI and Supply Chain) with discussion forums and a searchable member network on ISPE Engage.",
+   "what_you_get": "Topic forums plus a knowledge library of articles, presentations and white papers.",
+   "reach": "Global pharmaceutical professionals; ISPE also runs an India Affiliate.",
+   "sap_lens": "SAP life sciences practitioners can use the GAMP and Pharma 4.0 communities to learn computer system validation expectations for SAP in GxP settings.",
+   "agnostic_lens": "Vendor-neutral pharma engineering community; sibling to DIA for regulatory and clinical topics.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "ISPE Engage - Communities of Practice",
+   "source_publisher": "ISPE",
+   "url": "https://ispe.org/Communities-Practice",
+   "checked": "Page confirmed 23 technical CoPs, member-only access and ISPE Engage features; it gives no member count.",
+   "status": "verified",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EC027",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "HLT",
+   "title": "ASUG Life Sciences Community",
+   "host": "ASUG (Americas' SAP Users' Group)",
+   "kind": "User group",
+   "join": "Log in to join the group as an ASUG member; ASUG membership is organisation-based (employees of member organisations get access) and the pages state no price.",
+   "expert_access": "Monthly virtual Community Conversations, educational webcasts with SAP experts and partners, local chapter meetings and a private LinkedIn group.",
+   "what_you_get": "Peer practice for SAP in pharma, biotech and medical devices on regulatory compliance, supply chain resilience and digital transformation.",
+   "reach": "Americas-based SAP user community with chapters and conferences.",
+   "sap_lens": "This is the SAP-side industry community for life sciences; use it to compare validated SAP landscapes with peers.",
+   "agnostic_lens": "Balance it with ISPE or DIA for vendor-neutral GxP and regulatory depth.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 4,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "Life Sciences Community",
+   "source_publisher": "ASUG",
+   "url": "https://www.asug.com/groups/life-sciences-community",
+   "checked": "Page confirmed the activities and that you log in to join; it does not state cost.",
+   "status": "partly-verified",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EC028",
+   "total": 17,
+   "sap": true
+  },
+  {
+   "lab": "FIN",
+   "title": "GARP membership and chapters",
+   "host": "Global Association of Risk Professionals (GARP)",
+   "kind": "Professional body",
+   "join": "Join online through GARP's registration portal. Standard Individual USD 195 a year; Certification/Certificate Holder USD 150 a year (taxes extra).",
+   "expert_access": "Free priority registration for chapter meetings worldwide, members-only dinners, symposia, and an on-demand library of webcasts and chapter presentations.",
+   "what_you_get": "Risk curriculum content, webcasts, event discounts and a peer network of risk managers.",
+   "reach": "Global: risk managers across 150 countries.",
+   "sap_lens": "Useful context for SAP practitioners working on risk, regulatory reporting or SAP Financial Services Data Management, where risk vocabulary drives requirements.",
+   "agnostic_lens": "Vendor-neutral risk profession body; pairs with CFA Institute and India's IIBF, which partners with GARP.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership",
+   "source_publisher": "GARP",
+   "url": "https://www.garp.org/membership",
+   "checked": "Page confirmed both membership prices, chapter meeting access, the multimedia library and the 150-country reach.",
+   "status": "verified",
+   "labs": [
+    "FIN"
+   ],
+   "id": "EC029",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "FIN",
+   "title": "FINOS open source community and special interest groups",
+   "host": "Fintech Open Source Foundation (FINOS), a Linux Foundation project",
+   "kind": "Open expert network",
+   "join": "Anyone can join a special interest group by subscribing to its mailing list and attending meetings; no paid membership is needed to contribute to existing projects. Corporate membership is tiered and paid.",
+   "expert_access": "Open SIG and standards meetings on the FINOS calendar, community calls, Slack, an Ambassador Program and the Open Source in Finance Forum events.",
+   "what_you_get": "Hands-on contribution to financial-services open source and standards such as FDC3, CDM, Legend and Common Cloud Controls alongside bank engineers.",
+   "reach": "Global; platinum members include large banks and technology firms.",
+   "sap_lens": "SAP integration architects can study FINOS CDM and FDC3 as open data and interoperability models to map against SAP banking and treasury interfaces.",
+   "agnostic_lens": "Vendor-neutral open source and open standards forum for financial services; sibling to other Linux Foundation communities such as LF Energy and CNCF.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 5,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Participate",
+   "source_publisher": "FINOS Community",
+   "url": "https://community.finos.org/docs/journey/participate",
+   "checked": "Participate page confirmed open SIG joining and that no paid membership is required to contribute; home page confirmed projects, events and member tiers.",
+   "status": "verified",
+   "labs": [
+    "FIN"
+   ],
+   "id": "EC030",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "FIN",
+   "title": "CFA Institute membership and local CFA Societies",
+   "host": "CFA Institute",
+   "kind": "Professional body",
+   "join": "Pick a membership type (Charterholder, Professional or Associate), optionally add a local society, and complete the application. Paid membership; see site.",
+   "expert_access": "Local CFA Society events, members-only groups and webinars, a member directory and volunteer roles.",
+   "what_you_get": "Member-only webinars, Practical Skills Modules, job board early access and a local investment network.",
+   "reach": "Global: 200,000+ members, around 160 societies, 160+ markets.",
+   "sap_lens": "SAP finance and banking consultants can use society events to learn how investment and treasury teams think before designing SAP S/4HANA Treasury or Financial Services solutions.",
+   "agnostic_lens": "Vendor-neutral investment profession body; siblings include GARP for risk and CAIA for alternatives.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership",
+   "source_publisher": "CFA Institute",
+   "url": "https://www.cfainstitute.org/membership",
+   "checked": "Page confirmed the three membership types, society add-on, benefits and reach figures; no price is stated.",
+   "status": "verified",
+   "labs": [
+    "FIN"
+   ],
+   "id": "EC031",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "FIN",
+   "title": "IIBF Ordinary Membership",
+   "host": "Indian Institute of Banking & Finance (IIBF)",
+   "kind": "Professional body",
+   "join": "Register online; open to employees of recognised banks and IIBF institutional members in India. Fee INR 1,500 plus 18% GST (INR 1,770) for Indian applicants, USD 150 for overseas applicants.",
+   "expert_access": "Professional Development Centres in several Indian cities, Member Education Series webinars, conclaves and training programmes.",
+   "what_you_get": "Access to banking certifications such as JAIIB and CAIIB, learning resources and banking-specific professional development.",
+   "reach": "India, with zonal centres and PDCs; partnerships with GARP, CISI, IIM Calcutta and others.",
+   "sap_lens": "SAP banking consultants in India can use IIBF programmes to understand Indian bank operations, KYC/AML and credit processes before mapping them to SAP for Banking.",
+   "agnostic_lens": "Vendor-neutral national banking body; complements global bodies such as CFA Institute and GARP.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "Ordinary Membership",
+   "source_publisher": "Indian Institute of Banking & Finance",
+   "url": "https://iibf.org.in/ordinarymembership",
+   "checked": "Membership page confirmed eligibility, online registration and fees; the IIBF home page confirmed PDCs, webinars and certifications. Member benefits beyond that are not detailed.",
+   "status": "verified",
+   "labs": [
+    "FIN"
+   ],
+   "id": "EC032",
+   "total": 17,
+   "sap": false
+  },
+  {
+   "lab": "FIN",
+   "title": "SAP for Banking group on SAP Community",
+   "host": "SAP",
+   "kind": "User group",
+   "join": "Sign in to SAP Community with an SAP user account; the page itself shows no join button.",
+   "expert_access": "Discussions board and blogs where SAP product and topic experts and members post; questions can be asked and answered.",
+   "what_you_get": "Banking-specific SAP solution discussions and customer stories.",
+   "reach": "Global online group; the page shows about 243 discussion posts and 204 blogs.",
+   "sap_lens": "Direct SAP-side venue for banking questions on SAP solutions, with Product and Topic Experts among contributors.",
+   "agnostic_lens": "Pair with vendor-neutral bodies such as FINOS or GARP so the banking domain is not seen only through one vendor.",
+   "scores": {
+    "openness": 5,
+    "depth": 3,
+    "activity": 2,
+    "reach": 4,
+    "value": 3
+   },
+   "source_title": "SAP for Banking",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-for-banking/gh-p/banking",
+   "checked": "Page confirmed the two boards and their post counts and lists a Product and Topic Expert; it does not state how to join, cost or recent post dates.",
+   "status": "partly-verified",
+   "labs": [
+    "FIN"
+   ],
+   "id": "EC033",
+   "total": 17,
+   "sap": true
+  },
+  {
+   "lab": "ITE",
+   "title": "SAP Community (Q&A, blogs, groups and events)",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Register an SAP user account and profile, log in and introduce yourself in the Welcome Corner; the page does not say whether it is free.",
+   "expert_access": "Product and technology Q&A, blogs by SAP and by members, interest groups and livestreamed events.",
+   "what_you_get": "Answers from SAP experts and peers across SAP BTP, ABAP, integration and analytics.",
+   "reach": "Global online community; size is not stated on the page.",
+   "sap_lens": "The primary SAP-side expert community for any SAP practitioner, from BTP developers to architects.",
+   "agnostic_lens": "Balance with vendor-neutral communities such as CNCF Community Groups and IEEE Computer Society.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "SAP Community tour",
+   "source_publisher": "SAP Developer Center",
+   "url": "https://developers.sap.com/tutorials/community-tour.html",
+   "checked": "Tutorial confirmed Q&A, blogs, groups, events and the sign-up steps; it does not state cost or community size.",
+   "status": "partly-verified",
+   "labs": [
+    "ITE"
+   ],
+   "id": "EC034",
+   "total": 24,
+   "sap": true
+  },
+  {
+   "lab": "ITE",
+   "title": "ISACA membership and chapters",
+   "host": "ISACA",
+   "kind": "Professional body",
+   "join": "Join online through ISACA's store as a Professional, Recent Graduate or Student. Paid membership; see site.",
+   "expert_access": "200+ local chapters, the Engage online community, a Mentorship Program, free webinars and conferences.",
+   "what_you_get": "72+ free CPE credits, exam and conference discounts, audit programs and career support in IT governance, audit, risk and security.",
+   "reach": "Global: more than 185,000 IS/IT professionals, 200+ chapters.",
+   "sap_lens": "SAP GRC, security and audit consultants can use ISACA chapters and audit programs to frame SAP access control and IT general controls work.",
+   "agnostic_lens": "Vendor-neutral IT governance body; siblings include (ISC)2 and IEEE Computer Society.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Membership",
+   "source_publisher": "ISACA",
+   "url": "https://www.isaca.org/membership",
+   "checked": "Page confirmed membership categories, chapters, Engage, mentorship, CPE and the 185,000 figure; no prices are listed.",
+   "status": "verified",
+   "labs": [
+    "ITE"
+   ],
+   "id": "EC035",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "ITE",
+   "title": "CNCF Community Groups",
+   "host": "Cloud Native Computing Foundation (CNCF)",
+   "kind": "Practitioner community",
+   "join": "Browse groups on the Open Community Groups site and attend events; the page does not say how to join or whether it is free.",
+   "expert_access": "Local in-person meetups, workshops and virtual events on Kubernetes, platform engineering and AI agents.",
+   "what_you_get": "Hands-on learning from cloud native practitioners at local and virtual meetups.",
+   "reach": "Global: 310 groups, about 97,700 members and 6,600+ events listed.",
+   "sap_lens": "SAP BTP Kyma users can learn the underlying Kubernetes and cloud native practices from these groups.",
+   "agnostic_lens": "Vendor-neutral open source community under the Linux Foundation, sibling to FINOS and LF Energy.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 5,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "CNCF Community Groups",
+   "source_publisher": "Open Community Groups",
+   "url": "https://ocgroups.dev/cncf",
+   "checked": "Page confirmed group, member and event counts and a regional spread including Asia; it does not state how to join or the cost, and lists only one India group event.",
+   "status": "partly-verified",
+   "labs": [
+    "ITE"
+   ],
+   "id": "EC036",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "ITE",
+   "title": "IEEE Computer Society membership",
+   "host": "IEEE Computer Society",
+   "kind": "Professional body",
+   "join": "Join through the membership page as Professional or Student; special dues may apply for students, low income and developing nations. Paid membership; see site.",
+   "expert_access": "Local chapters, technical communities, 182 conferences a year and peer-reviewed publications.",
+   "what_you_get": "Digital library access, standards and bodies of knowledge, scholarships and travel grants.",
+   "reach": "Global: 168 countries, 370,000+ community members.",
+   "sap_lens": "SAP architects can draw on IEEE CS bodies of knowledge and standards to ground SAP BTP and integration designs in vendor-neutral engineering practice.",
+   "agnostic_lens": "Vendor-neutral computing body; sibling to ISACA for governance and the Computer Society of India nationally.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership",
+   "source_publisher": "IEEE Computer Society",
+   "url": "https://www.computer.org/membership",
+   "checked": "Page confirmed membership options, chapters, technical communities and the reach figures; no prices are stated.",
+   "status": "verified",
+   "labs": [
+    "ITE"
+   ],
+   "id": "EC037",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "ITE",
+   "title": "Computer Society of India (CSI) Individual Membership",
+   "host": "Computer Society of India",
+   "kind": "Professional body",
+   "join": "Individual membership for graduates working in computer science, IT or related fields; fees are in a linked fee structure document.",
+   "expert_access": "Chapter, regional and national CSI events, plus links with engineering college student branches.",
+   "what_you_get": "Networking with academic and industry professionals, learning on emerging technologies and leadership roles.",
+   "reach": "India: branches across the country; founded in 1965.",
+   "sap_lens": "SAP professionals in India can use CSI chapters to speak and network with IT leaders and student branches on enterprise systems.",
+   "agnostic_lens": "Vendor-neutral national IT body; affiliated with IFIP and SEARCC, and a national counterpart to IEEE Computer Society.",
+   "scores": {
+    "openness": 4,
+    "depth": 3,
+    "activity": 3,
+    "reach": 2,
+    "value": 3
+   },
+   "source_title": "Individual Membership",
+   "source_publisher": "Computer Society of India",
+   "url": "https://csiindia.org/home/MembersArea",
+   "checked": "Page confirmed eligibility, the four membership categories and benefits; fee amount and chapter count are not stated on the page.",
+   "status": "verified",
+   "labs": [
+    "ITE"
+   ],
+   "id": "EC038",
+   "total": 15,
+   "sap": false
+  },
+  {
+   "lab": "COM",
+   "title": "TM Forum membership and open community",
+   "host": "TM Forum",
+   "kind": "Industry association",
+   "join": "Organisations become members after contacting TM Forum; a free account gives access to news, free events and the open community. Membership cost not stated.",
+   "expert_access": "Member collaboration projects, industry missions and training; free events for registered users.",
+   "what_you_get": "Exposure to Open APIs and the Open Digital Architecture used by telcos, plus upskilling.",
+   "reach": "Global: 800+ organisations in 110 countries.",
+   "sap_lens": "SAP telco consultants (BRIM, S/4HANA for telecom) can map SAP solutions to TM Forum Open APIs and ODA components.",
+   "agnostic_lens": "Vendor-neutral telecom standards alliance; sibling to GSMA for mobile.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "About TM Forum",
+   "source_publisher": "TM Forum",
+   "url": "https://www.tmforum.org/about-tm-forum",
+   "checked": "About page confirmed 800+ organisations, 110 countries, Open APIs and ODA; the membership page confirmed a free account for the open community but no eligibility or price details.",
+   "status": "partly-verified",
+   "labs": [
+    "COM"
+   ],
+   "id": "EC039",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "COM",
+   "title": "IEEE Communications Society (ComSoc) membership",
+   "host": "IEEE Communications Society",
+   "kind": "Professional body",
+   "join": "Add ComSoc to IEEE membership (USD 71 Preferred or USD 33 Essential), join as an Affiliate (USD 109.50), or as a student for IEEE dues plus USD 1.",
+   "expert_access": "Professional and student chapters, technical committees, 40+ conferences and career webinars.",
+   "what_you_get": "Journals, training courses and a global network of communications engineers.",
+   "reach": "Global: 44,000+ members.",
+   "sap_lens": "SAP practitioners in telecom can use ComSoc webinars and chapters to understand 5G and network technology behind telco business processes.",
+   "agnostic_lens": "Vendor-neutral communications engineering body; sibling to GSMA and TM Forum.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Membership",
+   "source_publisher": "IEEE ComSoc",
+   "url": "https://www.comsoc.org/membership",
+   "checked": "Page confirmed join routes, all stated prices, chapters, technical committees and 44,000+ members.",
+   "status": "verified",
+   "labs": [
+    "COM"
+   ],
+   "id": "EC040",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "COM",
+   "title": "Internet Society chapters and special interest groups",
+   "host": "Internet Society",
+   "kind": "Open expert network",
+   "join": "Join a local chapter or a special interest group via the Join a Chapter link; the page does not state whether it is free.",
+   "expert_access": "Chapter events on security, IPv6 and broadband, special interest groups, courses and fellowships.",
+   "what_you_get": "Courses, a global network of Internet practitioners and volunteer opportunities.",
+   "reach": "Global: more than 110 active chapters across six continents.",
+   "sap_lens": "SAP network and security practitioners can use ISOC courses and chapters for open-Internet and security fundamentals that sit under cloud deployments.",
+   "agnostic_lens": "Vendor-neutral Internet community; sibling to IETF-related groups and IEEE ComSoc.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 3,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Join a Chapter",
+   "source_publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/take-action/join-chapter",
+   "checked": "Chapter page confirmed 110+ chapters and chapter activities; neither it nor the join page states the cost.",
+   "status": "partly-verified",
+   "labs": [
+    "COM"
+   ],
+   "id": "EC041",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "COM",
+   "title": "GSMA membership",
+   "host": "GSMA",
+   "kind": "Industry association",
+   "join": "Organisations join as Operator, Industry, Rapporteur or Community members; fees are on a separate contributions page.",
+   "expert_access": "Working groups on networks, roaming, eSIM, emerging technology and fraud and security, plus MWC and M360 events.",
+   "what_you_get": "A view of mobile ecosystem standards and priorities; learners usually reach it through their employer or events.",
+   "reach": "Global: over 1,100 member organisations.",
+   "sap_lens": "SAP telecom and IoT practitioners can follow GSMA working groups to understand eSIM, roaming and IoT needs behind SAP solutions.",
+   "agnostic_lens": "Vendor-neutral mobile industry association; sibling to TM Forum and IEEE ComSoc.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 3
+   },
+   "source_title": "Become a GSMA Member",
+   "source_publisher": "GSMA",
+   "url": "https://www.gsma.com/get-involved/gsma-membership/become-a-gsma-member/",
+   "checked": "Page confirmed the four membership categories, working group links and 1,100+ members; fees are not stated.",
+   "status": "verified",
+   "labs": [
+    "COM"
+   ],
+   "id": "EC042",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "COM",
+   "title": "SAP for Telecommunications group on SAP Community",
+   "host": "SAP",
+   "kind": "User group",
+   "join": "Sign in to SAP Community with an SAP user account; the page shows no join steps.",
+   "expert_access": "Discussions board and blogs where SAP users share practices and troubleshoot.",
+   "what_you_get": "Telecom-specific SAP discussions, for example AI network management and personalisation.",
+   "reach": "Global online group; about 38 discussion posts and 55 blogs shown.",
+   "sap_lens": "The SAP-side venue for telecom questions on SAP solutions such as BRIM.",
+   "agnostic_lens": "Balance with TM Forum and GSMA for vendor-neutral telecom standards.",
+   "scores": {
+    "openness": 5,
+    "depth": 2,
+    "activity": 2,
+    "reach": 4,
+    "value": 2
+   },
+   "source_title": "SAP for Telecommunications",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-for-telecommunications/gh-p/telecommunications",
+   "checked": "Page confirmed the boards and post counts; it does not state how to join, cost or recent activity dates.",
+   "status": "partly-verified",
+   "labs": [
+    "COM"
+   ],
+   "id": "EC043",
+   "total": 15,
+   "sap": true
+  },
+  {
+   "lab": "UTL",
+   "title": "IEEE Power & Energy Society (PES) membership",
+   "host": "IEEE Power & Energy Society",
+   "kind": "Professional body",
+   "join": "Join through the IEEE membership catalog; IEEE students add PES for USD 1, and Affiliate membership is open to non-IEEE members. Standard price not stated.",
+   "expert_access": "Local chapters, technical committees and working groups, webinars and global conferences such as the General Meeting.",
+   "what_you_get": "Resource Center library, CEUs and PDHs, and a path into standards work.",
+   "reach": "Global: over 40,000 members.",
+   "sap_lens": "SAP for Utilities consultants can use PES webinars to understand grid operations behind IS-U and asset management processes.",
+   "agnostic_lens": "Vendor-neutral power engineering body; sibling to CIGRE.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Membership",
+   "source_publisher": "IEEE PES",
+   "url": "https://www.ieee-pes.org/membership/",
+   "checked": "Page confirmed join routes, student pricing, benefits and the 40,000+ member figure.",
+   "status": "verified",
+   "labs": [
+    "UTL"
+   ],
+   "id": "EC044",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "UTL",
+   "title": "CIGRE membership and Study Committees",
+   "host": "CIGRE",
+   "kind": "Professional body",
+   "join": "Join online as Individual Member I, Individual Member II (under 35, discounted) or Student (free for full-time tertiary students); costs vary by country.",
+   "expert_access": "16 Study Committees, 60+ National Committees, the Paris Session and symposia.",
+   "what_you_get": "Free access to e-CIGRE publications, 930+ technical brochures and ELECTRA.",
+   "reach": "Global: over 90 countries and 60+ National Committees.",
+   "sap_lens": "SAP asset and utilities practitioners can use CIGRE brochures to understand transmission and distribution asset practices that SAP EAM supports.",
+   "agnostic_lens": "Vendor-neutral power system expert body; pairs with IEEE PES.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "How to join",
+   "source_publisher": "CIGRE",
+   "url": "https://www.cigre.org/GB/join/how-to-join",
+   "checked": "Join page confirmed categories, free student membership, country-based pricing and benefits; home page confirmed reach.",
+   "status": "verified",
+   "labs": [
+    "UTL"
+   ],
+   "id": "EC045",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "UTL",
+   "title": "LF Energy open source projects and community",
+   "host": "LF Energy (Linux Foundation)",
+   "kind": "Open expert network",
+   "join": "Projects welcome participation from anyone through Slack, mailing lists and public calls; the page does not state whether it is free.",
+   "expert_access": "Public project meetings on a community calendar, TAC meetings, Slack and an Ambassador Program.",
+   "what_you_get": "Hands-on work on grid software such as PowSyBl, Power Grid Model, EVerest and OpenSTEF.",
+   "reach": "Global: 35+ projects, 80+ member organisations, 270+ contributing organisations.",
+   "sap_lens": "SAP integration architects can study LF Energy grid data projects to see how open tools sit beside SAP utility back-office systems.",
+   "agnostic_lens": "Vendor-neutral open source energy foundation; sibling to FINOS and CNCF.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Getting Involved in Projects",
+   "source_publisher": "LF Energy TAC",
+   "url": "https://tac.lfenergy.org/engagement/",
+   "checked": "Engagement page confirmed open participation channels; the home page confirmed projects and reach. Cost is not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "UTL"
+   ],
+   "id": "EC046",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "UTL",
+   "title": "Association of Energy Engineers (AEE) membership",
+   "host": "Association of Energy Engineers",
+   "kind": "Professional body",
+   "join": "Join via the membership types and dues page (individual, corporate, academic). Paid membership; see site.",
+   "expert_access": "Local chapters, AEE World and regional shows, member webinars with free CEUs and a Mentorship Program.",
+   "what_you_get": "Energy management learning and certification paths such as Certified Energy Manager.",
+   "reach": "Global: members in over 140 countries; regions include Asia Subcontinent (with India).",
+   "sap_lens": "SAP sustainability and utilities practitioners can use AEE to learn energy efficiency practices behind SAP sustainability and energy data reporting.",
+   "agnostic_lens": "Vendor-neutral energy professionals body; complements IEEE PES and CIGRE.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "The Power of Community: Be an AEE Member",
+   "source_publisher": "Association of Energy Engineers",
+   "url": "https://www.aeecenter.org/aee-news/the-power-of-community-be-an-aee-member/",
+   "checked": "Page confirmed chapters, events, webinars, mentorship menu item and 140+ countries; the regions page confirmed India in Asia Subcontinent. Dues are not stated.",
+   "status": "verified",
+   "labs": [
+    "UTL"
+   ],
+   "id": "EC047",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "UTL",
+   "title": "SAP for Utilities group on SAP Community",
+   "host": "SAP",
+   "kind": "User group",
+   "join": "Sign in to SAP Community with an SAP user account; the page shows no join steps.",
+   "expert_access": "Discussions board where Product and Topic Experts and members answer questions, plus an energy-focused board.",
+   "what_you_get": "Practical help on SAP IS-U and S/4HANA Utilities issues.",
+   "reach": "Global online group; about 7,000 discussion posts and 797 posts on the energy board.",
+   "sap_lens": "The main SAP-side Q&A venue for IS-U and S/4HANA Utilities practitioners.",
+   "agnostic_lens": "Balance with IEEE PES, CIGRE and LF Energy for the vendor-neutral grid view.",
+   "scores": {
+    "openness": 5,
+    "depth": 4,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "SAP for Utilities",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-for-utilities/gh-p/utilities",
+   "checked": "Page confirmed the boards, post counts and Product and Topic Expert members; it does not state how to join, cost or community calls.",
+   "status": "partly-verified",
+   "labs": [
+    "UTL"
+   ],
+   "id": "EC048",
+   "total": 20,
+   "sap": true
+  },
+  {
+   "lab": "RES",
+   "title": "RICS membership and community",
+   "host": "Royal Institution of Chartered Surveyors (RICS)",
+   "kind": "Professional body",
+   "join": "Qualify as Associate (AssocRICS) or Chartered (MRICS) through experience-based routes and assessments. Paid membership; see site.",
+   "expert_access": "Online forums, local meetups, mentorship, the Matrics network for early-career professionals, regional boards and CPD events.",
+   "what_you_get": "A recognised real estate and surveying qualification and a global network of chartered professionals.",
+   "reach": "Global, with active communities including India and Sri Lanka.",
+   "sap_lens": "SAP Real Estate (RE-FX) consultants can use RICS standards and CPD to understand valuation and lease practices behind SAP real estate contracts.",
+   "agnostic_lens": "Vendor-neutral property profession body; siblings include ULI and IFMA.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Join RICS",
+   "source_publisher": "RICS",
+   "url": "https://www.rics.org/join-rics",
+   "checked": "Join page confirmed Associate and Chartered routes and eligibility; the Building RICS Community page confirmed forums, mentorship, Matrics and events. Fees and member numbers are not stated.",
+   "status": "verified",
+   "labs": [
+    "RES"
+   ],
+   "id": "EC049",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "RES",
+   "title": "ULI membership, District Councils and networks",
+   "host": "Urban Land Institute (ULI)",
+   "kind": "Industry association",
+   "join": "Use the Get Started link or contact ULI customer service; join steps and prices are not stated on the page.",
+   "expert_access": "District Council programmes, Fall and Spring Meetings, Young Leaders Group, Women's Leadership Initiative and a member directory.",
+   "what_you_get": "Cross-disciplinary land use and development learning and networks on healthy places, housing and resilience.",
+   "reach": "Global: over 45,000 members.",
+   "sap_lens": "SAP real estate and construction practitioners can use ULI to learn development and investment logic before designing SAP RE-FX or project systems.",
+   "agnostic_lens": "Vendor-neutral land use network; sibling to RICS and CoreNet Global.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Your Membership, Your Network",
+   "source_publisher": "Urban Land Institute",
+   "url": "https://uli.org/your-membership-your-network/",
+   "checked": "Page confirmed District Councils, events, affinity groups and 45,000+ members; it does not state prices, join steps or Asia Pacific activity.",
+   "status": "partly-verified",
+   "labs": [
+    "RES"
+   ],
+   "id": "EC050",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "RES",
+   "title": "IFMA membership, chapters and councils",
+   "host": "International Facility Management Association (IFMA)",
+   "kind": "Professional body",
+   "join": "Join online; Professional from USD 249, Discovery USD 49, Retired/Unemployed and Military USD 100, FM Educator free; prices vary by location.",
+   "expert_access": "Chapters, councils and communities (first-year members join at least one), the Engage forum for peers and mentors, and World Workplace events.",
+   "what_you_get": "Facility management credentials (CFM, FMP, SFP) discounts, research and the Knowledge Library.",
+   "reach": "Global: 26,000+ facility leaders.",
+   "sap_lens": "SAP EAM and real estate practitioners can use IFMA to learn facility operations that SAP maintenance and space management support.",
+   "agnostic_lens": "Vendor-neutral facility management body; complements RICS and OSCRE.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Membership",
+   "source_publisher": "IFMA",
+   "url": "https://www.ifma.org/membership/",
+   "checked": "Page confirmed join methods, stated starting prices, chapters, Engage and the 26,000+ figure.",
+   "status": "verified",
+   "labs": [
+    "RES"
+   ],
+   "id": "EC051",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "RES",
+   "title": "IGBC Individual Membership and local chapters",
+   "host": "Indian Green Building Council (IGBC), part of CII",
+   "kind": "Industry association",
+   "join": "Individual membership INR 3,000 a year, INR 12,000 for 5 years or INR 20,000 for 10 years (plus 18% GST); organisational tiers also available.",
+   "expert_access": "Local chapter activities across about 32 Indian locations and IGBC programmes.",
+   "what_you_get": "Green building knowledge, programme discounts and a network of architects, engineers and developers.",
+   "reach": "India: chapters in cities including Hyderabad, Mumbai, Delhi, Bangalore and Pune.",
+   "sap_lens": "SAP sustainability and real estate practitioners in India can use IGBC to understand green building ratings that feed SAP sustainability reporting for property portfolios.",
+   "agnostic_lens": "Vendor-neutral national green building body; a member of the World Green Building Council network.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 2,
+    "value": 4
+   },
+   "source_title": "IGBC Membership",
+   "source_publisher": "Indian Green Building Council",
+   "url": "https://igbc.in/igbc-membership",
+   "checked": "Page confirmed membership types, all stated fees and chapter locations; individual benefits are described only briefly and member counts are not given.",
+   "status": "verified",
+   "labs": [
+    "RES"
+   ],
+   "id": "EC052",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "RES",
+   "title": "OSCRE International working groups and standards",
+   "host": "OSCRE International",
+   "kind": "Standards body",
+   "join": "Corporate membership; individuals can register to stay in touch. Fees not stated; contact OSCRE.",
+   "expert_access": "Workgroups, committees, Innovation Forums, workshops and webinars; OSCRE Academy courses.",
+   "what_you_get": "Access to the OSCRE Industry Data Model and training in real estate data governance.",
+   "reach": "Global corporate membership representing nearly 900,000 team members.",
+   "sap_lens": "SAP RE-FX and data architects can map SAP real estate master data to the OSCRE Industry Data Model; SAP Community has no dedicated real estate industry group, so RE-FX questions sit in the Financial Management Q&A area.",
+   "agnostic_lens": "Vendor-neutral real estate data standards body; complements RICS, ULI and IFMA.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Join OSCRE",
+   "source_publisher": "OSCRE International",
+   "url": "https://www.oscre.org/Join-OSCRE",
+   "checked": "Join and About pages confirmed corporate-only membership, benefits, the Industry Data Model and events; fees are not stated.",
+   "status": "verified",
+   "labs": [
+    "RES"
+   ],
+   "id": "EC053",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "HCM",
+   "title": "SHRM India membership",
+   "host": "SHRM (Society for Human Resource Management)",
+   "kind": "Professional body",
+   "join": "Paid membership; the India page lists Global (India) membership at INR 4,067 a year and Student membership at INR 3,237 a year.",
+   "expert_access": "Members can ask certified HR Knowledge Advisors and network with peers 24/7 on SHRM Connect and through chapters.",
+   "what_you_get": "Templates, toolkits, webinars, compliance resources, research, HR Quarterly magazine and member pricing on events and certification.",
+   "reach": "The page cites 340,000+ HR professionals worldwide and an India support desk.",
+   "sap_lens": "Use the peer network to test how HR policies and compliance rules land before configuring them in SAP SuccessFactors.",
+   "agnostic_lens": "A broad HR practice home for policy, compliance and people-management questions in any HR system.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 5,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "SHRM India Membership",
+   "source_publisher": "SHRM",
+   "url": "https://www.shrm.org/in/membership",
+   "checked": "Read the SHRM India membership page: tiers, INR prices, benefits and reach. The page also cites a USD $299 Professional price that it does not reconcile with the INR tiers.",
+   "status": "verified",
+   "labs": [
+    "HCM"
+   ],
+   "id": "EC054",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "HCM",
+   "title": "SAP Community: SAP SuccessFactors",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Open community site; some items such as user groups, idea submission and product blogs need an SAP S-user ID. The page does not state a fee.",
+   "expert_access": "Learners can ask questions in HCM Q&A, read product blogs and engage with experts and fellow customers.",
+   "what_you_get": "Q&A, user groups, product ideas, events and webinars, SFX expert accreditation links, HCM learning journeys and an HR research library.",
+   "reach": "The page gives no member or view counts.",
+   "sap_lens": "The home base for SAP SuccessFactors Q&A, release information and practitioner blogs.",
+   "agnostic_lens": "Shows how real customers solve HR process problems, which is useful even outside SAP.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 5
+   },
+   "source_title": "SAP SuccessFactors (SAP Community topic page)",
+   "source_publisher": "SAP",
+   "url": "https://pages.community.sap.com/topics/successfactors",
+   "checked": "Read the topic page: lists Q&A, user groups, ideas, events, blogs. It does not state whether joining is free and gives no reach figures.",
+   "status": "partly-verified",
+   "labs": [
+    "HCM"
+   ],
+   "id": "EC055",
+   "total": 21,
+   "sap": true
+  },
+  {
+   "lab": "HCM",
+   "title": "CIPD membership",
+   "host": "CIPD (Chartered Institute of Personnel and Development)",
+   "kind": "Professional body",
+   "join": "Paid membership with grades from Affiliate to Chartered Fellow; Affiliate can be joined online for instant access. Prices are not on this page.",
+   "expert_access": "Members join an online community and local branches and attend events such as the CIPD Annual Conference and Exhibition.",
+   "what_you_get": "Professional recognition and badges, member-only resources, evidence-based insights and expert guidance for HR, L&D and OD.",
+   "reach": "The page describes a global community but gives no member count.",
+   "sap_lens": "CIPD's evidence-based practice helps an SAP HCM consultant frame people processes before mapping them to SuccessFactors modules.",
+   "agnostic_lens": "A chartered route for HR, L&D and organisation development professionals at any career stage.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "CIPD Membership",
+   "source_publisher": "CIPD",
+   "url": "https://www.cipd.org/en/membership/",
+   "checked": "Read the membership page: levels, benefits, joining routes. No prices or member numbers are stated there.",
+   "status": "verified",
+   "labs": [
+    "HCM"
+   ],
+   "id": "EC056",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "HCM",
+   "title": "WorldatWork individual membership",
+   "host": "WorldatWork",
+   "kind": "Professional body",
+   "join": "Paid membership: USD 360 for 1 year (renewing at USD 275), USD 572 for 2 years, USD 774 for 3 years.",
+   "expert_access": "Members connect with peers and experts in a global community and in local affiliate networks.",
+   "what_you_get": "Total Rewards research, 100+ HR tools including salary data, compensation reports, and discounts on courses and the CCP certification.",
+   "reach": "The page says HR professionals at over 93% of Fortune 500 companies trust WorldatWork.",
+   "sap_lens": "Strong context for compensation and payroll design that later lands in SAP SuccessFactors Compensation and Employee Central Payroll.",
+   "agnostic_lens": "The reference community for total rewards, compensation and benefits practice.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "WorldatWork Membership",
+   "source_publisher": "WorldatWork",
+   "url": "https://worldatwork.org/membership/individuals",
+   "checked": "Read the individual membership page: prices, benefits, reach claims and joining steps.",
+   "status": "verified",
+   "labs": [
+    "HCM"
+   ],
+   "id": "EC057",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "HCM",
+   "title": "UKISUG People Management and Development Community",
+   "host": "UK and Ireland SAP User Group (UKISUG)",
+   "kind": "User group",
+   "join": "Join through UKISUG; the communities page links to Join UKISUG but does not state fees or tiers.",
+   "expert_access": "Members meet SAP users at community events and can chair a community, with focus groups for GB Payroll, Irish HR and Payroll, and SuccessFactors.",
+   "what_you_get": "Community events, networking and knowledge sharing, and SAP updates on products and roadmaps.",
+   "reach": "One of 19 UKISUG communities across the UK and Ireland; no member count is given.",
+   "sap_lens": "Peer view of SuccessFactors and payroll roll-outs from SAP customers, including payroll focus groups.",
+   "agnostic_lens": "A model of how a user group organises HR practitioners by topic, useful for designing your own community.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 3,
+    "reach": 3,
+    "value": 3
+   },
+   "source_title": "UKISUG Communities",
+   "source_publisher": "UK and Ireland SAP User Group",
+   "url": "https://www.sapusers.org/communities.html",
+   "checked": "Read the communities page: 19 communities listed, People Management and Development with payroll and SuccessFactors focus groups. Fees, joining steps and reach are not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "HCM"
+   ],
+   "id": "EC058",
+   "total": 15,
+   "sap": true
+  },
+  {
+   "lab": "CXR",
+   "title": "RevGenius community",
+   "host": "RevGenius",
+   "kind": "Practitioner community",
+   "join": "Free to join the community; a separate SDR/AE programme is paid (price not listed).",
+   "expert_access": "Members network in a Slack community and at webinars, roundtables and in-person meetups.",
+   "what_you_get": "Free Slack community, events, job support, a knowledge hub, mental health support and a chance to write for RevGenius Mag.",
+   "reach": "The page cites about 30,000 sales professionals.",
+   "sap_lens": "Useful for understanding the revenue team's daily reality that SAP Sales Cloud and CPQ must support.",
+   "agnostic_lens": "An open community for sales, marketing, RevOps and customer success practitioners.",
+   "scores": {
+    "openness": 5,
+    "depth": 3,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "About RevGenius",
+   "source_publisher": "RevGenius",
+   "url": "https://www.revgenius.com/about",
+   "checked": "Read the about page: free community, paid programme, ~30,000 members, events.",
+   "status": "verified",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EC059",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "CXR",
+   "title": "CXPA membership",
+   "host": "Customer Experience Professionals Association (CXPA)",
+   "kind": "Professional body",
+   "join": "Paid individual or team membership; the page says it costs 'less than $1 a day' and runs 12 months from purchase.",
+   "expert_access": "Members get CX advice from peers in a members-only online community and can volunteer.",
+   "what_you_get": "Community access, case study programme, CX Knowledge Copilot, CXPA publications, newsletter and a discount on the CCXP application.",
+   "reach": "The page cites thousands of CX professionals and hundreds of resources.",
+   "sap_lens": "Gives the customer journey and CX measurement view that SAP Customer Experience solutions are meant to serve.",
+   "agnostic_lens": "The vendor-neutral professional home for customer experience practice and the CCXP credential.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "CXPA Membership",
+   "source_publisher": "CXPA",
+   "url": "https://cxpaglobal.org/about/membership?page=1",
+   "checked": "Read the membership page: types, indicative cost wording, benefits, joining steps. No exact price or member count is shown.",
+   "status": "verified",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EC060",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "CXR",
+   "title": "SAP Community: SAP Customer Experience",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Open community topic page; the page does not state cost or sign-up rules.",
+   "expert_access": "Learners can ask questions and post community blogs on SAP CX solutions.",
+   "what_you_get": "Q&A and blogs on SAP Customer Experience, with links to CX solution information.",
+   "reach": "No reach figures are given.",
+   "sap_lens": "The main public place to ask about SAP Sales Cloud, Service Cloud, Commerce and related CX products.",
+   "agnostic_lens": "Real implementation questions show common CRM and CX pitfalls in any platform.",
+   "scores": {
+    "openness": 4,
+    "depth": 3,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "SAP Customer Experience (SAP Community topic)",
+   "source_publisher": "SAP",
+   "url": "https://community.sap.com/topics/customer-experience",
+   "checked": "Read the topic page: confirms Q&A and community blogs. Groups, events, cost and reach are not shown.",
+   "status": "partly-verified",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EC061",
+   "total": 18,
+   "sap": true
+  },
+  {
+   "lab": "CXR",
+   "title": "Pavilion",
+   "host": "Pavilion",
+   "kind": "Practitioner community",
+   "join": "Paid membership with Associate, Executive and Gold tiers plus invitation-only Pavilion Scale; price depends on seniority and region (North America, UK, EMEA, APAC + LATAM). No amounts shown on the page as read.",
+   "expert_access": "Members get 1:1 peer matching, functional private groups, local chapters and 200+ virtual events.",
+   "what_you_get": "Operator-led certified programmes, a learning library, templates, compensation benchmarking and career services.",
+   "reach": "200+ virtual events and webinars; regional pricing covers APAC; no member count given.",
+   "sap_lens": "Helps CX and CRM architects speak the go-to-market leader's language when shaping SAP sales processes.",
+   "agnostic_lens": "A paid peer network for go-to-market and revenue leaders from manager to CXO.",
+   "scores": {
+    "openness": 2,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Membership Pricing",
+   "source_publisher": "Pavilion",
+   "url": "https://www.joinpavilion.com/pricing",
+   "checked": "Read the pricing page: tiers, benefits, regions. Exact prices did not appear in the content read.",
+   "status": "partly-verified",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EC062",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "CXR",
+   "title": "Customer Success Collective",
+   "host": "Customer Success Collective (part of The Alliance)",
+   "kind": "Practitioner community",
+   "join": "Membership tiers Insider, Pro, Pro+, Exec+ and Team; prices and which features are free are not on the page read.",
+   "expert_access": "Members meet peers in a Slack community and at regional chapter meetups, and can request a new chapter.",
+   "what_you_get": "Certifications, team training, summits and workshops, reports, templates, a salary report and podcasts.",
+   "reach": "The page says 13,000+ customer success professionals get the newsletter; chapter regions are not listed.",
+   "sap_lens": "Shows the retention and adoption side of CX that SAP Service Cloud and customer data tools support.",
+   "agnostic_lens": "A practitioner community for customer success managers and CS leaders.",
+   "scores": {
+    "openness": 3,
+    "depth": 3,
+    "activity": 4,
+    "reach": 3,
+    "value": 3
+   },
+   "source_title": "Regional chapters",
+   "source_publisher": "Customer Success Collective",
+   "url": "https://www.customersuccesscollective.com/regional-chapters",
+   "checked": "Read the regional chapters page: tiers named, Slack community, 13,000+ newsletter figure. Prices and specific chapter regions (incl. India/APAC) not confirmed.",
+   "status": "partly-verified",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EC063",
+   "total": 16,
+   "sap": false
+  },
+  {
+   "lab": "FNC",
+   "title": "ICAI (Institute of Chartered Accountants of India)",
+   "host": "ICAI",
+   "kind": "Professional body",
+   "join": "Membership is through the Chartered Accountancy course; the page does not describe fees.",
+   "expert_access": "Members take part through five regional councils, their branches, overseas chapters and committees.",
+   "what_you_get": "Continuing Professional Education, post-qualification courses, empanelment, placements and member examinations.",
+   "reach": "Describes itself as the world's largest professional body of Chartered Accountants; regional councils, branches and overseas chapters.",
+   "sap_lens": "Indian accounting and tax context (GST, Ind AS) that India SAP finance roll-outs must reflect.",
+   "agnostic_lens": "The statutory body for chartered accountants in India, with a dense branch network.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 5,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "About ICAI",
+   "source_publisher": "ICAI",
+   "url": "https://www.icai.org/category/about-icai",
+   "checked": "Read the About ICAI page: statutory role, council, regional structure, member offerings. Member totals and joining steps not on this page.",
+   "status": "verified",
+   "labs": [
+    "FNC"
+   ],
+   "id": "EC064",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "FNC",
+   "title": "ACCA membership",
+   "host": "ACCA (Association of Chartered Certified Accountants)",
+   "kind": "Professional body",
+   "join": "Membership follows the ACCA qualification; fees are on separate pages, not on this one.",
+   "expert_access": "Members network through member networks, events and virtual conferences, and can join the ACCA Mentoring Programme.",
+   "what_you_get": "Flexible CPD, insights via the AB app, reports and roundtables, mentoring, careers service and a benevolent fund.",
+   "reach": "A global community with region sites across Asia, including India; no member count on this page.",
+   "sap_lens": "Finance fundamentals and reporting standards that sit behind SAP S/4HANA Finance design.",
+   "agnostic_lens": "A global accountancy body with structured CPD and mentoring.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Our Member Value Proposition (India site)",
+   "source_publisher": "ACCA",
+   "url": "https://www.accaglobal.com/in/en/member/membership/benefits.html",
+   "checked": "Read the India member value page: benefits and mentoring confirmed; no prices, member numbers or India-specific programmes shown.",
+   "status": "verified",
+   "labs": [
+    "FNC"
+   ],
+   "id": "EC065",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "FNC",
+   "title": "SAP Community: Financial Management Q&A",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Open Q&A board; the page as read does not say what account is needed to post.",
+   "expert_access": "Learners can ask SAP finance questions and see answers from practitioners.",
+   "what_you_get": "Q&A on S/4HANA finance: bank reconciliation, AP/AR, tax, asset and lease accounting, group reporting and closing.",
+   "reach": "The page listing showed 42 questions with 48 answers, mostly recent.",
+   "sap_lens": "Direct, current S/4HANA Finance troubleshooting and configuration questions.",
+   "agnostic_lens": "A window on the real finance process issues companies hit after go-live.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Financial Management Q&A",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/financial-management-q-a/qa-p/financial-management-questions",
+   "checked": "Read the Q&A board: topics and recent activity confirmed. Posting requirements not stated on the page.",
+   "status": "partly-verified",
+   "labs": [
+    "FNC"
+   ],
+   "id": "EC066",
+   "total": 20,
+   "sap": true
+  },
+  {
+   "lab": "FNC",
+   "title": "AICPA & CIMA (CGMA)",
+   "host": "AICPA & CIMA",
+   "kind": "Professional body",
+   "join": "Join through the CGMA qualification pathway or related certificates; prices are not stated on this page.",
+   "expert_access": "Members are part of what the page calls the largest network of accounting and finance professionals.",
+   "what_you_get": "CGMA qualification routes, Finance Leadership Program, apprenticeships and career resources such as FM magazine.",
+   "reach": "The page headline cites 137,000 professionals.",
+   "sap_lens": "Management accounting and business partnering skills that make SAP finance and analytics designs useful to the business.",
+   "agnostic_lens": "The management accounting route for finance business partners and leaders.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 3,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "What do 137,000 in-demand professionals have in common?",
+   "source_publisher": "AICPA & CIMA",
+   "url": "https://www.aicpa-cima.com/membership/landing/management-accounting",
+   "checked": "Read the management accounting landing page: CGMA, learning routes, 137,000 figure. Prices and events not stated.",
+   "status": "verified",
+   "labs": [
+    "FNC"
+   ],
+   "id": "EC067",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "FNC",
+   "title": "IMA professional membership",
+   "host": "IMA (Institute of Management Accountants)",
+   "kind": "Professional body",
+   "join": "Paid membership; CMA certification requires it. Fees are not stated on this page.",
+   "expert_access": "Members network through local chapters, shared-interest groups and a global directory, and can find or become a mentor.",
+   "what_you_get": "1,200+ CPE-eligible courses, the annual conference, free webinars, podcasts, research and certification discounts (CMA, FMAA, CSCA).",
+   "reach": "The page gives the 1,200+ course figure but no member count.",
+   "sap_lens": "Cost and performance management depth for SAP Controlling and group reporting work.",
+   "agnostic_lens": "A management accounting body with a mentorship programme and chapters.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Professional Membership",
+   "source_publisher": "IMA",
+   "url": "https://www.imaglobal.org/membership/professional",
+   "checked": "Read the professional membership page: benefits, mentoring, CPE library. Prices and member numbers not stated.",
+   "status": "verified",
+   "labs": [
+    "FNC"
+   ],
+   "id": "EC068",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "PRC",
+   "title": "CIPS membership",
+   "host": "CIPS (Chartered Institute of Procurement & Supply)",
+   "kind": "Professional body",
+   "join": "Paid membership with grades from Affiliate and Student to MCIPS and FCIPS; prices not on this page.",
+   "expert_access": "Members connect through CIPS Connect, local networking events, member-only events and webinars.",
+   "what_you_get": "CPD, ethics test, Professional Register, member-only content and a path to chartered status.",
+   "reach": "The page says over 59% of employers ask for MCIPS or study towards it when recruiting.",
+   "sap_lens": "Procurement process and sourcing discipline that SAP Ariba and S/4HANA procurement implement.",
+   "agnostic_lens": "The global chartered standard for procurement and supply professionals.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Benefits of membership",
+   "source_publisher": "CIPS",
+   "url": "https://1prd-dxp.cips.org/membership/benefits",
+   "checked": "Read the benefits page on CIPS's site: grades, benefits, employer statistic. Prices and mentoring not stated.",
+   "status": "verified",
+   "labs": [
+    "PRC"
+   ],
+   "id": "EC069",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "PRC",
+   "title": "ISM membership",
+   "host": "ISM (Institute for Supply Management)",
+   "kind": "Professional body",
+   "join": "Paid: USD 240 a year plus chapter dues; Emerging Professionals USD 120; Student/Academic USD 35 or 55; Retired USD 50.",
+   "expert_access": "Members network at the annual conference, seminars, local chapters and a members-only online community.",
+   "what_you_get": "Free member webinars, CPSM/CPSD support with waived application fees, Inside Supply Management magazine and PMI reports.",
+   "reach": "More than 50,000 members in more than 100 countries.",
+   "sap_lens": "Category and supplier management practice that maps onto SAP Ariba sourcing and contracts.",
+   "agnostic_lens": "A long-standing supply management body with clear prices and credentials.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "ISM Membership",
+   "source_publisher": "ISM",
+   "url": "https://ismworld.org/for-individuals/membership",
+   "checked": "Read the membership page: tiers, prices, benefits, 50,000+ members in 100+ countries.",
+   "status": "verified",
+   "labs": [
+    "PRC"
+   ],
+   "id": "EC070",
+   "total": 21,
+   "sap": false
+  },
+  {
+   "lab": "PRC",
+   "title": "SAP Community: Spend Management",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Open community category; the page does not say whether an account is needed or free.",
+   "expert_access": "Learners can read blogs and member questions on SAP Ariba and spend management and see event announcements.",
+   "what_you_get": "Blog posts, member Q&A (for example Ariba invoice management) and webinar announcements.",
+   "reach": "No clear reach figure; the page shows an unlabelled user count table.",
+   "sap_lens": "The public place to follow SAP Ariba, Fieldglass and SAP Business Network practice.",
+   "agnostic_lens": "Shows procure-to-pay issues that recur in any e-procurement roll-out.",
+   "scores": {
+    "openness": 4,
+    "depth": 3,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Spend Management (SAP Community)",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/spend-management/ct-p/spend-management",
+   "checked": "Read the category page: blogs, Q&A and webinars seen. Cost, sign-up rules and reach not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "PRC"
+   ],
+   "id": "EC071",
+   "total": 18,
+   "sap": true
+  },
+  {
+   "lab": "PRC",
+   "title": "IIMM (Indian Institute of Materials Management)",
+   "host": "IIMM",
+   "kind": "Professional body",
+   "join": "Individual and corporate membership; fees are not stated in the brochure read.",
+   "expert_access": "Members attend expert forums, free lectures and branch networking, and get discounted entry to SCALE and NATCOM conferences.",
+   "what_you_get": "Member directory, monthly newsletter, the Materials Manager Review journal at no cost, contests, and institute courses.",
+   "reach": "55 branches and 19 chapters across India with over 9,500 members.",
+   "sap_lens": "Indian materials and purchasing practice useful for SAP MM and Ariba roll-outs in India.",
+   "agnostic_lens": "India's professional body for materials and supply chain management, an IFPSM charter member.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "IIMM information brochure",
+   "source_publisher": "IIMM",
+   "url": "https://www.iimm.org/pdf/Membership/iimm_information_brochure.pdf",
+   "checked": "Read IIMM's own membership brochure PDF (the web membership page was empty): scale, categories, benefits. Fees not stated; brochure date not shown.",
+   "status": "partly-verified",
+   "labs": [
+    "PRC",
+    "IND"
+   ],
+   "id": "EC072",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "PRC",
+   "title": "Procurious and Procurious+",
+   "host": "Procurious",
+   "kind": "Open expert network",
+   "join": "The page read does not describe a free tier; organisations can request enterprise pricing. No prices shown.",
+   "expert_access": "Members learn from peer networks, CPO roundtables and live or on-demand sessions across time zones.",
+   "what_you_get": "Courses, Hot Skills sessions, leadership pathways, and topics such as category management, negotiation and AI in procurement.",
+   "reach": "50,000+ community members across 189+ countries and 80+ sessions a year.",
+   "sap_lens": "Sharpens category and supplier skills that SAP Ariba configurations assume.",
+   "agnostic_lens": "A global online network and learning programme for procurement and supply chain people.",
+   "scores": {
+    "openness": 3,
+    "depth": 3,
+    "activity": 4,
+    "reach": 4,
+    "value": 3
+   },
+   "source_title": "Procurious+ online global procurement training",
+   "source_publisher": "Procurious",
+   "url": "https://engage.procurious.com/procurious-plus-online-global-procurement-training",
+   "checked": "Read the Procurious+ page: programme content and reach figures. The Procurious home page did not load its content, so whether the base community is free was not confirmed.",
+   "status": "partly-verified",
+   "labs": [
+    "PRC"
+   ],
+   "id": "EC073",
+   "total": 17,
+   "sap": false
+  },
+  {
+   "lab": "SCM",
+   "title": "ASCM membership",
+   "host": "ASCM (Association for Supply Chain Management)",
+   "kind": "Professional body",
+   "join": "Paid annual membership; the page does not list base prices. Discounts for students, veterans and others.",
+   "expert_access": "Members use discussion groups, mentoring, local chapters and international partners outside North America.",
+   "what_you_get": "ASCM Insights, webinars, research, early job board access, and discounts on CPIM, CSCP, CLTD and CTSC.",
+   "reach": "No numbers on the page; it claims the largest network of supply chain professionals.",
+   "sap_lens": "CPIM and CSCP planning concepts underpin SAP IBP, MRP and S/4HANA supply chain design.",
+   "agnostic_lens": "The APICS-based standard body for supply chain planning and operations.",
+   "scores": {
+    "openness": 3,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "ASCM Membership",
+   "source_publisher": "ASCM",
+   "url": "https://www.ascm.org/membership",
+   "checked": "Read the membership page: benefits, mentoring, chapters, certification discounts. Base prices and member numbers not shown.",
+   "status": "verified",
+   "labs": [
+    "SCM",
+    "IND"
+   ],
+   "id": "EC074",
+   "total": 22,
+   "sap": false
+  },
+  {
+   "lab": "SCM",
+   "title": "SAP Community: Supply Chain Management",
+   "host": "SAP",
+   "kind": "Practitioner community",
+   "join": "Open community category; the page does not mention cost or registration.",
+   "expert_access": "Learners read blogs and ask questions on SAP supply chain products.",
+   "what_you_get": "Blogs and Q&A covering SAP IBP, EWM, Transportation Management and Digital Manufacturing.",
+   "reach": "No counts shown; content referenced the 2611 releases, suggesting it is current.",
+   "sap_lens": "Day-to-day SAP IBP, EWM and TM practice and release news.",
+   "agnostic_lens": "Shows real planning and warehouse problems useful for any supply chain system.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Supply Chain Management (SAP Community)",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/supply-chain-management/ct-p/scm",
+   "checked": "Read the category page: blogs and Q&A confirmed, recent release references. Cost and reach not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "SCM"
+   ],
+   "id": "EC075",
+   "total": 20,
+   "sap": true
+  },
+  {
+   "lab": "SCM",
+   "title": "CSCMP individual membership",
+   "host": "CSCMP (Council of Supply Chain Management Professionals)",
+   "kind": "Professional body",
+   "join": "Paid: Premier USD 299 (1 yr) or 499 (2 yrs); Academic USD 239/439; Basic USD 179; discounted international, student and in-transition options.",
+   "expert_access": "Members join local roundtables, a member directory and mentorship programme, and webinars.",
+   "what_you_get": "State of Logistics Report, Supply Chain XChange magazine (Premier), Journal of Business Logistics and SCPro certification pricing.",
+   "reach": "A global network dating to 1963; no member count given.",
+   "sap_lens": "Logistics and transport research that informs SAP TM and EWM design choices.",
+   "agnostic_lens": "A research-led supply chain body with roundtables and mentoring.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "CSCMP Individual Membership",
+   "source_publisher": "CSCMP",
+   "url": "https://www.cscmp.org/CSCMP/Join/Individual_Membership.aspx",
+   "checked": "Read the individual membership page: tiers, prices, benefits, joining.",
+   "status": "verified",
+   "labs": [
+    "SCM"
+   ],
+   "id": "EC076",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "SCM",
+   "title": "CILT International (incl. CILT India)",
+   "host": "Chartered Institute of Logistics and Transport International",
+   "kind": "Professional body",
+   "join": "Join through your country's national organisation (CILT India is listed); Associate and Student grades need no experience. Fees not stated.",
+   "expert_access": "Members progress through graded membership assessed by local committees to international standards.",
+   "what_you_get": "Grades from Associate to Chartered Member (CMILT) and Chartered Fellow (FCILT); benefits are on a separate page.",
+   "reach": "36 national organisation entries listed, including India; no member total given.",
+   "sap_lens": "Transport and logistics competence for SAP TM, EWM and yard logistics projects.",
+   "agnostic_lens": "An entry-level-for-all logistics and transport body with a chartered pathway.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Become a member",
+   "source_publisher": "CILT International",
+   "url": "https://ciltinternational.org/become-a-member",
+   "checked": "Read the become-a-member page: grades, national route, India listed. Benefits, fees and member counts not on this page.",
+   "status": "partly-verified",
+   "labs": [
+    "SCM"
+   ],
+   "id": "EC077",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "SCM",
+   "title": "AWESOME (women in supply chain leadership)",
+   "host": "AWESOME, now part of the Women's Leadership Center at Williams Bay",
+   "kind": "Mentoring programme",
+   "join": "The home page does not describe membership criteria or cost.",
+   "expert_access": "Offers networking, peer recognition and professional development for women supply chain leaders.",
+   "what_you_get": "Programming, networking, recognition and development; events and insights sections on the site.",
+   "reach": "No reach figures on the page.",
+   "sap_lens": "A leadership lens for women moving from SAP supply chain delivery into supply chain leadership roles.",
+   "agnostic_lens": "A focused network to advance women's leadership in supply chain.",
+   "scores": {
+    "openness": 2,
+    "depth": 3,
+    "activity": 3,
+    "reach": 3,
+    "value": 3
+   },
+   "source_title": "AWESOME home page",
+   "source_publisher": "AWESOME",
+   "url": "https://awesomeleaders.org/",
+   "checked": "Read the home page: mission and four focus areas; from 1 January 2026 its activities moved into the Women's Leadership Center at Williams Bay. Membership, mentoring specifics and reach not confirmed.",
+   "status": "partly-verified",
+   "labs": [
+    "SCM"
+   ],
+   "id": "EC078",
+   "total": 14,
+   "sap": false
+  },
+  {
+   "lab": "BTM",
+   "title": "IIBA individual membership",
+   "host": "IIBA (International Institute of Business Analysis)",
+   "kind": "Professional body",
+   "join": "Paid annual membership priced by region: India is in Region 3 at USD 60 (students USD 40); Region 1 is USD 155.",
+   "expert_access": "Members join over 120 chapters in 40 countries with events, study groups and mentorship programmes.",
+   "what_you_get": "Online BABOK Guide and other standards, 25,000+ book library, Business Analysis Studio, webinars and certification discounts.",
+   "reach": "More than 120 chapters in 40 countries.",
+   "sap_lens": "Requirements and process analysis discipline for SAP Fit-to-Standard workshops and fit-gap work.",
+   "agnostic_lens": "The global standard body for business analysis, affordable for India-based learners.",
+   "scores": {
+    "openness": 4,
+    "depth": 5,
+    "activity": 4,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "Individual Membership",
+   "source_publisher": "IIBA",
+   "url": "https://www.iiba.org/business-analysis-membership/individual/",
+   "checked": "Read the individual membership page: regional prices including India, chapters, benefits.",
+   "status": "verified",
+   "labs": [
+    "BTM"
+   ],
+   "id": "EC079",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "BTM",
+   "title": "PMI membership",
+   "host": "PMI (Project Management Institute)",
+   "kind": "Professional body",
+   "join": "Free PMI.org account, a 30-day free trial, or paid Professional membership (fee not shown on page); student membership is discounted.",
+   "expert_access": "Members meet professionals through local chapters, networking and member events, including India chapters.",
+   "what_you_get": "Up to 30% off certifications and learning, free digital PMBOK Guide, PMI Infinity AI coaching, templates and webinars.",
+   "reach": "800,000 members and 1.7 million+ certification holders worldwide.",
+   "sap_lens": "Project and programme discipline for SAP Activate deployments.",
+   "agnostic_lens": "The largest project management body, with a free tier to start.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 5,
+    "reach": 5,
+    "value": 5
+   },
+   "source_title": "PMI Membership",
+   "source_publisher": "PMI",
+   "url": "https://www.pmi.org/membership",
+   "checked": "Read the membership page: tiers, free account and trial, benefits, reach. Base fee and India pricing not stated.",
+   "status": "verified",
+   "labs": [
+    "BTM"
+   ],
+   "id": "EC080",
+   "total": 23,
+   "sap": false
+  },
+  {
+   "lab": "BTM",
+   "title": "The Open Group Architecture Forum",
+   "host": "The Open Group",
+   "kind": "Standards body",
+   "join": "Organisational membership; tiers and fees are on separate pages. Some content such as webinars, podcasts and some library publications appears public.",
+   "expert_access": "Member organisations take part in work groups, a monthly open discussion and a quarterly governance session.",
+   "what_you_get": "Develops the TOGAF Standard and Open Agile Architecture, with early access to standards and best-practice education.",
+   "reach": "No reach figures on the page; named Platinum Members include large global firms.",
+   "sap_lens": "TOGAF gives the frame for SAP enterprise architecture and clean-core decisions.",
+   "agnostic_lens": "The home of the TOGAF enterprise architecture standard.",
+   "scores": {
+    "openness": 2,
+    "depth": 5,
+    "activity": 3,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Architecture Forum",
+   "source_publisher": "The Open Group",
+   "url": "https://www.opengroup.org/architecture-forum",
+   "checked": "Read the Architecture Forum page: TOGAF role, benefits, participation model. Fees, individual options and reach not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "BTM"
+   ],
+   "id": "EC081",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "BTM",
+   "title": "ACMP Connect",
+   "host": "ACMP (Association of Change Management Professionals)",
+   "kind": "Practitioner community",
+   "join": "Member community; the page links to joining and benefits pages but does not state fees.",
+   "expert_access": "Members discuss change management in All Member Connect and a New Member Experience group.",
+   "what_you_get": "Discussion forums, libraries, announcements and events on change management.",
+   "reach": "All Member Connect shows about 6,500 members and 12,600 discussions.",
+   "sap_lens": "Organisational change management for SAP roll-outs, adoption and hypercare.",
+   "agnostic_lens": "The professional community for change management practitioners and the CCMP credential.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 3,
+    "value": 4
+   },
+   "source_title": "ACMP Connect General Communities",
+   "source_publisher": "ACMP",
+   "url": "https://connect.acmpglobal.org/communities/general-communities",
+   "checked": "Read the ACMP Connect community page: two communities and their stats. Fees and access rules beyond 'log in and join' not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "BTM"
+   ],
+   "id": "EC082",
+   "total": 18,
+   "sap": false
+  },
+  {
+   "lab": "BTM",
+   "title": "INDUS (SAP User Group for the Indian subcontinent)",
+   "host": "INDUS Community",
+   "kind": "User group",
+   "join": "Paid access through plan selection; membership criteria are set in its by-laws. Prices not shown.",
+   "expert_access": "SAP customers in India share experiences, knowledge and ideas and co-innovate with SAP and partners.",
+   "what_you_get": "A collaboration space to influence SAP's products and strategy; member of SUGEN (SAP User Group Executive Network).",
+   "reach": "Covers the Indian subcontinent; no member count stated.",
+   "sap_lens": "India-specific SAP transformation experience and a channel to influence SAP.",
+   "agnostic_lens": "Shows how customer groups shape a vendor's roadmap, a useful transformation governance lesson.",
+   "scores": {
+    "openness": 2,
+    "depth": 3,
+    "activity": 2,
+    "reach": 3,
+    "value": 3
+   },
+   "source_title": "Welcome to INDUS Community",
+   "source_publisher": "INDUS Community",
+   "url": "https://induscommunity.mn.co/",
+   "checked": "Read the INDUS community home page: purpose, paid access, SUGEN membership. Operator, prices, events and member count not stated.",
+   "status": "partly-verified",
+   "labs": [
+    "BTM"
+   ],
+   "id": "EC083",
+   "total": 13,
+   "sap": true
+  },
+  {
+   "lab": "LDR",
+   "title": "ADPList mentoring",
+   "host": "ADPList",
+   "kind": "Mentoring programme",
+   "join": "Free to sign up and browse mentors; booking needs a paid ADPList Verified membership according to the FAQ.",
+   "expert_access": "Learners book 30 to 60 minute 1:1 video sessions with experienced professionals.",
+   "what_you_get": "Mentors in design, product, engineering, marketing, data and more; leadership appears as a discussion topic.",
+   "reach": "Mentors in 160+ countries.",
+   "sap_lens": "Find mentors who moved from SAP delivery into product or leadership roles.",
+   "agnostic_lens": "An open global mentoring marketplace for career switches and growth.",
+   "scores": {
+    "openness": 4,
+    "depth": 3,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Find a mentor",
+   "source_publisher": "ADPList",
+   "url": "https://adplist.org/find-a-mentor",
+   "checked": "Read the find-a-mentor page: free sign-up, paid booking per FAQ, 160+ countries, domains.",
+   "status": "verified",
+   "labs": [
+    "LDR"
+   ],
+   "id": "EC084",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "LDR",
+   "title": "Lean In Circles",
+   "host": "Lean In",
+   "kind": "Mentoring programme",
+   "join": "Start or join a Circle via Lean In Connect; the page mentions free training and resources but does not say whether joining is free.",
+   "expert_access": "Women meet monthly in small peer groups for peer mentoring and accountability.",
+   "what_you_get": "Research-backed leadership content, discussion guides, Circle Leader training and local or industry networks.",
+   "reach": "173,000 Circles launched in 183 countries as of 1 December 2026.",
+   "sap_lens": "A peer space for women SAP consultants building leadership skills.",
+   "agnostic_lens": "A proven peer-mentoring model for women's leadership.",
+   "scores": {
+    "openness": 4,
+    "depth": 3,
+    "activity": 4,
+    "reach": 5,
+    "value": 4
+   },
+   "source_title": "Circles guide",
+   "source_publisher": "Lean In",
+   "url": "https://leanin.org/circles-guide",
+   "checked": "Read the Circles guide: format, joining steps, reach. Cost of joining and India-specific circles not stated.",
+   "status": "verified",
+   "labs": [
+    "LDR"
+   ],
+   "id": "EC085",
+   "total": 20,
+   "sap": false
+  },
+  {
+   "lab": "LDR",
+   "title": "SAP Champions",
+   "host": "SAP",
+   "kind": "Open expert network",
+   "join": "Nomination or self-nomination; the community team selects in cycles, with at least one year of active membership required.",
+   "expert_access": "Learners can find Champions through the SAP Community Leaders Finder and email the programme team.",
+   "what_you_get": "Volunteer experts who share expertise, help members and lead local events.",
+   "reach": "No count or regions on the page.",
+   "sap_lens": "Champions are hands-on SAP experts and community leaders, a model for building an SAP leadership profile.",
+   "agnostic_lens": "Shows how community leadership and advocacy build a professional reputation.",
+   "scores": {
+    "openness": 4,
+    "depth": 4,
+    "activity": 3,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "SAP Champions (Community Leaders Finder)",
+   "source_publisher": "SAP Community",
+   "url": "https://community.sap.com/t5/sap-community-leaders-finder/sap-champions/ba-p/14272969",
+   "checked": "Read the SAP Champions page: purpose, selection criteria, how to find Champions. No date, count or regions shown, so current status not confirmed.",
+   "status": "partly-verified",
+   "labs": [
+    "LDR"
+   ],
+   "id": "EC086",
+   "total": 19,
+   "sap": true
+  },
+  {
+   "lab": "LDR",
+   "title": "AIMA professional membership",
+   "host": "AIMA (All India Management Association)",
+   "kind": "Professional body",
+   "join": "Paid: Member INR 7,316 a year, Fellow INR 9,794, Student INR 1,239 (incl. GST); overseas rates in USD.",
+   "expert_access": "Membership extends to the Local Management Association in your city, with meetings and programmes.",
+   "what_you_get": "Indian Management journal, e-news, library services, voting rights and use of grade titles.",
+   "reach": "The page does not give member numbers; LMAs serve cities across India.",
+   "sap_lens": "Management and leadership network for SAP leaders working in Indian enterprises.",
+   "agnostic_lens": "India's national management body with city-level associations.",
+   "scores": {
+    "openness": 3,
+    "depth": 4,
+    "activity": 4,
+    "reach": 4,
+    "value": 4
+   },
+   "source_title": "Professional Individual Membership",
+   "source_publisher": "AIMA",
+   "url": "https://www.aima.in/content/membership/membership/professional-individual-membership",
+   "checked": "Read the membership page: grades, eligibility, INR fees, benefits, joining steps. Reach figures not stated.",
+   "status": "verified",
+   "labs": [
+    "LDR"
+   ],
+   "id": "EC087",
+   "total": 19,
+   "sap": false
+  },
+  {
+   "lab": "LDR",
+   "title": "Chief of Staff Association (CSA)",
+   "host": "Chief of Staff Association",
+   "kind": "Professional body",
+   "join": "Paid pathways: Certification USD 4,950, Fellowship USD 19,950, team pricing on request; applications reviewed.",
+   "expert_access": "Members get a mentor from day one, a Slack community, a global directory and weekly online sessions.",
+   "what_you_get": "Certified Chief of Staff credential, online programme, capstone, 300+ resources and in-person hub events.",
+   "reach": "A network in 75+ countries.",
+   "sap_lens": "A route for senior SAP programme leads moving into chief of staff or transformation office roles.",
+   "agnostic_lens": "A professional association and credential for chiefs of staff.",
+   "scores": {
+    "openness": 1,
+    "depth": 5,
+    "activity": 4,
+    "reach": 4,
+    "value": 3
+   },
+   "source_title": "CSA Membership",
+   "source_publisher": "Chief of Staff Association",
+   "url": "https://csa.org/membership",
+   "checked": "Read the membership page: tiers, prices, benefits, mentoring, 75+ countries, application steps.",
+   "status": "verified",
+   "labs": [
+    "LDR"
+   ],
+   "id": "EC088",
+   "total": 17,
+   "sap": false
+  }
+ ],
+ "events": [
+  {
+   "name": "CES 2027",
+   "org": "Consumer Technology Association (CTA)",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "month": "2027-01",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx",
+   "st": "confirmed",
+   "checked": "Official dates page lists CES 2027 with media days from 4 January and exhibits running 6 to 9 January 2027 in Las Vegas.",
+   "why": "It is the first big look each year at the consumer devices, mobility and AI products that will shape customer expectations.",
+   "exp": "Join a CTA member breakfast or an industry-track session and ask one engineer about a product decision.",
+   "labs": [
+    "CDI",
+    "ITE",
+    "COM"
+   ],
+   "id": "EV001",
+   "when": "6–9 Jan 2027"
+  },
+  {
+   "name": "NRF 2027: Retail's Big Show",
+   "org": "NRF (National Retail Federation)",
+   "city": "New York",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-01-10",
+   "end": "2027-01-12",
+   "month": "2027-01",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://nrf.com/blog/fast-facts-about-nrf-2027-retails-big-show",
+   "st": "confirmed",
+   "checked": "NRF's page lists 10-12 January 2027 at the Javits Center, with Ask the Speaker meetups and store tours.",
+   "why": "It is retail's largest yearly gathering of practitioners, technologists and retail leaders.",
+   "exp": "Join an Ask the Speaker meetup in the Overview Lounge and bring one retail question.",
+   "labs": [
+    "CDI",
+    "CXR"
+   ],
+   "id": "EV002",
+   "when": "10–12 Jan 2027"
+  },
+  {
+   "name": "Cityscape Global 2027",
+   "org": "Tahaluf with Saudi Ministry of Municipalities and Housing",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "region": "Middle East & Africa",
+   "start": "2027-02-01",
+   "end": "2027-02-04",
+   "month": "2027-02",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://cityscapeglobal.com/content-hub",
+   "st": "confirmed",
+   "checked": "Official Cityscape Global page gives 1 to 4 February 2027 at Riyadh Exhibition and Convention Centre (Malham).",
+   "why": "It shows the scale of giga-project city building in Saudi Arabia and the technology used to plan and run new cities.",
+   "exp": "Attend a real estate leadership talk and ask one facility manager what makes a building easy to run.",
+   "labs": [
+    "RES"
+   ],
+   "id": "EV003",
+   "when": "1–4 Feb 2027"
+  },
+  {
+   "name": "The Open Group London 2027",
+   "org": "The Open Group",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "start": "2027-02-01",
+   "end": "2027-02-03",
+   "month": "2027-02",
+   "fmt": "In person",
+   "type": "Summit",
+   "url": "https://meet.opengroup.org/event/London2027",
+   "st": "confirmed",
+   "checked": "The Open Group's page lists 1-3 February 2027 at the QEII Centre, with day 3 for members-only Architecture Forum meetings.",
+   "why": "It is the home event of the TOGAF and enterprise architecture community.",
+   "exp": "Ask a forum member at a break what a first contribution to an Open Group work group looks like.",
+   "labs": [
+    "BTM",
+    "ITE"
+   ],
+   "id": "EV004",
+   "when": "1–3 Feb 2027"
+  },
+  {
+   "name": "DSAG TechXchange 2027",
+   "org": "DSAG (German-speaking SAP User Group)",
+   "city": "Hockenheim",
+   "country": "Germany",
+   "region": "Europe",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "month": "2027-02",
+   "fmt": "In person",
+   "type": "User group",
+   "url": "https://dsag.de/events/dsag-techxchange-2027/",
+   "st": "confirmed",
+   "checked": "DSAG's page lists TechXchange on 3 February 2027 at Stadthalle Hockenheim, an official SAP TechEd on Tour stop for developers, admins and architects.",
+   "why": "It is a hands-on user group day where SAP architects and developers swap practical experience.",
+   "exp": "Try a new tool at a hands-on station and ask the DSAG working-group member there how their company uses it.",
+   "labs": [
+    "ITE",
+    "BTM"
+   ],
+   "id": "EV005",
+   "when": "3 Feb 2027"
+  },
+  {
+   "name": "SAP TechEd Tour Stop India 2027",
+   "org": "SAP",
+   "city": "Bengaluru",
+   "country": "India",
+   "region": "Asia",
+   "start": "2027-02-25",
+   "end": "2027-02-26",
+   "month": "2027-02",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.sap.com/events/teched.html",
+   "st": "confirmed",
+   "checked": "SAP's TechEd page lists a TechEd Tour Stop in Bangalore on 25-26 February 2027.",
+   "why": "It brings SAP's technology experts to India, close to the largest SAP practitioner community in Asia.",
+   "exp": "Join a community meetup corner and swap one architecture challenge with an SAP Mentor or developer advocate.",
+   "labs": [
+    "ITE",
+    "BTM"
+   ],
+   "id": "EV006",
+   "when": "25–26 Feb 2027"
+  },
+  {
+   "name": "NASSCOM Technology & Leadership Forum (NTLF) 2027",
+   "org": "NASSCOM",
+   "city": "To be announced",
+   "country": "India",
+   "region": "Asia",
+   "start": "",
+   "end": "",
+   "month": "2027-02",
+   "fmt": "In person",
+   "type": "Summit",
+   "url": "https://nasscom.in/ntlf",
+   "st": "expected",
+   "checked": "NASSCOM's NTLF page describes the forum but gives no 2027 dates or city; it is usually held in February.",
+   "why": "It is India's flagship gathering of technology industry leaders, GCC heads and start-up founders.",
+   "exp": "Join a start-up or GCC showcase and ask one leader how they hire architects.",
+   "labs": [
+    "ITE",
+    "BTM"
+   ],
+   "id": "EV007",
+   "when": "February 2027 (not yet dated)"
+  },
+  {
+   "name": "MWC27 Barcelona",
+   "org": "GSMA",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "month": "2027-03",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.gsma.com/about-us/regions/europe/gsma_events/mwc27-barcelona/",
+   "st": "confirmed",
+   "checked": "GSMA's page lists MWC27 Barcelona on 1-4 March 2027 at Fira Gran Via.",
+   "why": "It is the telecom and connectivity industry's largest yearly gathering.",
+   "exp": "Join a talent or start-up area session and ask one network engineer how 5G use cases reach production.",
+   "labs": [
+    "COM",
+    "ITE"
+   ],
+   "id": "EV008",
+   "when": "1–4 Mar 2027"
+  },
+  {
+   "name": "Gulfood 2027",
+   "org": "Dubai World Trade Centre",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "region": "Middle East & Africa",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "month": "2027-03",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.gulfood.com/?page=412",
+   "st": "confirmed",
+   "checked": "Official Gulfood page gives 15 to 19 March 2027 across Dubai World Trade Centre and Dubai Exhibition Centre.",
+   "why": "It is one of the largest food sourcing shows in the world and shows how food trade and supply links are changing.",
+   "exp": "Visit the food-tech and start-up zones and ask a producer how they trace one ingredient.",
+   "labs": [
+    "CST"
+   ],
+   "id": "EV009",
+   "when": "15–19 Mar 2027"
+  },
+  {
+   "name": "SAPinsider Las Vegas 2027",
+   "org": "SAPinsider",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-03-15",
+   "end": "2027-03-18",
+   "month": "2027-03",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://vegas.sapinsider.org/at-a-glance",
+   "st": "confirmed",
+   "checked": "SAPinsider's at-a-glance page lists 15-18 March 2027 at the Bellagio, with Birds of a Feather roundtables and a Women's Forum.",
+   "why": "It is an independent SAP practitioner conference with customer case sessions and expert-led tracks.",
+   "exp": "Sign up in advance for a Birds of a Feather roundtable on your topic.",
+   "labs": [
+    "ITE",
+    "FNC",
+    "SCM",
+    "HCM"
+   ],
+   "id": "EV010",
+   "when": "15–18 Mar 2027"
+  },
+  {
+   "name": "SXSW 2027",
+   "org": "SXSW",
+   "city": "Austin",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "month": "2027-03",
+   "fmt": "In person",
+   "type": "Festival",
+   "url": "https://sxsw.com/?p=182688",
+   "st": "confirmed",
+   "checked": "Official SXSW announcement gives 15 to 21 March 2027 in Austin, with the Innovation Conference on 15 to 20 March and SXSW Pitch.",
+   "why": "It mixes technology, media, music and film and shows how culture and innovation shape each other.",
+   "exp": "Join a meet-up session in your field and swap one question with a media practitioner.",
+   "labs": [
+    "COM",
+    "CDI"
+   ],
+   "id": "EV011",
+   "when": "15–21 Mar 2027"
+  },
+  {
+   "name": "MIPIM 2027",
+   "org": "RX (Reed Exhibitions)",
+   "city": "Cannes",
+   "country": "France",
+   "region": "Europe",
+   "start": "2027-03-16",
+   "end": "2027-03-19",
+   "month": "2027-03",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.mipim.com/practical-information",
+   "st": "confirmed",
+   "checked": "Official practical information page gives 16 to 19 March 2027 at the Palais des Festivals, Cannes, with a Tech and AI Hub.",
+   "why": "It is the leading global property event, where investors, cities and proptech firms set the agenda for the built environment.",
+   "exp": "Join a city or proptech session and ask a planner what data they wish developers shared.",
+   "labs": [
+    "RES"
+   ],
+   "id": "EV012",
+   "when": "16–19 Mar 2027"
+  },
+  {
+   "name": "HANNOVER MESSE 2027",
+   "org": "Deutsche Messe",
+   "city": "Hannover",
+   "country": "Germany",
+   "region": "Europe",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "month": "2027-04",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.hannovermesse.de/en/for-visitors/opening-hours/",
+   "st": "confirmed",
+   "checked": "The official visitor page lists 5-8 April 2027, 9:00-18:00, at the Hannover exhibition grounds.",
+   "why": "It is the world's leading industrial technology fair, covering automation, industrial AI and energy.",
+   "exp": "Join a guided tour on industrial AI and ask one exhibitor engineer how their solution is deployed.",
+   "labs": [
+    "IND",
+    "SCM"
+   ],
+   "id": "EV013",
+   "when": "5–8 Apr 2027"
+  },
+  {
+   "name": "HIMSS27 Global Health Conference & Exhibition",
+   "org": "HIMSS",
+   "city": "Chicago",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "month": "2027-04",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.himssconference.com/about-the-conference",
+   "st": "confirmed",
+   "checked": "HIMSS's conference page lists HIMSS27 on 5-8 April 2027 at McCormick Place, Chicago.",
+   "why": "It is the largest gathering of health IT, clinical informatics and digital health practitioners.",
+   "exp": "Join a HIMSS community or chapter meetup and ask one clinical informatics lead about their path.",
+   "labs": [
+    "HLT",
+    "ITE"
+   ],
+   "id": "EV014",
+   "when": "5–8 Apr 2027"
+  },
+  {
+   "name": "Gartner Supply Chain Symposium/Xpo 2027 (Orlando)",
+   "org": "Gartner",
+   "city": "Orlando",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-03",
+   "end": "2027-05-05",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.gartner.com/en/conferences/hub/supply-chain-conferences",
+   "st": "confirmed",
+   "checked": "Gartner's supply chain hub lists the Symposium/Xpo on 3-5 May 2027 in Orlando (and 24-26 May 2027 in Barcelona).",
+   "why": "It gathers supply chain leaders and analysts for practical sessions on planning, logistics and resilience.",
+   "exp": "Book a one-to-one slot with an analyst and bring one supply chain decision you are working on.",
+   "labs": [
+    "SCM",
+    "PRC"
+   ],
+   "id": "EV015",
+   "when": "3–5 May 2027"
+  },
+  {
+   "name": "ULI Spring Meeting 2027",
+   "org": "ULI (Urban Land Institute)",
+   "city": "Seattle",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://spring.uli.org/future-uli-meetings",
+   "st": "confirmed",
+   "checked": "ULI's future-meetings page lists the Spring Meeting on 11-13 May 2027 at the Seattle Convention Center, Summit Building.",
+   "why": "It is a members' gathering of real estate and land use practitioners across development, investment and planning.",
+   "exp": "Join an open-to-all session and introduce yourself to a ULI product council member.",
+   "labs": [
+    "RES"
+   ],
+   "id": "EV016",
+   "when": "11–13 May 2027"
+  },
+  {
+   "name": "ATD 2027 International Conference & EXPO",
+   "org": "ATD (Association for Talent Development)",
+   "city": "Boston",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-16",
+   "end": "2027-05-19",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.td.org/pre-checkout/atd27",
+   "st": "confirmed",
+   "checked": "ATD's page lists the 2027 International Conference & EXPO in Boston on 16-19 May 2027.",
+   "why": "It is the largest yearly gathering of learning, talent development and leadership practitioners.",
+   "exp": "Join a community of practice meetup and ask one learning leader how they measure impact.",
+   "labs": [
+    "LDR",
+    "HCM"
+   ],
+   "id": "EV017",
+   "when": "16–19 May 2027"
+  },
+  {
+   "name": "ISM World 2027",
+   "org": "ISM (Institute for Supply Management)",
+   "city": "National Harbor (Washington, D.C. area)",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-16",
+   "end": "2027-05-18",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.ismworld.org/annual",
+   "st": "confirmed",
+   "checked": "ISM's page lists ISM World 2027 on 16-18 May 2027 at the Gaylord National Resort & Convention Center, with breakfast topic tables and a facilitated networking kickoff.",
+   "why": "It is the main annual meeting of the procurement and supply management profession.",
+   "exp": "Pick a breakfast topic table and ask one sourcing question of the practitioners at it.",
+   "labs": [
+    "PRC",
+    "SCM"
+   ],
+   "id": "EV018",
+   "when": "16–18 May 2027"
+  },
+  {
+   "name": "Building Business Capability (BBC) 2027",
+   "org": "IIBA with Rising Media",
+   "city": "Denver",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://buildingbusinesscapability.com/",
+   "st": "confirmed",
+   "checked": "The BBC site lists 17-20 May 2027 at the Embassy Suites Denver Downtown Convention Center.",
+   "why": "It is the business analysis and business architecture community's main conference, co-run with IIBA.",
+   "exp": "Join a business architecture session and ask the speaker afterwards how they model capabilities.",
+   "labs": [
+    "BTM",
+    "ITE"
+   ],
+   "id": "EV019",
+   "when": "17–20 May 2027"
+  },
+  {
+   "name": "Women in Tech Global Conference 2027",
+   "org": "WomenTech Network",
+   "city": "Online",
+   "country": "Global",
+   "region": "Online",
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "month": "2027-05",
+   "fmt": "Hybrid",
+   "type": "Conference",
+   "url": "https://www.womentech.net/en-bg/node/102994",
+   "st": "confirmed",
+   "checked": "WomenTech Network's page lists the 8th edition on 18-21 May 2027, virtual-first with in-person satellite events.",
+   "why": "It connects women in technology and allies with leaders across engineering, product and data.",
+   "exp": "Join a virtual mentoring or speed-networking room and ask one tech leader for a single piece of career advice.",
+   "labs": [
+    "LDR",
+    "ITE"
+   ],
+   "id": "EV020",
+   "when": "18–21 May 2027"
+  },
+  {
+   "name": "PMI Global Summit Series Paris 2027",
+   "org": "PMI (Project Management Institute)",
+   "city": "Paris",
+   "country": "France",
+   "region": "Europe",
+   "start": "2027-05-19",
+   "end": "2027-05-20",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Summit",
+   "url": "https://www.pmi.org/blog/best-pmi-events",
+   "st": "confirmed",
+   "checked": "PMI's events guide lists the Global Summit Series Paris on 19-20 May 2027.",
+   "why": "It brings project and programme professionals and PMI chapter leaders together for practical sessions.",
+   "exp": "Find your PMI chapter's members at the summit and ask one person about their certification path.",
+   "labs": [
+    "BTM",
+    "LDR"
+   ],
+   "id": "EV021",
+   "when": "19–20 May 2027"
+  },
+  {
+   "name": "SAP Sapphire & ASUG Annual Conference Orlando 2027",
+   "org": "SAP and ASUG",
+   "city": "Orlando",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-05-24",
+   "end": "2027-05-26",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.sap.com/campaigns/nl/sap-sapphire-orlando",
+   "st": "confirmed",
+   "checked": "SAP's Orlando page lists SAP Sapphire & ASUG Annual Conference Orlando for 24-26 May 2027, with registration not yet open.",
+   "why": "It is the largest yearly gathering of SAP customers, product owners and partners, co-run with the ASUG user group.",
+   "exp": "Join an ASUG customer-led session and ask the presenting customer one follow-up question about their rollout afterwards.",
+   "labs": [
+    "ITE",
+    "BTM",
+    "FNC"
+   ],
+   "id": "EV022",
+   "when": "24–26 May 2027"
+  },
+  {
+   "name": "SAP Sapphire Virtual 2027",
+   "org": "SAP",
+   "city": "Online",
+   "country": "Global",
+   "region": "Online",
+   "start": "2027-05-25",
+   "end": "2027-05-26",
+   "month": "2027-05",
+   "fmt": "Online",
+   "type": "Conference",
+   "url": "https://www.sap.com/campaigns/nl/sap-sapphire",
+   "st": "confirmed",
+   "checked": "SAP's Sapphire page lists SAP Sapphire Virtual on 25-26 May 2027.",
+   "why": "Learners who cannot travel can follow SAP's keynotes and product direction live.",
+   "exp": "Watch one keynote live with a study group and post one question in the event chat.",
+   "labs": [
+    "ITE",
+    "BTM"
+   ],
+   "id": "EV023",
+   "when": "25–26 May 2027"
+  },
+  {
+   "name": "World Utilities Congress 2027",
+   "org": "World Utilities Congress (hosted by TAQA)",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "region": "Middle East & Africa",
+   "start": "2027-05-25",
+   "end": "2027-05-27",
+   "month": "2027-05",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.worldutilitiescongress.com/media/pcmnl11i/world-utilities-congress-2027-brief.pdf",
+   "st": "confirmed",
+   "checked": "The congress brief lists 25-27 May 2027 at the ADNEC Centre, Abu Dhabi.",
+   "why": "It gathers power and water utility leaders and practitioners from the Middle East and beyond.",
+   "exp": "Attend a technical session on grid or water digitalisation and ask the panel one question.",
+   "labs": [
+    "UTL",
+    "ENE"
+   ],
+   "id": "EV024",
+   "when": "25–27 May 2027"
+  },
+  {
+   "name": "SAP Sapphire Barcelona 2027",
+   "org": "SAP",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "start": "2027-06-01",
+   "end": "2027-06-03",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.sap.com/campaigns/nl/sap-sapphire-emea",
+   "st": "confirmed",
+   "checked": "SAP's Sapphire EMEA page names Barcelona on 1-3 June 2027 as the next Europe edition.",
+   "why": "It brings SAP's European customer base, product experts and partners together in one place.",
+   "exp": "Book a slot at an expert demo station and bring one real process question from your own work.",
+   "labs": [
+    "ITE",
+    "BTM",
+    "SCM"
+   ],
+   "id": "EV025",
+   "when": "1–3 Jun 2027"
+  },
+  {
+   "name": "AICPA & CIMA ENGAGE 2027",
+   "org": "AICPA & CIMA",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "month": "2027-06",
+   "fmt": "Hybrid",
+   "type": "Conference",
+   "url": "https://www.aicpaengage.com/",
+   "st": "confirmed",
+   "checked": "The ENGAGE site lists 7-10 June 2027 in Las Vegas with online options, 9 tracks and 42 CPE credits.",
+   "why": "It brings accounting, tax and finance practitioners together across many specialist tracks.",
+   "exp": "Join one track's networking break and ask a practising CPA how AI is changing their close or audit work.",
+   "labs": [
+    "FNC",
+    "FIN"
+   ],
+   "id": "EV026",
+   "when": "7–10 Jun 2027"
+  },
+  {
+   "name": "Consumer Goods Forum Global Summit 2027",
+   "org": "The Consumer Goods Forum",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-06-08",
+   "end": "2027-06-11",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Summit",
+   "url": "https://theconsumergoodsforum.com/event/global-summit/",
+   "st": "confirmed",
+   "checked": "CGF's page lists the 2027 Global Summit on 8-11 June 2027 at the Hilton San Francisco Union Square.",
+   "why": "It brings consumer goods manufacturers and retailers together on shared industry challenges.",
+   "exp": "Join a coalition-themed session and ask one practitioner how their company runs the initiative.",
+   "labs": [
+    "CST",
+    "SCM"
+   ],
+   "id": "EV027",
+   "when": "8–11 Jun 2027"
+  },
+  {
+   "name": "CIPD Festival of Work 2027",
+   "org": "CIPD (Chartered Institute of Personnel and Development)",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "start": "2027-06-09",
+   "end": "2027-06-10",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.festivalofwork.com/",
+   "st": "confirmed",
+   "checked": "The Festival of Work site lists the next festival on 9-10 June 2027 at ExCeL London.",
+   "why": "It is the CIPD's large people-profession gathering for HR and L&D practitioners.",
+   "exp": "Bring one people-practice question to a session Q&A or the exhibition floor and put it to a practitioner.",
+   "labs": [
+    "HCM",
+    "LDR"
+   ],
+   "id": "EV028",
+   "when": "9–10 Jun 2027"
+  },
+  {
+   "name": "ACHEMA 2027",
+   "org": "DECHEMA",
+   "city": "Frankfurt am Main",
+   "country": "Germany",
+   "region": "Europe",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.achema.de/en/",
+   "st": "confirmed",
+   "checked": "ACHEMA's site lists 14-18 June 2027 in Frankfurt am Main, with a congress programme and a start-up award.",
+   "why": "It is the leading world forum for chemical engineering, process industry and biotech practitioners.",
+   "exp": "Watch the start-up award pitches and talk to one finalist team afterwards.",
+   "labs": [
+    "MAT",
+    "IND",
+    "HLT"
+   ],
+   "id": "EV029",
+   "when": "14–18 Jun 2027"
+  },
+  {
+   "name": "SHRM HR-X Live! 2027",
+   "org": "SHRM (Society for Human Resource Management)",
+   "city": "Chicago",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-06-27",
+   "end": "2027-06-30",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.shrm.org/about/press-room/shrm-unveils-hr-x-live---the-world-s-first-hr-credentialing-acad",
+   "st": "confirmed",
+   "checked": "SHRM's press release says HR-X Live!, a four-day credentialing event, runs 27-30 June 2027 in Chicago and replaces the traditional annual conference format.",
+   "why": "It is SHRM's new flagship event, built around live credentialing with HR practitioners from around the world.",
+   "exp": "Join a credentialing cohort session and ask the facilitator how to apply one module at work.",
+   "labs": [
+    "HCM",
+    "LDR"
+   ],
+   "id": "EV030",
+   "when": "27–30 Jun 2027"
+  },
+  {
+   "name": "Customer Contact Week (CCW) Las Vegas 2027",
+   "org": "CMP (Customer Management Practice)",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "",
+   "end": "",
+   "month": "2027-06",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.customermanagementpractice.com/cmp-events/ccw/",
+   "st": "announced-no-dates",
+   "checked": "The organiser's CCW page lists CCW Las Vegas in June 2027 without exact days or venue.",
+   "why": "It is the largest gathering of contact centre and customer experience practitioners.",
+   "exp": "Join a peer-led roundtable and compare one contact centre metric with another CX lead.",
+   "labs": [
+    "CXR"
+   ],
+   "id": "EV031",
+   "when": "June 2027 (not yet dated)"
+  },
+  {
+   "name": "IIA International Conference 2027",
+   "org": "The IIA (Institute of Internal Auditors)",
+   "city": "São Paulo",
+   "country": "Brazil",
+   "region": "Americas",
+   "start": "2027-07-12",
+   "end": "2027-07-14",
+   "month": "2027-07",
+   "fmt": "Hybrid",
+   "type": "Conference",
+   "url": "https://www.theiia.org/en/learning/conferences/international-conference/",
+   "st": "confirmed",
+   "checked": "The IIA's page says the 2027 International Conference is in São Paulo on 12-14 July 2027, in person or online.",
+   "why": "It is the global gathering of internal audit, risk and controls professionals.",
+   "exp": "Join a networking session for your region's IIA chapter and ask a chief audit executive one career question.",
+   "labs": [
+    "FNC",
+    "FIN"
+   ],
+   "id": "EV032",
+   "when": "12–14 Jul 2027"
+  },
+  {
+   "name": "IEEE PES General Meeting 2027",
+   "org": "IEEE Power & Energy Society",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-07-25",
+   "end": "2027-07-29",
+   "month": "2027-07",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://pes-gm.org/2027-san-francisco/",
+   "st": "confirmed",
+   "checked": "The PES GM site lists 25-29 July 2027 at the Hilton San Francisco Union Square.",
+   "why": "It is the yearly meeting of power and energy engineers, researchers and utility practitioners.",
+   "exp": "Join a student and young professional networking event and ask a utility engineer about grid modernisation work.",
+   "labs": [
+    "UTL",
+    "ENE"
+   ],
+   "id": "EV033",
+   "when": "25–29 Jul 2027"
+  },
+  {
+   "name": "Dreamforce 2027",
+   "org": "Salesforce",
+   "city": "San Francisco",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-09-21",
+   "end": "2027-09-23",
+   "month": "2027-09",
+   "fmt": "Hybrid",
+   "type": "Conference",
+   "url": "https://salesforce.com/dreamforce/faq",
+   "st": "confirmed",
+   "checked": "Salesforce's FAQ lists Dreamforce 2027 on 21-23 September 2027 at the Moscone Center, with a broadcast on Salesforce+.",
+   "why": "It is the largest CRM and customer experience technology community event, with many Trailblazer community meetups.",
+   "exp": "Join a Trailblazer Community group meetup and ask one admin or architect how they grew their career.",
+   "labs": [
+    "CXR",
+    "ITE"
+   ],
+   "id": "EV034",
+   "when": "21–23 Sep 2027"
+  },
+  {
+   "name": "Workday Rising 2027",
+   "org": "Workday",
+   "city": "San Diego",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-09-27",
+   "end": "2027-09-30",
+   "month": "2027-09",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://rising.workday.com/us.html",
+   "st": "confirmed",
+   "checked": "Workday's Rising page announces the 2027 event in San Diego on 27-30 September 2027.",
+   "why": "It brings HR and finance system practitioners together with Workday product experts.",
+   "exp": "Join a customer community session and ask one HRIS lead how they run their release cycle.",
+   "labs": [
+    "HCM",
+    "FNC"
+   ],
+   "id": "EV035",
+   "when": "27–30 Sep 2027"
+  },
+  {
+   "name": "DSAG Jahreskongress 2027",
+   "org": "DSAG (German-speaking SAP User Group)",
+   "city": "To be announced",
+   "country": "Germany",
+   "region": "Europe",
+   "start": "",
+   "end": "",
+   "month": "2027-09",
+   "fmt": "In person",
+   "type": "User group",
+   "url": "https://dsag.de/events/",
+   "st": "expected",
+   "checked": "DSAG's events page does not yet list the 2027 annual congress; the 2026 congress ran 6-8 October 2026 in Cologne, and it usually falls in September or October.",
+   "why": "It is one of the largest SAP user group congresses in the world, where customers speak openly to SAP about priorities.",
+   "exp": "Attend a DSAG working-group session and introduce yourself to the group's spokesperson.",
+   "labs": [
+    "ITE",
+    "BTM",
+    "FNC",
+    "HCM"
+   ],
+   "id": "EV036",
+   "when": "September 2027 (not yet dated)"
+  },
+  {
+   "name": "PMI Global Summit Series New Delhi 2027",
+   "org": "PMI (Project Management Institute)",
+   "city": "New Delhi",
+   "country": "India",
+   "region": "Asia",
+   "start": "",
+   "end": "",
+   "month": "2027-09",
+   "fmt": "In person",
+   "type": "Summit",
+   "url": "https://www.pmi.org/blog/best-pmi-events",
+   "st": "announced-no-dates",
+   "checked": "PMI's events guide lists a Global Summit Series stop in New Delhi in September 2027 without exact days.",
+   "why": "It brings PMI's project management community to India for practitioner-led sessions.",
+   "exp": "Join a chapter meetup at the summit and ask a programme manager how they moved into transformation work.",
+   "labs": [
+    "BTM",
+    "LDR"
+   ],
+   "id": "EV037",
+   "when": "September 2027 (not yet dated)"
+  },
+  {
+   "name": "Success Connect at SAP Connect Las Vegas 2027",
+   "org": "SAP",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-10-05",
+   "end": "2027-10-07",
+   "month": "2027-10",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.sap.com/events/connect/successconnect.html",
+   "st": "confirmed",
+   "checked": "SAP's Success Connect page lists Success Connect at SAP Connect Las Vegas on 5-7 October 2027, in person, on SAP SuccessFactors.",
+   "why": "It is the SAP SuccessFactors customer gathering, where HR technology practitioners meet SAP HCM product experts.",
+   "exp": "Visit the SuccessFactors expert area and ask one question about your Employee Central or payroll design.",
+   "labs": [
+    "HCM",
+    "ITE"
+   ],
+   "id": "EV038",
+   "when": "5–7 Oct 2027"
+  },
+  {
+   "name": "Anuga 2027",
+   "org": "Koelnmesse",
+   "city": "Cologne",
+   "country": "Germany",
+   "region": "Europe",
+   "start": "2027-10-09",
+   "end": "2027-10-13",
+   "month": "2027-10",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.anuga.com/fair/anuga/date-and-opening-hours",
+   "st": "confirmed",
+   "checked": "Official date and opening hours page gives 9 to 13 October 2027 in Cologne; the site lists the Anuga taste Innovation Show.",
+   "why": "It is the world's leading food and beverage fair, held every two years, and shows where new food products and ingredients are heading.",
+   "exp": "Join a trend-zone talk and ask a food scientist which consumer shift surprised them.",
+   "labs": [
+    "CST"
+   ],
+   "id": "EV039",
+   "when": "9–13 Oct 2027"
+  },
+  {
+   "name": "HLTH USA 2027",
+   "org": "HLTH",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-10-17",
+   "end": "2027-10-20",
+   "month": "2027-10",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://hlth.com/events",
+   "st": "confirmed",
+   "checked": "Official HLTH events page lists HLTH USA 2027 on 17 to 20 October in Las Vegas.",
+   "why": "It brings health systems, payers, startups and investors together around new care models and health AI.",
+   "exp": "Join a community meet-up and ask a health informatics lead where data gets lost between care settings.",
+   "labs": [
+    "HLT"
+   ],
+   "id": "EV040",
+   "when": "17–20 Oct 2027"
+  },
+  {
+   "name": "Gartner Procurement Conference 2027 (London)",
+   "org": "Gartner",
+   "city": "London",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "start": "2027-10-18",
+   "end": "2027-10-19",
+   "month": "2027-10",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.gartner.com/en/conferences/hub/supply-chain-conferences",
+   "st": "confirmed",
+   "checked": "Gartner's supply chain hub lists the Procurement Conference on 18-19 October 2027 in London (and 13-14 September 2027 in San Diego).",
+   "why": "It is a focused gathering of procurement leaders on sourcing, supplier risk and procurement technology.",
+   "exp": "Join a peer roundtable on supplier risk and compare one practice with another procurement lead.",
+   "labs": [
+    "PRC"
+   ],
+   "id": "EV041",
+   "when": "18–19 Oct 2027"
+  },
+  {
+   "name": "Money20/20 USA 2027",
+   "org": "Money20/20",
+   "city": "Las Vegas",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-10-19",
+   "end": "2027-10-21",
+   "month": "2027-10",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://us.money2020.com/money2020-new-home",
+   "st": "confirmed",
+   "checked": "Money20/20's page lists 19-21 October 2027 across Resorts World and the Las Vegas Convention Center.",
+   "why": "It is a large meeting point for payments, banking and fintech practitioners.",
+   "exp": "Use the event's meeting app to book one short meeting with a payments practitioner.",
+   "labs": [
+    "FIN",
+    "FNC"
+   ],
+   "id": "EV042",
+   "when": "19–21 Oct 2027"
+  },
+  {
+   "name": "ADIPEC 2027",
+   "org": "ADIPEC (ADNOC-hosted, organised by dmg events)",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "region": "Middle East & Africa",
+   "start": "2027-11-01",
+   "end": "2027-11-04",
+   "month": "2027-11",
+   "fmt": "In person",
+   "type": "Expo",
+   "url": "https://www.adipec.com/frequently-asked-questions/",
+   "st": "confirmed",
+   "checked": "ADIPEC's site lists ADIPEC 2027 on 1-4 November 2027 at ADNEC, Abu Dhabi.",
+   "why": "It is one of the largest energy industry gatherings, with technical conferences next to the exhibition.",
+   "exp": "Join a young professionals or technical conference session and ask a practising engineer one question.",
+   "labs": [
+    "ENE",
+    "MAT"
+   ],
+   "id": "EV043",
+   "when": "1–4 Nov 2027"
+  },
+  {
+   "name": "SAP TechEd Barcelona 2027",
+   "org": "SAP",
+   "city": "Barcelona",
+   "country": "Spain",
+   "region": "Europe",
+   "start": "2027-11-02",
+   "end": "2027-11-04",
+   "month": "2027-11",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://www.sap.com/events/teched.html",
+   "st": "confirmed",
+   "checked": "SAP's TechEd page lists SAP TechEd Barcelona on 2-4 November 2027, in person.",
+   "why": "It is SAP's technical conference for developers, architects and admins, with hands-on sessions run by SAP product experts.",
+   "exp": "Sit down at a hands-on workshop and ask the facilitating SAP expert to review your approach.",
+   "labs": [
+    "ITE",
+    "BTM"
+   ],
+   "id": "EV044",
+   "when": "2–4 Nov 2027"
+  },
+  {
+   "name": "ASUG Tech Connect 2027",
+   "org": "ASUG (Americas' SAP User Group)",
+   "city": "Phoenix",
+   "country": "United States",
+   "region": "Americas",
+   "start": "2027-11-08",
+   "end": "2027-11-10",
+   "month": "2027-11",
+   "fmt": "In person",
+   "type": "User group",
+   "url": "https://www.asug.com/events/asug-tech-connect",
+   "st": "confirmed",
+   "checked": "ASUG's event page lists ASUG Tech Connect on 8-10 November 2027 at the Phoenix Convention Center.",
+   "why": "It is a customer-led SAP user group conference where practitioners share what worked and what failed.",
+   "exp": "Join a peer roundtable on your module and trade one lesson learned with another customer.",
+   "labs": [
+    "ITE",
+    "HCM",
+    "CXR"
+   ],
+   "id": "EV045",
+   "when": "8–10 Nov 2027"
+  },
+  {
+   "name": "Web Summit 2027",
+   "org": "Web Summit",
+   "city": "Lisbon",
+   "country": "Portugal",
+   "region": "Europe",
+   "start": "2027-11-08",
+   "end": "2027-11-11",
+   "month": "2027-11",
+   "fmt": "In person",
+   "type": "Conference",
+   "url": "https://websummit.com/web-summit-2026",
+   "st": "confirmed",
+   "checked": "Official Web Summit page reads Join us in the MEO Arena in Lisbon, November 8-11, 2027.",
+   "why": "It gathers founders, investors and large company leaders to show where software, AI and media are heading.",
+   "exp": "Book a mentor hour if offered, or join a roundtable and ask one founder about scaling a platform.",
+   "labs": [
+    "ITE",
+    "COM",
+    "FIN"
+   ],
+   "id": "EV046",
+   "when": "8–11 Nov 2027"
+  }
+ ],
+ "voices": [
+  {
+   "type": "Big 4",
+   "source": "Deloitte Insights",
+   "org": "Deloitte",
+   "url": "https://www.deloitte.com/us/en/insights/multimedia.html",
+   "offers": "Research and trend reports such as Global Human Capital Trends and Tech Trends, plus videos, podcasts and Dbriefs webcasts.",
+   "follow": "Pick newsletters and alerts through MyDeloitte, subscribe to The Press Room podcast, or follow on LinkedIn, X and YouTube.",
+   "labs": [
+    "HCM",
+    "ITE",
+    "FNC",
+    "BTM",
+    "LDR",
+    "HLT",
+    "ENE"
+   ],
+   "checked": "Read the multimedia page: podcast, videos, reports, newsletter options; the page does not state whether content is free."
+  },
+  {
+   "type": "Big 4",
+   "source": "The Leadership Agenda",
+   "org": "PwC",
+   "url": "https://www.pwc.com/gx/en/issues/c-suite-insights/the-leadership-agenda.html",
+   "offers": "Actionable insights for senior leaders drawn from PwC's global network.",
+   "follow": "Subscribe to the newsletter offered with strategy+business, or follow PwC on LinkedIn, X and YouTube.",
+   "labs": [
+    "LDR",
+    "BTM",
+    "FNC"
+   ],
+   "checked": "Read the series page: purpose, newsletter subscription and social links; topics and cost not stated."
+  },
+  {
+   "type": "Big 4",
+   "source": "EY Insights",
+   "org": "EY",
+   "url": "https://ey.com/en_gl/insights",
+   "offers": "Articles, research, Simply Explained explainers, case studies, podcasts and webcasts on AI, finance, risk, talent and transformation.",
+   "follow": "Sign up for the Editor's Picks newsletter, use the podcast and webcast pages, or follow on LinkedIn and YouTube.",
+   "labs": [
+    "FNC",
+    "HCM",
+    "BTM",
+    "ITE",
+    "FIN",
+    "ENE",
+    "HLT",
+    "CST"
+   ],
+   "checked": "Read the insights hub: topics, formats, newsletter; no paywall mentioned."
+  },
+  {
+   "type": "Big 4",
+   "source": "KPMG Insights (US)",
+   "org": "KPMG",
+   "url": "https://www.kpmg.com/us/en/insights.html",
+   "offers": "Articles, webcasts and events on AI, transformation, risk, tax, audit and industries, plus the Board Leadership Center.",
+   "follow": "Subscribe to the monthly KPMG Opportunity (In)sight newsletter or Tax NewsFlash, and follow KPMG US on LinkedIn.",
+   "labs": [
+    "FNC",
+    "BTM",
+    "LDR",
+    "FIN",
+    "ITE"
+   ],
+   "checked": "Read the US insights hub: topics, formats, newsletters; cost not stated."
+  },
+  {
+   "type": "Strategy consultancy",
+   "source": "McKinsey Featured Insights",
+   "org": "McKinsey & Company",
+   "url": "https://www.mckinsey.com/featured-insights?redirect=1",
+   "offers": "Articles, survey research, McKinsey Quarterly, Global Institute research, podcasts, video and Chart of the Week.",
+   "follow": "Subscribe to newsletters such as Leading Off and Monthly Highlights, use the McKinsey Insights app, the McKinsey Podcast or LinkedIn.",
+   "labs": [
+    "LDR",
+    "BTM",
+    "HCM",
+    "SCM",
+    "CXR",
+    "FNC",
+    "IND",
+    "ENE"
+   ],
+   "checked": "Read the featured insights page: formats, newsletters, app, podcast; cost not stated."
+  },
+  {
+   "type": "Strategy consultancy",
+   "source": "BCG Publications",
+   "org": "Boston Consulting Group",
+   "url": "https://www.bcg.com/en-us/publications",
+   "offers": "Articles, videos, podcasts and Executive Perspectives across AI, operations, sustainability and industries.",
+   "follow": "Subscribe to the biweekly Featured Insights newsletter, listen to Podcasts by BCG, or follow on LinkedIn and YouTube.",
+   "labs": [
+    "LDR",
+    "BTM",
+    "SCM",
+    "ITE",
+    "ENE",
+    "FIN"
+   ],
+   "checked": "Read the publications page: topics, formats, newsletter, social; cost not stated."
+  },
+  {
+   "type": "Strategy consultancy",
+   "source": "Bain Insights",
+   "org": "Bain & Company",
+   "url": "https://bain.com/insights",
+   "offers": "Industry and services insights, recurring reports (Private Equity, M&A), webinars, books and role hubs for CEOs, CFOs and CIOs.",
+   "follow": "Subscribe to the monthly Bain Insights email or follow Bain on LinkedIn, X and YouTube.",
+   "labs": [
+    "LDR",
+    "FNC",
+    "CXR",
+    "FIN",
+    "CST"
+   ],
+   "checked": "Read the insights hub: sections, reports, monthly newsletter, social; podcasts and cost not stated."
+  },
+  {
+   "type": "Analyst firm",
+   "source": "Gartner Insights",
+   "org": "Gartner",
+   "url": "https://www.gartner.com/en/insights",
+   "offers": "Business and technology articles by function, trend lists, First Takes and analyst webinars; full research needs client access.",
+   "follow": "Sign up for the email newsletter, listen to Gartner Thinkcast, or follow on LinkedIn, X and YouTube.",
+   "labs": [
+    "ITE",
+    "BTM",
+    "HCM",
+    "FNC",
+    "SCM",
+    "CXR",
+    "PRC",
+    "LDR"
+   ],
+   "checked": "Followed the redirect from Smarter with Gartner to the insights page and read it: formats, newsletter, podcast; free status not labelled."
+  },
+  {
+   "type": "Analyst firm",
+   "source": "IDC Blog",
+   "org": "IDC",
+   "url": "https://www.idc.com/resource-center/blog/",
+   "offers": "Posts on market and technology trends, insights and strategies, filterable by region and persona.",
+   "follow": "Use the Subscribe to the blog link for email updates, or follow IDC on LinkedIn and X.",
+   "labs": [
+    "ITE",
+    "COM",
+    "BTM"
+   ],
+   "checked": "Read the blog hub (post list needs JavaScript and did not load): stated scope, subscribe link, social; authors and cost not confirmed."
+  },
+  {
+   "type": "Analyst firm",
+   "source": "Forrester Featured Blogs",
+   "org": "Forrester",
+   "url": "https://www.forrester.com/blogs/page/21",
+   "offers": "Posts by Forrester staff on CX, B2B buying, revenue operations, AI governance, security and enterprise architecture.",
+   "follow": "Sign up for the Insights At Work newsletter, listen to The CX Cast podcast, or follow on LinkedIn and YouTube.",
+   "labs": [
+    "CXR",
+    "ITE",
+    "BTM",
+    "LDR"
+   ],
+   "checked": "Read a blog listing page: topics, bylines, newsletter and podcast; whether all posts are free not stated."
+  },
+  {
+   "type": "Global forum",
+   "source": "Forum Stories",
+   "org": "World Economic Forum",
+   "url": "https://www.weforum.org/stories/forum-institutional/forum-stories-thought-leadership-analysis-insights-opinion/",
+   "offers": "Opinion and data-led analysis on AI, climate, geo-economics and jobs, plus podcasts, videos and event livestreams.",
+   "follow": "Create a free account for the weekly newsletter and topic follows, or follow on LinkedIn, YouTube and a WhatsApp channel.",
+   "labs": [
+    "LDR",
+    "HCM",
+    "ENE",
+    "UTL",
+    "FIN",
+    "ITE",
+    "SCM"
+   ],
+   "checked": "Read the Forum Stories explainer: formats, topics, free account for newsletter, social channels."
+  },
+  {
+   "type": "University",
+   "source": "MIT Sloan Management Review",
+   "org": "MIT Sloan School of Management",
+   "url": "https://sloanreview.mit.edu/about",
+   "offers": "Research-based articles on how leadership and management change with technology, plus podcasts and video.",
+   "follow": "Become a site member for some free articles each month, listen to its podcasts such as Me, Myself, and AI, or subscribe.",
+   "labs": [
+    "LDR",
+    "BTM",
+    "ITE",
+    "HCM"
+   ],
+   "checked": "Read the about page and the subscribe page: free monthly articles for site members, paid unlimited access, podcasts; number of free articles not stated."
+  },
+  {
+   "type": "University",
+   "source": "Harvard Business Review",
+   "org": "Harvard Business Publishing",
+   "url": "https://hbr.org/",
+   "offers": "Articles on leadership, strategy and management, podcasts, webinars, data visuals and reading lists; some content is subscriber-only.",
+   "follow": "Sign up for the Weekly Hotlist or Management Tip of the Day newsletters, follow the free weekly HBR IdeaCast, or use the RSS feed.",
+   "labs": [
+    "LDR",
+    "BTM",
+    "HCM",
+    "CXR",
+    "FNC"
+   ],
+   "checked": "Read the HBR home page (newsletters, podcasts, subscriber-only content) and the Apple podcast page confirming HBR IdeaCast is weekly and free."
+  },
+  {
+   "type": "Vendor insights",
+   "source": "SAP business and technology insights",
+   "org": "SAP",
+   "url": "https://www.sap.com/topics",
+   "offers": "Guides and research on ERP, AI, supply chain planning, HRIS, CRM and finance, plus the Future of Work Research Lab.",
+   "follow": "Sign up for the twice-monthly SAP Insights newsletter (a sample issue is available).",
+   "labs": [
+    "HCM",
+    "FNC",
+    "SCM",
+    "CXR",
+    "PRC",
+    "ITE",
+    "BTM"
+   ],
+   "checked": "Read the topics hub and the SAP Insights newsletter page (twice a month); newsletter cost not stated."
+  },
+  {
+   "type": "Vendor insights",
+   "source": "SAP News Center",
+   "org": "SAP",
+   "url": "https://news.sap.com/",
+   "offers": "SAP news, feature articles on business and technology trends, customer stories and SAP TV videos.",
+   "follow": "Sign up for the newsletter or follow SAP News on LinkedIn and Bluesky.",
+   "labs": [
+    "HCM",
+    "FNC",
+    "SCM",
+    "CXR",
+    "PRC",
+    "BTM",
+    "ITE"
+   ],
+   "checked": "Read the News Center home: content types, 26 topic filters, newsletter and social; cost not stated."
+  },
+  {
+   "type": "Industry body",
+   "source": "nasscom Perspectives",
+   "org": "nasscom",
+   "url": "https://nasscom.in/perspectives",
+   "offers": "Indian tech industry reports on AI-first workforces, AI agents, GenAI startups, GCC talent and data centres.",
+   "follow": "Browse the Perspectives listing on the site; the page read does not describe a newsletter or social channels.",
+   "labs": [
+    "ITE",
+    "HCM",
+    "BTM",
+    "COM"
+   ],
+   "checked": "Read the Perspectives listing: report topics; free access and follow options not stated."
+  },
+  {
+   "type": "University",
+   "source": "ISBInsight",
+   "org": "Indian School of Business (ISB)",
+   "url": "https://isbinsight.isb.edu/?p=10963",
+   "offers": "Research-driven articles and Management Briefs on strategy, finance, innovation and public policy with an India and emerging-markets focus.",
+   "follow": "Content is free to read; subscribe to the newsletter for Management Briefs or use the mobile app.",
+   "labs": [
+    "LDR",
+    "FNC",
+    "BTM",
+    "FIN"
+   ],
+   "checked": "Read an ISBInsight article page: publisher, free-to-read statement, newsletter and app. The sample article dates from 2019, so current cadence was not checked."
+  },
+  {
+   "type": "University",
+   "source": "IIMB Management Review",
+   "org": "Indian Institute of Management Bangalore (IIMB)",
+   "url": "https://www.iimb.ac.in/imr/",
+   "offers": "A quarterly, Gold Open Access management journal with practitioner-focused insights across business functions.",
+   "follow": "Read issues free on ScienceDirect, linked from the IIMB page.",
+   "labs": [
+    "LDR",
+    "FNC",
+    "HCM",
+    "SCM",
+    "CXR"
+   ],
+   "checked": "Read the IIMB Management Review page: publisher, open access since 2022, quarterly, ScienceDirect access."
+  }
+ ],
+ "status": {
+  "confirmed": "Dates confirmed",
+  "announced-no-dates": "Announced, dates pending",
+  "expected": "Expected, not yet dated"
+ },
+ "evid": {
+  "verified": "Verified on source",
+  "partly-verified": "Partly verified"
+ },
+ "built": "2026-12-23"
+}

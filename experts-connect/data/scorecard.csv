@@ -1,0 +1,89 @@
+ID,Community,Labs,Openness,Depth of expertise,Activity,Reach,Learner value,Total (of 25)
+EC001,SPE membership (Society of Petroleum Engineers),Energy,4,5,5,5,5,24
+EC002,Energy Institute individual membership,Energy,5,5,4,5,5,24
+EC024,HIMSS individual membership,Health Care,5,4,5,5,5,24
+EC025,DIA membership,Health Care,4,5,5,5,5,24
+EC034,"SAP Community (Q&A, blogs, groups and events)",Information Technology,5,4,5,5,5,24
+EC011,ISA membership,Industrials,4,5,4,5,5,23
+EC026,HL7 International membership,Health Care,3,5,5,5,5,23
+EC035,ISACA membership and chapters,Information Technology,4,5,4,5,5,23
+EC044,IEEE Power & Energy Society (PES) membership,Utilities,4,5,4,5,5,23
+EC045,CIGRE membership and Study Committees,Utilities,4,5,4,5,5,23
+EC079,IIBA individual membership,Business Transformation,4,5,4,5,5,23
+EC080,PMI membership,Business Transformation,4,4,5,5,5,23
+EC006,IOM3 membership,Materials,4,5,4,4,5,22
+EC007,Royal Society of Chemistry membership,Materials,4,5,4,5,4,22
+EC012,IET membership (India),Industrials,4,5,4,5,4,22
+EC019,IFT membership,Consumer Staples,4,5,4,5,4,22
+EC027,ISPE Communities of Practice (ISPE Engage),Health Care,3,5,4,5,5,22
+EC029,GARP membership and chapters,Financials,4,5,4,5,4,22
+EC030,FINOS open source community and special interest groups,Financials,5,4,5,4,4,22
+EC036,CNCF Community Groups,Information Technology,4,4,5,5,4,22
+EC039,TM Forum membership and open community,Communication Services,3,5,4,5,5,22
+EC040,IEEE Communications Society (ComSoc) membership,Communication Services,4,5,4,5,4,22
+EC069,CIPS membership,Procurement,3,5,4,5,5,22
+EC074,ASCM membership,"Supply Chain, Industrials",3,5,4,5,5,22
+EC003,IAEE membership,Energy,4,5,4,4,4,21
+EC008,SME membership,Materials,4,5,4,4,4,21
+EC031,CFA Institute membership and local CFA Societies,Financials,3,5,4,5,4,21
+EC037,IEEE Computer Society membership,Information Technology,3,5,4,5,4,21
+EC041,Internet Society chapters and special interest groups,Communication Services,5,4,3,5,4,21
+EC046,LF Energy open source projects and community,Utilities,5,4,4,4,4,21
+EC047,Association of Energy Engineers (AEE) membership,Utilities,4,4,4,5,4,21
+EC049,RICS membership and community,Real Estate,3,5,4,5,4,21
+EC050,"ULI membership, District Councils and networks",Real Estate,3,5,4,5,4,21
+EC054,SHRM India membership,Human Capital Management,3,4,5,5,4,21
+EC055,SAP Community: SAP SuccessFactors,Human Capital Management,4,4,4,4,5,21
+EC064,ICAI (Institute of Chartered Accountants of India),Finance,2,5,5,5,4,21
+EC070,ISM membership,Procurement,3,5,4,5,4,21
+EC020,IFST membership,Consumer Staples,5,5,3,3,4,20
+EC048,SAP for Utilities group on SAP Community,Utilities,5,4,3,4,4,20
+EC051,"IFMA membership, chapters and councils",Real Estate,4,4,4,4,4,20
+EC056,CIPD membership,Human Capital Management,3,5,4,4,4,20
+EC059,RevGenius community,Customer Experience and Revenue,5,3,4,4,4,20
+EC065,ACCA membership,Finance,2,5,4,5,4,20
+EC066,SAP Community: Financial Management Q&A,Finance,4,4,4,4,4,20
+EC075,SAP Community: Supply Chain Management,Supply Chain,4,4,4,4,4,20
+EC084,ADPList mentoring,Leadership,4,3,4,5,4,20
+EC085,Lean In Circles,Leadership,4,3,4,5,4,20
+EC013,DSAG working groups,Industrials,2,5,5,3,4,19
+EC014,NRF retailer membership,Consumer Discretionary,2,4,5,4,4,19
+EC015,SAEINDIA membership,Consumer Discretionary,5,4,4,2,4,19
+EC016,HFTP membership,Consumer Discretionary,3,4,4,4,4,19
+EC017,SAP for Retail Discussions,Consumer Discretionary,5,3,3,5,3,19
+EC042,GSMA membership,Communication Services,2,5,4,5,3,19
+EC057,WorldatWork individual membership,Human Capital Management,2,5,4,4,4,19
+EC060,CXPA membership,Customer Experience and Revenue,3,4,4,4,4,19
+EC067,AICPA & CIMA (CGMA),Finance,2,5,3,5,4,19
+EC068,IMA professional membership,Finance,3,4,4,4,4,19
+EC076,CSCMP individual membership,Supply Chain,3,4,4,4,4,19
+EC077,CILT International (incl. CILT India),Supply Chain,4,4,3,4,4,19
+EC081,The Open Group Architecture Forum,Business Transformation,2,5,3,5,4,19
+EC086,SAP Champions,Leadership,4,4,3,4,4,19
+EC087,AIMA professional membership,Leadership,3,4,4,4,4,19
+EC004,SPG India membership,Energy,5,4,3,2,4,18
+EC009,IIM membership and chapters,Materials,4,4,4,2,4,18
+EC021,AFST(I) membership and chapters,Consumer Staples,4,4,4,2,4,18
+EC022,GS1 India industry engagement,Consumer Staples,3,4,4,3,4,18
+EC023,SAP for Consumer Products Blogs,Consumer Staples,5,3,2,5,3,18
+EC052,IGBC Individual Membership and local chapters,Real Estate,4,4,4,2,4,18
+EC053,OSCRE International working groups and standards,Real Estate,2,5,3,4,4,18
+EC061,SAP Community: SAP Customer Experience,Customer Experience and Revenue,4,3,3,4,4,18
+EC062,Pavilion,Customer Experience and Revenue,2,4,4,4,4,18
+EC071,SAP Community: Spend Management,Procurement,4,3,3,4,4,18
+EC072,IIMM (Indian Institute of Materials Management),"Procurement, Industrials",3,4,3,4,4,18
+EC082,ACMP Connect,Business Transformation,3,4,4,3,4,18
+EC005,"ASUG Oil, Gas, and Energy Community",Energy,2,4,4,3,4,17
+EC010,ASUG Chemicals Community,Materials,2,4,4,3,4,17
+EC028,ASUG Life Sciences Community,Health Care,2,4,4,3,4,17
+EC032,IIBF Ordinary Membership,Financials,3,4,4,2,4,17
+EC033,SAP for Banking group on SAP Community,Financials,5,3,2,4,3,17
+EC073,Procurious and Procurious+,Procurement,3,3,4,4,3,17
+EC088,Chief of Staff Association (CSA),Leadership,1,5,4,4,3,17
+EC063,Customer Success Collective,Customer Experience and Revenue,3,3,4,3,3,16
+EC038,Computer Society of India (CSI) Individual Membership,Information Technology,4,3,3,2,3,15
+EC043,SAP for Telecommunications group on SAP Community,Communication Services,5,2,2,4,2,15
+EC058,UKISUG People Management and Development Community,Human Capital Management,2,4,3,3,3,15
+EC018,RAI member services,Consumer Discretionary,2,3,4,2,3,14
+EC078,AWESOME (women in supply chain leadership),Supply Chain,2,3,3,3,3,14
+EC083,INDUS (SAP User Group for the Indian subcontinent),Business Transformation,2,3,2,3,3,13

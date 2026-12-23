@@ -1,0 +1,426 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SuccessLabs Academy//Experts Connect 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Experts Connect · 2027 events
+BEGIN:VEVENT
+UID:EV001-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Consumer Discretionary\, Information Technology\, Communication Services · It is the first big look each year at the consumer devices\, mobility and AI products that will shape customer expectations. Connect: Join a CTA member breakfast or an industry-track session and ask one engineer about a product decision. Check dates on the official site before booking.
+URL:https://www.ces.tech/About-CES/Dates-and-Hours.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:EV002-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:New York\, United States
+DESCRIPTION:Consumer Discretionary\, Customer Experience and Revenue · It is retail's largest yearly gathering of practitioners\, technologists and retail leaders. Connect: Join an Ask the Speaker meetup in the Overview Lounge and bring one retail question. Check dates on the official site before booking.
+URL:https://nrf.com/blog/fast-facts-about-nrf-2027-retails-big-show
+END:VEVENT
+BEGIN:VEVENT
+UID:EV003-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cityscape Global 2027
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Real Estate · It shows the scale of giga-project city building in Saudi Arabia and the technology used to plan and run new cities. Connect: Attend a real estate leadership talk and ask one facility manager what makes a building easy to run. Check dates on the official site before booking.
+URL:https://cityscapeglobal.com/content-hub
+END:VEVENT
+BEGIN:VEVENT
+UID:EV004-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270204
+SUMMARY:The Open Group London 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Business Transformation\, Information Technology · It is the home event of the TOGAF and enterprise architecture community. Connect: Ask a forum member at a break what a first contribution to an Open Group work group looks like. Check dates on the official site before booking.
+URL:https://meet.opengroup.org/event/London2027
+END:VEVENT
+BEGIN:VEVENT
+UID:EV005-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:DSAG TechXchange 2027
+LOCATION:Hockenheim\, Germany
+DESCRIPTION:Information Technology\, Business Transformation · It is a hands-on user group day where SAP architects and developers swap practical experience. Connect: Try a new tool at a hands-on station and ask the DSAG working-group member there how their company uses it. Check dates on the official site before booking.
+URL:https://dsag.de/events/dsag-techxchange-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV006-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:SAP TechEd Tour Stop India 2027
+LOCATION:Bengaluru\, India
+DESCRIPTION:Information Technology\, Business Transformation · It brings SAP's technology experts to India\, close to the largest SAP practitioner community in Asia. Connect: Join a community meetup corner and swap one architecture challenge with an SAP Mentor or developer advocate. Check dates on the official site before booking.
+URL:https://www.sap.com/events/teched.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV008-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC27 Barcelona
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Communication Services\, Information Technology · It is the telecom and connectivity industry's largest yearly gathering. Connect: Join a talent or start-up area session and ask one network engineer how 5G use cases reach production. Check dates on the official site before booking.
+URL:https://www.gsma.com/about-us/regions/europe/gsma_events/mwc27-barcelona/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV009-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Consumer Staples · It is one of the largest food sourcing shows in the world and shows how food trade and supply links are changing. Connect: Visit the food-tech and start-up zones and ask a producer how they trace one ingredient. Check dates on the official site before booking.
+URL:https://www.gulfood.com/?page=412
+END:VEVENT
+BEGIN:VEVENT
+UID:EV010-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:SAPinsider Las Vegas 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Information Technology\, Finance\, Supply Chain\, Human Capital Management · It is an independent SAP practitioner conference with customer case sessions and expert-led tracks. Connect: Sign up in advance for a Birds of a Feather roundtable on your topic. Check dates on the official site before booking.
+URL:https://vegas.sapinsider.org/at-a-glance
+END:VEVENT
+BEGIN:VEVENT
+UID:EV011-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:SXSW 2027
+LOCATION:Austin\, United States
+DESCRIPTION:Communication Services\, Consumer Discretionary · It mixes technology\, media\, music and film and shows how culture and innovation shape each other. Connect: Join a meet-up session in your field and swap one question with a media practitioner. Check dates on the official site before booking.
+URL:https://sxsw.com/?p=182688
+END:VEVENT
+BEGIN:VEVENT
+UID:EV012-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:MIPIM 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Real Estate · It is the leading global property event\, where investors\, cities and proptech firms set the agenda for the built environment. Connect: Join a city or proptech session and ask a planner what data they wish developers shared. Check dates on the official site before booking.
+URL:https://www.mipim.com/practical-information
+END:VEVENT
+BEGIN:VEVENT
+UID:EV013-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HANNOVER MESSE 2027
+LOCATION:Hannover\, Germany
+DESCRIPTION:Industrials\, Supply Chain · It is the world's leading industrial technology fair\, covering automation\, industrial AI and energy. Connect: Join a guided tour on industrial AI and ask one exhibitor engineer how their solution is deployed. Check dates on the official site before booking.
+URL:https://www.hannovermesse.de/en/for-visitors/opening-hours/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV014-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HIMSS27 Global Health Conference & Exhibition
+LOCATION:Chicago\, United States
+DESCRIPTION:Health Care\, Information Technology · It is the largest gathering of health IT\, clinical informatics and digital health practitioners. Connect: Join a HIMSS community or chapter meetup and ask one clinical informatics lead about their path. Check dates on the official site before booking.
+URL:https://www.himssconference.com/about-the-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:EV015-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Orlando)
+LOCATION:Orlando\, United States
+DESCRIPTION:Supply Chain\, Procurement · It gathers supply chain leaders and analysts for practical sessions on planning\, logistics and resilience. Connect: Book a one-to-one slot with an analyst and bring one supply chain decision you are working on. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/supply-chain-conferences
+END:VEVENT
+BEGIN:VEVENT
+UID:EV016-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:ULI Spring Meeting 2027
+LOCATION:Seattle\, United States
+DESCRIPTION:Real Estate · It is a members' gathering of real estate and land use practitioners across development\, investment and planning. Connect: Join an open-to-all session and introduce yourself to a ULI product council member. Check dates on the official site before booking.
+URL:https://spring.uli.org/future-uli-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:EV017-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270520
+SUMMARY:ATD 2027 International Conference & EXPO
+LOCATION:Boston\, United States
+DESCRIPTION:Leadership\, Human Capital Management · It is the largest yearly gathering of learning\, talent development and leadership practitioners. Connect: Join a community of practice meetup and ask one learning leader how they measure impact. Check dates on the official site before booking.
+URL:https://www.td.org/pre-checkout/atd27
+END:VEVENT
+BEGIN:VEVENT
+UID:EV018-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:ISM World 2027
+LOCATION:National Harbor (Washington\, D.C. area)\, United States
+DESCRIPTION:Procurement\, Supply Chain · It is the main annual meeting of the procurement and supply management profession. Connect: Pick a breakfast topic table and ask one sourcing question of the practitioners at it. Check dates on the official site before booking.
+URL:https://www.ismworld.org/annual
+END:VEVENT
+BEGIN:VEVENT
+UID:EV019-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:Building Business Capability (BBC) 2027
+LOCATION:Denver\, United States
+DESCRIPTION:Business Transformation\, Information Technology · It is the business analysis and business architecture community's main conference\, co-run with IIBA. Connect: Join a business architecture session and ask the speaker afterwards how they model capabilities. Check dates on the official site before booking.
+URL:https://buildingbusinesscapability.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV020-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270522
+SUMMARY:Women in Tech Global Conference 2027
+LOCATION:Online\, Global
+DESCRIPTION:Leadership\, Information Technology · It connects women in technology and allies with leaders across engineering\, product and data. Connect: Join a virtual mentoring or speed-networking room and ask one tech leader for a single piece of career advice. Check dates on the official site before booking.
+URL:https://www.womentech.net/en-bg/node/102994
+END:VEVENT
+BEGIN:VEVENT
+UID:EV021-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:PMI Global Summit Series Paris 2027
+LOCATION:Paris\, France
+DESCRIPTION:Business Transformation\, Leadership · It brings project and programme professionals and PMI chapter leaders together for practical sessions. Connect: Find your PMI chapter's members at the summit and ask one person about their certification path. Check dates on the official site before booking.
+URL:https://www.pmi.org/blog/best-pmi-events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV022-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+SUMMARY:SAP Sapphire & ASUG Annual Conference Orlando 2027
+LOCATION:Orlando\, United States
+DESCRIPTION:Information Technology\, Business Transformation\, Finance · It is the largest yearly gathering of SAP customers\, product owners and partners\, co-run with the ASUG user group. Connect: Join an ASUG customer-led session and ask the presenting customer one follow-up question about their rollout afterwards. Check dates on the official site before booking.
+URL:https://www.sap.com/campaigns/nl/sap-sapphire-orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:EV023-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270527
+SUMMARY:SAP Sapphire Virtual 2027
+LOCATION:Online\, Global
+DESCRIPTION:Information Technology\, Business Transformation · Learners who cannot travel can follow SAP's keynotes and product direction live. Connect: Watch one keynote live with a study group and post one question in the event chat. Check dates on the official site before booking.
+URL:https://www.sap.com/campaigns/nl/sap-sapphire
+END:VEVENT
+BEGIN:VEVENT
+UID:EV024-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270528
+SUMMARY:World Utilities Congress 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Utilities\, Energy · It gathers power and water utility leaders and practitioners from the Middle East and beyond. Connect: Attend a technical session on grid or water digitalisation and ask the panel one question. Check dates on the official site before booking.
+URL:https://www.worldutilitiescongress.com/media/pcmnl11i/world-utilities-congress-2027-brief.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:EV025-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+SUMMARY:SAP Sapphire Barcelona 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Information Technology\, Business Transformation\, Supply Chain · It brings SAP's European customer base\, product experts and partners together in one place. Connect: Book a slot at an expert demo station and bring one real process question from your own work. Check dates on the official site before booking.
+URL:https://www.sap.com/campaigns/nl/sap-sapphire-emea
+END:VEVENT
+BEGIN:VEVENT
+UID:EV026-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:AICPA & CIMA ENGAGE 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Finance\, Financials · It brings accounting\, tax and finance practitioners together across many specialist tracks. Connect: Join one track's networking break and ask a practising CPA how AI is changing their close or audit work. Check dates on the official site before booking.
+URL:https://www.aicpaengage.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV027-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:Consumer Goods Forum Global Summit 2027
+LOCATION:San Francisco\, United States
+DESCRIPTION:Consumer Staples\, Supply Chain · It brings consumer goods manufacturers and retailers together on shared industry challenges. Connect: Join a coalition-themed session and ask one practitioner how their company runs the initiative. Check dates on the official site before booking.
+URL:https://theconsumergoodsforum.com/event/global-summit/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV028-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:CIPD Festival of Work 2027
+LOCATION:London\, United Kingdom
+DESCRIPTION:Human Capital Management\, Leadership · It is the CIPD's large people-profession gathering for HR and L&D practitioners. Connect: Bring one people-practice question to a session Q&A or the exhibition floor and put it to a practitioner. Check dates on the official site before booking.
+URL:https://www.festivalofwork.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV029-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:ACHEMA 2027
+LOCATION:Frankfurt am Main\, Germany
+DESCRIPTION:Materials\, Industrials\, Health Care · It is the leading world forum for chemical engineering\, process industry and biotech practitioners. Connect: Watch the start-up award pitches and talk to one finalist team afterwards. Check dates on the official site before booking.
+URL:https://www.achema.de/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV030-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270701
+SUMMARY:SHRM HR-X Live! 2027
+LOCATION:Chicago\, United States
+DESCRIPTION:Human Capital Management\, Leadership · It is SHRM's new flagship event\, built around live credentialing with HR practitioners from around the world. Connect: Join a credentialing cohort session and ask the facilitator how to apply one module at work. Check dates on the official site before booking.
+URL:https://www.shrm.org/about/press-room/shrm-unveils-hr-x-live---the-world-s-first-hr-credentialing-acad
+END:VEVENT
+BEGIN:VEVENT
+UID:EV032-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270715
+SUMMARY:IIA International Conference 2027
+LOCATION:São Paulo\, Brazil
+DESCRIPTION:Finance\, Financials · It is the global gathering of internal audit\, risk and controls professionals. Connect: Join a networking session for your region's IIA chapter and ask a chief audit executive one career question. Check dates on the official site before booking.
+URL:https://www.theiia.org/en/learning/conferences/international-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV033-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270730
+SUMMARY:IEEE PES General Meeting 2027
+LOCATION:San Francisco\, United States
+DESCRIPTION:Utilities\, Energy · It is the yearly meeting of power and energy engineers\, researchers and utility practitioners. Connect: Join a student and young professional networking event and ask a utility engineer about grid modernisation work. Check dates on the official site before booking.
+URL:https://pes-gm.org/2027-san-francisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV034-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Dreamforce 2027
+LOCATION:San Francisco\, United States
+DESCRIPTION:Customer Experience and Revenue\, Information Technology · It is the largest CRM and customer experience technology community event\, with many Trailblazer community meetups. Connect: Join a Trailblazer Community group meetup and ask one admin or architect how they grew their career. Check dates on the official site before booking.
+URL:https://salesforce.com/dreamforce/faq
+END:VEVENT
+BEGIN:VEVENT
+UID:EV035-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+SUMMARY:Workday Rising 2027
+LOCATION:San Diego\, United States
+DESCRIPTION:Human Capital Management\, Finance · It brings HR and finance system practitioners together with Workday product experts. Connect: Join a customer community session and ask one HRIS lead how they run their release cycle. Check dates on the official site before booking.
+URL:https://rising.workday.com/us.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV038-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Success Connect at SAP Connect Las Vegas 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Human Capital Management\, Information Technology · It is the SAP SuccessFactors customer gathering\, where HR technology practitioners meet SAP HCM product experts. Connect: Visit the SuccessFactors expert area and ask one question about your Employee Central or payroll design. Check dates on the official site before booking.
+URL:https://www.sap.com/events/connect/successconnect.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV039-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:Anuga 2027
+LOCATION:Cologne\, Germany
+DESCRIPTION:Consumer Staples · It is the world's leading food and beverage fair\, held every two years\, and shows where new food products and ingredients are heading. Connect: Join a trend-zone talk and ask a food scientist which consumer shift surprised them. Check dates on the official site before booking.
+URL:https://www.anuga.com/fair/anuga/date-and-opening-hours
+END:VEVENT
+BEGIN:VEVENT
+UID:EV040-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271021
+SUMMARY:HLTH USA 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Health Care · It brings health systems\, payers\, startups and investors together around new care models and health AI. Connect: Join a community meet-up and ask a health informatics lead where data gets lost between care settings. Check dates on the official site before booking.
+URL:https://hlth.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV041-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
+SUMMARY:Gartner Procurement Conference 2027 (London)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Procurement · It is a focused gathering of procurement leaders on sourcing\, supplier risk and procurement technology. Connect: Join a peer roundtable on supplier risk and compare one practice with another procurement lead. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/supply-chain-conferences
+END:VEVENT
+BEGIN:VEVENT
+UID:EV042-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Money20/20 USA 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Financials\, Finance · It is a large meeting point for payments\, banking and fintech practitioners. Connect: Use the event's meeting app to book one short meeting with a payments practitioner. Check dates on the official site before booking.
+URL:https://us.money2020.com/money2020-new-home
+END:VEVENT
+BEGIN:VEVENT
+UID:EV043-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Energy\, Materials · It is one of the largest energy industry gatherings\, with technical conferences next to the exhibition. Connect: Join a young professionals or technical conference session and ask a practising engineer one question. Check dates on the official site before booking.
+URL:https://www.adipec.com/frequently-asked-questions/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV044-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:SAP TechEd Barcelona 2027
+LOCATION:Barcelona\, Spain
+DESCRIPTION:Information Technology\, Business Transformation · It is SAP's technical conference for developers\, architects and admins\, with hands-on sessions run by SAP product experts. Connect: Sit down at a hands-on workshop and ask the facilitating SAP expert to review your approach. Check dates on the official site before booking.
+URL:https://www.sap.com/events/teched.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV045-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271111
+SUMMARY:ASUG Tech Connect 2027
+LOCATION:Phoenix\, United States
+DESCRIPTION:Information Technology\, Human Capital Management\, Customer Experience and Revenue · It is a customer-led SAP user group conference where practitioners share what worked and what failed. Connect: Join a peer roundtable on your module and trade one lesson learned with another customer. Check dates on the official site before booking.
+URL:https://www.asug.com/events/asug-tech-connect
+END:VEVENT
+BEGIN:VEVENT
+UID:EV046-2027@experts-connect.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Information Technology\, Communication Services\, Financials · It gathers founders\, investors and large company leaders to show where software\, AI and media are heading. Connect: Book a mentor hour if offered\, or join a roundtable and ask one founder about scaling a platform. Check dates on the official site before booking.
+URL:https://websummit.com/web-summit-2026
+END:VEVENT
+END:VCALENDAR
