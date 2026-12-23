@@ -1,0 +1,71 @@
+ID,Innovation,Labs,Novelty,Proof of use,Societal uplift,Architecture readiness,Transferability,Total (of 25)
+IN032,Let's Encrypt free automated certificates,Information Technology,4,5,5,5,5,24
+IN005,CO2 mineralisation in ready-mix concrete,Materials,4,5,4,5,5,23
+IN028,Pix instant payment system,"Financials, Finance",4,5,5,4,5,23
+IN033,DHIS2 open-source health information platform,Information Technology,4,5,5,4,5,23
+IN037,Android Earthquake Alerts System,Communication Services,5,5,5,3,5,23
+IN052,Automatic enrolment into workplace pensions (default opt-out),Human Capital Management,3,5,5,5,5,23
+IN055,Generative AI assistant for contact-centre agents,Customer Experience and Revenue,4,5,4,5,5,23
+IN063,eVIN: electronic vaccine intelligence network,Supply Chain,4,5,5,4,5,23
+IN065,X-Road: secure data exchange layer for government,Business Transformation,4,5,5,4,5,23
+IN068,Personal initiative training for entrepreneurs,Leadership,4,5,5,4,5,23
+IN013,Teaching at the Right Level (TaRL),Consumer Discretionary,3,5,5,4,5,22
+IN018,Community video extension for small farmers,Consumer Staples,3,5,5,4,5,22
+IN023,Drone delivery of blood products to hospitals,"Health Care, Industrials, Supply Chain",5,5,5,3,4,22
+IN024,AI chest X-ray reading for TB screening (qXR),Health Care,4,4,5,4,5,22
+IN025,National telemedicine platform eSanjeevani,Health Care,3,5,5,4,5,22
+IN026,Autonomous AI eye exam for diabetic retinopathy,Health Care,5,5,4,4,4,22
+IN029,UPI real-time interoperable payments,Financials,4,5,5,4,4,22
+IN030,M-Pesa mobile money,Financials,4,5,5,4,4,22
+IN034,RISC-V open instruction set,Information Technology,5,5,4,3,5,22
+IN035,Post-quantum key agreement on the live web,Information Technology,5,4,4,4,5,22
+IN042,Pay-as-you-go solar and asset financing for the unbanked,"Utilities, Energy",4,4,5,4,5,22
+IN047,Drone mapping that gives rural households legal property cards,Real Estate,4,5,5,3,5,22
+IN058,Account Aggregator: consent-based financial data sharing,"Finance, Financials",5,5,5,3,4,22
+IN060,ProZorro open e-procurement,Procurement,4,4,5,4,5,22
+IN001,Solar-hybrid community minigrids with pay-as-you-go smart meters,Energy,3,4,5,4,5,21
+IN006,Limestone Calcined Clay Cement (LC3),Materials,4,3,5,4,5,21
+IN014,Battery-swapping network for electric scooters,Consumer Discretionary,4,5,4,4,4,21
+IN019,Double-fortified salt (iron + iodine),Consumer Staples,4,4,5,3,5,21
+IN027,Wolbachia mosquitoes to stop dengue spread,Health Care,5,5,5,2,4,21
+IN036,Federated learning with differential privacy in Gboard,Information Technology,5,5,4,3,4,21
+IN043,Satellite radar and AI to find hidden water-main leaks,Utilities,4,4,4,4,5,21
+IN044,Dynamic line rating to squeeze more power through existing lines,Utilities,4,4,4,4,5,21
+IN048,3D-printed permanent housing for people leaving chronic homelessness,"Real Estate, Industrials",5,4,5,3,4,21
+IN049,Free embodied-carbon calculator for choosing lower-carbon materials,Real Estate,4,3,4,5,5,21
+IN053,"Blind, question-by-question hiring platform (Applied)",Human Capital Management,4,3,4,5,5,21
+IN054,iGOT Karmayogi: competency-based learning for a whole civil service,Human Capital Management,3,5,5,4,4,21
+IN056,Open Network for Digital Commerce (ONDC),Customer Experience and Revenue,5,4,5,3,4,21
+IN061,Government e-Marketplace (GeM),Procurement,3,5,5,4,4,21
+IN064,Satellite monitoring of deforestation in commodity supply chains (GFW Pro),Supply Chain,4,4,5,4,4,21
+IN066,Process mining from system event logs,Business Transformation,4,4,3,5,5,21
+IN002,Machine-learning wind output forecasts for day-ahead grid commitments,Energy,4,3,4,4,5,20
+IN007,Seaweed-based packaging to replace single-use plastic,Materials,4,4,4,4,4,20
+IN008,Closed-loop battery recycling with second-life storage,Materials,4,4,4,4,4,20
+IN015,Electric motorbike taxis with battery swap,Consumer Discretionary,4,3,5,3,5,20
+IN020,Surplus food marketplace app,Consumer Staples,3,4,4,5,4,20
+IN031,Mojaloop open-source instant payment switch,Financials,4,3,5,3,5,20
+IN038,Bhashini AI language translation platform,Communication Services,4,4,5,3,4,20
+IN039,Kiwix offline Wikipedia and web content,Communication Services,3,3,5,4,5,20
+IN045,Household demand flexibility paid for by the grid operator,Utilities,3,5,4,4,4,20
+IN046,Solar irrigation cooperatives that sell surplus power to the grid,Utilities,4,4,5,3,4,20
+IN050,Autonomous AI control of building heating and cooling,Real Estate,4,3,3,5,5,20
+IN057,AI assistant handling customer service chats end to end (Klarna),Customer Experience and Revenue,4,4,3,4,5,20
+IN067,DORA metrics for software delivery performance,Business Transformation,3,4,3,5,5,20
+IN069,Self-managing nurse teams (Buurtzorg),Leadership,4,4,5,3,4,20
+IN003,Cloud-native utility customer and billing platform (Kraken),Energy,3,4,3,5,4,19
+IN010,Kavach indigenous automatic train protection,Industrials,3,4,5,3,4,19
+IN016,Driverless ride-hailing (robotaxi) service,Consumer Discretionary,5,5,4,2,3,19
+IN021,Tagged refillable containers for household staples,Consumer Staples,4,3,5,3,4,19
+IN022,Solar cold rooms as a service at food markets,Consumer Staples,3,3,5,3,5,19
+IN040,Content Credentials (C2PA) for media provenance,Communication Services,4,4,4,3,4,19
+IN062,Autonomous AI negotiation with tail-spend suppliers,Procurement,5,3,3,4,4,19
+IN070,Evidence-based manager behaviours (Google Project Oxygen),Leadership,3,3,3,5,5,19
+IN004,Enhanced geothermal power using horizontal drilling and fibre-optic sensing,Energy,5,3,4,3,3,18
+IN009,Autonomous heavy-haul iron ore trains (AutoHaul),Materials,5,4,3,3,3,18
+IN011,Aircraft open-data platform for predictive maintenance (Skywise),Industrials,3,3,3,5,4,18
+IN017,Item-level RFID with self-checkout in fashion retail,Consumer Discretionary,3,4,2,5,4,18
+IN041,AI-driven energy saving in a live Open RAN mobile network,Communication Services,4,3,3,3,4,17
+IN051,3D-printed public building validated by a university,Real Estate,4,3,3,3,4,17
+IN012,Green methanol dual-fuel container ships,Industrials,3,3,4,3,3,16
+IN059,Blockchain deposit accounts for 24/7 corporate treasury (Kinexys),Finance,4,4,2,3,3,16

@@ -1,0 +1,516 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SuccessLabs Academy//Research and Innovation Lab 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Research & Innovation Lab · 2027 events
+BEGIN:VEVENT
+UID:EV001-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:CES 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Consumer Discretionary\, Information Technology\, Communication Services · It is the first big look each year at the consumer devices\, mobility and AI products that will shape customer expectations. Try: Walk Eureka Park\, the startup hall\, and note three prototypes that could change a product roadmap. Check dates on the official site before booking.
+URL:https://www.ces.tech/About-CES/Dates-and-Hours.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:EV002-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270113
+SUMMARY:NRF 2027: Retail's Big Show
+LOCATION:New York\, United States
+DESCRIPTION:Consumer Discretionary\, Consumer Staples\, Customer Experience and Revenue · It is where retailers and brands see the customer experience\, store and commerce technology they will roll out next. Try: Tour the Startup Hub and the Innovators Showcase and map each tool to a step in the customer journey. Check dates on the official site before booking.
+URL:https://nrfbigshow.nrf.com/attend/retails-big-show-overview
+END:VEVENT
+BEGIN:VEVENT
+UID:EV003-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:World Economic Forum Annual Meeting 2027
+LOCATION:Davos\, Switzerland
+DESCRIPTION:Leadership\, Business Transformation · It sets the global agenda on growth\, jobs\, technology and geopolitics that boards and leaders respond to all year. Try: Watch the livestreamed sessions on jobs and AI and use them to brief your leadership team on three shifts. Check dates on the official site before booking.
+URL:https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:EV004-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:World Health Expo (WHX) Dubai 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Health Care · It is the largest health care trade event in the region and shows how Gulf health systems buy and adopt new technology. Try: Visit the health innovation and startup area and watch a live demo of a hospital operations tool. Check dates on the official site before booking.
+URL:https://www.worldhealthexpo.com/events/healthcare/dubai/en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV005-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:India Energy Week 2027
+LOCATION:Kolkata\, India
+DESCRIPTION:Energy · It shows how one of the fastest growing energy markets plans its transition\, from gas to hydrogen and biofuels. Try: Visit the energy startup and innovation zone and map one technology to a real Indian energy use case. Check dates on the official site before booking.
+URL:https://www.indiaenergyweek.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV006-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+SUMMARY:Cityscape Global 2027
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Real Estate · It shows the scale of giga-project city building in Saudi Arabia and the technology used to plan and run new cities. Try: Walk the smart city and proptech stands and compare two digital twin platforms for urban planning. Check dates on the official site before booking.
+URL:https://cityscapeglobal.com/content-hub
+END:VEVENT
+BEGIN:VEVENT
+UID:EV007-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Manifest Vegas 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Supply Chain\, Industrials · It is a leading event for logistics and supply chain technology\, where startups\, shippers and investors meet. Try: Spend time with startups and investors on the floor and note which warehouse or freight tech problems get funded. Check dates on the official site before booking.
+URL:https://manife.st
+END:VEVENT
+BEGIN:VEVENT
+UID:EV008-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270225
+SUMMARY:AUTM 2027 Annual Meeting
+LOCATION:San Diego\, United States
+DESCRIPTION:Business Transformation\, Health Care · It is the main gathering of university technology transfer offices\, where research becomes licences and spinouts. Try: Join a session on licensing deals and map how one university invention moved from lab to company. Check dates on the official site before booking.
+URL:https://autm.net/events/annual-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:EV009-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270227
+SUMMARY:Anuga FoodTec 2027
+LOCATION:Cologne\, Germany
+DESCRIPTION:Consumer Staples\, Industrials · It shows the processing\, packaging and automation technology behind food production at scale. Try: Watch a live packaging or processing line demo and note where automation and data cut waste. Check dates on the official site before booking.
+URL:https://www.anugafoodtec.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV011-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DISTRIBUTECH International 2027 (DTECH)
+LOCATION:Atlanta\, United States
+DESCRIPTION:Utilities · It is the largest North American event on transmission and distribution technology\, grid automation and utility data. Try: Visit the startup and innovation area and note how each grid tech startup proves value to a utility. Check dates on the official site before booking.
+URL:https://www.distributech.com/faqs
+END:VEVENT
+BEGIN:VEVENT
+UID:EV012-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:CERAWeek 2027
+LOCATION:Houston\, United States
+DESCRIPTION:Energy\, Utilities · It is the leading global energy leadership conference and shows how oil\, gas\, power and clean tech firms plan the transition. Try: Spend a day in the Innovation Agora and visit the AI hub to see how energy companies apply AI to operations. Check dates on the official site before booking.
+URL:https://www.ceraweek.com/en
+END:VEVENT
+BEGIN:VEVENT
+UID:EV013-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gulfood 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Consumer Staples · It is one of the largest food sourcing shows in the world and shows how food trade and supply links are changing. Try: Visit the food startup and innovation area and talk to one founder about getting a new product into retail. Check dates on the official site before booking.
+URL:https://www.gulfood.com/?page=412
+END:VEVENT
+BEGIN:VEVENT
+UID:EV014-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:SXSW 2027
+LOCATION:Austin\, United States
+DESCRIPTION:Communication Services\, Consumer Discretionary · It mixes technology\, media\, music and film and shows how culture and innovation shape each other. Try: Watch SXSW Pitch\, where early stage startups pitch to judges\, and note what made the winners stand out. Check dates on the official site before booking.
+URL:https://sxsw.com/?p=182688
+END:VEVENT
+BEGIN:VEVENT
+UID:EV015-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270320
+SUMMARY:MIPIM 2027
+LOCATION:Cannes\, France
+DESCRIPTION:Real Estate · It is the leading global property event\, where investors\, cities and proptech firms set the agenda for the built environment. Try: Spend an hour in the Tech and AI Hub and list the proptech tools that could change how a building is run. Check dates on the official site before booking.
+URL:https://www.mipim.com/practical-information
+END:VEVENT
+BEGIN:VEVENT
+UID:EV016-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Y Combinator Winter 2027 Demo Day
+LOCATION:San Francisco\, United States
+DESCRIPTION:Information Technology\, Financials · It is the best single view of what early stage startups are building\, especially in AI. Try: Read the public batch list after Demo Day and group the startups by the enterprise process they target. Check dates on the official site before booking.
+URL:https://www.ycombinator.com/demoday/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV017-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:HANNOVER MESSE 2027
+LOCATION:Hannover\, Germany
+DESCRIPTION:Industrials\, Materials\, Utilities · The world's leading industrial technology fair shows industrial AI\, automation\, energy systems and new materials in working form. Try: Visit the research and startup areas where institutes and young firms show prototypes looking for industry partners. Check dates on the official site before booking.
+URL:https://www.hannovermesse.de/en/for-visitors/opening-hours/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV018-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270416
+SUMMARY:LEAP 2027
+LOCATION:Riyadh\, Saudi Arabia
+DESCRIPTION:Information Technology · It shows the scale of AI and data centre investment in Saudi Arabia and the wider Gulf. Try: Visit the startup zone and the AI pavilions and note which deep tech problems Gulf investors are funding. Check dates on the official site before booking.
+URL:https://onegiantleap.com/tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:EV020-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270505
+SUMMARY:Forrester B2B Summit North America 2027
+LOCATION:Phoenix\, United States
+DESCRIPTION:Customer Experience and Revenue\, Leadership · It is the main research event for B2B marketing\, sales and revenue leaders aligning around the buyer. Try: Attend a revenue operations session and map your own lead to revenue process against Forrester's model. Check dates on the official site before booking.
+URL:https://www.forrester.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV021-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270506
+SUMMARY:Gartner Supply Chain Symposium/Xpo 2027 (Americas)
+LOCATION:Orlando\, United States
+DESCRIPTION:Supply Chain\, Procurement · It is where Gartner releases its supply chain research and its annual Supply Chain Top 25 ranking themes. Try: Walk the Xpo floor and compare two supply chain planning or control tower tools in live demos. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/supply-chain-conferences.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV022-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270512
+SUMMARY:Gartner CFO and Finance Executive Conference 2027 (EMEA)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Finance\, Leadership · It shows European finance leaders how peers use agentic AI in close\, payables and planning. Try: Attend a case study session on AI in accounts payable and map the steps to your own finance process. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/finance-conferences.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV023-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270519
+SUMMARY:ISM World 2027
+LOCATION:National Harbor\, Maryland\, United States
+DESCRIPTION:Procurement\, Supply Chain · It is the largest gathering of procurement and supply management professionals in the Americas. Try: Visit the solution provider hall and watch a live demo of a supplier risk or spend analytics tool. Check dates on the official site before booking.
+URL:https://www.ismworld.org/annual
+END:VEVENT
+BEGIN:VEVENT
+UID:EV025-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:Gartner CFO and Finance Executive Conference 2027 (Americas)
+LOCATION:National Harbor\, Maryland\, United States
+DESCRIPTION:Finance · It gives finance leaders analyst research on finance transformation\, AI in finance and the future finance operating model. Try: Book a one-to-one with a Gartner analyst to test your finance AI roadmap against their research. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/finance-conferences.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV026-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:BIO International Convention 2027
+LOCATION:Philadelphia\, United States
+DESCRIPTION:Health Care\, Materials · It is the largest biotech partnering event\, where university spinouts and pharma meet to license new science. Try: Use the partnering system to book a meeting with a university tech transfer office and learn how a licence deal is shaped. Check dates on the official site before booking.
+URL:https://convention.bio.org/about-bio?gad_source=1
+END:VEVENT
+BEGIN:VEVENT
+UID:EV027-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:Forrester B2C Forum EMEA 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Customer Experience and Revenue · It shows European brands how to use AI in customer experience without losing trust. Try: Sit in on a case study of AI in customer service and list the guardrails the team put in place. Check dates on the official site before booking.
+URL:https://www.forrester.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV028-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Money20/20 Europe 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Financials · It is Europe's biggest payments and fintech gathering\, where banks\, regulators and startups test new money movement ideas. Try: Walk the startup area and compare how three payment startups handle fraud and identity checks. Check dates on the official site before booking.
+URL:https://europe.money2020.com/attend
+END:VEVENT
+BEGIN:VEVENT
+UID:EV029-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Web Summit Rio 2027
+LOCATION:Rio de Janeiro\, Brazil
+DESCRIPTION:Information Technology\, Customer Experience and Revenue\, Communication Services · It is Latin America's leading startup and tech gathering and shows how the region builds fintech\, commerce and media. Try: Join the startup pitch sessions and compare how Latin American founders solve payments and customer reach. Check dates on the official site before booking.
+URL:https://rio.websummit.com/web-summit-rio-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:EV030-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:VivaTech 2027
+LOCATION:Paris\, France
+DESCRIPTION:Information Technology\, Consumer Discretionary\, Business Transformation · Europe's largest startup and tech event puts corporate innovation labs and startups on one floor. Try: Visit the corporate partner labs where large firms show pilots run with startups\, and ask how each pilot moved to scale. Check dates on the official site before booking.
+URL:https://vivatech.com/about
+END:VEVENT
+BEGIN:VEVENT
+UID:EV031-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:AI for Good Global Summit 2027
+LOCATION:Geneva\, Switzerland
+DESCRIPTION:Information Technology\, Health Care\, Communication Services · It is the UN platform that links AI research to real societal problems such as health\, climate and inclusion. Try: Visit the robotics and AI demo floor and pick one AI for Good use case to adapt for your own sector. Check dates on the official site before booking.
+URL:https://www.itu.int/hub/2026/11/the-next-chapter-for-ai-in-geneva/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV032-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270625
+SUMMARY:HLTH Europe 2027
+LOCATION:Amsterdam\, Netherlands
+DESCRIPTION:Health Care · It shows how European health systems test and scale digital health under strict data rules. Try: Join a startup showcase session and note how each team handled data privacy in its pilot. Check dates on the official site before booking.
+URL:https://hlth.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV033-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270701
+SUMMARY:SHRM HR-X Live! 2027
+LOCATION:Chicago\, United States
+DESCRIPTION:Human Capital Management · It is the largest HR practitioner gathering and now pairs learning with HR credentialing. Try: Walk the HR technology expo and run one live demo of an AI recruiting or skills tool against a real job profile. Check dates on the official site before booking.
+URL:https://annual.shrm.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV034-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270630
+SUMMARY:Forrester B2C Forum East 2027
+LOCATION:New York\, United States
+DESCRIPTION:Customer Experience and Revenue · It brings Forrester research on customer experience\, marketing and digital business together in one place. Try: Join a customer journey workshop and redraw one journey from your own business using Forrester's CX index ideas. Check dates on the official site before booking.
+URL:https://www.forrester.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV035-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Forrester AI Forum Sydney 2027
+LOCATION:Sydney\, Australia
+DESCRIPTION:Information Technology\, Business Transformation · It gives Asia-Pacific leaders a one-day research view of how to move AI from pilots into real business value. Try: Bring one AI use case and test it against Forrester's readiness questions during a workshop session. Check dates on the official site before booking.
+URL:https://www.forrester.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV036-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270904
+SUMMARY:Global Fintech Fest 2027
+LOCATION:Mumbai\, India
+DESCRIPTION:Financials · It shows how India's public digital rails such as UPI are copied and extended by banks and fintechs worldwide. Try: Visit the fintech startup and innovation pavilions and trace how one UPI based product moves money end to end. Check dates on the official site before booking.
+URL:https://globalfintechfest.com/about
+END:VEVENT
+BEGIN:VEVENT
+UID:EV037-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:SuperAI 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Information Technology\, Business Transformation · It is one of Asia's largest AI events\, bringing AI labs\, startups and enterprise buyers together. Try: Walk the AI startup exhibition and test two agent products against a real business task. Check dates on the official site before booking.
+URL:https://www.superai.com/faqs
+END:VEVENT
+BEGIN:VEVENT
+UID:EV038-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271007
+SUMMARY:EXPO REAL 2027
+LOCATION:Munich\, Germany
+DESCRIPTION:Real Estate · It is Europe's largest property and investment fair and shows how real estate is changing with climate\, data and new uses. Try: Visit the Transform and Beyond area to see proptech and building decarbonisation solutions side by side. Check dates on the official site before booking.
+URL:https://exporeal.net/en
+END:VEVENT
+BEGIN:VEVENT
+UID:EV039-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:Anuga 2027
+LOCATION:Cologne\, Germany
+DESCRIPTION:Consumer Staples · It is the world's leading food and beverage fair\, held every two years\, and shows where new food products and ingredients are heading. Try: Walk the Anuga taste Innovation Show and pick three new products to analyse for the consumer trend behind them. Check dates on the official site before booking.
+URL:https://www.anuga.com/fair/anuga/date-and-opening-hours
+END:VEVENT
+BEGIN:VEVENT
+UID:EV040-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271021
+SUMMARY:HLTH USA 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Health Care · It brings health systems\, payers\, startups and investors together around new care models and health AI. Try: Spend time in the startup and digital health zone and compare two AI tools aimed at the same clinical problem. Check dates on the official site before booking.
+URL:https://hlth.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:EV041-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:Gartner IT Symposium/Xpo 2027 (Orlando)
+LOCATION:Orlando\, United States
+DESCRIPTION:Business Transformation\, Information Technology\, Leadership · It is the largest CIO event and is where Gartner sets out its top strategic technology trends for the year ahead. Try: Use the top strategic technology trends keynote to score each trend for your own transformation roadmap. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/na/symposium-us?es_p=7639173
+END:VEVENT
+BEGIN:VEVENT
+UID:EV042-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
+SUMMARY:Gartner Procurement Conference 2027 (EMEA)
+LOCATION:London\, United Kingdom
+DESCRIPTION:Procurement · It gives CPOs analyst research on procurement technology\, supplier risk and AI in sourcing. Try: Book an analyst one-to-one to test a source to pay technology shortlist. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/hub/supply-chain-conferences.html
+END:VEVENT
+BEGIN:VEVENT
+UID:EV043-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:UNLEASH Paris 2027
+LOCATION:Paris\, France
+DESCRIPTION:Human Capital Management\, Leadership · It is Europe's largest HR and future of work event\, where HR leaders meet HR tech startups and investors. Try: Visit the HR startup area and test one AI tool for skills or performance against your own HR process. Check dates on the official site before booking.
+URL:https://www.unleash.ai/world
+END:VEVENT
+BEGIN:VEVENT
+UID:EV044-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271028
+SUMMARY:Gartner HR Symposium/Xpo 2027 (North America)
+LOCATION:Orlando\, United States
+DESCRIPTION:Human Capital Management\, Leadership · It gives CHROs and HR leaders analyst research on the future of work\, HR technology and AI in the workforce. Try: Book an analyst one-to-one to test your HR technology roadmap against Gartner research. Check dates on the official site before booking.
+URL:https://www.gartner.com/en/conferences/na/hr-symposium-us?sf215882600=1
+END:VEVENT
+BEGIN:VEVENT
+UID:EV045-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271029
+SUMMARY:HR Technology Conference and Expo 2027
+LOCATION:Las Vegas\, United States
+DESCRIPTION:Human Capital Management · It is the largest HR technology event and shows where talent\, payroll and workforce AI tools are heading. Try: Watch live product demos on the expo floor and score each tool against a real HR process. Check dates on the official site before booking.
+URL:https://www.hrtechnologyconference.com
+END:VEVENT
+BEGIN:VEVENT
+UID:EV049-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027
+LOCATION:Abu Dhabi\, United Arab Emirates
+DESCRIPTION:Energy\, Materials · It is one of the world's largest energy events and shows decarbonisation and digital tech across oil\, gas and new energy. Try: Visit the decarbonisation and AI zones and list three technologies that cut emissions in existing assets. Check dates on the official site before booking.
+URL:https://www.adipec.com/exhibition/visitor-resource-centre/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV050-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:Global Peter Drucker Forum 2027
+LOCATION:Vienna\, Austria
+DESCRIPTION:Leadership\, Business Transformation · It is a leading management thinking forum where CEOs and scholars debate the future of leadership and organisations. Try: Join a masterclass and turn one management idea into a leadership experiment for your team. Check dates on the official site before booking.
+URL:https://www.druckerforum.org/2026/faqs/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV051-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271110
+SUMMARY:Falling Walls Science Summit 2027
+LOCATION:Berlin\, Germany
+DESCRIPTION:Information Technology\, Health Care\, Leadership · It showcases the year's leading science breakthroughs and how they could change society. Try: Watch the breakthrough talks and\, if the Falling Walls Lab runs again\, the three minute research pitches\, then pick one idea to follow. Check dates on the official site before booking.
+URL:https://falling-walls.com/campaign-science-summit-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:EV052-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027
+LOCATION:Lisbon\, Portugal
+DESCRIPTION:Information Technology\, Communication Services\, Financials · It gathers founders\, investors and large company leaders to show where software\, AI and media are heading. Try: Sit in on the startup pitch competition and score each pitch against your own innovation criteria. Check dates on the official site before booking.
+URL:https://websummit.com/web-summit-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:EV053-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Forrester Technology and Innovation Forum 2027
+LOCATION:Chicago\, United States
+DESCRIPTION:Information Technology\, Business Transformation · It helps technology leaders decide which emerging technologies to bet on and how to run innovation as a portfolio. Try: Use a session worksheet to rank three emerging technologies for your own organisation by value and readiness. Check dates on the official site before booking.
+URL:https://www.forrester.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV054-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Singapore FinTech Festival 2027
+LOCATION:Singapore\, Singapore
+DESCRIPTION:Financials\, Information Technology · It joins central bankers\, financial firms and fintechs to shape policy and technology for the future of finance in Asia. Try: Join the Investor Hours or MeetUp sessions to hear how early stage fintechs pitch to investors and regulators. Check dates on the official site before booking.
+URL:https://fintechfestival.sg/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV055-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:Enlit Europe 2027
+LOCATION:Paris\, France
+DESCRIPTION:Utilities\, Energy · It is Europe's main event for utilities\, grids and the power transition\, with regulators and suppliers in one place. Try: Walk the expo floor and compare two grid digitalisation or smart metering solutions in live demos. Check dates on the official site before booking.
+URL:https://www.enlit.world/enlit-europe/about
+END:VEVENT
+BEGIN:VEVENT
+UID:EV056-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271120
+SUMMARY:Bengaluru Tech Summit 2027
+LOCATION:Bengaluru\, India
+DESCRIPTION:Information Technology\, Health Care\, Business Transformation · It is India's largest state-run tech summit and shows deep tech\, biotech and startup work coming out of Bengaluru. Try: Visit the startup and research pavilions and pick one university lab or startup to follow up with. Check dates on the official site before booking.
+URL:https://www.bengalurutechsummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:EV058-2027@research-innovation.successlabsacademy
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271210
+SUMMARY:GITEX Global 2027
+LOCATION:Dubai\, United Arab Emirates
+DESCRIPTION:Information Technology\, Communication Services\, Leadership · It is one of the largest tech and startup shows in the world and shows how governments and firms in the region adopt AI. Try: Visit the startup show and the government innovation pavilions and compare two public sector AI services. Check dates on the official site before booking.
+URL:https://www.gitex.com/about
+END:VEVENT
+END:VCALENDAR
