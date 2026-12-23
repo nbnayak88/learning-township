@@ -15,12 +15,36 @@
   "Follow an exam-day runbook, including retakes, the video fallback and support cases."
  ],
  "agenda": [
-  ["1", "Know the exam you are practising for", "25 min"],
-  ["2", "Set up the practice station", "20 min"],
-  ["3", "Build scenario cards from SAP guidance", "45 min"],
-  ["4", "Run and score the simulation", "60 min"],
-  ["5", "Exam day and recovery", "20 min"],
-  ["6", "Sources and open questions", "10 min"]
+  [
+   "1",
+   "Know the exam you are practising for",
+   "25 min"
+  ],
+  [
+   "2",
+   "Set up the practice station",
+   "20 min"
+  ],
+  [
+   "3",
+   "Build scenario cards from SAP guidance",
+   "45 min"
+  ],
+  [
+   "4",
+   "Run and score the simulation",
+   "60 min"
+  ],
+  [
+   "5",
+   "Exam day and recovery",
+   "20 min"
+  ],
+  [
+   "6",
+   "Sources and open questions",
+   "10 min"
+  ]
  ],
  "prerequisites": [
   "An SAP Universal ID set up on SAP Learning.",
@@ -57,18 +81,51 @@
      "tables": [
       {
        "caption": "Table 1: SAP practical exam rules, checked on SAP Learning help pages on 23 Dec 2026",
-       "head": ["Topic", "What SAP says"],
+       "head": [
+        "Topic",
+        "What SAP says"
+       ],
        "rows": [
-        ["Exam types", "System-based tasks in SAP systems, and scenario-based roleplay with an AI avatar. Some certifications use both."],
-        ["Open book", "Non-proctored and open book. SAP Help Portal, SAP Learning, SAP Community and, where it applies, SAP Joule for Consultants may be used."],
-        ["Time", "Typically 2 to 3 hours per assessment, varying by role. The countdown starts at Start the Certification Exam."],
-        ["Pausing", "Pausing freezes the AI roleplay but not the exam countdown."],
-        ["Completion", "AI-guided virtual interview (SAP recommends it), or a recorded video for an SAP evaluator."],
-        ["Scoring", "The AI reads the meaning of answers, not keywords. Each exam objective is scored 1 (Insufficient) to 5 (Excellent) on criteria set by SAP experts."],
-        ["Pass mark", "Learners must reach a predefined score in the time given. SAP does not publish the number."],
-        ["Retakes", "Retake at once if time remains (one attempt). Up to 4 attempts in 12 months, 24 hours apart. After 4 fails, wait one year."],
-        ["Languages", "Scenario-based assessments run in 22 languages. System-based ones are in English for now."],
-        ["Rollout", "Most roles move to practical exams during 2026, and proctored multiple-choice exams are being retired."]
+        [
+         "Exam types",
+         "System-based tasks in SAP systems, and scenario-based roleplay with an AI avatar. Some certifications use both."
+        ],
+        [
+         "Open book",
+         "Non-proctored and open book. SAP Help Portal, SAP Learning, SAP Community and, where it applies, SAP Joule for Consultants may be used."
+        ],
+        [
+         "Time",
+         "Typically 2 to 3 hours per assessment, varying by role. The countdown starts at Start the Certification Exam."
+        ],
+        [
+         "Pausing",
+         "Pausing freezes the AI roleplay but not the exam countdown."
+        ],
+        [
+         "Completion",
+         "AI-guided virtual interview (SAP recommends it), or a recorded video for an SAP evaluator."
+        ],
+        [
+         "Scoring",
+         "The AI reads the meaning of answers, not keywords. Each exam objective is scored 1 (Insufficient) to 5 (Excellent) on criteria set by SAP experts."
+        ],
+        [
+         "Pass mark",
+         "Learners must reach a predefined score in the time given. SAP does not publish the number."
+        ],
+        [
+         "Retakes",
+         "Retake at once if time remains (one attempt). Up to 4 attempts in 12 months, 24 hours apart. After 4 fails, wait one year."
+        ],
+        [
+         "Languages",
+         "Scenario-based assessments run in 22 languages. System-based ones are in English for now."
+        ],
+        [
+         "Rollout",
+         "Most roles move to practical exams during 2026, and proctored multiple-choice exams are being retired."
+        ]
        ]
       }
      ],
@@ -83,13 +140,31 @@
       "tables": [
        {
         "caption": "Table 2: Sample exam record for SAP Certified - Joule Studio Developer (C_JSD)",
-        "head": ["Field", "Entry"],
+        "head": [
+         "Field",
+         "Entry"
+        ],
         "rows": [
-         ["Type", "Both: hands-on exercises, then an AI roleplay"],
-         ["Open book", "Yes, with SAP documentation and AI support"],
-         ["Window", "24 hours from enrolment (from the exam's task instructions)"],
-         ["Language", "English in the tools and in the roleplay (from the task instructions)"],
-         ["Network", "At least 10 Mbps down and 15 Mbps up (from the task instructions)"]
+         [
+          "Type",
+          "Both: hands-on exercises, then an AI roleplay"
+         ],
+         [
+          "Open book",
+          "Yes, with SAP documentation and AI support"
+         ],
+         [
+          "Window",
+          "24 hours from enrolment (from the exam's task instructions)"
+         ],
+         [
+          "Language",
+          "English in the tools and in the roleplay (from the task instructions)"
+         ],
+         [
+          "Network",
+          "At least 10 Mbps down and 15 Mbps up (from the task instructions)"
+         ]
         ]
        }
       ],
@@ -107,7 +182,7 @@
      "time": "20 min",
      "level": "Foundation",
      "team": "Pairs",
-     "scenario": "Most failed roleplay sessions in community reports come from the set-up, not the answers: a blocked network, the wrong language or a microphone the browser cannot use. One person runs the check while the partner watches and ticks.",
+     "scenario": "Most failed roleplay sessions come from set-up, not answers. One person runs the check while a partner ticks.",
      "goal": "get a short practice roleplay to start, hear you and give feedback in the right language.",
      "steps": [
       "Use Chrome, Edge, Firefox or Safari, and close other tabs that use the microphone.",
@@ -120,14 +195,31 @@
      "tables": [
       {
        "caption": "Table 3: Station settings, from SAP Learning help pages",
-       "head": ["Item", "Setting"],
+       "head": [
+        "Item",
+        "Setting"
+       ],
        "rows": [
-        ["Browser", "Chrome, Edge, Firefox or Safari"],
-        ["Microphone", "Required. Allow it when the browser asks."],
-        ["Camera", "Optional"],
-        ["Network allowlist", "*.yoodli.ai and storage.googleapis.com"],
-        ["Wrong language fix", "Restart the browser fully, put your exam language first in browser settings, clear the cache"],
-        ["Room", "Quiet, with a stable connection"]
+        [
+         "Browser",
+         "Chrome, Edge, Firefox or Safari"
+        ],
+        [
+         "Microphone",
+         "Required. Allow it when the browser asks."
+        ],
+        [
+         "Camera",
+         "Optional"
+        ],
+        [
+         "Network allowlist",
+         "*.yoodli.ai and storage.googleapis.com"
+        ],
+        [
+         "Wrong language fix",
+         "Restart the browser fully, put your exam language first in browser settings, clear the cache"
+        ]
        ]
       }
      ],
@@ -173,14 +265,35 @@
      "tables": [
       {
        "caption": "Table 4: Scenario card template",
-       "head": ["Field", "What to write"],
+       "head": [
+        "Field",
+        "What to write"
+       ],
        "rows": [
-        ["Objective(s)", "The SAP exam objective, in SAP's words"],
-        ["Stakeholder", "Role, what they care about, how they talk"],
-        ["Situation", "Invented company, problem, deadline"],
-        ["Must cover", "SAP terms, process steps, limits of the product"],
-        ["Follow-ups", "Four questions, one of them a hard objection"],
-        ["Time box", "How long you have to answer"]
+        [
+         "Objective(s)",
+         "The SAP exam objective, in SAP's words"
+        ],
+        [
+         "Stakeholder",
+         "Role, what they care about, how they talk"
+        ],
+        [
+         "Situation",
+         "Invented company, problem, deadline"
+        ],
+        [
+         "Must cover",
+         "SAP terms, process steps, limits of the product"
+        ],
+        [
+         "Follow-ups",
+         "Four questions, one of them a hard objection"
+        ],
+        [
+         "Time box",
+         "How long you have to answer"
+        ]
        ]
       }
      ],
@@ -195,11 +308,27 @@
       "tables": [
        {
         "caption": "Table 5: Sample scenario cards (invented companies)",
-        "head": ["Certification", "Stakeholder and situation", "Hard objection"],
+        "head": [
+         "Certification",
+         "Stakeholder and situation",
+         "Hard objection"
+        ],
         "rows": [
-         ["Joule Studio Developer (C_JSD)", "Finance lead at Lakeshore Grid Co. wants an agent that flags late month-end tasks", "How do we know it will not change data without approval?"],
-         ["SAP SuccessFactors Employee Central", "HR director at Meridian Health Group is moving 9,000 staff from spreadsheets to Employee Central", "Why not keep our old position rules exactly as they are?"],
-         ["Solution Architect - SAP Business AI Platform", "CIO at Harbour Freight Lines wants AI help for field engineers working offline", "What happens to customer data and who is accountable for AI answers?"]
+         [
+          "Joule Studio Developer (C_JSD)",
+          "Finance lead at Lakeshore Grid Co. wants an agent that flags late month-end tasks",
+          "How do we know it will not change data without approval?"
+         ],
+         [
+          "SAP SuccessFactors Employee Central",
+          "HR director at Meridian Health Group is moving 9,000 staff from spreadsheets to Employee Central",
+          "Why not keep our old position rules exactly as they are?"
+         ],
+         [
+          "Solution Architect - SAP Business AI Platform",
+          "CIO at Harbour Freight Lines wants AI help for field engineers working offline",
+          "What happens to customer data and who is accountable for AI answers?"
+         ]
         ]
        }
       ],
@@ -212,7 +341,7 @@
      "time": "20 min",
      "level": "Practitioner",
      "team": "Individual",
-     "scenario": "SAP Learning Hub's AI roleplay gives you SAP's own scenarios. If you also want to rehearse your own scenario cards, Yoodli's Builder lets members on its Free, Pro and Advanced plans create custom roleplays. This lab is optional and uses your own Yoodli account if you have one.",
+     "scenario": "SAP Learning Hub's AI roleplay gives you SAP's own scenarios. To rehearse your own cards too, Yoodli's Builder lets Free, Pro and Advanced members create roleplays. This lab is optional.",
      "goal": "turn one scenario card into a working Yoodli roleplay and preview it.",
      "steps": [
       "In Yoodli, open Member Overview and then Builder.",
@@ -226,14 +355,31 @@
      "tables": [
       {
        "caption": "Table 6: Yoodli Builder features by plan, from Yoodli's help center",
-       "head": ["Feature", "Available to"],
+       "head": [
+        "Feature",
+        "Available to"
+       ],
        "rows": [
-        ["Builder, prompt, context, context via public link", "Free, Pro and Advanced members, unless an admin turned it off"],
-        ["Persona name, voice, tone, demeanour, avatar", "Members using the Builder"],
-        ["Persona background and behaviours", "Enterprise only"],
-        ["Goals (scored criteria) and pre-read files", "Enterprise only"],
-        ["Question banks (5 per organisation, 20 questions each)", "Organisations"],
-        ["AI-driven time limit with a 2 to 3 minute warning", "Roleplay settings"]
+        [
+         "Builder, prompt, context, context via public link",
+         "Free, Pro and Advanced members, unless an admin turned it off"
+        ],
+        [
+         "Persona name, voice, tone, demeanour, avatar",
+         "Members using the Builder"
+        ],
+        [
+         "Persona background and behaviours",
+         "Enterprise only"
+        ],
+        [
+         "Goals (scored criteria) and pre-read files",
+         "Enterprise only"
+        ],
+        [
+         "Question banks (5 per organisation, 20 questions each)",
+         "Organisations"
+        ]
        ]
       }
      ],
@@ -280,13 +426,37 @@
      "tables": [
       {
        "caption": "Table 7: Answer frame for each turn",
-       "head": ["Part", "Say", "Length"],
+       "head": [
+        "Part",
+        "Say",
+        "Length"
+       ],
        "rows": [
-        ["Recommend", "What you advise or what you built", "1 sentence"],
-        ["Reason", "Why it solves their problem", "1 to 2 sentences"],
-        ["SAP how", "The feature, setting or process step", "1 to 2 sentences"],
-        ["Limit", "One risk or boundary and its control", "1 sentence"],
-        ["Next", "What happens next, and a check-in question", "1 sentence"]
+        [
+         "Recommend",
+         "What you advise or what you built",
+         "1 sentence"
+        ],
+        [
+         "Reason",
+         "Why it solves their problem",
+         "1 to 2 sentences"
+        ],
+        [
+         "SAP how",
+         "The feature, setting or process step",
+         "1 to 2 sentences"
+        ],
+        [
+         "Limit",
+         "One risk or boundary and its control",
+         "1 sentence"
+        ],
+        [
+         "Next",
+         "What happens next, and a check-in question",
+         "1 sentence"
+        ]
        ]
       }
      ],
@@ -326,20 +496,65 @@
      "tables": [
       {
        "caption": "Table 8: Self-score guide, built on SAP Learning's practice criteria",
-       "head": ["Criterion", "5 (Excellent)", "1 (Insufficient)"],
+       "head": [
+        "Criterion",
+        "5 (Excellent)",
+        "1 (Insufficient)"
+       ],
        "rows": [
-        ["Clarity", "Recommendation first, easy to follow", "Rambling, no clear point"],
-        ["Relevance", "Every answer tied to the stakeholder's problem", "Generic product talk"],
-        ["Completeness", "All parts of the question answered", "Key parts missed"],
-        ["Terminology", "Correct SAP terms used naturally", "Wrong or invented terms"],
-        ["Process", "Follows SAP's expected process steps", "Skips or reorders steps"]
+        [
+         "Clarity",
+         "Recommendation first, easy to follow",
+         "Rambling, no clear point"
+        ],
+        [
+         "Relevance",
+         "Every answer tied to the stakeholder's problem",
+         "Generic product talk"
+        ],
+        [
+         "Completeness",
+         "All parts of the question answered",
+         "Key parts missed"
+        ],
+        [
+         "Terminology",
+         "Correct SAP terms used naturally",
+         "Wrong or invented terms"
+        ],
+        [
+         "Process",
+         "Follows SAP's expected process steps",
+         "Skips or reorders steps"
+        ]
        ]
       }
      ],
      "figures": [
       {
        "caption": "Figure 1: Sample self-scores by objective after two takes (illustrative, invented)",
-       "bars": [["Agent design", 4], ["Rule boundaries", 2.5], ["Read-only controls", 3.5], ["Testing evidence", 3], ["Executive summary", 4.5]]
+       "bars": [
+        [
+         "Agent design",
+         4
+        ],
+        [
+         "Rule boundaries",
+         2.5
+        ],
+        [
+         "Read-only controls",
+         3.5
+        ],
+        [
+         "Testing evidence",
+         3
+        ],
+        [
+         "Executive summary",
+         4.5
+        ]
+       ]
       }
      ],
      "hint": "Practice scores are for learning only. SAP states they never count toward certification.",
@@ -384,13 +599,31 @@
      "tables": [
       {
        "caption": "Table 9: What to do if something goes wrong, from SAP Learning help pages",
-       "head": ["Situation", "What SAP offers"],
+       "head": [
+        "Situation",
+        "What SAP offers"
+       ],
        "rows": [
-        ["Not passed, time left", "Retake straight away. It counts as one attempt."],
-        ["Roleplay keeps failing", "Switch to the human reviewer option, record a video and upload it."],
-        ["Technical fault blocks you", "Open a case with category Scenario Based Assessment, steps and screenshots. A new attempt may be granted."],
-        ["Video submitted", "SAP experts score it. SAP's pages give both 10 and up to 20 business days."],
-        ["Four fails in 12 months", "Wait one year from the last attempt."]
+        [
+         "Not passed, time left",
+         "Retake straight away. It counts as one attempt."
+        ],
+        [
+         "Roleplay keeps failing",
+         "Switch to the human reviewer option, record a video and upload it."
+        ],
+        [
+         "Technical fault blocks you",
+         "Open a case with category Scenario Based Assessment, steps and screenshots. A new attempt may be granted."
+        ],
+        [
+         "Video submitted",
+         "SAP experts score it. SAP's pages give both 10 and up to 20 business days."
+        ],
+        [
+         "Four fails in 12 months",
+         "Wait one year from the last attempt."
+        ]
        ]
       }
      ],
@@ -422,28 +655,76 @@
      "tables": [
       {
        "caption": "Table 10: Sources, checked 23 Dec 2026",
-       "head": ["Source", "Address"],
+       "head": [
+        "Source",
+        "Address"
+       ],
        "rows": [
-        ["SAP practical exam essentials", "learning.sap.com/helpcenter/certification-support/exam-essentials"],
-        ["SAP practical exams FAQ", "learning.sap.com/helpcenter/certification-support/certification-practical-exam"],
-        ["SAP scenario-based assessment FAQ", "learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"],
-        ["SAP practical exam preparation", "learning.sap.com/helpcenter/certification-support/practical-exam-preparation"],
-        ["SAP AI roleplay learning FAQ", "learning.sap.com/helpcenter/learninghub-subscription/ai-roleplay"],
-        ["Yoodli and SAP training", "yoodli.ai/blog/how-yoodli-is-supporting-saps-next-generation-of-ai-ready-training"],
-        ["Yoodli Builder", "support.yoodli.ai/en/articles/11565137"],
-        ["Yoodli customizing practice", "support.yoodli.ai/en/articles/9628260"]
+        [
+         "SAP practical exam essentials",
+         "learning.sap.com/helpcenter/certification-support/exam-essentials"
+        ],
+        [
+         "SAP practical exams FAQ",
+         "learning.sap.com/helpcenter/certification-support/certification-practical-exam"
+        ],
+        [
+         "SAP scenario-based assessment FAQ",
+         "learning.sap.com/helpcenter/certification-support/scenario-based-assessment-faqs"
+        ],
+        [
+         "SAP practical exam preparation",
+         "learning.sap.com/helpcenter/certification-support/practical-exam-preparation"
+        ],
+        [
+         "SAP AI roleplay learning FAQ",
+         "learning.sap.com/helpcenter/learninghub-subscription/ai-roleplay"
+        ],
+        [
+         "Yoodli and SAP training",
+         "yoodli.ai/blog/how-yoodli-is-supporting-saps-next-generation-of-ai-ready-training"
+        ],
+        [
+         "Yoodli Builder",
+         "support.yoodli.ai/en/articles/11565137"
+        ],
+        [
+         "Yoodli customizing practice",
+         "support.yoodli.ai/en/articles/9628260"
+        ]
        ]
       },
       {
        "caption": "Table 11: Points that could not be confirmed",
-       "head": ["Question", "Status"],
+       "head": [
+        "Question",
+        "Status"
+       ],
        "rows": [
-        ["Pass mark", "SAP says a predefined score is needed but does not publish it."],
-        ["Number of questions and time per answer", "Not stated by SAP or Yoodli."],
-        ["Human review time", "SAP pages say 10 and up to 20 business days."],
-        ["AI tools during the roleplay itself", "Exams are open book; SAP does not say how this applies while speaking."],
-        ["Yoodli feedback screens inside SAP", "Which Yoodli reports SAP shows is not documented."],
-        ["Bandwidth minimum", "Only seen in one exam's task instructions, not on public pages."]
+        [
+         "Pass mark",
+         "SAP says a predefined score is needed but does not publish it."
+        ],
+        [
+         "Number of questions and time per answer",
+         "Not stated by SAP or Yoodli."
+        ],
+        [
+         "Human review time",
+         "SAP pages say 10 and up to 20 business days."
+        ],
+        [
+         "AI tools during the roleplay itself",
+         "Exams are open book; SAP does not say how this applies while speaking."
+        ],
+        [
+         "Yoodli feedback screens inside SAP",
+         "Which Yoodli reports SAP shows is not documented."
+        ],
+        [
+         "Bandwidth minimum",
+         "Only seen in one exam's task instructions, not on public pages."
+        ]
        ]
       }
      ],
@@ -453,15 +734,42 @@
   }
  ],
  "glossary": [
-  ["Practical exam", "SAP's performance-based, open-book certification exam, replacing proctored multiple choice."],
-  ["System-based assessment", "Hands-on tasks done in an SAP system, checked automatically or by scripts."],
-  ["Scenario-based assessment", "A roleplay with an AI avatar, or a recorded video, about a business scenario."],
-  ["AI roleplay", "A guided conversation simulation on SAP Learning, run on Yoodli."],
-  ["Exam objective", "A skill SAP scores separately, from 1 (Insufficient) to 5 (Excellent)."],
-  ["Scenario card", "The lab's one-page plan for a practice conversation."],
-  ["Yoodli Builder", "Yoodli's tool for creating your own roleplays."],
-  ["SAP Universal ID", "The single SAP sign-in that the AI roleplay also uses."],
-  ["Stay Certified", "SAP's yearly renewal, which offers AI roleplay assessments for selected certifications."]
+  [
+   "Practical exam",
+   "SAP's performance-based, open-book certification exam, replacing proctored multiple choice."
+  ],
+  [
+   "System-based assessment",
+   "Hands-on tasks done in an SAP system, checked automatically or by scripts."
+  ],
+  [
+   "Scenario-based assessment",
+   "A roleplay with an AI avatar, or a recorded video, about a business scenario."
+  ],
+  [
+   "AI roleplay",
+   "A guided conversation simulation on SAP Learning, run on Yoodli."
+  ],
+  [
+   "Exam objective",
+   "A skill SAP scores separately, from 1 (Insufficient) to 5 (Excellent)."
+  ],
+  [
+   "Scenario card",
+   "The lab's one-page plan for a practice conversation."
+  ],
+  [
+   "Yoodli Builder",
+   "Yoodli's tool for creating your own roleplays."
+  ],
+  [
+   "SAP Universal ID",
+   "The single SAP sign-in that the AI roleplay also uses."
+  ],
+  [
+   "Stay Certified",
+   "SAP's yearly renewal, which offers AI roleplay assessments for selected certifications."
+  ]
  ],
  "next7": [
   "Complete Labs 1 and 2 for your own certification.",
