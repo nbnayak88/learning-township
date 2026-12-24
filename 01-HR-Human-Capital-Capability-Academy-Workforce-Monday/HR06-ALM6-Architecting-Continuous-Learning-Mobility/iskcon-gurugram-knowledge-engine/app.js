@@ -75,7 +75,7 @@ W.streams=a=>{const s=sBy[(a||'').toUpperCase()]||K.S[0],i=K.S.indexOf(s);
 
 /* ---------- slides ---------- */
 let D=0,I=0,T={left:0,total:0,run:false,end:0},sound=st('snd')!==false,auto=st('auto')===true,notes=false,actx,drone,tick;
-const fmt=s=>Math.floor(s/60)+':'+String(Math.ceil(s)%60).padStart(2,'0');
+const fmt=s=>{s=Math.ceil(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 W.slides=a=>{const m=/^(\d+)$/.exec(a||'');D=m&&K.D[+m[1]]?+m[1]:(st('deck')||0);if(!K.D[D])D=0;I=0;
  return `<section class="play band"><div class="in"><div class="row"><select id="dk" aria-label="Choose a deck">${K.D.map((d,i)=>`<option value="${i}" ${i===D?'selected':''}>${d.label}</option>`).join('')}</select><button id="fs">Full screen</button></div><div class="stage" id="stage"></div>
  <div class="ctl"><div class="row"><button id="pv">Previous</button><button class="nx" id="nx">Next</button><span id="ct" aria-live="polite"></span></div><div class="row"><button id="au" aria-pressed="${auto}">Start timer by itself</button><button id="sn" aria-pressed="${sound}">Soft music</button><button id="no" aria-pressed="false">Facilitator notes</button></div></div><div class="nt" id="nt" hidden></div>
