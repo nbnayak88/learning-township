@@ -114,6 +114,17 @@ a{color:var(--deep)}
 .tbl dt{font-weight:700;color:var(--deep)}
 .tbl dd{margin:0}
 dl{margin:0}
+#portfolio{margin-top:72px}
+.pff{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.pff button{min-height:44px;padding:9px 18px;border:2px solid var(--deep);border-radius:99px;background:transparent;color:var(--deep);font:700 15px/1.3 var(--font);cursor:pointer}
+.pff button:hover{background:#fff}
+.pff button[aria-pressed=true]{background:var(--deep);color:#fff}
+.pfg{margin-top:36px}
+.pfg h3{font-size:20px;color:var(--deep);padding-bottom:10px;border-bottom:2px solid var(--deep)}
+.pfg ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));column-gap:36px}
+.pfg li{padding:14px 0;border-bottom:1px solid var(--line)}
+.pfg b,.pfg span{display:block}
+.pfg span{color:var(--mute);font-size:15px;line-height:1.5}
 @media(max-width:640px){.tbl div{grid-template-columns:1fr;gap:2px}}
 
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
@@ -266,7 +277,7 @@ footer a{color:var(--lime);overflow-wrap:anywhere}
       <h3><button type="button" aria-expanded="false" aria-controls="a4">Digital marketing support</button></h3>
       <div class="area" id="a4" data-area="Digital marketing support" hidden><h4>Digital marketing support</h4><div class="cols"><ul class="dots"><li>Promote academy programs</li><li>Share content on social platforms</li><li>Support email campaigns</li><li>Assist with campaign tracking</li><li>Monitor engagement metrics</li></ul></div></div>
       <h3><button type="button" aria-expanded="false" aria-controls="a5">AI-assisted sales</button></h3>
-      <div class="area" id="a5" data-area="AI-assisted sales" hidden><h4>AI-assisted sales</h4><p>Use tools to improve prospecting, content, communication and sales productivity.</p><div class="cols"><ul class="dots"><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Perplexity</li><li>Followr</li></ul></div></div>
+      <div class="area" id="a5" data-area="AI-assisted sales" hidden><h4>AI-assisted sales</h4><p>Use tools to improve prospecting, content, communication and sales productivity.</p><div class="cols"><ul class="dots"><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Followr</li></ul></div></div>
       <h3><button type="button" aria-expanded="false" aria-controls="a6">Revenue growth initiatives</button></h3>
       <div class="area" id="a6" data-area="Revenue growth initiatives" hidden><h4>Revenue growth initiatives</h4><div class="cols"><ul class="dots"><li>Drive enrollments</li><li>Increase conversions</li><li>Build partnerships</li><li>Support revenue generation</li><li>Contribute to growth targets</li></ul></div></div>
     </div>
@@ -277,12 +288,22 @@ footer a{color:var(--lime);overflow-wrap:anywhere}
   <div class="wrap">
     <h2>Tools you’ll work with</h2>
     <dl class="tbl">
-      <div><dt>AI and content</dt><dd>ChatGPT, Claude, Gemini, Perplexity, Gamma, Followr</dd></div>
+      <div><dt>AI and content</dt><dd>ChatGPT, Claude, Gemini, Gamma, Followr</dd></div>
       <div><dt>CRM and operations</dt><dd>Odoo, Notion, Excel, Google Sheets</dd></div>
       <div><dt>Community platforms</dt><dd>TagMango, WhatsApp, Telegram, LinkedIn</dd></div>
       <div><dt>Marketing and automation</dt><dd>Pabbly, AgenticFlow, SendFox, KingSumo</dd></div>
       <div><dt>Events</dt><dd>Zoom, HeySummit</dd></div>
     </dl>
+    <div id="portfolio">
+    <h2>Our application portfolio</h2>
+    <p class="lead">These 23 apps are part of the SuccessLabs Academy toolkit. Pick a type of work to see what we use for it. The ones you use will depend on the work you take on.</p>
+    <div class="pff" role="group" aria-label="Filter apps by type of work"><button type="button" data-pf="all" aria-pressed="true">All 23</button><button type="button" data-pf="sales" aria-pressed="false">Sales and outreach</button><button type="button" data-pf="content" aria-pressed="false">Content and media</button><button type="button" data-pf="events" aria-pressed="false">Events and learner care</button><button type="button" data-pf="ops" aria-pressed="false">Projects and automation</button></div>
+    <p class="sr" id="pfn" aria-live="polite"></p>
+      <div class="pfg" data-g="sales"><h3>Sales and outreach</h3><ul><li><b>Contact Button</b><span>Website button that captures new leads</span></li><li><b>Sendpilot</b><span>LinkedIn outreach and replies</span></li><li><b>SendFox</b><span>Email newsletters and campaigns</span></li><li><b>KingSumo</b><span>Giveaways that bring in leads</span></li><li><b>Intellifluence</b><span>Finding and working with influencers</span></li><li><b>Linke</b><span>Branded short links with click tracking</span></li></ul></div>
+      <div class="pfg" data-g="content"><h3>Content and media</h3><ul><li><b>Vocallab AI</b><span>AI voiceovers and captions</span></li><li><b>Livid</b><span>Ad-free video hosting with our branding</span></li><li><b>Qolaba</b><span>Text, images, video and audio from several AI models</span></li><li><b>Buildfast</b><span>Turns Notion pages into a blog</span></li><li><b>Followr</b><span>Planning and publishing social posts</span></li></ul></div>
+      <div class="pfg" data-g="events"><h3>Events and learner care</h3><ul><li><b>Webinar</b><span>Live webinars, recordings and attendee analytics</span></li><li><b>Support Board</b><span>Learner chat and support tickets</span></li><li><b>Produktly</b><span>Guided tours that help new learners get started</span></li><li><b>TidyCal</b><span>Booking mentoring and consultation calls</span></li><li><b>HeySummit</b><span>Online summits and event registrations</span></li></ul></div>
+      <div class="pfg" data-g="ops"><h3>Projects and automation</h3><ul><li><b>NoCodeBackend</b><span>Databases and APIs without heavy coding</span></li><li><b>Reclaim AI</b><span>Planning time on the calendar</span></li><li><b>Dart</b><span>Projects and tasks</span></li><li><b>KPI Karta</b><span>KPIs linked to goals on a visual map</span></li><li><b>Siddhify</b><span>Automating repetitive tasks with AI</span></li><li><b>AgenticFlow</b><span>AI agents that carry out workflows</span></li><li><b>BreezeDoc</b><span>Sending and signing agreements online</span></li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -455,6 +476,10 @@ try{var old=JSON.parse(localStorage.getItem(KEY)||'null');if(old&&typeof old==='
   TEXT.forEach(function(k){if(typeof old[k]==='string')s[k]=old[k]});BOX.forEach(function(k){s[k]=old[k]===true});
   if(Array.isArray(old.interests))s.interests=old.interests.filter(function(x){return AREAS.indexOf(x)>-1});
   s.reached=Math.max(0,Math.min(4,old.reached|0));s.step=Math.max(0,Math.min(s.reached,old.step|0));}}catch(e){}
+all('[data-pf]').forEach(function(b){b.addEventListener('click',function(){
+  var k=b.dataset.pf,n=0;all('[data-pf]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+  all('.pfg').forEach(function(g){g.hidden=k!=='all'&&g.dataset.g!==k;if(!g.hidden)n+=all('li',g).length});
+  $('pfn').textContent=n+' apps shown'})});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
 
 /* checks */
