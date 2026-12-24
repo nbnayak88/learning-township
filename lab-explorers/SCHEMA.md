@@ -77,5 +77,5 @@ Each note must say something about THIS lab's intent.
 
 ## No-overlap rule
 Every play, activity, artifact, challenge, glossary term and shelf item must belong to this lab's territory in
-REGISTER.md, and must not repeat anything owned by another lab or by the sibling explorers listed there.
+REGISTER.md, and must not repeat anything owned by another of the 20 lab explorers (labs 18 to 20 and the SAP explorer are listed at the top) or by the SAP Learn → Prove explorer.
 Sector and domain names repeat across labs (they are the frame); the questions, challenges and artifacts must not.

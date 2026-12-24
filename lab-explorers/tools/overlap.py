@@ -48,7 +48,7 @@ for f in sorted(CONTENT.glob("*.json")):
         items += [(L, "pen", s.strip()) for s in re.split(r"(?<=[.!?])\s+", v) if s.strip()]
     items += [(L, "shelf", url_key(s["url"])) for s in d["shelf"]]
 
-# Sibling explorers already built
+# Labs 18 to 20 (Engage, Scan, Innovate), built with their own tools in lab-explorers/
 sib = []
 def csv_rows(p):
     p = HERE / p
