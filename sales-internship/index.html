@@ -29,7 +29,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:500 16px/1.65 var(--font)}
+body{margin:0;overflow-wrap:break-word;background:#fff;color:var(--ink);font:500 16px/1.65 var(--font)}
 h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.16;letter-spacing:-.02em;text-wrap:balance}
 p{margin:0}
 ul,ol{margin:0;padding:0;list-style:none}
@@ -62,7 +62,8 @@ a{color:var(--deep)}
 .hero{background:radial-gradient(90% 120% at 88% 10%,#4f8a1b 0,#234709 34%,#0f190a 64%,var(--blk) 100%);color:#fff;padding:64px 0 72px}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.85fr);gap:56px;align-items:center}
 .hero h1{font-size:clamp(33px,5.6vw,60px);line-height:1.08}
-.hero .role{display:block;margin-top:20px;color:var(--lime);font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.35}
+.hero .role{display:block;margin-top:20px;color:#fff;font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.35}
+.hero .hot{color:var(--lime)}
 .hero .say{max-width:54ch;margin:16px 0 28px;color:#e4ecdb;font-size:17px}
 @media(max-width:860px){.hero{padding:44px 0 56px}.hero .grid{grid-template-columns:minmax(0,1fr);gap:44px}}
 
@@ -144,13 +145,14 @@ dl{margin:0}
 .box{background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 28px #2e5a1218}
 @media(max-width:560px){.box{padding:22px 18px}}
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:28px}
-.steps button{display:block;width:100%;min-height:48px;padding:10px 2px 4px;border:0;border-top:5px solid var(--line);background:none;color:var(--mute);font:600 14px/1.2 var(--font);text-align:left;cursor:pointer}
+.steps button{display:block;width:100%;min-height:48px;padding:10px 0 4px;border:0;border-top:5px solid var(--line);background:none;color:var(--mute);font:600 14px/1.2 var(--font);text-align:left;cursor:pointer}
 .steps button:disabled{cursor:default;opacity:1}
 .steps .done button{border-color:var(--grn);color:var(--deep)}
 .steps button[aria-current]{border-color:var(--deep);color:var(--ink);font-weight:700}
 @media(max-width:560px){.steps button{font-size:12px}}
 .panel h3{font-size:24px}
 .panel h3:focus{outline:none}
+.panel p{overflow-wrap:anywhere}
 .panel>p.hint{margin-top:8px;color:var(--mute)}
 .f{margin-top:22px}
 .f label,.f .lab,legend{display:block;font-weight:700;margin-bottom:6px;padding:0}
@@ -169,6 +171,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--deep);outline:3px sol
 .chips input:checked+span{background:var(--deep);border-color:var(--deep);color:#fff}
 .chips input:focus-visible+span{outline:3px solid var(--deep);outline-offset:3px}
 .ck{display:flex;gap:12px;align-items:flex-start;font-weight:600;cursor:pointer;padding:9px 0}
+.f label.ck{display:flex;margin:0;font-weight:600}
 .ck input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--deep)}
 .nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .saved{margin-top:20px;color:var(--mute);font-size:14px}
@@ -229,7 +232,7 @@ footer a{color:var(--lime);overflow-wrap:anywhere}
 <section class="hero dark">
   <div class="wrap grid">
     <div>
-      <h1>Build careers. Drive growth. Create impact.<span class="role">Associate Business Technology Sales Intern (Remote)</span></h1>
+      <h1>Build careers. Drive growth. <span class="hot">Create impact.</span><span class="role">Associate Business Technology Sales Intern (Remote)</span></h1>
       <p class="say">Join us to grow 100,000 business professionals, double their salaries, and impact 1 million employees worldwide.</p>
       <div class="row"><a class="btn" href="#apply">Start your application</a><a class="btn line" href="#marketplace">Join the free Talent Marketplace</a></div>
     </div>
@@ -242,7 +245,7 @@ footer a{color:var(--lime);overflow-wrap:anywhere}
     <div><dt>Position</dt><dd>Sales &amp; Growth Intern</dd></div>
     <div><dt>Mode</dt><dd>Remote</dd></div>
     <div><dt>Duration</dt><dd>3 to 12 months</dd></div>
-    <div><dt>Type</dt><dd>Internship (performance-based)</dd></div>
+    <div><dt>Type</dt><dd>Performance&#8209;based internship</dd></div>
   </dl></div>
 </section>
 <div class="pay"><div class="wrap">Compensation is performance-based. What you earn depends on your results. <a href="#rewards" style="color:inherit">See how rewards work</a></div></div>
