@@ -8,7 +8,7 @@ role(slug='sales', name='Sales', group='function', area_label='Sales and growth'
  short='Bring new learners in: leads, community, webinars and follow-up.',
  kw='leads crm outreach marketing community webinar growth revenue commission',
  h1=('Build careers. Drive growth.','Create impact.'),
- say='Join us to grow 100,000 business professionals, double their salaries, and impact 1 million employees worldwide.',
+ say='Join us to help 100,000 business professionals achieve super growth in career and life, and impact 1 million employees worldwide.',
  mode='Remote', duration='3 to 12 months',
  areas=[
   ('Lead generation',['Identify potential learners and professionals','Research target audiences','Build prospect databases','Generate qualified leads','Support outreach campaigns'],''),
