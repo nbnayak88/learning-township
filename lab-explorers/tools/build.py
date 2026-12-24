@@ -28,12 +28,12 @@ SAI = '<script src="https://nbnayak88.github.io/learning-township/assets/success
 
 LABS = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((HERE / "content").glob("*.json"))]
 LABS.sort(key=lambda d: d["n"])
-OTHERS = [  # Super20 labs 18 to 20, built earlier as their own explorers (kept at their live paths)
- {"n": "18", "intent": "Engage", "name": "Experts Connect", "acr": "ECL", "url": "../experts-connect/", "stage": "Beginner",
+OTHERS = [  # Super20 labs 18 to 20: explorers in lab-explorers/<slug>/ built by their own tools/build.py
+ {"n": "18", "intent": "Engage", "name": "Experts Connect", "acr": "ECL", "url": "experts-connect/", "stage": "Beginner",
   "promise": "Ask. Listen. Apply.", "core": "Enable interaction with experts and real-world practitioners"},
- {"n": "19", "intent": "Scan", "name": "Industry Intelligence Lab", "acr": "GIL", "url": "../industry-intelligence/", "stage": "Advanced",
+ {"n": "19", "intent": "Scan", "name": "Industry Intelligence Lab", "acr": "GIL", "url": "industry-intelligence/", "stage": "Advanced",
   "promise": "Scan. Sense. Connect. Lead.", "core": "Scan and Understand how industries influence processes, systems, and architecture decisions"},
- {"n": "20", "intent": "Innovate", "name": "Research & Innovation Lab", "acr": "RIL", "url": "../research-innovation/", "stage": "Advanced",
+ {"n": "20", "intent": "Innovate", "name": "Research & Innovation Lab", "acr": "RIL", "url": "research-innovation/", "stage": "Advanced",
   "promise": "Research that reaches people.", "core": "Encourage critical thinking, exploration, and new solution development"},
 ]
 LIME12 = {"title": "LIME12 lab dashboards", "url": "https://nbnayak88.github.io/learning-township/lime12/",
@@ -349,7 +349,7 @@ const mixK=n=>`color-mix(in srgb,var(--p1) ${n}%,#0B0B0B)`;
 let stage='ALL';
 function render(){const p=$('#pills');p.replaceChildren();['ALL','Beginner','Intermediate','Advanced'].forEach(s=>{const b=el('button',{class:'pill'+(stage===s?' on':'')},s==='ALL'?'All stages':s);b.onclick=()=>{stage=s;render()};p.append(b)});
  const m=$('#main'),Q=$('#q').value.trim().toLowerCase();m.replaceChildren();
- m.append(el('span',{class:'badge'},'SuccessLabs Academy · Super20'),el('h1',{},'Twenty labs. One territory each.'),el('p',{class:'lead'},'Every one of the 20 SuperLabs has its own explorer, built around the 11 GICS sectors, with activities to run and sources we opened and read. Labs 01 to 17 also carry their rule book, eight signature plays, ten activities with a thinking timer, 7 domain labs and a self-check. No activity, artifact or source repeats from one lab to another.'),
+ m.append(el('span',{class:'badge'},'SuccessLabs Academy · Super20'),el('h1',{},'Twenty labs. One territory each.'),el('p',{class:'lead'},'Every one of the 20 SuperLabs has its own explorer, built around the 11 GICS sectors, with activities to run and sources we opened and read. Each lab has its own activities, lab views and reading list. No activity, artifact or source repeats from one lab to another.'),
   el('div',{class:'tiles'},[[D.labs.length,'lab explorers'],[11,'GICS sectors'],[7,'enterprise domains'],[3,'maturity stages']].map(([n,l])=>el('div',{class:'tile'},el('b',{},String(n)),el('span',{},l)))));
  const L=D.labs.filter(l=>(stage==='ALL'||l.stage===stage)&&(!Q||JSON.stringify(l).toLowerCase().includes(Q)));
  m.append(el('h2',{},'Lab explorers'));const g=el('div',{class:'dgrid'});L.forEach((l,i)=>g.append(el('a',{class:'dcard',href:l.url,style:`text-decoration:none;--c1:${mixK(i*5%40)};--c2:${mixK(40+i*3%40)}`},el('small',{},'SuperLabs '+l.n+' · '+l.intent+' · '+l.stage),el('h3',{},l.name+' ('+l.acr+')'),el('p',{style:'font-weight:700'},l.promise),el('p',{},l.core))));m.append(L.length?g:el('div',{class:'empty'},'No labs match.'));

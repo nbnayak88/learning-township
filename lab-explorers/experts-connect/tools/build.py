@@ -14,7 +14,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = ROOT.parent
+REPO = ROOT.parents[1]  # learning-township (this explorer sits in lab-explorers/ with the other Super20 labs)
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from labs import LAB, PEN_HOME, RULES, PROOF_BAR, SCORES, ACTIVITIES, PLAYBOOKS, SECTORS, DOMAINS  # noqa: E402
 
@@ -89,7 +89,7 @@ RI_PICK = {
     "HLTH USA 2027": ("Conference", "Join a community meet-up and ask a health informatics lead where data gets lost between care settings."),
 }
 have = {e["name"].lower() for e in ev_raw}
-ri = [json.loads(l) for l in (REPO / "research-innovation" / "data" / "research" / "events-2027.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+ri = [json.loads(l) for l in (ROOT.parent / "research-innovation" / "data" / "research" / "events-2027.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
 for r in ri:
     if r["name"] in RI_PICK and r["name"].lower() not in have:
         t, x = RI_PICK[r["name"]]
@@ -252,7 +252,7 @@ HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <style>__CSS____EXTRA__</style></head><body data-dom="ALL"><a class="skip" href="#main">Skip to content</a>
 <div class="bg"><div class="shard s1"></div><div class="shard s2"></div><div class="gridl"></div></div>
 <header><button class="brand" id="home" aria-label="Home"><img src="__LOGO__" alt="SuccessLabs Academy" width="48" height="48"><div><b>Experts Connect</b><small>__TAG__</small></div></button>
-<nav id="pills" aria-label="Lab kind"></nav><input class="hin" id="q" type="search" placeholder="Search communities, labs, events…" aria-label="Search"><a class="hbtn" id="xc" href="data/events-2027.ics" download="experts-connect-2027.ics" title="Add every dated 2027 event to your calendar" aria-label="Download calendar"><i aria-hidden="true">📅</i><b>Calendar</b></a><a class="hbtn" id="xv" href="sheets.html" title="View the workbook online: labs, expert communities, scorecard, events, playbooks, activities, expert voices" aria-label="View sheets online"><i aria-hidden="true">▦</i><b>Sheets</b></a><a class="hbtn" id="xl" href="data/experts-connect-2027.xlsx" download="experts-connect-2027.xlsx" title="Download the whole explorer as one Excel workbook" aria-label="Download Excel"><i aria-hidden="true">⬇</i><b>Excel</b></a><button class="hbtn" id="pal" aria-label="Choose page colours" aria-expanded="false" aria-controls="palp"><i></i><b>Colours</b></button><button class="hbtn" id="theme" aria-label="Toggle light or dark">◐</button></header>
+<nav id="pills" aria-label="Lab kind"></nav><input class="hin" id="q" type="search" placeholder="Search communities, labs, events…" aria-label="Search"><a class="hbtn" href="../" title="All 20 Super20 lab explorers" aria-label="All Super20 lab explorers"><i aria-hidden="true">◎</i><b>Super20</b></a><a class="hbtn" href="../../lime12/" title="This lab in your LIME12 dashboards" aria-label="LIME12 dashboards"><i aria-hidden="true">▣</i><b>LIME12</b></a><a class="hbtn" id="xc" href="data/events-2027.ics" download="experts-connect-2027.ics" title="Add every dated 2027 event to your calendar" aria-label="Download calendar"><i aria-hidden="true">📅</i><b>Calendar</b></a><a class="hbtn" id="xv" href="sheets.html" title="View the workbook online: labs, expert communities, scorecard, events, playbooks, activities, expert voices" aria-label="View sheets online"><i aria-hidden="true">▦</i><b>Sheets</b></a><a class="hbtn" id="xl" href="data/experts-connect-2027.xlsx" download="experts-connect-2027.xlsx" title="Download the whole explorer as one Excel workbook" aria-label="Download Excel"><i aria-hidden="true">⬇</i><b>Excel</b></a><button class="hbtn" id="pal" aria-label="Choose page colours" aria-expanded="false" aria-controls="palp"><i></i><b>Colours</b></button><button class="hbtn" id="theme" aria-label="Toggle light or dark">◐</button></header>
 <div class="palp" id="palp" role="dialog" aria-label="Page colours" hidden></div>
 <div class="shell"><aside id="left"></aside><main id="main"></main><aside id="right" class="fl"></aside></div>
 <script id="d" type="application/json">__DATA__</script>

@@ -3,7 +3,7 @@
 Each lab explorer covers ONLY its own territory. If an idea fits two labs, it goes to the lab named as owner here,
 and the other lab may only point to it in "not_here". Machine check: tools/overlap.py.
 
-## Super20 labs 18 to 20, built earlier as their own explorers, and the SAP explorer (nothing below may repeat these)
+## Labs 18 to 20 (Engage, Scan, Innovate) and the SAP explorer (labs 01 to 17 below may not repeat these)
 - Industry Intelligence explorer (SuperLabs 19 · Scan · GIL): sector scans and value chains, platform battle cards,
   AI use-case canvases, ERP fit-gap hot spots by sector, 2027 industry events, signal logs, futures 2032 points of view,
   thought-leadership publisher list, cross-sector themes.
@@ -21,7 +21,7 @@ and the other lab may only point to it in "not_here". Machine check: tools/overl
   intelligence and sales autopilot, 16-Share notes, reels, carousels and lead-magnet dashboards, 01-Discover product
   tour catalogue and OmniVerse activity, 09-Support AMS-PR-001 incident standard, 05-Build Cloud ALM example.
 
-## The 17 territories
+## Labs 01 to 17 territories
 | # | Lab | Owns | Must NOT cover (owner) |
 |---|---|---|---|
 | 01 | Product Discovery (PDL) | Seeing what products exist and what value they create: product tours and demo walkthroughs as a learner, ecosystem maps, jobs-to-be-done, personas, opportunity-solution trees, assumption maps, evidence levels, field interviews and observation, "3 insights + 1 transformation idea" notes, product-value one-pagers | process maps (02), capability maps and target architecture (03), demos given to win a deal (12), building a prototype (14), market or vendor scans by sector (GIL) |

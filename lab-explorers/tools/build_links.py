@@ -30,7 +30,7 @@ rows = []
 for d in LABS:
     rows.append({"n": d["n"], "name": d["name"], "acr": d["acr"], "stage": d["stage"], "explorer": BASE + "lab-explorers/" + d["slug"] + "/"})
 for o in OTHERS:
-    rows.append({"n": o["n"], "name": o["name"], "acr": o["acr"], "stage": o["stage"], "explorer": BASE + o["url"].replace("../", "")})
+    rows.append({"n": o["n"], "name": o["name"], "acr": o["acr"], "stage": o["stage"], "explorer": BASE + "lab-explorers/" + o["url"]})
 rows.sort(key=lambda r: r["n"])
 assert [r["n"] for r in rows] == [f"{i:02d}" for i in range(1, 21)], "expected labs 01 to 20"
 for r in rows:

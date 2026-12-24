@@ -13,7 +13,7 @@ Ask. Listen. Apply. Real expert communities, mentoring programmes and user group
 
 Rebuild after editing `tools/labs.py` or the research files:
 
-    python3 experts-connect/tools/build.py
+    python3 lab-explorers/experts-connect/tools/build.py
 
 ## How the data was made
 

@@ -4,7 +4,7 @@ SuperLabs 19 · Industry Intelligence Lab (GIL) · Intent: Scan. Built in the sa
 
 The 11 GICS sectors in one page: lab activities, 2027 events, thought leadership, and alignment with AI, SAP and other ERP platforms.
 
-- Live page: https://nbnayak88.github.io/learning-township/industry-intelligence/
+- Live page: https://nbnayak88.github.io/learning-township/lab-explorers/industry-intelligence/
 - `index.html`: self-contained explorer (data embedded). Views: overview, each sector, 2027 calendar, all events, lab activities, thought leadership, AI alignment, SAP & ERP alignment, cross-sector themes. Region pills, date-status, quarter and AI-maturity filters, Colours picker (ColorsLab-108), light/dark.
 - `sheets.html`: the workbook online, with search, filters and sorting.
 - `data/industry-intelligence-2027.xlsx`: one Excel workbook (About, Sectors, Events 2027, Lab activities, AI alignment, ERP alignment, Thought leadership, Cross-sector themes).
@@ -14,7 +14,7 @@ The 11 GICS sectors in one page: lab activities, 2027 events, thought leadership
 
 Rebuild after editing `tools/sectors.py` or the research files:
 
-    python3 industry-intelligence/tools/build.py
+    python3 lab-explorers/industry-intelligence/tools/build.py
 
 ## How the data was made
 

@@ -1,9 +1,9 @@
 """Overlap check for the SuperLabs lab explorers.
 
 Compares every lab's plays, activities, rubric lenses, glossary terms, focus questions, challenges,
-artifacts, founder's-pen sentences and shelf links with every other lab, and with the sibling
-explorers already in learning-township (Industry Intelligence, Research & Innovation, SAP Learn → Prove,
-and Experts Connect when its data is present).
+artifacts, founder's-pen sentences and shelf links with every other Super20 lab,
+including Experts Connect, Industry Intelligence and Research & Innovation (labs 18 to 20, built with their own
+tools in lab-explorers/), and with the SAP Learn → Prove explorer.
 
     python3 lab-explorers/tools/overlap.py            # report, exit 1 on any exact repeat
 Writes lab-explorers/register.json (what each lab covers) and lab-explorers/overlap-report.md.
@@ -51,8 +51,10 @@ for f in sorted(CONTENT.glob("*.json")):
 # Sibling explorers already built
 sib = []
 def csv_rows(p):
-    p = REPO / p
-    return list(csv.DictReader(p.open(encoding="utf-8"))) if p.exists() else []
+    p = HERE / p
+    if not p.exists():
+        raise SystemExit(f"missing {p}: the Engage, Scan and Innovate explorers must sit in lab-explorers/")
+    return list(csv.DictReader(p.open(encoding="utf-8")))
 for r in csv_rows("research-innovation/data/lab-activities.csv"):
     sib.append(("RIL", "activity", r["Activity"])); sib.append(("RIL", "activity text", r["What you do"]))
 for r in csv_rows("industry-intelligence/data/lab-activities.csv"):
@@ -65,7 +67,7 @@ for r in csv_rows("industry-intelligence/data/thought-leadership.csv"):
     for k, v in r.items():
         if v and v.startswith("http"):
             sib.append(("GIL", "shelf", url_key(v)))
-ECL_DIRS = [REPO / "experts-connect" / "data", Path("/mnt/project-files/experts-connect-data")]
+ECL_DIRS = [HERE / "experts-connect" / "data", Path("/mnt/project-files/experts-connect-data")]
 ecl = next((d for d in ECL_DIRS if d.exists()), None)
 if ecl:
     for p in ecl.glob("*.csv"):
@@ -123,7 +125,7 @@ reg = {L: {"name": d["name"], "slug": d["slug"], "plays": [p["title"] for p in d
            "shelf": [s["url"] for s in d["shelf"]], "not_here": d["not_here"]} for L, d in labs.items()}
 (HERE / "register.json").write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
 
-out = ["# Overlap report", "", f"Labs checked: {len(labs)}. Items compared: {len(items)} lab items and {len(sib)} sibling-explorer items.", "",
+out = ["# Overlap report", "", f"Labs checked: {len(labs)}. Items compared: {len(items)} lab items from labs 01 to 17 and {len(sib)} items from labs 18 to 20.", "",
        f"## Exact repeats across labs: {len(exact)}"]
 out += [f"- {k}: \"{t}\" in {', '.join(Ls)}" for k, t, Ls in exact] or ["- none"]
 out += ["", f"## Close wording to review (token overlap at or above the threshold): {len(near)}"]
