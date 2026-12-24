@@ -1,0 +1,614 @@
+[
+{
+"id": "intern-sales",
+"h1": [
+"Build careers. Drive growth.",
+"Create impact."
+],
+"t": "Business AI Sales Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-operations",
+"h1": [
+"Build the future of learning",
+"with technology."
+],
+"t": "Business AI Operations Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-hcm",
+"h1": [
+"Make work better for people,",
+"from first day to payday."
+],
+"t": "Business AI HCM Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-cx",
+"h1": [
+"See the company",
+"through its customer’s eyes."
+],
+"t": "Business AI CX Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-finance",
+"h1": [
+"Close the books faster.",
+"Trust every number."
+],
+"t": "Business AI Finance Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-procurement",
+"h1": [
+"Buy well.",
+"Know every supplier."
+],
+"t": "Business AI Procurement Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-scm",
+"h1": [
+"Get the right thing",
+"to the right place, on time."
+],
+"t": "Business AI SCM Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-business-transformation",
+"h1": [
+"Turn a plan on a slide",
+"into change people keep."
+],
+"t": "Business AI Business Transformation Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-leadership",
+"h1": [
+"Lead yourself first.",
+"Then lead with AI."
+],
+"t": "Business AI Leadership Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-enterprise-architecture",
+"h1": [
+"See the whole company",
+"on one page."
+],
+"t": "Business AI Enterprise Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-business-architecture",
+"h1": [
+"Understand how a business works",
+"before you change it."
+],
+"t": "Business AI Business Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-data",
+"h1": [
+"Good AI",
+"starts with good data."
+],
+"t": "Business AI Data Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-application-architecture",
+"h1": [
+"Fewer apps, better chosen,",
+"built to last."
+],
+"t": "Business AI Application Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-technology-architecture",
+"h1": [
+"Choose the platform",
+"the next ten years will rest on."
+],
+"t": "Business AI Technology Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-ai-architecture",
+"h1": [
+"Design AI",
+"that people can trust."
+],
+"t": "Business AI Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-security-architecture",
+"h1": [
+"Make it safe",
+"before it goes live."
+],
+"t": "Business AI Security Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-ui-ux-architecture",
+"h1": [
+"If people need a manual,",
+"design it again."
+],
+"t": "Business AI UI/UX Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-infrastructure-architecture",
+"h1": [
+"Nobody notices it",
+"until it stops."
+],
+"t": "Business AI Infrastructure Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-integration-architecture",
+"h1": [
+"Make systems talk",
+"so people don’t have to retype."
+],
+"t": "Business AI Integration Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-domain-architecture",
+"h1": [
+"Know one subject",
+"deeply enough to design for it."
+],
+"t": "Business AI Domain Architecture Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-industry",
+"h1": [
+"Eleven sectors.",
+"What can they teach each other?"
+],
+"t": "Business AI Industry Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-energy",
+"h1": [
+"Keep the fuel flowing.",
+"Bring the emissions down."
+],
+"t": "Business AI Energy Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-materials",
+"h1": [
+"Everything is made",
+"of something."
+],
+"t": "Business AI Materials Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-industrials",
+"h1": [
+"From the first drawing",
+"to thirty years of service."
+],
+"t": "Business AI Industrials Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-consumer-discretionary",
+"h1": [
+"Nobody needs it.",
+"Everybody wants it."
+],
+"t": "Business AI Consumer Discretionary Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-consumer-staples",
+"h1": [
+"On every shelf,",
+"every single day."
+],
+"t": "Business AI Consumer Staples Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-health-care",
+"h1": [
+"Give clinicians",
+"their time back."
+],
+"t": "Business AI Health Care Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-financials",
+"h1": [
+"Money moves in seconds.",
+"Trust takes years."
+],
+"t": "Business AI Financials Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-information-technology",
+"h1": [
+"Behind every tool",
+"there is a business."
+],
+"t": "Business AI Information Technology Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-communication-services",
+"h1": [
+"Stay connected.",
+"Stay curious."
+],
+"t": "Business AI Communication Services Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-utilities",
+"h1": [
+"Switch on the light.",
+"Meet the people behind it."
+],
+"t": "Business AI Utilities Intern",
+"s": "Potential internship"
+},
+{
+"id": "intern-real-estate",
+"h1": [
+"A building is never finished.",
+"Someone has to run it."
+],
+"t": "Business AI Real Estate Intern",
+"s": "Potential internship"
+},
+{
+"id": "fellow-sales",
+"h1": [
+"You have earned trust before.",
+"Do it again, with AI."
+],
+"t": "Business AI Sales Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-operations",
+"h1": [
+"You kept things running.",
+"Now teach machines to help."
+],
+"t": "Business AI Operations Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-hcm",
+"h1": [
+"You know people.",
+"HR needs that more than ever."
+],
+"t": "Business AI HCM Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-cx",
+"h1": [
+"You have heard every complaint.",
+"Use it."
+],
+"t": "Business AI CX Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-finance",
+"h1": [
+"Balance sheets haven’t changed.",
+"The way we work with them has."
+],
+"t": "Business AI Finance Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-procurement",
+"h1": [
+"You know a bad deal",
+"when you see one."
+],
+"t": "Business AI Procurement Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-scm",
+"h1": [
+"You have solved it at 2 a.m.",
+"Now prevent it."
+],
+"t": "Business AI SCM Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-business-transformation",
+"h1": [
+"You have lived through change.",
+"Lead it better."
+],
+"t": "Business AI Business Transformation Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-leadership",
+"h1": [
+"Your story",
+"is part of the curriculum."
+],
+"t": "Business AI Leadership Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-enterprise-architecture",
+"h1": [
+"You have seen how it all connects.",
+"Draw it."
+],
+"t": "Business AI Enterprise Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-business-architecture",
+"h1": [
+"You already speak business.",
+"Learn to model it."
+],
+"t": "Business AI Business Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-data",
+"h1": [
+"You have used the numbers.",
+"Now own what they mean."
+],
+"t": "Business AI Data Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-application-architecture",
+"h1": [
+"You built, tested or supported apps.",
+"Now shape them."
+],
+"t": "Business AI Application Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-technology-architecture",
+"h1": [
+"You have seen trends come and go.",
+"That is an advantage."
+],
+"t": "Business AI Technology Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-ai-architecture",
+"h1": [
+"You know the problem.",
+"Learn to design the AI."
+],
+"t": "Business AI Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-security-architecture",
+"h1": [
+"You protected people or assets.",
+"Protect their data too."
+],
+"t": "Business AI Security Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-ui-ux-architecture",
+"h1": [
+"Life taught you empathy.",
+"Design with it."
+],
+"t": "Business AI UI/UX Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-infrastructure-architecture",
+"h1": [
+"You kept the lights on.",
+"Design them to stay on."
+],
+"t": "Business AI Infrastructure Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-integration-architecture",
+"h1": [
+"You were always the go-between.",
+"Make it your design."
+],
+"t": "Business AI Integration Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-domain-architecture",
+"h1": [
+"Your expertise",
+"is the blueprint."
+],
+"t": "Business AI Domain Architecture Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-industry",
+"h1": [
+"You know one industry well.",
+"Open the window to ten more."
+],
+"t": "Business AI Industry Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-energy",
+"h1": [
+"Your field experience",
+"is worth more than a dashboard."
+],
+"t": "Business AI Energy Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-materials",
+"h1": [
+"You know the smell of the plant.",
+"AI does not."
+],
+"t": "Business AI Materials Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-industrials",
+"h1": [
+"You built it, flew it or fixed it.",
+"Now improve it."
+],
+"t": "Business AI Industrials Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-consumer-discretionary",
+"h1": [
+"You know what people love.",
+"Help companies listen."
+],
+"t": "Business AI Consumer Discretionary Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-consumer-staples",
+"h1": [
+"You know the weekly shop",
+"from the inside."
+],
+"t": "Business AI Consumer Staples Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-health-care",
+"h1": [
+"You cared for patients.",
+"Care for the system too."
+],
+"t": "Business AI Health Care Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-financials",
+"h1": [
+"You sat across the desk",
+"when it mattered."
+],
+"t": "Business AI Financials Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-information-technology",
+"h1": [
+"Technology moved on.",
+"So can you."
+],
+"t": "Business AI Information Technology Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-communication-services",
+"h1": [
+"You have told stories",
+"or carried them."
+],
+"t": "Business AI Communication Services Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-utilities",
+"h1": [
+"You know what happens",
+"when the power goes."
+],
+"t": "Business AI Utilities Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "fellow-real-estate",
+"h1": [
+"You know what makes",
+"a place work."
+],
+"t": "Business AI Real Estate Fellow",
+"s": "Potential fellowship"
+},
+{
+"id": "marketplace",
+"h1": [
+"Opportunity",
+"Marketplace"
+],
+"t": "Internships, fellowships and volunteering",
+"s": "Free to join, no CV needed"
+},
+{
+"id": "superinterns",
+"h1": [
+"SuperInterns",
+"Choose what you want to be good at."
+],
+"t": "32 potential Business AI internships",
+"s": "Paid per project"
+},
+{
+"id": "superfellow",
+"h1": [
+"SuperFellow",
+"Your next chapter counts too."
+],
+"t": "32 potential Business AI fellowships",
+"s": "Paid per project"
+},
+{
+"id": "volunteer",
+"h1": [
+"Give a little time.",
+"Leave something useful."
+],
+"t": "28 volunteer options",
+"s": "Certificate of completion"
+}
+]

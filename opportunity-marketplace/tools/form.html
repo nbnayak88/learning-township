@@ -1,0 +1,37 @@
+<section class="sec apply" id="interest">
+  <div class="wrap">
+    <h2>Express your interest</h2>
+    <p class="lead">An expression of interest is a free first step, like registering early for a new building before it goes on sale. It isn’t an application, it doesn’t commit you or us, and no CV is needed at this stage.</p>
+    <div class="portal">
+      <div class="box">
+        <h3 class="num"><i aria-hidden="true">1</i>Join the free Global Talent Pool</h3>
+        <p>Every opportunity here starts in this pool. The sign-up opens in a new tab and asks for your name, email, phone and agreement to the platform’s terms.</p>
+        <div class="nav"><a class="btn" id="join" href="@@JOIN@@" target="_blank" rel="noopener">Join the Global Talent Pool</a></div>
+        <label class="ck"><input type="checkbox" id="joined"><span>I’ve joined the pool</span></label>
+        <hr>
+        <h3 class="num"><i aria-hidden="true">2</i>Tell us what interests you</h3>
+        <p>The sign-up doesn’t ask @@WHICH@@, so we only learn that from a short message. This page writes it for you, and you send it from your own email.</p>
+        <noscript><p class="note">The form needs JavaScript. You can also write to connect@successlabsacademy.com with the subject “Expression of interest: @@TITLE@@”.</p></noscript>
+        <form id="form" novalidate hidden>
+          <div class="f"><label for="name">Full name</label><input type="text" id="name" autocomplete="name" maxlength="100" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+          <div class="f"><label for="email">Email you used for the pool</label><input type="email" id="email" autocomplete="email" maxlength="160" aria-describedby="email-e"><p class="err" id="email-e"></p></div>
+          <div class="duo"><div class="f"><label for="who">I am (optional)</label><select id="who"><option value="">Choose one</option>@@WHO@@</select></div>
+          <div class="f"><label for="when">I could start (optional)</label><select id="when"><option value="">Choose one</option><option>Now</option><option>In 1 to 3 months</option><option>Later this year</option><option>I’m only exploring</option></select></div></div>
+          <fieldset><legend>@@AREAS@@</legend><div class="chips" id="chips"></div></fieldset>
+          @@OTHER@@
+          <div class="f"><label for="say">@@Q@@ (optional)</label><small id="say-h">One or two sentences are enough.</small><textarea id="say" maxlength="500" aria-describedby="say-h"></textarea></div>
+          <h4 class="ph">Your message</h4>
+          <pre id="preview" tabindex="0" aria-label="Your message"></pre>
+          <div class="nav">
+            <a class="btn" id="mailto" href="mailto:connect@successlabsacademy.com">Open in my email app</a>
+            <a class="btn line" id="gmail" href="https://mail.google.com/mail/" target="_blank" rel="noopener">Open in Gmail</a>
+            <button class="btn line" type="button" id="copy">Copy the message</button>
+          </div>
+          <p id="msg" class="note" aria-live="polite" hidden></p>
+          <p class="saved">What you type stays in this browser until you send it. Your name and email also fill in on the other opportunity pages. <button class="link" type="button" id="clear">Clear my answers</button> <span id="clearMsg" aria-live="polite"></span></p>
+        </form>
+      </div>
+      <aside aria-label="Your interest pass"><div class="pass" data-pass></div></aside>
+    </div>
+  </div>
+</section>
