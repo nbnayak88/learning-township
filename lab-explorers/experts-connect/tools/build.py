@@ -241,7 +241,7 @@ EXTRA_CSS = """
 .ring{--p:100;width:124px;height:124px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--deep) calc(var(--p)*1%),var(--tint) 0);flex:none}
 .ring b{width:100px;height:100px;border-radius:50%;background:var(--panel);display:grid;place-items:center;font:700 28px Comfortaa,sans-serif;color:var(--deep)}
 .tmsg{flex:1;min-width:220px;font-size:15px;line-height:1.5}.tmsg small{display:block;color:var(--muted);font-size:12.5px;margin-top:4px}
-#xc{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Comfortaa,sans-serif;text-decoration:none;color:var(--deep)}#xc:hover{text-decoration:none;background:var(--tint)}@media(max-width:820px){#xc b{display:none}}
+#xc,a.hbtn{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Comfortaa,sans-serif;text-decoration:none;color:var(--deep)}#xc:hover,a.hbtn:hover{text-decoration:none;background:var(--tint)}@media(max-width:820px){#xc b,a.hbtn b{display:none}}
 """
 
 HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

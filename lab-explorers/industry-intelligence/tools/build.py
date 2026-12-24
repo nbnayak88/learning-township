@@ -187,7 +187,7 @@ EXTRA_CSS = """
 .q32{font-size:17px;line-height:1.45;font-weight:700;color:var(--text);background:var(--panel);border-radius:var(--r);padding:16px 18px;border-left:8px solid var(--p1);box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .mxa{display:grid;gap:4px;min-width:640px;grid-template-columns:210px repeat(3,1fr)}
 .mxa .c{background:var(--tint);border-radius:8px;padding:6px 8px;font-size:12px;color:var(--text);min-height:34px}
-#xc{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Comfortaa,sans-serif;text-decoration:none;color:var(--deep)}#xc:hover{text-decoration:none;background:var(--tint)}@media(max-width:820px){#xc b{display:none}}
+#xc,a.hbtn{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1 Comfortaa,sans-serif;text-decoration:none;color:var(--deep)}#xc:hover,a.hbtn:hover{text-decoration:none;background:var(--tint)}@media(max-width:820px){#xc b,a.hbtn b{display:none}}
 """
 
 HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
