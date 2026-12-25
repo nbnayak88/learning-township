@@ -1,0 +1,143 @@
+{
+  "id": "HR07-ST001",
+  "stream": "HR07",
+  "category": "Duplicate salary",
+  "region": "US",
+  "title": "Two Paychecks Landed. Is One Of Them A Mistake?",
+  "technicalTitle": "Duplicate Salary Prevention Through Entitlement, Advance And Settlement Reconciliation",
+  "status": "draft",
+  "publishEligible": false,
+  "approvedBy": null,
+  "evidence": [
+    {
+      "publisher": "US Department of Health and Human Services, Office of Inspector General",
+      "url": "https://oig.hhs.gov/documents/audit/8694/A-07-15-04221-Complete%20Report.pdf#page=13",
+      "date": "2016-03",
+      "accessed": "2026-12-25",
+      "jurisdiction": "US",
+      "verifiedFacts": [
+        "Audit A-07-15-04221 identified duplicate salary totaling USD 82,175 across seven Rocky Boy Health Board employees for fiscal years 2011–2013.",
+        "In 40 cases, early salary disbursement was followed by entry of the ordinary payroll hours for that same period, producing a second paycheck.",
+        "The report identified inadequate monitoring and oversight; it recommended formal controls to prevent duplicates."
+      ],
+      "limitations": "Historical audit of a specific entity and selected payments; not evidence of a SAP implementation, interface retry or bank failure. No claim that the amounts were subsequently recovered."
+    },
+    {
+      "publisher": "Dallas Independent School District Office of Internal Audit",
+      "url": "https://resources.finalsite.net/images/v1747843474/dallasisdorg/eouvllxzwgjrr6fth76n/ContinuousAudit-PayrollandDisbursementsReport_1.pdf#page=5",
+      "date": "2025-05-19",
+      "accessed": "2026-12-25",
+      "jurisdiction": "US",
+      "verifiedFacts": [
+        "For July–December 2024 the audit grouped payments by pay period, looked for employees paid multiple times and examined unusual items against earnings records and timesheets.",
+        "No duplicate-payment observations were reported by that test."
+      ],
+      "limitations": "Supports an investigation method, not a documented duplicate-payment incident at Dallas ISD."
+    }
+  ],
+  "fictionalEnterprise": "OmniWorks Industrial Systems",
+  "sector": "Industrials",
+  "fictional": true,
+  "hook": "At fictional OmniWorks, a technician receives an emergency advance before payday. The regular pay run proposes the same full amount. Finance sees two payment instructions; the technician sees two deposits. Is one a duplicate, a legitimate supplement, or a replacement for a failed transfer?",
+  "dialogue": [
+    {
+      "persona": "Technician",
+      "line": "I received my emergency advance, but another payment has appeared. Which one is actually mine?"
+    },
+    {
+      "persona": "Payroll Lead",
+      "line": "The timesheet is valid, but the advance was recorded separately. We need to reconcile the entitlement before release."
+    },
+    {
+      "persona": "Treasury Analyst",
+      "line": "A payment instruction isn't proof of settlement. I can confirm which entries cleared and which were reversed."
+    },
+    {
+      "persona": "Enterprise Architect",
+      "line": "Let's reconcile approved obligations and actual settlement, not block every pair of payments just because the employee and period match."
+    }
+  ],
+  "ELIM5": "If a friend gives you the pocket money early, the next envelope should contain only what is still owed, unless an adult approved a separate allowance.",
+  "centralDecision": "Hold a conflicting payment for controlled review, compare approved entitlements with settled advances and offsets, and release only a verified outstanding obligation or an independently authorized supplement or replacement. Do not automatically recover money or stop unrelated lawful pay.",
+  "whatWhyHow": {
+    "what": "Identify and resolve a potentially duplicated salary obligation before release, including advances, supplements, reversals and unknown settlement.",
+    "why": "Two payments may be legitimate; repeated payment of the same entitlement is not. Nonpayment and indiscriminate duplicate blocking harm employees as well as the organization.",
+    "how": "Use an effective-dated entitlement ledger, match advance offsets, reconcile payroll results and confirmed settlement, then route exceptions to an independent payroll and treasury review with recorded evidence."
+  },
+  "architecture": {
+    "Business": "Payroll owns the approved calculation and employee obligation; HR confirms the authorized pay terms; Treasury owns bank release and settlement; Finance reconciles the ledger.",
+    "Process": "Approve entitlement and advance; record offset; calculate regular payroll; reconcile obligation, pay components and settlement; resolve exceptions; independently approve release; confirm bank status and reconcile the ledger.",
+    "Data": "Use stable employment ID, legal entity, period, currency, pay component, entitlement ID, advance ID and offset, event type, approval reference, payment ID, bank status and any linked reversal/replacement. Limit personal data in logs.",
+    "Application": "Payroll results and advance register feed a pre-release control and exception worklist; treasury payment processing supplies independently confirmed settlement evidence.",
+    "Integration": "Reconcile payroll-to-payment-to-ledger IDs; keep logical obligation distinct from transmission attempts, use idempotent request identifiers and explicit status checks before retries.",
+    "Technology": "Version control calculations and rules; retain append-only transaction and status histories. On unknown settlement, hold the affected instruction and obtain authoritative bank confirmation.",
+    "Security": "Separate payroll calculation, exception approval and payment release; protect account and salary details, use least privilege and redact test data.",
+    "Governance": "Define exception thresholds, approval rights, evidence retention, employee communication and lawful correction procedures; measure false positives, time to resolve and duplicate releases."
+  },
+  "asIs": "Advance payments and regular payroll are approved through separate processes; informal offset checks rely on people remembering exceptions.",
+  "toBe": "A single reconciled obligation and settlement view distinguishes advance, ordinary, supplement and replacement. Conflicts enter an auditable targeted exception queue before payment release.",
+  "sapFeaturedSolution": {
+    "name": "SAP SuccessFactors Employee Central Payroll (ECP) with Payroll Control Center and controlled Treasury reconciliation",
+    "limitation": "Proposed solution design for a fictional enterprise, not tenant-tested or claimed as a standard delivered rule; validate payroll schema, advance handling, control implementation and banking integration with the actual landscape."
+  },
+  "alternatives": [
+    {
+      "name": "Oracle Fusion Cloud Payroll",
+      "status": "Unranked evaluation candidate; region, integration and control coverage require validation."
+    },
+    {
+      "name": "Workday Payroll",
+      "status": "Unranked evaluation candidate; region, integration and control coverage require validation."
+    },
+    {
+      "name": "ADP GlobalView Payroll",
+      "status": "Unranked evaluation candidate; region, integration and control coverage require validation."
+    },
+    {
+      "name": "UKG Pro Payroll",
+      "status": "Unranked evaluation candidate; region, integration and control coverage require validation."
+    },
+    {
+      "name": "Dayforce Payroll",
+      "status": "Unranked evaluation candidate; region, integration and control coverage require validation."
+    }
+  ],
+  "tours": {
+    "discovery": "Trace an advance from approval through regular pay and settlement; identify ownership and reconciliation gaps.",
+    "build": "Design the entitlement-to-payment decision table, identifiers, advance offset and independent exception release gate.",
+    "run": "Execute four synthetic cases; inspect payroll result, advance ledger, settlement status and exception log.",
+    "referenceStatus": "Proposed learner exercises; published tours not verified."
+  },
+  "experiment": {
+    "input": "Four fictional cases, independent of the historical audit: A: USD 2,000 approved entitlement, USD 2,000 advance settled, USD 2,000 regular payment scheduled. B: USD 2,000 base plus an authorized USD 300 supplementary obligation. C: USD 2,000 payment submission timed out; bank settlement unknown. D: USD 2,000 original payment confirmed reversed; formally linked replacement approved. Assume matching currency and employee/period; no tax or withholding variation in exercise.",
+    "expected": "A hold the second payment and reconcile the advance offset; B both supported obligations can be released following normal controls; C hold retry and reconcile authoritative bank state, do not blindly resend; D permit linked replacement only after independently confirming reversal, remaining entitlement and approval. Document evidence for each outcome.",
+    "negativeTests": [
+      "Advance and regular payment share entitlement but not payment IDs",
+      "Different pay components legitimately share pay date and amount",
+      "Bank status unknown after interface timeout",
+      "Reversal recorded internally but not confirmed by payment provider",
+      "Approver attempts own exception release",
+      "Missing advance offset link"
+    ]
+  },
+  "challenge": "Build a four-case release decision table with expected payable amount, already-settled amount, release or hold outcome, evidence required and responsible owner. Add an exception log and a BPMN review path.",
+  "reflection": "What evidence would convince you that two paychecks represent two valid obligations rather than the same obligation discharged twice?",
+  "credentialEvidence": [
+    "Entitlement and payment mapping",
+    "Four-case decision table with expected and actual outcomes",
+    "Exception log and approval records using synthetic data",
+    "BPMN of pre-release control and reconciliation",
+    "Negative test evidence and risk/false-positive discussion"
+  ],
+  "cta": "Run the four fictional payment cases, then defend your decision table before a payroll and treasury review.",
+  "cqi": {
+    "curiosity": 23,
+    "businessRelevance": 19,
+    "evidenceIntegrity": 19,
+    "humanConnection": 14,
+    "architecturalPotential": 9,
+    "clarityOriginality": 9,
+    "total": 93,
+    "assessment": "Editorial self-assessment only; not human-approved."
+  }
+}
