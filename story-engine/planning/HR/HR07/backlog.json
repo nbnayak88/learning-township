@@ -6,10 +6,38 @@
       "id": "HR07-ST001",
       "category": "Duplicate salary",
       "region": "US",
-      "title": "What would you do when duplicate salary?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "Two Paychecks Landed. Is One Of Them A Mistake?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "US Department of Health and Human Services, Office of Inspector General",
+          "url": "https://oig.hhs.gov/documents/audit/8694/A-07-15-04221-Complete%20Report.pdf#page=13",
+          "date": "2016-03",
+          "accessed": "2026-12-25",
+          "jurisdiction": "US",
+          "verifiedFacts": [
+            "Audit A-07-15-04221 identified duplicate salary totaling USD 82,175 across seven Rocky Boy Health Board employees for fiscal years 2011–2013.",
+            "In 40 cases, early salary disbursement was followed by entry of the ordinary payroll hours for that same period, producing a second paycheck.",
+            "The report identified inadequate monitoring and oversight; it recommended formal controls to prevent duplicates."
+          ],
+          "limitations": "Historical audit of a specific entity and selected payments; not evidence of a SAP implementation, interface retry or bank failure. No claim that the amounts were subsequently recovered."
+        },
+        {
+          "publisher": "Dallas Independent School District Office of Internal Audit",
+          "url": "https://resources.finalsite.net/images/v1747843474/dallasisdorg/eouvllxzwgjrr6fth76n/ContinuousAudit-PayrollandDisbursementsReport_1.pdf#page=5",
+          "date": "2025-05-19",
+          "accessed": "2026-12-25",
+          "jurisdiction": "US",
+          "verifiedFacts": [
+            "For July–December 2024 the audit grouped payments by pay period, looked for employees paid multiple times and examined unusual items against earnings records and timesheets.",
+            "No duplicate-payment observations were reported by that test."
+          ],
+          "limitations": "Supports an investigation method, not a documented duplicate-payment incident at Dallas ISD."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 93,
+      "storyPath": "story-engine/stories/HR/HR07/HR07-ST001.json"
     },
     {
       "id": "HR07-ST002",
