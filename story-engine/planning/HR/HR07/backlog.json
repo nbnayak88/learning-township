@@ -7,7 +7,7 @@
       "category": "Duplicate salary",
       "region": "US",
       "title": "Two Paychecks Landed. Is One Of Them A Mistake?",
-      "status": "draft",
+      "status": "approved",
       "evidence": [
         {
           "publisher": "US Department of Health and Human Services, Office of Inspector General",
@@ -35,7 +35,7 @@
           "limitations": "Supports an investigation method, not a documented duplicate-payment incident at Dallas ISD."
         }
       ],
-      "publishEligible": false,
+      "publishEligible": true,
       "cqi": 93,
       "storyPath": "story-engine/stories/HR/HR07/HR07-ST001.json"
     },
