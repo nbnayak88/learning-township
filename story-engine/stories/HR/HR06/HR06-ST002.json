@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "HR06-ST002",
+  "contentVersion": "0.1.0",
+  "identity": {
+    "domain": "HR",
+    "stream": "HR06",
+    "sector": {
+      "gicsCode": "20",
+      "name": "Industrials"
+    },
+    "enterpriseId": "OMNIWORKS",
+    "researchRegion": "Canada",
+    "learningLevel": "Foundation",
+    "language": "en",
+    "estimatedMinutes": 15
+  },
+  "curiosity": {
+    "title": "Her Certificate Was Valid Yesterday. Who Should Stop Today's Shift?",
+    "technicalTitle": "Temporal credential validity and assignment authorization",
+    "trigger": "Dilemma",
+    "openingHook": "At a fictional Ontario construction site, Maya is scheduled for a fall-protection assignment. Her approved training expired yesterday, but the roster was generated last week.",
+    "centralQuestion": "Should a previously approved roster authorize work after a credential expires?",
+    "cta": "Build and test your own expiry-aware assignment gate."
+  },
+  "evidence": {
+    "status": "source-checked",
+    "sources": [
+      {
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/training-working-heights",
+        "date": null,
+        "dateNote": "Exact publication date not established; accessed 2026-12-30",
+        "jurisdiction": "Ontario, Canada",
+        "accessed": "2026-12-30"
+      },
+      {
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/program-standard-working-heights-training",
+        "date": null,
+        "dateNote": "Exact revision date not established; accessed 2026-12-30",
+        "jurisdiction": "Ontario, Canada",
+        "accessed": "2026-12-30"
+      }
+    ],
+    "verifiedFindings": [
+      "Ontario requires approved working-at-heights training for specified construction workers using fall protection.",
+      "Training is valid for three years after successful completion; successful refresher training renews validity for another three years.",
+      "Employers can check proof of completion or verify ministry records with worker consent."
+    ],
+    "limitations": [
+      "Not a universal Canadian or industrial workplace rule; exemptions and equipment-specific training apply.",
+      "Sources establish requirements, not a real OmniWorks incident or SAP integration."
+    ],
+    "fictionalizationNotice": "All personas, assignments, dates and architecture experiments are fictional."
+  },
+  "immersion": {
+    "enterpriseContext": "OmniWorks Industrial Systems Ltd — fictional construction project",
+    "personas": [
+      {
+        "id": "P1",
+        "role": "Worker Maya"
+      },
+      {
+        "id": "P2",
+        "role": "Site planner"
+      },
+      {
+        "id": "P3",
+        "role": "Safety lead"
+      }
+    ],
+    "dialogue": [
+      {
+        "speakerId": "P1",
+        "message": "I was qualified when you assigned me. Why has my task disappeared?"
+      },
+      {
+        "speakerId": "P2",
+        "message": "The roster was approved before your training expired. I need a safe replacement, not a silent override."
+      },
+      {
+        "speakerId": "P3",
+        "message": "We can arrange alternative duties and refresher training. The old roster cannot establish current validity."
+      }
+    ]
+  },
+  "understanding": {
+    "elim5": "A library card that expired yesterday cannot be made current by a booking made last week.",
+    "what": "A time-aware eligibility decision separate from roster approval.",
+    "why": "A credential can become invalid between planning and execution.",
+    "how": "Recheck authoritative proof and applicable rules at assignment and before restricted work; route uncertainty to safety review.",
+    "businessImpact": [
+      "Avoid unauthorized restricted work and unnecessary loss of productive time through safe reassignment."
+    ]
+  },
+  "architecture": {
+    "asIs": {
+      "controlGaps": [
+        "Weekly snapshot ignores expiry between roster approval and execution."
+      ]
+    },
+    "toBe": {
+      "preventiveControls": [
+        "Evaluate validity at work authorization, not just roster creation.",
+        "Hold restricted assignment if evidence is expired or unknown."
+      ],
+      "detectiveControls": [
+        "Reconcile credential changes with future rosters; alert safety lead on stale feeds."
+      ]
+    },
+    "viewpoints": {
+      "Business": "Safety owns eligibility; operations owns safe reassignment; learning coordinates renewal.",
+      "Process": "Verify proof, schedule, recheck, hold or authorize subject to site controls, renew and reassess.",
+      "Data": "Worker ID, credential type, issuer, completion date, expiry, verification timestamp, applicable jurisdiction and assignment start.",
+      "Application": "Learning record plus scheduling and safety authorization service.",
+      "Integration": "Versioned expiry events, idempotent updates and periodic reconciliation; no assumed ministry API.",
+      "Technology": "Effective-dated policy rules using site-local dates; explicit unknown state.",
+      "Security": "Consent for ministry checks, least privilege, restricted evidence access and audit logs.",
+      "Governance": "No override of mandatory training; safety review for applicability and alternate duties."
+    },
+    "decisions": [
+      "Evaluate at execution and on credential change; never equate a roster with authorization."
+    ],
+    "successMetrics": [
+      "Synthetic expired assignments released: zero",
+      "Unknown credentials routed for review",
+      "Time to arrange safe reassignment"
+    ]
+  },
+  "technology": {
+    "featuredSolution": {
+      "vendor": "SAP",
+      "product": "SAP SuccessFactors Learning",
+      "assessment": "Candidate learning record and renewal workflow; scheduling gate and regulatory verification require design and tenant testing."
+    },
+    "alternatives": [
+      {
+        "product": "Cornerstone Learning",
+        "assessment": "Evaluate credential lifecycle, evidence export and integration fit; no ranking or verified feature claim."
+      },
+      {
+        "product": "Workday Learning",
+        "assessment": "Evaluate credential lifecycle, evidence export and integration fit; no ranking or verified feature claim."
+      },
+      {
+        "product": "Oracle Learning",
+        "assessment": "Evaluate credential lifecycle, evidence export and integration fit; no ranking or verified feature claim."
+      },
+      {
+        "product": "Docebo",
+        "assessment": "Evaluate credential lifecycle, evidence export and integration fit; no ranking or verified feature claim."
+      },
+      {
+        "product": "Totara",
+        "assessment": "Evaluate credential lifecycle, evidence export and integration fit; no ranking or verified feature claim."
+      }
+    ],
+    "tradeOffs": [
+      "Central rule service improves consistency but requires reliable effective-dated records and site-specific applicability."
+    ]
+  },
+  "experimentation": {
+    "discoveryTour": {
+      "steps": [
+        "Map roster approval and work authorization separately",
+        "Inspect fictional training proof and expiry"
+      ]
+    },
+    "buildTour": {
+      "steps": [
+        "Create synthetic credential and assignment tables",
+        "Implement valid, expired and unknown states with safety review"
+      ]
+    },
+    "runTour": {
+      "steps": [
+        "Replay expiry after roster approval",
+        "Replay late renewal event and duplicate event",
+        "Check unknown proof remains held"
+      ]
+    },
+    "simulation": {
+      "type": "proposed-event-replay",
+      "synthetic": true,
+      "scenarios": [
+        "Expiry yesterday: hold restricted assignment and offer alternate duties.",
+        "Valid verified training: proceed to other site safety checks.",
+        "Missing proof: hold pending verification.",
+        "Verified renewal: reassess; duplicate event must not create duplicate authorization."
+      ]
+    },
+    "implementationStatus": "not built"
+  },
+  "mastery": {
+    "challenge": {
+      "question": "How do you prevent a stale roster from authorizing restricted work without unnecessarily excluding qualified workers?",
+      "expectedAnswer": "Separate time-aware credential verification from roster approval, recheck at execution, reconcile changes and route uncertainty to safety review."
+    },
+    "reflectionQuestions": [
+      "Who owns the validity decision when HR and safety records disagree?",
+      "How would you handle a late renewal without backdating authorization?"
+    ],
+    "transferToOtherIndustries": [
+      "Energy",
+      "Utilities"
+    ],
+    "credentialEvidence": {
+      "competencies": [
+        "Effective-dated credential controls",
+        "Event reconciliation"
+      ],
+      "deliverables": [
+        "BPMN model",
+        "Decision table",
+        "Synthetic test results"
+      ],
+      "assessmentRubric": [
+        "Correct applicability",
+        "Expiry boundary handling",
+        "Consent and evidence integrity",
+        "Safe exception routing"
+      ]
+    }
+  },
+  "governance": {
+    "editorialStatus": "draft",
+    "evidenceStatus": "source-checked",
+    "curiosityQualityIndex": 86,
+    "qualityBreakdown": {
+      "curiosity": 22,
+      "businessRelevance": 18,
+      "evidenceIntegrity": 17,
+      "humanConnection": 13,
+      "architecturalPotential": 9,
+      "clarityOriginality": 7
+    },
+    "architectureReviewStatus": "pending",
+    "approvedBy": null,
+    "publishEligible": false
+  },
+  "distribution": {
+    "publishDate": null,
+    "timezone": "Asia/Kolkata",
+    "channels": [
+      "StoryEngine",
+      "Learning Township"
+    ]
+  }
+}
