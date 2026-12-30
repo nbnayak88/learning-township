@@ -24,10 +24,28 @@
       "id": "HR06-ST002",
       "category": "Expired certification",
       "region": "Canada",
-      "title": "Who notices when expired certification?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "Her Certificate Was Valid Yesterday. Who Should Stop Today's Shift?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "Government of Ontario",
+          "url": "https://www.ontario.ca/page/training-working-heights",
+          "date": null,
+          "dateNote": "Exact publication date not established; accessed 2026-12-30",
+          "jurisdiction": "Ontario, Canada",
+          "accessed": "2026-12-30"
+        },
+        {
+          "publisher": "Government of Ontario",
+          "url": "https://www.ontario.ca/page/program-standard-working-heights-training",
+          "date": null,
+          "dateNote": "Exact revision date not established; accessed 2026-12-30",
+          "jurisdiction": "Ontario, Canada",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "publishEligible": false,
+      "curiosityQualityIndex": 86
     },
     {
       "id": "HR06-ST003",
