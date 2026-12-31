@@ -42,10 +42,36 @@
       "id": "HR05-ST002",
       "category": "Pay gap",
       "region": "Canada",
-      "title": "Who notices when pay gap?",
-      "status": "draft-research",
-      "evidence": [],
-      "publishEligible": false
+      "title": "Different Jobs, Equal Value — Why Does the Pay Grid Disagree?",
+      "status": "draft",
+      "evidence": [
+        {
+          "publisher": "Justice Canada",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/p-4.2/FullText.html",
+          "date": "2018-12-13",
+          "accessed": "2026-12-31",
+          "jurisdiction": "Canada federal",
+          "verifiedFacts": [
+            "The Pay Equity Act establishes proactive correction and maintenance of equal compensation for work of equal value across predominantly female and male job classes."
+          ],
+          "limitations": "Federal jurisdiction; not a finding against any fictional employer."
+        },
+        {
+          "publisher": "Employment and Social Development Canada",
+          "url": "https://www.canada.ca/en/services/jobs/workplace/human-rights/overview-pay-equity-act.html",
+          "date": null,
+          "dateNote": "Exact page publication date not established",
+          "accessed": "2026-12-31",
+          "jurisdiction": "Canada federal",
+          "verifiedFacts": [
+            "Covered workplaces with at least ten employees must identify job classes, assess their value and compensation, compare relevant classes and periodically update plans."
+          ],
+          "limitations": "Summary guidance; statutory methodology, exceptions and applicable deadlines require specialist review."
+        }
+      ],
+      "publishEligible": false,
+      "cqi": 89,
+      "storyPath": "story-engine/stories/HR/HR05/HR05-ST002.json"
     },
     {
       "id": "HR05-ST003",
